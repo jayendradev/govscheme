@@ -8,23 +8,26 @@ export default function BackButton({ fallback, label }: Props) {
   const router = useRouter();
 
   return (
-    <a
-      className="yb-back"
-      href={fallback}
-      onClick={(event) => {
-        const ref = document.referrer;
-        if (!ref) return;
-        try {
-          if (new URL(ref).origin === window.location.origin) {
-            event.preventDefault();
-            router.back();
+    <div className="yb-back-slot">
+      <a
+        className="yb-back"
+        href={fallback}
+        aria-label={label}
+        onClick={(event) => {
+          const ref = document.referrer;
+          if (!ref) return;
+          try {
+            if (new URL(ref).origin === window.location.origin) {
+              event.preventDefault();
+              router.back();
+            }
+          } catch {
+            /* Follow the link. */
           }
-        } catch {
-          /* Follow the link. */
-        }
-      }}
-    >
-      {label}
-    </a>
+        }}
+      >
+        ×
+      </a>
+    </div>
   );
 }

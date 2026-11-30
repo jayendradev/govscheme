@@ -546,24 +546,38 @@ a:hover {
 .yb-detail {
   position: relative;
   padding: 1.3rem 1.3rem 1.5rem;
-  overflow: hidden;
+  overflow: visible;
+}
+
+.yb-back-slot {
+  position: sticky;
+  top: 5.2rem;
+  z-index: 15;
+  display: flex;
+  justify-content: flex-end;
+  margin: -0.35rem 0 0.7rem;
+  pointer-events: none;
+}
+
+.yb-detail:has(> .yb-back-slot) > .yb-art {
+  margin-top: 0;
 }
 
 .yb-back {
-  position: fixed;
-  z-index: 30;
-  left: 1rem;
-  bottom: max(1rem, env(safe-area-inset-bottom));
+  pointer-events: auto;
   display: inline-flex;
-  margin: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
   border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 999px;
-  background: rgba(18, 22, 16, 0.94);
+  background: rgba(18, 22, 16, 0.92);
   color: #fff;
-  font-weight: 700;
-  padding: 0.55rem 0.95rem;
+  font-size: 1.45rem;
+  line-height: 1;
   text-decoration: none;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   cursor: pointer;
 }
 
