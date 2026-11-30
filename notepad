@@ -1,0 +1,5 @@
+sudo systemctl restart govscheme
+sudo systemctl restart govscheme-frontend
+sudo systemctl restart nginx
+
+

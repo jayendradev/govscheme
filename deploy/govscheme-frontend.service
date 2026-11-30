@@ -1,0 +1,44 @@
+# Next.js frontend — Govt. Schemes
+#
+# Install on the server:
+#   sudo cp deploy/govscheme-frontend.service /etc/systemd/system/govscheme-frontend.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now govscheme-frontend
+#
+# Build before the first start, and again after each deploy:
+#   cd /home/secureuser/govscheme/frontend && npm ci && npm run build
+#
+# Put NEXT_PUBLIC_SITE_URL and YOJANA_API_URL in frontend/.env.production.local
+# before that build. Next bakes NEXT_PUBLIC_* into the build.
+
+[Unit]
+Description=Next.js frontend for Govt. Schemes
+After=network-online.target govscheme.service
+Wants=network-online.target
+Requires=govscheme.service
+
+[Service]
+Type=simple
+User=secureuser
+Group=www-data
+WorkingDirectory=/home/secureuser/govscheme/frontend
+
+Environment="NODE_ENV=production"
+Environment=YOJANA_API_URL=http://127.0.0.1:8000
+Environment=NEXT_PUBLIC_SITE_URL=https://alertbrief.in
+EnvironmentFile=-/home/secureuser/govscheme/frontend/.env.production.local
+Environment="PATH=/home/secureuser/.nvm/versions/node/v20.20.2/bin:/usr/local/bin:/usr/bin:/bin"
+
+ExecStart=/home/secureuser/.nvm/versions/node/v20.20.2/bin/npm run start
+
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+LimitNOFILE=65536
+MemoryMax=1200M
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=govscheme-next
+
+[Install]
+WantedBy=multi-user.target
