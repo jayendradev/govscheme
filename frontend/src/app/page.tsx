@@ -7,6 +7,7 @@ import TopicArt from "@/components/TopicArt";
 import {
   centralSchemes,
   featuredScheme,
+  findScheme,
   loadCatalog,
   stateSchemes,
 } from "@/lib/catalog";
@@ -40,6 +41,7 @@ export default async function HomePage() {
     );
   const catalog = await loadCatalog();
   const lead = featuredScheme(catalog);
+  const follow = findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
 
   return (
@@ -51,15 +53,38 @@ export default async function HomePage() {
       </header>
 
       <section className="yb-hero" aria-label={t.selectedLabel}>
-        <Link className="yb-hero-card" href={href(`/yojana/${lead.slug}/`)}>
-          <TopicArt topic={lead.category} scheme={lead.slug} image={lead.image} wide />
-          <span className="yb-card-body">
-            <span className="yb-pill">{t.centralPill(lead.categoryLabel)}</span>
-            <h2>{lead.title}</h2>
-            <p>{lead.summary}</p>
-            <p className="yb-meta mt-auto mb-0">{lead.ministry}</p>
-          </span>
-        </Link>
+        <div className="yb-hero-main">
+          <Link className="yb-hero-card" href={href(`/yojana/${lead.slug}/`)}>
+            <TopicArt topic={lead.category} scheme={lead.slug} image={lead.image} wide />
+            <span className="yb-card-body">
+              <span className="yb-pill">{t.centralPill(lead.categoryLabel)}</span>
+              <h2>{lead.title}</h2>
+              <p>{lead.summary}</p>
+              <p className="yb-meta mt-auto mb-0">{lead.ministry}</p>
+            </span>
+          </Link>
+          {follow && follow.slug !== lead.slug && (
+            <article className="yb-panel yb-follow-card">
+              <TopicArt topic={follow.category} scheme={follow.slug} image={follow.image} wide />
+              <div className="yb-follow-body">
+              <p className="yb-crumb">
+                <Link href={href("/kendriya/")}>{t.centralGov}</Link>
+                {" / "}
+                <Link href={href(`/vishay/${follow.category}/`)}>{follow.categoryLabel}</Link>
+              </p>
+              <span className="yb-pill">{t.centralScheme}</span>
+              <h2>
+                <Link href={href(`/yojana/${follow.slug}/`)}>{follow.title}</Link>
+              </h2>
+              <p className="yb-meta">
+                {follow.ministry} · {t.reviewed} {formatReviewed(follow.reviewed, locale)}
+              </p>
+              <p>{follow.summary}</p>
+              <Disclaimer />
+              </div>
+            </article>
+          )}
+        </div>
         <div className="yb-side">
           <article className="yb-panel">
             <h2>{t.currentEvents.heading}</h2>
@@ -110,7 +135,7 @@ export default async function HomePage() {
         </div>
         <div className="yb-grid">
           {centralSchemes(catalog)
-            .filter((scheme) => scheme.slug !== lead.slug)
+            .filter((scheme) => scheme.slug !== lead.slug && scheme.slug !== follow?.slug)
             .slice(0, 6)
             .map((scheme) => (
               <SchemeCard key={scheme.slug} scheme={scheme} />

@@ -88,7 +88,7 @@ const en: LocalePack = {
       title: "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana",
       ministry: "Ministry of Health and Family Welfare",
       summary:
-        "Eligible families get health cover of up to ₹5 lakh a year for hospital admission. Treatment at empanelled hospitals can be cashless.",
+        "Eligible families get health cover of up to ₹5 lakh a year for hospital admission. Treatment at empanelled hospitals is free through the card.",
       benefits: [
         "Cover of up to ₹5 lakh per family per year, for secondary and tertiary admission.",
         "Empanelled government and private hospitals.",
