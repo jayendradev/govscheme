@@ -24,7 +24,7 @@ Group=www-data
 WorkingDirectory=/home/secureuser/govscheme/frontend
 
 Environment="NODE_ENV=production"
-Environment=YOJANA_API_URL=http://127.0.0.1:8000
+Environment=YOJANA_API_URL=http://127.0.0.1:8001
 Environment=NEXT_PUBLIC_SITE_URL=https://alertbrief.in
 EnvironmentFile=-/home/secureuser/govscheme/frontend/.env.production.local
 Environment="PATH=/home/secureuser/.nvm/versions/node/v20.20.2/bin:/usr/local/bin:/usr/bin:/bin"

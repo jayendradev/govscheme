@@ -41,7 +41,7 @@ RuntimeDirectoryMode=0755
 ExecStart=/home/secureuser/govscheme/backend/venv/bin/gunicorn \
     -c /home/secureuser/govscheme/backend/gunicorn.conf.py \
     --bind unix:/run/gunicorn-govscheme/govscheme.sock \
-    --bind 127.0.0.1:8000 \
+    --bind 127.0.0.1:8001 \
     backend.wsgi:application
 
 ExecReload=/bin/kill -s HUP $MAINPID
