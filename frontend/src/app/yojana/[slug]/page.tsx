@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import BackButton from "@/components/BackButton";
 import Disclaimer from "@/components/Disclaimer";
 import SchemeCard from "@/components/SchemeCard";
 import SubsidyEstimate from "@/components/SubsidyEstimate";
@@ -102,6 +103,10 @@ export default async function SchemePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <article className="yb-detail">
+        <BackButton
+          fallback={localizePath(locale, scheme.level === "state" ? `/rajya/${scheme.stateSlug}/` : "/kendriya/")}
+          label={t.back}
+        />
         <TopicArt topic={scheme.category} scheme={scheme.slug} image={scheme.image} wide />
         <p className="yb-crumb">
           <Link href={localizePath(locale, scheme.level === "state" ? `/rajya/${scheme.stateSlug}/` : "/kendriya/")}>{place}</Link>

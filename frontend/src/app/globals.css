@@ -544,8 +544,27 @@ a:hover {
 }
 
 .yb-detail {
+  position: relative;
   padding: 1.3rem 1.3rem 1.5rem;
   overflow: hidden;
+}
+
+.yb-back {
+  position: fixed;
+  z-index: 30;
+  left: 1rem;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: inline-flex;
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(18, 22, 16, 0.94);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.55rem 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
 }
 
 .yb-detail > .yb-art {

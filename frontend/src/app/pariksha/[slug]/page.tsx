@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import BackButton from "@/components/BackButton";
 import Disclaimer from "@/components/Disclaimer";
 import ExamCard from "@/components/ExamCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
@@ -67,6 +68,7 @@ export default async function ExamPage({ params }: Props) {
     <div className="yb-shell yb-band">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className="yb-detail">
+        <BackButton fallback={localizePath(locale, "/pariksha/")} label={t.back} />
         <TopicArt topic={exam.category} scheme={exam.slug} image={exam.image} wide />
         <p className="yb-crumb">
           <Link href={localizePath(locale, "/pariksha/")}>{t.exams}</Link> / {exam.categoryLabel}

@@ -86,6 +86,7 @@ export type Copy = {
   categoryEmpty: string;
   topicFallback: string;
   homeCrumb: string;
+  back: string;
   searchTitle: string;
   searchDescription: string;
   searchWord: string;
@@ -281,6 +282,7 @@ const hi: Copy = {
   categoryEmpty: "इस विषय पर अभी कोई योजना सूची में नहीं है।",
   topicFallback: "विषय",
   homeCrumb: "होम",
+  back: "← वापस",
   searchTitle: "खोज",
   searchDescription: `${SITE_NAME} पर योजना या परीक्षा खोजें।`,
   searchWord: "खोज शब्द",
@@ -507,6 +509,7 @@ const en: Copy = {
   categoryEmpty: "No scheme is listed on this topic yet.",
   topicFallback: "Topic",
   homeCrumb: "Home",
+  back: "← Back",
   searchTitle: "Search",
   searchDescription: `Search schemes or exams on ${SITE_NAME}.`,
   searchWord: "Search words",
@@ -733,6 +736,7 @@ const mr: Copy = {
   categoryEmpty: "या विषयावर अद्याप कोणतीही योजना यादीत नाही.",
   topicFallback: "विषय",
   homeCrumb: "मुख्यपृष्ठ",
+  back: "← मागे",
   searchTitle: "शोध",
   searchDescription: `${SITE_NAME} वर योजना किंवा परीक्षा शोधा.`,
   searchWord: "शोध शब्द",
