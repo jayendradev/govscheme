@@ -554,8 +554,13 @@ a:hover {
   border-radius: 18px 18px 0 0;
 }
 
+.yb-detail > .yb-art:has(img[src*="scheme-pm-kisan"]),
+.yb-hero-card .yb-art:has(img[src*="scheme-pm-kisan"]) {
+  height: 300px;
+}
+
 .yb-art img[src*="scheme-pm-kisan"] {
-  object-position: center 36%;
+  object-position: center top;
 }
 
 .yb-detail h1 {
