@@ -1,0 +1,9 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+db.sqlite3
+backend/media/
+venv/
+.env
+*.tsbuildinfo

@@ -1,0 +1,75 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+
+import LanguageSwitch from "@/components/LanguageSwitch";
+import { localizePath, stripLocale, type Locale } from "@/lib/locale";
+import { messages } from "@/lib/messages";
+import { NAV, SITE_NAME } from "@/lib/site";
+
+export default function SiteHeader({ locale }: { locale: Locale }) {
+  const pathname = stripLocale(usePathname() || "/");
+  const [open, setOpen] = useState(false);
+  const t = messages(locale);
+  const href = (path: string) => localizePath(locale, path);
+
+  return (
+    <header className={`yb-header${open ? " yb-open" : ""}`}>
+      <div className="yb-tricolor" aria-hidden>
+        <span />
+        <span />
+        <span />
+      </div>
+      <div className="yb-shell yb-header-row">
+        <div className="yb-brand">
+          <Link href={href("/")} className="yb-mark" aria-label={SITE_NAME} onClick={() => setOpen(false)}>
+            GS
+          </Link>
+          <div className="yb-brand-copy">
+            <div className="yb-name-line">
+              <div className="yb-title-block">
+                <Link href={href("/")} className="yb-brand-name" onClick={() => setOpen(false)}>
+                  {SITE_NAME}
+                </Link>
+                <small>{t.tagline}</small>
+              </div>
+              <nav className="yb-nav" aria-label={t.mainNav}>
+                {NAV.map((item, index) => {
+                  const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={href(item.href)}
+                      aria-current={active ? "page" : undefined}
+                      onClick={() => setOpen(false)}
+                    >
+                      {t.nav[index]}
+                    </Link>
+                  );
+                })}
+              </nav>
+            </div>
+          </div>
+        </div>
+        <form className="yb-search" action={href("/khoj/")} method="get" role="search">
+          <label className="visually-hidden" htmlFor="q-header">
+            {t.search}
+          </label>
+          <input id="q-header" name="q" placeholder={t.searchPlaceholder} />
+          <button type="submit">{t.search}</button>
+        </form>
+        <LanguageSwitch locale={locale} label={t.language} />
+        <button
+          type="button"
+          className="yb-btn yb-btn-ghost yb-menu-btn"
+          aria-expanded={open}
+          onClick={() => setOpen((value) => !value)}
+        >
+          {t.menu}
+        </button>
+      </div>
+    </header>
+  );
+}

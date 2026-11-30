@@ -1,0 +1,39 @@
+export type Fact = { label: string; value: string };
+
+export type GuideSection = {
+  heading: string;
+  paragraphs?: string[];
+  items?: string[];
+  table?: Fact[];
+};
+
+export type Faq = { q: string; a: string };
+
+export type SubsidyBand = { id: string; label: string; rate: number; cap: number };
+
+export type ArticleText = {
+  title: string;
+  summary: string;
+  ministry?: string;
+  body?: string;
+  education?: string;
+  benefits?: string[];
+  eligibility?: string[];
+  documents?: string[];
+  steps?: string[];
+  pattern?: string[];
+  officialName?: string;
+  overview?: Fact[];
+  sections?: GuideSection[];
+  faqs?: Faq[];
+  cautions?: string[];
+  estimate?: SubsidyBand[];
+};
+
+export type LocalePack = {
+  categories: Record<string, string>;
+  examCategories: Record<string, string>;
+  states: Record<string, string>;
+  schemes: Record<string, ArticleText>;
+  exams: Record<string, ArticleText>;
+};

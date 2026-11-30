@@ -1,0 +1,10 @@
+{
+  "name": "Govt. Schemes / सरकारी योजनाएँ",
+  "short_name": "Govt. Schemes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10140f",
+  "theme_color": "#10140f",
+  "lang": "hi",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -1,0 +1,76 @@
+import "bootstrap/dist/css/bootstrap.min.css";
+import "@fontsource/noto-sans-devanagari/400.css";
+import "@fontsource/noto-sans-devanagari/600.css";
+import "@fontsource/noto-sans-devanagari/700.css";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+import { htmlLang } from "@/lib/locale";
+import { getLocale, getRequestPath } from "@/lib/locale-server";
+import { messages } from "@/lib/messages";
+import { pageMetadata } from "@/lib/seo";
+import { SITE_NAME, SITE_NAME_EN, SITE_URL } from "@/lib/site";
+import "./globals.css";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const path = await getRequestPath();
+  const t = messages(locale);
+  const meta = pageMetadata({
+    locale,
+    path,
+    title: t.metaTitle,
+    description: t.metaDescription,
+    ogLocale: t.ogLocale,
+  });
+  return {
+    ...meta,
+    metadataBase: new URL(SITE_URL),
+    title: {
+      default: t.metaTitle,
+      template: `%s · ${SITE_NAME}`,
+    },
+    applicationName: SITE_NAME_EN,
+    openGraph: {
+      ...meta.openGraph,
+      alternateLocale: (["hi", "en", "mr"] as const)
+        .filter((item) => item !== locale)
+        .map((item) => (item === "en" ? "en_IN" : item === "mr" ? "mr_IN" : "hi_IN")),
+    },
+  };
+}
+
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  const locale = await getLocale();
+  return (
+    <html lang={htmlLang(locale)} data-bs-theme="dark">
+      <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9LD6M8Z" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="manifest" href="/manifest.json" />
+      </head>
+      <body>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-K9LD6M8Z"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        <SiteHeader locale={locale} />
+        <main>{children}</main>
+        <SiteFooter />
+      </body>
+    </html>
+  );
+}

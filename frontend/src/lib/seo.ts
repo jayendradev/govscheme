@@ -1,0 +1,94 @@
+import type { Metadata } from "next";
+
+import { localizePath, type Locale } from "@/lib/locale";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+
+export type SeoCopy = {
+  title?: string;
+  description?: string;
+  primaryKeyword?: string;
+  secondaryKeywords?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+};
+
+export type SeoBundle = {
+  index?: boolean;
+  hi?: SeoCopy;
+  en?: SeoCopy;
+  mr?: SeoCopy;
+};
+
+export function articleMeta(item: { title: string; summary: string; seo?: SeoBundle }, locale: Locale) {
+  const copy = item.seo?.[locale];
+  const title = copy?.title?.trim() || item.title;
+  const description = copy?.description?.trim() || item.summary;
+  const keywords = [copy?.primaryKeyword, copy?.secondaryKeywords]
+    .map((part) => part?.trim())
+    .filter(Boolean)
+    .join(", ");
+  return {
+    title,
+    description,
+    ogTitle: copy?.ogTitle?.trim() || title,
+    ogDescription: copy?.ogDescription?.trim() || description,
+    keywords: keywords || undefined,
+    index: item.seo?.index !== false,
+  };
+}
+
+const DEFAULT_IMAGE = "/covers/scheme-pm-kisan.jpg";
+
+export function pageMetadata({
+  locale,
+  path,
+  title,
+  description,
+  image = DEFAULT_IMAGE,
+  ogTitle,
+  ogDescription,
+  keywords,
+  ogLocale,
+  index = true,
+}: {
+  locale: Locale;
+  path: string;
+  title: string;
+  description: string;
+  image?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  keywords?: string;
+  ogLocale?: string;
+  index?: boolean;
+}): Metadata {
+  const url = `${SITE_URL}${localizePath(locale, path)}`;
+  const absolute = (item: Locale) => `${SITE_URL}${localizePath(item, path)}`;
+  return {
+    title,
+    description,
+    keywords,
+    alternates: {
+      canonical: url,
+      languages: {
+        "hi-IN": absolute("hi"),
+        "en-IN": absolute("en"),
+        "mr-IN": absolute("mr"),
+        "x-default": absolute("hi"),
+      },
+    },
+    openGraph: {
+      title: ogTitle || title,
+      description: ogDescription || description,
+      url,
+      siteName: SITE_NAME,
+      type: "website",
+      locale: ogLocale,
+      images: [image.startsWith("http://") || image.startsWith("https://") ? image : `${SITE_URL}${image}`],
+    },
+    robots: {
+      index,
+      follow: true,
+    },
+  };
+}
