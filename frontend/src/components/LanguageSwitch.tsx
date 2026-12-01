@@ -6,7 +6,8 @@ import { usePathname } from "next/navigation";
 import { hreflang, LOCALES, localizePath, stripLocale, type Locale } from "@/lib/locale";
 
 export default function LanguageSwitch({ locale, label }: { locale: Locale; label: string }) {
-  const pathname = stripLocale(usePathname() || "/");
+  const currentPath = stripLocale(usePathname() || "/");
+  const pathname = currentPath === "/pariksha" || currentPath.startsWith("/pariksha/") ? "/" : currentPath;
   const current = LOCALES.find((item) => item.id === locale) ?? LOCALES[0];
 
   return (

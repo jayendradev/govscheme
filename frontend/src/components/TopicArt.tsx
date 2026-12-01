@@ -58,23 +58,8 @@ const schemes: Record<string, string> = {
   "delimitation-women-reservation-amendment-bill-2026": "/covers/scheme-delimitation-women-reservation-amendment-bill-2026.jpg",
 };
 
-const exams: Record<string, string> = {
-  "upsc-cse": "/covers/exam-upsc-cse.jpg",
-  "upsc-nda": "/covers/exam-upsc-nda.jpg",
-  "ssc-cgl": "/covers/exam-ssc-cgl.jpg",
-  "ssc-chsl": "/covers/exam-ssc-chsl.jpg",
-  "ibps-po": "/covers/exam-ibps-po.jpg",
-  "sbi-po": "/covers/exam-sbi-po.jpg",
-  "rrb-ntpc": "/covers/exam-rrb-ntpc.jpg",
-  ctet: "/covers/exam-ctet.jpg",
-  "neet-ug": "/covers/exam-neet-ug.jpg",
-  "jee-main": "/covers/exam-jee-main.jpg",
-  "uppsc-pcs": "/covers/exam-uppsc-pcs.jpg",
-  bpsc: "/covers/exam-bpsc.jpg",
-};
-
 export function coverPath(topic: string, slug?: string): string {
-  return (slug && (schemes[slug] || exams[slug])) || topics[topic] || topics.shiksha;
+  return (slug && schemes[slug]) || topics[topic] || topics.shiksha;
 }
 
 type Props = { topic: string; scheme?: string; image?: string; wide?: boolean };

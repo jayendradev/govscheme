@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import ExamCard from "@/components/ExamCard";
 import SchemeCard from "@/components/SchemeCard";
 import { loadCatalog, searchCatalog } from "@/lib/catalog";
 import { localizePath } from "@/lib/locale";
@@ -42,7 +41,7 @@ export default async function SearchPage({ searchParams }: Props) {
         <button type="submit">{t.search}</button>
       </form>
       {query ? (
-        <p className="yb-meta">{t.searchCount(query, result.schemes.length, result.exams.length)}</p>
+        <p className="yb-meta">{t.searchCount(query, result.schemes.length)}</p>
       ) : (
         <p className="yb-lead">{t.searchPrompt}</p>
       )}
@@ -50,11 +49,8 @@ export default async function SearchPage({ searchParams }: Props) {
         {result.schemes.map((scheme) => (
           <SchemeCard key={scheme.slug} scheme={scheme} />
         ))}
-        {result.exams.map((exam) => (
-          <ExamCard key={exam.slug} exam={exam} />
-        ))}
       </div>
-      {query && result.schemes.length === 0 && result.exams.length === 0 && <p className="yb-note">{t.searchEmpty}</p>}
+      {query && result.schemes.length === 0 && <p className="yb-note">{t.searchEmpty}</p>}
     </div>
   );
 }

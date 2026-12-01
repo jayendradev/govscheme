@@ -22,7 +22,6 @@ export default async function SiteFooter() {
           <Link href={href("/shartein/")}>{t.terms}</Link>
           <Link href={href("/sampark/")}>{t.contact}</Link>
           <Link href={href("/kendriya/")}>{t.centralSchemes}</Link>
-          <Link href={href("/pariksha/")}>{t.exams}</Link>
         </p>
       </div>
     </footer>

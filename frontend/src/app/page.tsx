@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-import ExamCard from "@/components/ExamCard";
 import SchemeCard from "@/components/SchemeCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import {
@@ -128,18 +127,6 @@ export default async function HomePage() {
             .map((scheme) => (
               <SchemeCard key={scheme.slug} scheme={scheme} />
             ))}
-        </div>
-      </section>
-
-      <section className="yb-section" aria-labelledby="exam-heading">
-        <div className="yb-section-head">
-          <h2 id="exam-heading">{t.examSection}</h2>
-          <Link href={href("/pariksha/")}>{t.allExams}</Link>
-        </div>
-        <div className="yb-grid">
-          {catalog.exams.slice(0, 6).map((item) => (
-            <ExamCard key={item.slug} exam={item} />
-          ))}
         </div>
       </section>
 

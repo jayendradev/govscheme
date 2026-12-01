@@ -1,8 +1,23 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
+import { pageMetadata } from "@/lib/seo";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getLocale();
+  const t = messages(locale);
+  return pageMetadata({
+    locale,
+    path: "/",
+    title: t.notFoundTitle,
+    description: t.notFoundBody,
+    ogLocale: t.ogLocale,
+    index: false,
+  });
+}
 
 export default async function NotFound() {
   const locale = await getLocale();

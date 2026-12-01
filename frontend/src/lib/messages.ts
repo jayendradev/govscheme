@@ -6,7 +6,7 @@ export type Copy = {
   metaTitle: string;
   metaDescription: string;
   ogLocale: string;
-  nav: [string, string, string, string];
+  nav: [string, string, string];
   mainNav: string;
   search: string;
   searchPlaceholder: string;
@@ -24,13 +24,10 @@ export type Copy = {
     items: { title: string; note: string; href: string }[];
   };
   centralPill: (category: string) => string;
-  exams: string;
-  allExams: string;
   centralSchemes: string;
   seeAll: string;
   stateSchemes: string;
   chooseState: string;
-  examSection: string;
   topicsAndStates: string;
   disclaimer: string;
   footer: string;
@@ -71,16 +68,6 @@ export type Copy = {
   centralScheme: string;
   stateScheme: string;
   schemeFallback: string;
-  examKicker: string;
-  examTitle: string;
-  examLead: string;
-  examDescription: string;
-  examFallback: string;
-  education: string;
-  ageRules: string;
-  pattern: string;
-  officialSite: (name: string) => string;
-  relatedExams: string;
   categoryTitle: (name: string) => string;
   categoryDescription: (name: string) => string;
   categoryEmpty: string;
@@ -92,7 +79,7 @@ export type Copy = {
   searchWord: string;
   searchPlaceholderPage: string;
   searchPrompt: string;
-  searchCount: (query: string, schemes: number, exams: number) => string;
+  searchCount: (query: string, schemes: number) => string;
   searchEmpty: string;
   aboutTitle: string;
   aboutDescription: string;
@@ -129,10 +116,10 @@ const hi: Copy = {
   metaDescription:
     "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें। हर पृष्ठ आधिकारिक पोर्टल से जुड़ा है। राशि और शर्त वहीं जाँचें।",
   ogLocale: "hi_IN",
-  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "परीक्षा"],
+  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ"],
   mainNav: "मुख्य",
   search: "खोज",
-  searchPlaceholder: "योजना या परीक्षा",
+  searchPlaceholder: "योजना का नाम",
   menu: "मेनू",
   language: "भाषा",
   homeTitle: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
@@ -205,13 +192,10 @@ const hi: Copy = {
     ],
   },
   centralPill: (category) => `केंद्रीय योजना · ${category}`,
-  exams: "परीक्षा",
-  allExams: "सभी परीक्षाएँ",
   centralSchemes: "केंद्रीय योजनाएँ",
   seeAll: "सभी देखें",
   stateSchemes: "राज्य योजनाएँ",
   chooseState: "राज्य चुनें",
-  examSection: "आगामी प्रतियोगी परीक्षाएँ एवं परिणाम",
   topicsAndStates: "विषय और राज्य",
   disclaimer:
     "यह सामान्य जानकारी है, सरकारी आदेश नहीं। आवेदन, शुल्क या दस्तावेज़ जमा करने से पहले उसी पृष्ठ पर दिए आधिकारिक लिंक की अधिसूचना पढ़ें। यह साइट राशि या चयन का वादा नहीं करती।",
@@ -276,18 +260,6 @@ const hi: Copy = {
   centralScheme: "केंद्रीय योजना",
   stateScheme: "राज्य योजना",
   schemeFallback: "योजना",
-  examKicker: "भर्ती और प्रवेश",
-  examTitle: "आगामी प्रतियोगी परीक्षाएँ एवं परिणाम",
-  examLead:
-    "ये चालू विज्ञप्ति की तारीखें नहीं हैं। हर परीक्षा का स्वरूप, पढ़ाई और आयोग की आधिकारिक वेबसाइट यहाँ है। फॉर्म भरने से पहले उसी वर्ष की अधिसूचना पढ़ें।",
-  examDescription:
-    "यूपीएससी, एसएससी, बैंकिंग, रेलवे, शिक्षक पात्रता और प्रवेश परीक्षाओं का संक्षेप, आधिकारिक परिणाम पृष्ठ के साथ।",
-  examFallback: "परीक्षा",
-  education: "शैक्षणिक योग्यता",
-  ageRules: "आयु और शर्तें",
-  pattern: "परीक्षा का स्वरूप",
-  officialSite: (name) => `आधिकारिक साइट: ${name}`,
-  relatedExams: "इसी श्रेणी की परीक्षाएँ",
   categoryTitle: (name) => `${name} की योजनाएँ`,
   categoryDescription: (name) => `${name} से जुड़ी केंद्र और राज्य योजनाएँ।`,
   categoryEmpty: "इस विषय पर अभी कोई योजना सूची में नहीं है।",
@@ -295,11 +267,11 @@ const hi: Copy = {
   homeCrumb: "होम",
   back: "← वापस",
   searchTitle: "खोज",
-  searchDescription: `${SITE_NAME} पर योजना या परीक्षा खोजें।`,
+  searchDescription: `${SITE_NAME} पर योजना खोजें।`,
   searchWord: "खोज शब्द",
-  searchPlaceholderPage: "जैसे किसान, नीट, लाडकी बहिण",
-  searchPrompt: "योजना का नाम, राज्य, मंत्रालय या परीक्षा लिखें।",
-  searchCount: (query, schemes, exams) => `“${query}” के लिए ${schemes} योजनाएँ और ${exams} परीक्षाएँ।`,
+  searchPlaceholderPage: "जैसे किसान, लाड़ली बहना",
+  searchPrompt: "योजना का नाम, राज्य या मंत्रालय लिखें।",
+  searchCount: (query, schemes) => `“${query}” के लिए ${schemes} योजनाएँ।`,
   searchEmpty: "कोई परिणाम नहीं मिला। दूसरे शब्द आज़माएँ, या आधिकारिक पोर्टल देखें।",
   aboutTitle: "हमारे बारे में",
   aboutDescription: `${SITE_NAME} केंद्र और राज्य की योजनाओं की पात्रता और लाभ कैसे लें, यह संक्षेप में बताती है।`,
@@ -307,7 +279,7 @@ const hi: Copy = {
   aboutSections: [
     {
       heading: "हम क्या लिखते हैं",
-      body: "हर पृष्ठ मूल लेख है: लाभ, पात्रता, दस्तावेज़ और आवेदन के चरण। समाचार एजेंसी की कॉपी यहाँ नहीं चिपकाई जाती। परीक्षा पृष्ठ विज्ञप्ति की तारीख नहीं छापते, क्योंकि तिथि आयोग बदलता है।",
+      body: "हर पृष्ठ मूल लेख है: लाभ, पात्रता, दस्तावेज़ और आवेदन के चरण। समाचार एजेंसी की कॉपी यहाँ नहीं चिपकाई जाती।",
     },
     {
       heading: "हम क्या नहीं हैं",
@@ -323,12 +295,12 @@ const hi: Copy = {
     },
   ],
   policyTitle: "संपादकीय नीति",
-  policyDescription: `${SITE_NAME} योजना और परीक्षा की जानकारी कैसे चुनती और सुधारती है।`,
+  policyDescription: `${SITE_NAME} योजना की जानकारी कैसे चुनती और सुधारती है।`,
   policyDate: "लागू तिथि: 19 नवंबर 2026",
   policySections: [
     {
       heading: "स्रोत",
-      body: "राशि, आयु, दस्तावेज़ और आवेदन का रास्ता सरकारी पोर्टल, विभाग के पृष्ठ या परीक्षा आयोग की साइट से मिलाया जाता है। हर योजना और परीक्षा पर वही लिंक दिया जाता है।",
+      body: "राशि, आयु, दस्तावेज़ और आवेदन का रास्ता सरकारी पोर्टल या विभाग के पृष्ठ से मिलाया जाता है। हर योजना पर वही लिंक दिया जाता है।",
     },
     {
       heading: "सीमा",
@@ -345,7 +317,7 @@ const hi: Copy = {
     "। छोटे सुधार पृष्ठ पर कर दिए जाते हैं। यदि गलत पंक्ति से कोई गलत कार्यालय पहुँच सकता था, तो पृष्ठ पर सुधार का नोट जोड़ा जाता है।",
   contactTitle: "संपर्क",
   contactDescription: `${SITE_NAME} पर सुधार या प्रश्न भेजें।`,
-  contactLead: `${SITE_NAME} पर किसी योजना या परीक्षा की गलती के लिए ईमेल करें। आधिकारिक आवेदन इस पते पर न भेजें। आवेदन उसी मंत्रालय या आयोग की साइट पर होता है।`,
+  contactLead: `${SITE_NAME} पर किसी योजना की गलती के लिए ईमेल करें। आधिकारिक आवेदन इस पते पर न भेजें। आवेदन उसी मंत्रालय की साइट पर होता है।`,
   emailLabel: "ईमेल",
   name: "नाम",
   message: "संदेश",
@@ -361,7 +333,7 @@ const hi: Copy = {
     },
     {
       heading: "हम कौन हैं",
-      body: `${SITE_NAME} एक निजी सूचना साइट है। यहाँ केंद्र और राज्य की योजनाओं और परीक्षाओं के लेख हैं, सरल भाषा में। यह किसी मंत्रालय, विभाग या आयोग की वेबसाइट नहीं है, और किसी सरकारी कार्यालय से संबद्ध या अनुमोदित नहीं है।`,
+      body: `${SITE_NAME} एक निजी सूचना साइट है। यहाँ केंद्र और राज्य की योजनाओं के लेख हैं, सरल भाषा में। यह किसी मंत्रालय या विभाग की वेबसाइट नहीं है, और किसी सरकारी कार्यालय से संबद्ध या अनुमोदित नहीं है।`,
     },
     {
       heading: "केवल जानकारी",
@@ -381,7 +353,7 @@ const hi: Copy = {
     },
     {
       heading: "बाहरी लिंक",
-      body: "योजना और परीक्षा के पृष्ठ आधिकारिक पोर्टल से जुड़े रहते हैं। उन साइटों की सामग्री, गोपनीयता और उपलब्धता हमारे नियंत्रण में नहीं है। वहाँ जाना आपके अपने विवेक पर है। आवेदन, शुल्क और दस्तावेज़ केवल उसी आधिकारिक पते पर जमा करें।",
+      body: "योजना के पृष्ठ आधिकारिक पोर्टल से जुड़े रहते हैं। उन साइटों की सामग्री, गोपनीयता और उपलब्धता हमारे नियंत्रण में नहीं है। वहाँ जाना आपके अपने विवेक पर है। आवेदन, शुल्क और दस्तावेज़ केवल उसी आधिकारिक पते पर जमा करें।",
     },
     {
       heading: "साइट का खुलना",
@@ -412,10 +384,10 @@ const en: Copy = {
   metaDescription:
     "Central and state government schemes, eligibility and how to get the benefit. Every page links to the official portal. Check the amount and the conditions there.",
   ogLocale: "en_IN",
-  nav: ["Home", "Central", "States", "Exams"],
+  nav: ["Home", "Central", "States"],
   mainNav: "Main",
   search: "Search",
-  searchPlaceholder: "Scheme or exam",
+  searchPlaceholder: "Scheme name",
   menu: "Menu",
   language: "Language",
   homeTitle: "Central and state government schemes, eligibility and how to get the benefit",
@@ -488,13 +460,10 @@ const en: Copy = {
     ],
   },
   centralPill: (category) => `Central scheme · ${category}`,
-  exams: "Exams",
-  allExams: "All exams",
   centralSchemes: "Central schemes",
   seeAll: "See all",
   stateSchemes: "State schemes",
   chooseState: "Choose a state",
-  examSection: "Upcoming competitive exams and results",
   topicsAndStates: "Topics and states",
   disclaimer:
     "This is general information, not a government order. Before you apply, pay a fee, or submit documents, read the notification on the official link given on that page. This site does not promise an amount or a selection.",
@@ -559,18 +528,6 @@ const en: Copy = {
   centralScheme: "Central scheme",
   stateScheme: "State scheme",
   schemeFallback: "Scheme",
-  examKicker: "Recruitment and admission",
-  examTitle: "Upcoming competitive exams and results",
-  examLead:
-    "These are not the dates of a live notification. Each exam’s pattern, required study and the commission’s official website are here. Read that year’s notification before you fill the form.",
-  examDescription:
-    "Short accounts of UPSC, SSC, banking, railway, teacher eligibility and entrance exams, with the official result page.",
-  examFallback: "Exam",
-  education: "Education",
-  ageRules: "Age and conditions",
-  pattern: "Exam pattern",
-  officialSite: (name) => `Official site: ${name}`,
-  relatedExams: "Exams in this group",
   categoryTitle: (name) => `${name} schemes`,
   categoryDescription: (name) => `Central and state schemes linked to ${name}.`,
   categoryEmpty: "No scheme is listed on this topic yet.",
@@ -578,11 +535,11 @@ const en: Copy = {
   homeCrumb: "Home",
   back: "← Back",
   searchTitle: "Search",
-  searchDescription: `Search schemes or exams on ${SITE_NAME}.`,
+  searchDescription: `Search schemes on ${SITE_NAME}.`,
   searchWord: "Search words",
-  searchPlaceholderPage: "Try farmer, NEET, Ladki Bahin",
-  searchPrompt: "Type a scheme name, state, ministry or exam.",
-  searchCount: (query, schemes, exams) => `${schemes} schemes and ${exams} exams for “${query}”.`,
+  searchPlaceholderPage: "Try farmer, Ladli Behna",
+  searchPrompt: "Type a scheme name, state or ministry.",
+  searchCount: (query, schemes) => `${schemes} schemes for “${query}”.`,
   searchEmpty: "Nothing matched. Try other words, or check the official portal.",
   aboutTitle: "About",
   aboutDescription: `${SITE_NAME} explains, in short, the eligibility of central and state schemes and how to get the benefit.`,
@@ -590,7 +547,7 @@ const en: Copy = {
   aboutSections: [
     {
       heading: "What we write",
-      body: "Every page is an original article: benefits, eligibility, documents and the steps to apply. A news-agency copy is not pasted here. Exam pages do not print notification dates, because the commission changes those dates.",
+      body: "Every page is an original article: benefits, eligibility, documents and the steps to apply. A news-agency copy is not pasted here.",
     },
     {
       heading: "What we are not",
@@ -606,12 +563,12 @@ const en: Copy = {
     },
   ],
   policyTitle: "Editorial policy",
-  policyDescription: `How ${SITE_NAME} chooses and corrects scheme and exam information.`,
+  policyDescription: `How ${SITE_NAME} chooses and corrects scheme information.`,
   policyDate: "Effective date: 19 November 2026",
   policySections: [
     {
       heading: "Sources",
-      body: "Amounts, age, documents and the path to apply are matched with a government portal, a department page, or an exam commission’s site. That same link is given on every scheme and exam.",
+      body: "Amounts, age, documents and the path to apply are matched with a government portal or a department page. That same link is given on every scheme.",
     },
     {
       heading: "Limits",
@@ -628,7 +585,7 @@ const en: Copy = {
     ". Small corrections are made on the page. If a wrong line could have sent someone to the wrong office, a note of the correction is added on the page.",
   contactTitle: "Contact",
   contactDescription: `Send a correction or a question to ${SITE_NAME}.`,
-  contactLead: `Email ${SITE_NAME} about a mistake in a scheme or an exam. Do not send an official application to this address. An application goes to that ministry or commission’s site.`,
+  contactLead: `Email ${SITE_NAME} about a mistake in a scheme. Do not send an official application to this address. An application goes to that ministry’s site.`,
   emailLabel: "Email",
   name: "Name",
   message: "Message",
@@ -644,7 +601,7 @@ const en: Copy = {
     },
     {
       heading: "Who we are",
-      body: `${SITE_NAME} is a private information site. It publishes articles on central and state schemes and on examinations, in plain language. It is not the website of a ministry, a department or a commission, and it is not affiliated with or endorsed by a government office.`,
+      body: `${SITE_NAME} is a private information site. It publishes articles on central and state schemes, in plain language. It is not the website of a ministry or a department, and it is not affiliated with or endorsed by a government office.`,
     },
     {
       heading: "Information only",
@@ -664,7 +621,7 @@ const en: Copy = {
     },
     {
       heading: "External links",
-      body: "Scheme and exam pages link to official portals. The content, privacy practices and availability of those sites are outside our control. Opening them is your own choice. Submit an application, a fee or a document only at that official address.",
+      body: "Scheme pages link to official portals. The content, privacy practices and availability of those sites are outside our control. Opening them is your own choice. Submit an application, a fee or a document only at that official address.",
     },
     {
       heading: "Availability",
@@ -695,10 +652,10 @@ const mr: Copy = {
   metaDescription:
     "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा. प्रत्येक पान अधिकृत पोर्टलशी जोडलेले आहे. रक्कम आणि अटी तेथे तपासा.",
   ogLocale: "mr_IN",
-  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "परीक्षा"],
+  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना"],
   mainNav: "मुख्य",
   search: "शोधा",
-  searchPlaceholder: "योजना किंवा परीक्षा",
+  searchPlaceholder: "योजनेचे नाव",
   menu: "मेनू",
   language: "भाषा",
   homeTitle: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
@@ -771,13 +728,10 @@ const mr: Copy = {
     ],
   },
   centralPill: (category) => `केंद्रीय योजना · ${category}`,
-  exams: "परीक्षा",
-  allExams: "सर्व परीक्षा",
   centralSchemes: "केंद्रीय योजना",
   seeAll: "सर्व पहा",
   stateSchemes: "राज्य योजना",
   chooseState: "राज्य निवडा",
-  examSection: "येणाऱ्या स्पर्धा परीक्षा आणि निकाल",
   topicsAndStates: "विषय आणि राज्ये",
   disclaimer:
     "ही सामान्य माहिती आहे, सरकारी आदेश नाही. अर्ज, शुल्क किंवा कागदपत्रे देण्यापूर्वी त्याच पानावरील अधिकृत दुव्याची अधिसूचना वाचा. ही साइट रक्कम किंवा निवडीचे वचन देत नाही.",
@@ -842,18 +796,6 @@ const mr: Copy = {
   centralScheme: "केंद्रीय योजना",
   stateScheme: "राज्य योजना",
   schemeFallback: "योजना",
-  examKicker: "भरती आणि प्रवेश",
-  examTitle: "येणाऱ्या स्पर्धा परीक्षा आणि निकाल",
-  examLead:
-    "या चालू अधिसूचनेच्या तारखा नाहीत. प्रत्येक परीक्षेचे स्वरूप, अभ्यास आणि आयोगाची अधिकृत वेबसाइट येथे आहे. अर्ज भरण्यापूर्वी त्या वर्षीची अधिसूचना वाचा.",
-  examDescription:
-    "यूपीएससी, एसएससी, बँकिंग, रेल्वे, शिक्षक पात्रता आणि प्रवेश परीक्षांचा संक्षेप, अधिकृत निकाल पानासह.",
-  examFallback: "परीक्षा",
-  education: "शैक्षणिक अर्हता",
-  ageRules: "वय आणि अटी",
-  pattern: "परीक्षेचे स्वरूप",
-  officialSite: (name) => `अधिकृत साइट: ${name}`,
-  relatedExams: "याच गटातील परीक्षा",
   categoryTitle: (name) => `${name}च्या योजना`,
   categoryDescription: (name) => `${name}शी जोडलेल्या केंद्र आणि राज्य योजना.`,
   categoryEmpty: "या विषयावर अद्याप कोणतीही योजना यादीत नाही.",
@@ -861,11 +803,11 @@ const mr: Copy = {
   homeCrumb: "मुख्यपृष्ठ",
   back: "← मागे",
   searchTitle: "शोध",
-  searchDescription: `${SITE_NAME} वर योजना किंवा परीक्षा शोधा.`,
+  searchDescription: `${SITE_NAME} वर योजना शोधा.`,
   searchWord: "शोध शब्द",
-  searchPlaceholderPage: "जसे शेतकरी, नीट, लाडकी बहिण",
-  searchPrompt: "योजनेचे नाव, राज्य, मंत्रालय किंवा परीक्षा लिहा.",
-  searchCount: (query, schemes, exams) => `“${query}” साठी ${schemes} योजना आणि ${exams} परीक्षा.`,
+  searchPlaceholderPage: "जसे शेतकरी, लाडली बहना",
+  searchPrompt: "योजनेचे नाव, राज्य किंवा मंत्रालय लिहा.",
+  searchCount: (query, schemes) => `“${query}” साठी ${schemes} योजना.`,
   searchEmpty: "काही सापडले नाही. दुसरे शब्द वापरा, किंवा अधिकृत पोर्टल पाहा.",
   aboutTitle: "आमच्याबद्दल",
   aboutDescription: `${SITE_NAME} केंद्र आणि राज्य योजनांची पात्रता आणि लाभ कसा घ्यावा, हे थोडक्यात सांगते.`,
@@ -873,7 +815,7 @@ const mr: Copy = {
   aboutSections: [
     {
       heading: "आम्ही काय लिहितो",
-      body: "प्रत्येक पान मूळ लेख आहे: लाभ, पात्रता, कागदपत्रे आणि अर्जाचे टप्पे. बातमी संस्थेची प्रत येथे चिकटवली जात नाही. परीक्षा पाने अधिसूचनेची तारीख छापत नाहीत, कारण तारीख आयोग बदलतो.",
+      body: "प्रत्येक पान मूळ लेख आहे: लाभ, पात्रता, कागदपत्रे आणि अर्जाचे टप्पे. बातमी संस्थेची प्रत येथे चिकटवली जात नाही.",
     },
     {
       heading: "आम्ही काय नाही",
@@ -889,12 +831,12 @@ const mr: Copy = {
     },
   ],
   policyTitle: "संपादकीय धोरण",
-  policyDescription: `${SITE_NAME} योजना आणि परीक्षेची माहिती कशी निवडते आणि दुरुस्त करते.`,
+  policyDescription: `${SITE_NAME} योजनेची माहिती कशी निवडते आणि दुरुस्त करते.`,
   policyDate: "लागू दिनांक: 19 नोव्हेंबर 2026",
   policySections: [
     {
       heading: "स्रोत",
-      body: "रक्कम, वय, कागदपत्रे आणि अर्जाचा मार्ग सरकारी पोर्टल, विभागाचे पान किंवा परीक्षा आयोगाच्या साइटशी जुळवला जातो. प्रत्येक योजना आणि परीक्षेवर तोच दुवा दिला जातो.",
+      body: "रक्कम, वय, कागदपत्रे आणि अर्जाचा मार्ग सरकारी पोर्टल किंवा विभागाच्या पानाशी जुळवला जातो. प्रत्येक योजनेवर तोच दुवा दिला जातो.",
     },
     {
       heading: "मर्यादा",
@@ -911,7 +853,7 @@ const mr: Copy = {
     ". छोटे दुरुस्ती पानावर केली जाते. चुकीच्या ओळीमुळे कोणी चुकीच्या कार्यालयात जाऊ शकले असते, तर पानावर दुरुस्तीची नोंद जोडली जाते.",
   contactTitle: "संपर्क",
   contactDescription: `${SITE_NAME} वर दुरुस्ती किंवा प्रश्न पाठवा.`,
-  contactLead: `${SITE_NAME} वर एखाद्या योजना किंवा परीक्षेतील चुकीसाठी ईमेल करा. अधिकृत अर्ज या पत्त्यावर पाठवू नका. अर्ज त्या मंत्रालय किंवा आयोगाच्या साइटवर होतो.`,
+  contactLead: `${SITE_NAME} वर एखाद्या योजनेतील चुकीसाठी ईमेल करा. अधिकृत अर्ज या पत्त्यावर पाठवू नका. अर्ज त्या मंत्रालयाच्या साइटवर होतो.`,
   emailLabel: "ईमेल",
   name: "नाव",
   message: "संदेश",
@@ -927,7 +869,7 @@ const mr: Copy = {
     },
     {
       heading: "आम्ही कोण",
-      body: `${SITE_NAME} ही खाजगी माहिती साइट आहे. येथे केंद्र आणि राज्य योजना आणि परीक्षांचे लेख सोप्या भाषेत आहेत. ही एखाद्या मंत्रालय, विभाग किंवा आयोगाची वेबसाइट नाही, आणि कोणत्याही सरकारी कार्यालयाशी संलग्न किंवा मान्यताप्राप्त नाही.`,
+      body: `${SITE_NAME} ही खाजगी माहिती साइट आहे. येथे केंद्र आणि राज्य योजनांचे लेख सोप्या भाषेत आहेत. ही एखाद्या मंत्रालय किंवा विभागाची वेबसाइट नाही, आणि कोणत्याही सरकारी कार्यालयाशी संलग्न किंवा मान्यताप्राप्त नाही.`,
     },
     {
       heading: "फक्त माहिती",
@@ -947,7 +889,7 @@ const mr: Copy = {
     },
     {
       heading: "बाह्य दुवे",
-      body: "योजना आणि परीक्षेची पाने अधिकृत पोर्टलशी जोडलेली असतात. त्या साइटची सामग्री, गोपनीयता आणि उपलब्धता आमच्या नियंत्रणात नाही. तेथे जाणे तुमच्या स्वतःच्या विवेकावर आहे. अर्ज, शुल्क आणि कागदपत्र फक्त त्या अधिकृत पत्त्यावर जमा करा.",
+      body: "योजनेची पाने अधिकृत पोर्टलशी जोडलेली असतात. त्या साइटची सामग्री, गोपनीयता आणि उपलब्धता आमच्या नियंत्रणात नाही. तेथे जाणे तुमच्या स्वतःच्या विवेकावर आहे. अर्ज, शुल्क आणि कागदपत्र फक्त त्या अधिकृत पत्त्यावर जमा करा.",
     },
     {
       heading: "साइट उघडी राहणे",

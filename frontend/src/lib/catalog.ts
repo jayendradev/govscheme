@@ -122,18 +122,7 @@ function applyLocale(catalog: Catalog, locale: Exclude<Locale, "hi">): Catalog {
       }, keywords);
       return translated;
     }),
-    exams: catalog.exams.map((item) => {
-      const text = pack.exams[item.slug];
-      const keywords = [item.title, item.summary, item.body, item.categoryLabel, item.education, item.officialName, ...item.eligibility, ...item.pattern].join(" ");
-      return withText(item, text, {
-        body: text?.body || item.body,
-        education: text?.education || item.education,
-        eligibility: text?.eligibility?.length ? text.eligibility : item.eligibility,
-        pattern: text?.pattern?.length ? text.pattern : item.pattern,
-        officialName: text?.officialName || item.officialName,
-        categoryLabel: pack.examCategories[item.category] || item.categoryLabel,
-      }, keywords);
-    }),
+    exams: [],
   };
 }
 
@@ -186,37 +175,21 @@ function normalizeScheme(raw: Scheme): Scheme {
   };
 }
 
-function normalizeExam(raw: Exam): Exam {
-  return {
-    ...raw,
-    eligibility: raw.eligibility || [],
-    pattern: raw.pattern || [],
-    featured: Boolean(raw.featured),
-    image: raw.image || undefined,
-  };
-}
-
 export async function loadBaseCatalog(): Promise<Catalog> {
   const api = process.env.YOJANA_API_URL?.replace(/\/$/, "");
   if (!api) return local;
 
   try {
-    const [schemesRes, examsRes] = await Promise.all([
-      fetch(`${api}/api/schemes/`, { next: { revalidate: 60 } }),
-      fetch(`${api}/api/exams/`, { next: { revalidate: 60 } }),
-    ]);
-    if (!schemesRes.ok || !examsRes.ok) return local;
+    const schemesRes = await fetch(`${api}/api/schemes/`, { next: { revalidate: 60 } });
+    if (!schemesRes.ok) return local;
     const schemes = (await schemesRes.json()) as Scheme[];
-    const exams = (await examsRes.json()) as Exam[];
-    if (!Array.isArray(schemes) || !Array.isArray(exams) || schemes.length === 0) {
-      return local;
-    }
+    if (!Array.isArray(schemes) || schemes.length === 0) return local;
     const slugs = new Set(schemes.map((item) => item.slug));
     const onlyLocal = local.schemes.filter((item) => !slugs.has(item.slug));
     return {
       ...local,
       schemes: [...schemes.map((item) => withLocalGuide(normalizeScheme(item))), ...onlyLocal],
-      exams: exams.map(normalizeExam),
+      exams: [],
     };
   } catch {
     return local;
@@ -298,16 +271,8 @@ export function schemesInCategory(catalog: Catalog, category: string): Scheme[] 
   return catalog.schemes.filter((item) => item.category === category);
 }
 
-export function examsInCategory(catalog: Catalog, category: string): Exam[] {
-  return catalog.exams.filter((item) => item.category === category);
-}
-
 export function findScheme(catalog: Catalog, slug: string): Scheme | undefined {
   return catalog.schemes.find((item) => item.slug === slug);
-}
-
-export function findExam(catalog: Catalog, slug: string): Exam | undefined {
-  return catalog.exams.find((item) => item.slug === slug);
 }
 
 export function findState(catalog: Catalog, slug: string): NamedSlug | undefined {
@@ -322,13 +287,9 @@ export function featuredScheme(catalog: Catalog): Scheme {
   return catalog.schemes.find((item) => item.featured) || catalog.schemes[0];
 }
 
-export function featuredExam(catalog: Catalog): Exam {
-  return catalog.exams.find((item) => item.featured) || catalog.exams[0];
-}
-
-export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[]; exams: Exam[] } {
+export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[] } {
   const q = query.trim().toLowerCase();
-  if (!q) return { schemes: catalog.schemes, exams: catalog.exams };
+  if (!q) return { schemes: catalog.schemes };
   const hit = (parts: Array<string | undefined>) => parts.filter(Boolean).join(" ").toLowerCase().includes(q);
   return {
     schemes: catalog.schemes.filter((item) =>
@@ -342,9 +303,6 @@ export function searchCatalog(catalog: Catalog, query: string): { schemes: Schem
         item.keywords,
         guideBlob(item),
       ]),
-    ),
-    exams: catalog.exams.filter((item) =>
-      hit([item.title, item.summary, item.body, item.categoryLabel, item.education, item.keywords]),
     ),
   };
 }

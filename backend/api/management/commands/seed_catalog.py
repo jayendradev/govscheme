@@ -37,7 +37,7 @@ class Command(BaseCommand):
             scheme_count += 1
 
         exam_count = 0
-        for item in payload["exams"]:
+        for item in payload.get("exams", []):
             Exam.objects.update_or_create(
                 slug=item["slug"],
                 defaults={
