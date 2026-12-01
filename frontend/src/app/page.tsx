@@ -8,6 +8,7 @@ import {
   featuredScheme,
   findScheme,
   loadCatalog,
+  orderedStates,
   stateSchemes,
 } from "@/lib/catalog";
 import { formatReviewed } from "@/lib/format";
@@ -154,7 +155,7 @@ export default async function HomePage() {
           ))}
         </div>
         <div className="yb-chips">
-          {catalog.states
+          {orderedStates(catalog)
             .filter((state) => statesWithSchemes.has(state.slug))
             .map((state) => (
               <Link key={state.slug} className="yb-state-chip" href={href(`/rajya/${state.slug}/`)} data-hot="true">

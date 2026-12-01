@@ -1324,26 +1324,145 @@ const en: LocalePack = {
     },
     "ladli-behna": {
       title: "Mukhyamantri Ladli Behna Yojana",
-      ministry: "Government of Madhya Pradesh, Women and Child Development",
+      ministry: "Department of Women and Child Development, Government of Madhya Pradesh",
+      categoryLabel: "Women and children",
+      pill: "State scheme",
       summary:
-        "Monthly financial assistance for eligible women in Madhya Pradesh. By the government’s order, the amount was raised from ₹1,250 to ₹1,500 a month.",
+        "Mukhyamantri Ladli Behna Yojana began in March 2023. The amount started at ₹1,000 a month, became ₹1,250 in September 2023, and is ₹1,500 a month from November 2025. It is paid into the woman’s own Aadhaar-linked, DBT-active bank account. Application is at a gram panchayat, a ward office, or an announced camp.",
       benefits: [
-        "₹1,500 a month during the eligibility period, into the woman’s own DBT-enabled account.",
-        "If a woman is receiving a social-security pension of less than ₹1,500, the order provides for the difference to be made up.",
+        "From November 2025, an eligible woman receives ₹1,500 a month. Twelve months come to ₹18,000.",
+        "The amount goes to her own Aadhaar-linked, DBT-active bank account. A joint account is not accepted.",
+        "If an eligible woman under 60 receives a social-security pension of less than ₹1,500 a month, the rules can provide the difference so the total assistance can reach ₹1,500.",
       ],
       eligibility: [
-        "A local resident of Madhya Pradesh.",
-        "A married woman, including a widow, a divorced woman and an abandoned woman.",
-        "On 1 January of the calendar year of the application, 21 years completed and under 60.",
-        "A Samagra family or member ID, Aadhaar e-KYC, and her own Aadhaar-linked bank account. A joint account is not valid.",
+        "The applicant is a local resident of Madhya Pradesh and is married. Widows, divorced women and deserted women are included.",
+        "On 1 January of the calendar year of the application, she has completed at least 21 years and is under 60.",
+        "She has a Samagra family ID and a personal Samagra member ID. Aadhaar and Aadhaar-Samagra e-KYC are complete.",
+        "The bank account is in her own name, linked to Aadhaar, and DBT-active.",
       ],
-      documents: ["Samagra ID", "Aadhaar", "Her own bank account, Aadhaar-linked and DBT-active", "Mobile number"],
+      documents: [
+        "Samagra family ID and personal Samagra member ID.",
+        "Aadhaar, and Aadhaar e-KYC on the Samagra portal.",
+        "A bank account in the woman’s own name, Aadhaar-linked and DBT-active.",
+        "A mobile number that can receive an OTP.",
+      ],
       steps: [
-        "Read the rules on cmladlibahna.mp.gov.in.",
-        "Have the free application filled at a camp, gram panchayat, ward office or anganwadi. Be present yourself for the live photograph and e-KYC.",
-        "Keep the receipt. See the status of an objection or a rejection on the portal.",
+        "Keep the Samagra family ID, personal Samagra ID, Aadhaar and bank particulars ready. Complete Aadhaar e-KYC on the Samagra portal by OTP or biometrics.",
+        "At the bank, confirm that the account is linked to Aadhaar and that DBT is active. A joint account is not accepted.",
+        "Take the free form at a gram panchayat, ward office, anganwadi or announced camp. The camp in-charge enters it on the portal or the app. The applicant must be present for the live photograph.",
+        "Keep the receipt with the application number. Check the status on cmladlibahna.mp.gov.in with the application number or the Samagra ID. New applications are taken when the department announces the process or a camp date.",
       ],
       officialName: "Ladli Behna portal",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Mukhyamantri Ladli Behna Yojana is a women’s welfare scheme of the Government of Madhya Pradesh. It is meant to give women financial help, support health and nutrition, and strengthen their role in family decisions.",
+            "It began in March 2023. The benefit goes to eligible married women. Widows, divorced women and deserted women are included.",
+            "The amount goes directly to the woman’s own Aadhaar-linked, DBT-active bank account.",
+          ],
+        },
+        {
+          heading: "The amount",
+          items: [
+            "From November 2025, an eligible woman receives ₹1,500 a month.",
+            "Twelve months come to ₹18,000.",
+            "Payment is by DBT to the woman’s own bank account. The account is linked to Aadhaar and DBT is active.",
+            "A joint bank account is not accepted.",
+          ],
+          paragraphs: [
+            "In March 2023 the amount was ₹1,000 a month. From September 2023 it was ₹1,250. From November 2025 it is ₹1,500 a month.",
+          ],
+        },
+        {
+          heading: "Social-security pension",
+          paragraphs: [
+            "If an eligible woman under 60 receives less than ₹1,500 a month from a social-security pension, the Ladli Behna rules can provide the difference so the total assistance can reach ₹1,500.",
+            "If she herself receives ₹1,500 or more a month from another central or state scheme, she can be ineligible for this scheme.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "The applicant is a local resident of Madhya Pradesh.",
+            "She is married. Widows, divorced women and deserted women are included.",
+            "On 1 January of the calendar year of the application, she has completed at least 21 years.",
+            "She is under 60.",
+            "She has a Samagra family ID and a personal Samagra member ID.",
+            "She has Aadhaar, and Aadhaar-Samagra e-KYC is complete.",
+            "The bank account is in her own name, linked to Aadhaar, and DBT-active.",
+          ],
+        },
+        {
+          heading: "Who does not get the benefit",
+          paragraphs: [
+            "See the full exclusion list and the special exemptions in the latest directions on the official portal.",
+          ],
+          items: [
+            "The family’s combined annual income is more than ₹2.5 lakh.",
+            "Any member of the family is an income-tax payer.",
+            "Any member is a regular or permanent employee of a central or state department, undertaking, board or local body, or draws a pension after retirement. Honorary workers and staff hired through an outsourcing agency have separate rules.",
+            "The woman herself receives ₹1,500 or more a month from another government scheme.",
+            "Any member is a current or former Member of Parliament or Member of the Legislative Assembly.",
+            "Any member is a chairperson, vice-chairperson, director or member of a government board, corporation or board.",
+            "Any member is an elected representative of a local body. A panch and an up-sarpanch are exempt from this condition.",
+            "The family members together hold more than five acres of agricultural land.",
+            "Any member has a registered four-wheeler in their name, other than a tractor.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: ["A joint bank account is not accepted. The account must be in the woman’s own name."],
+          items: [
+            "Samagra family ID.",
+            "Personal Samagra member ID.",
+            "Aadhaar.",
+            "An Aadhaar-linked bank account in the woman’s own name.",
+            "DBT active on that account.",
+            "Aadhaar e-KYC on the Samagra portal.",
+            "A mobile number that can receive an OTP.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          paragraphs: [
+            "Application is through a gram panchayat, a ward office, an anganwadi and an announced camp. The camp in-charge enters the filled form on the Ladli Behna portal or the mobile app. A live photograph is taken during the entry, so the applicant must be present.",
+            "New applications are taken when the department announces the process or a camp date. Information on the portal does not mean new applications are open all the time. The form is free. Do not pay anyone to apply.",
+          ],
+          items: [
+            "Keep the Samagra family ID, personal Samagra ID, Aadhaar and bank particulars ready.",
+            "Match Aadhaar and the Samagra ID on the Samagra portal by OTP or biometrics.",
+            "At the bank, confirm that the account is linked to Aadhaar and that DBT is active.",
+            "Take the free form at a gram panchayat, ward office, anganwadi or announced camp.",
+            "The camp in-charge enters it on the portal or the app. Go in person for the live photograph.",
+            "Take the receipt with the application number and keep it.",
+          ],
+        },
+        {
+          heading: "Payment status",
+          items: [
+            "Open cmladlibahna.mp.gov.in.",
+            "Choose the option for application and payment status.",
+            "Enter the application number or the Samagra ID.",
+            "Complete the verification that is asked for, and see eligibility and payment.",
+            "If the amount has not arrived, check Aadhaar seeding, DBT and the application status.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Ladli Behna portal: https://cmladlibahna.mp.gov.in/",
+            "Department: Women and Child Development, Madhya Pradesh",
+            "Help desk: 0755-2700800",
+            "Email: cmlby.wcd@mp.gov.in",
+          ],
+        },
+      ],
+      cautions: [
+        "From November 2025 the amount is ₹1,500 a month. In March 2023 it was ₹1,000, and from September 2023 it was ₹1,250.",
+        "New applications are not open all the time. An application is taken when the process or a camp date is announced.",
+        "A joint bank account is not accepted. A woman who receives ₹1,500 or more a month from another government scheme can be ineligible. Do not pay anyone to apply.",
+      ],
     },
     "gruha-lakshmi": {
       title: "Gruha Lakshmi scheme",

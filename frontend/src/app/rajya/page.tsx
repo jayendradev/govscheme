@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import SchemeCard from "@/components/SchemeCard";
-import { loadCatalog, stateSchemes } from "@/lib/catalog";
+import { loadCatalog, orderedStates, stateSchemes } from "@/lib/catalog";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
@@ -34,7 +34,7 @@ export default async function StatesPage() {
       <h1 className="yb-page-title">{t.stateSchemes}</h1>
       <p className="yb-lead">{t.statesLead}</p>
       <div className="yb-chips my-4">
-        {catalog.states.map((state) => (
+        {orderedStates(catalog).map((state) => (
           <Link
             key={state.slug}
             className="yb-state-chip"

@@ -254,8 +254,40 @@ export function centralSchemes(catalog: Catalog): Scheme[] {
   });
 }
 
+const priorityStateSlugs = [
+  "uttar-pradesh",
+  "madhya-pradesh",
+  "uttarakhand",
+  "haryana",
+  "assam",
+  "rajasthan",
+  "maharashtra",
+];
+
+function byPriorityState<T>(items: T[], slugOf: (item: T) => string): T[] {
+  const rank = new Map(priorityStateSlugs.map((slug, index) => [slug, index]));
+  return items
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => {
+      const aRank = rank.get(slugOf(a.item));
+      const bRank = rank.get(slugOf(b.item));
+      const aScore = aRank ?? priorityStateSlugs.length;
+      const bScore = bRank ?? priorityStateSlugs.length;
+      if (aScore !== bScore) return aScore - bScore;
+      return a.index - b.index;
+    })
+    .map(({ item }) => item);
+}
+
+export function orderedStates(catalog: Catalog): NamedSlug[] {
+  return byPriorityState(catalog.states, (item) => item.slug);
+}
+
 export function stateSchemes(catalog: Catalog): Scheme[] {
-  return catalog.schemes.filter((item) => item.level === "state");
+  return byPriorityState(
+    catalog.schemes.filter((item) => item.level === "state"),
+    (item) => item.stateSlug,
+  );
 }
 
 export function schemesForState(catalog: Catalog, stateSlug: string): Scheme[] {
