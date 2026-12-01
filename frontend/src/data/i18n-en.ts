@@ -4959,27 +4959,208 @@ const en: LocalePack = {
       "officialName": "Agnipath"
     },
     "jan-aushadhi": {
-      "title": "Pradhan Mantri Bhartiya Janaushadhi Kendra",
-      "ministry": "Ministry of Chemicals and Fertilizers",
-      "summary": "Generic medicines are sold at a Janaushadhi Kendra at a lower price. The price of a medicine and a pack is on the portal. This is not health insurance.",
-      "benefits": [
-        "A listed generic medicine at a lower price.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "Pradhan Mantri Bhartiya Janaushadhi Kendra",
+      ministry: "Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals",
+      categoryLabel: "Health",
+      pill: "Central scheme",
+      summary:
+        "The Pradhan Mantri Bhartiya Janaushadhi Pariyojana began in August 2019. It is a scheme of the Department of Pharmaceuticals in the Ministry of Chemicals and Fertilizers. PMBI runs it. A Janaushadhi Kendra sells generic medicines at a lower price. By March 2026 there were more than 18,000 kendras, and the target is 25,000 by March 2027. Buying a medicine does not need a separate registration. A new kendra opens through an application on janaushadhi.gov.in and approval by PMBI.",
+      benefits: [
+        "The price can generally be 50 to 80 percent lower than a comparable branded medicine. Check each pack on the official list.",
+        "Every batch is tested in an NABL-accredited laboratory. The March 2026 government note listed 2,110 medicines and 315 surgical items.",
+        "A Janaushadhi Suvidha sanitary napkin is ₹1 a pad. A kendra operator gets a 20 percent trade margin on the MRP, excluding taxes.",
       ],
-      "eligibility": [
-        "Anyone can buy a medicine at a kendra. A prescription applies where that medicine needs one."
+      eligibility: [
+        "Anyone can buy a medicine at a nearby kendra. There is no separate scheme registration. Where a prescription is required, give a valid one.",
+        "Opening a kendra needs a shop of at least 120 square feet, a registered pharmacist and a state retail drug licence. Final approval depends on PMBI’s scrutiny.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "Buying a medicine has no separate document list. For a prescription medicine, give a valid prescription.",
+        "To open a kendra, Aadhaar, PAN, the bank, the shop papers, the pharmacist’s certificate and proof of financial capacity can be asked for. See the current list in PMBI’s guidelines.",
       ],
-      "steps": [
-        "Open https://janaushadhi.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "See prices and products on the product list at https://janaushadhi.gov.in/. Find a nearby kendra with Locate Kendra or the Jan Aushadhi Sugam app.",
+        "To open a kendra, fill Apply for Kendra on the same portal. After the initial approval, complete the drug licence and the agreement.",
+        "Do not pay an unknown agent in the name of the scheme. Apply only on the official portal.",
       ],
-      "officialName": "PMBJP"
+      officialName: "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+      sections: [
+        {
+          heading: "What the project is",
+          paragraphs: [
+            "The aim of the Pradhan Mantri Bhartiya Janaushadhi Pariyojana is to make quality generic medicines available at a low price. It is a scheme of the Department of Pharmaceuticals in the Ministry of Chemicals and Fertilizers.",
+            "The Pharmaceuticals and Medical Devices Bureau of India, PMBI, runs it. PMBI works under the Department of Pharmaceuticals.",
+            "A Janaushadhi Kendra sells a medicine under its generic name. Every purchased batch is tested in an NABL-accredited laboratory. A medicine is sent for distribution only after it meets the set quality standard.",
+            "It began in August 2019. By March 2026 more than 18,000 Janaushadhi Kendras were running in the country. The target is 25,000 by March 2027.",
+          ],
+        },
+        {
+          heading: "What a kendra stocks",
+          paragraphs: [
+            "According to government information issued in March 2026, the product list had 2,110 medicines and 315 surgical items, across 29 therapeutic groups. The list can change.",
+          ],
+          items: [
+            "Medicines for fever and pain.",
+            "Antibiotics.",
+            "Medicines for diabetes and blood pressure.",
+            "Medicines linked to heart disease.",
+            "Medicines for the stomach and digestion.",
+            "Medicines for skin conditions.",
+            "Vitamins and nutrition products.",
+            "Surgical items and medical consumables.",
+            "Medicines in other set therapeutic groups.",
+          ],
+        },
+        {
+          heading: "What a buyer gains",
+          items: [
+            "The price can generally be 50 to 80 percent lower than a comparable branded medicine. That gap is not fixed for every medicine.",
+            "Every batch is tested in an NABL-accredited laboratory.",
+            "Medicines from several therapeutic groups can be available at one kendra.",
+            "Surgical items and medical consumables are sold along with medicines.",
+            "Janaushadhi Suvidha sanitary napkins are sold separately as a low-cost pad.",
+          ],
+        },
+        {
+          heading: "Suvidha sanitary napkin",
+          paragraphs: [
+            "The price of a Janaushadhi Suvidha sanitary napkin is ₹1 a pad. The aim is to make an affordable menstrual-hygiene product available to women and adolescent girls.",
+          ],
+        },
+        {
+          heading: "Who can buy",
+          paragraphs: [
+            "Anyone can buy an available medicine at a nearby Janaushadhi Kendra. There is no separate registration in the scheme. Availability and price follow the kendra’s stock and the official product list.",
+            "Where a doctor’s note is not required, the ordinary purchase applies. A medicine that needs a note requires a valid prescription. Do not change a regular medicine only by looking at the price. Ask a doctor or a pharmacist before taking a generic alternative.",
+          ],
+        },
+        {
+          heading: "How to see a price",
+          items: [
+            "Open https://janaushadhi.gov.in/.",
+            "Open PMBJP Products or the Product and MRP List.",
+            "Choose the medicine name or the therapeutic group.",
+            "See the set MRP of the product.",
+            "Confirm the stock with a nearby kendra.",
+            "The Jan Aushadhi Sugam app also shows a nearby kendra and medicine information.",
+          ],
+        },
+        {
+          heading: "A nearby kendra",
+          items: [
+            "Open https://janaushadhi.gov.in/.",
+            "Choose Locate Kendra.",
+            "Search by state, district or PIN code.",
+            "See the address and the contact.",
+            "The Jan Aushadhi Sugam app can also find a nearby kendra from the location.",
+          ],
+        },
+        {
+          heading: "Who can open a kendra",
+          paragraphs: [
+            "An application can be filed online after meeting PMBI’s conditions. The applicant may hold a D.Pharma or B.Pharma, or must appoint a registered pharmacist.",
+          ],
+          items: [
+            "An individual entrepreneur or a proprietor.",
+            "A pharmacist.",
+            "A partnership firm.",
+            "A non-government organisation.",
+            "A trust and a society.",
+            "A charitable institution and a hospital.",
+            "A government agency or an agency named by the government.",
+            "Another eligible private institution or company.",
+          ],
+        },
+        {
+          heading: "Conditions for opening",
+          paragraphs: [
+            "Final approval depends on PMBI’s scrutiny and on the statutory conditions being met. An initial approval does not start the shop at once.",
+          ],
+          items: [
+            "A suitable shop, owned or rented. Minimum area 120 square feet.",
+            "The set arrangement and facilities for sale.",
+            "A registered D.Pharma or B.Pharma pharmacist.",
+            "A valid retail drug licence from the competent authority of the state.",
+            "The set agreement with PMBI and the other formalities.",
+            "Papers on the financial capacity to run the business.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The papers can vary with the applicant’s category. Check the final list and the time for submitting them in PMBI’s current application guidelines.",
+          ],
+          items: [
+            "Aadhaar and PAN.",
+            "Bank-account details.",
+            "The shop’s registry or rent deed, and proof of the address.",
+            "A D.Pharma or B.Pharma certificate, or proof of appointing a pharmacist.",
+            "The pharmacist’s registration with the state pharmacy council.",
+            "A bank statement or an income-tax return for financial capacity.",
+            "The category certificate, if a special incentive is claimed.",
+            "The drug licence and other statutory papers, at the set stage of the application.",
+          ],
+        },
+        {
+          heading: "The application",
+          items: [
+            "Open https://janaushadhi.gov.in/ and choose Apply for Kendra.",
+            "Fill the details of the person or the institution.",
+            "Give the shop’s address, area and the details of the place.",
+            "Give the pharmacist’s qualification and registration papers.",
+            "Upload the required documents and submit the application.",
+            "After scrutiny, PMBI can give an eligible applicant an initial approval.",
+            "Then complete a valid drug licence, the set agreement and the remaining formalities.",
+            "Once every condition is met, the store code and the process of running the kendra move ahead.",
+          ],
+        },
+        {
+          heading: "Incentive",
+          paragraphs: [
+            "An operator gets a 20 percent trade margin on the medicine’s MRP, excluding taxes.",
+            "An eligible kendra linked to PMBI can receive a performance incentive when the set purchase and stock conditions are met. According to government information published in March 2026, the general incentive is capped at ₹5 lakh in total. Match the current rate, the monthly ceiling and the stock conditions with PMBI’s latest rules at the time of application.",
+            "Some categories can receive a special incentive of up to ₹2 lakh, in addition to the general incentive, for opening a new kendra. It is a one-time assistance. It depends on the original bills of the actual expense and on the other set conditions. Separate rules apply to the special incentive for one family.",
+          ],
+          items: [
+            "A woman entrepreneur.",
+            "A person with a disability.",
+            "Scheduled Caste.",
+            "Scheduled Tribe.",
+            "An ex-serviceman.",
+            "An eligible entrepreneur opening a kendra in an aspirational district notified by NITI Aayog.",
+            "An eligible entrepreneur opening a kendra in a Himalayan, island or north-eastern area.",
+          ],
+          table: [
+            { label: "Furniture and fixtures", value: "Up to ₹1.50 lakh" },
+            { label: "Computer, internet, printer and scanner", value: "Up to ₹50,000" },
+            { label: "Special incentive, total", value: "₹2 lakh" },
+          ],
+        },
+        {
+          heading: "Quality",
+          items: [
+            "Medicines are bought from manufacturers that follow the set quality standards.",
+            "Every batch is tested in an NABL-accredited laboratory.",
+            "A medicine is sent for distribution only after it meets the standard.",
+            "PMBI watches procurement, supply and distribution.",
+          ],
+        },
+        {
+          heading: "Helpline",
+          items: [
+            "Toll-free: 1800-180-8080",
+            "Website: https://janaushadhi.gov.in/",
+            "App: Jan Aushadhi Sugam, for a nearby kendra and medicine information.",
+            "Email: complaints@janaushadhi.gov.in",
+          ],
+        },
+      ],
+      cautions: [
+        "This is not health insurance. Buying a medicine does not need Aadhaar, a bank account or a separate scheme registration. A prescription medicine needs a valid prescription. Price and availability can change with the official list and the kendra’s stock.",
+        "Do not change a regular medicine only by looking at the price. Ask a doctor or a pharmacist before a generic alternative.",
+        "Opening a new kendra needs an online application and PMBI’s approval. The pharmacist, the shop, the drug licence and the other statutory conditions have to be met. An initial approval does not start the shop at once.",
+        "The special incentive and the general incentive do not arrive on their own. The set eligibility and documents are required. Do not pay an unknown agent. Apply only on the official portal.",
+      ],
     },
     "pmjvk": {
       "title": "Pradhan Mantri Jan Vikas Karyakram",
