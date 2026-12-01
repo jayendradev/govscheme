@@ -143,6 +143,11 @@ const hi: Copy = {
     heading: "अभी चल रहा है",
     items: [
       {
+        title: "परिसीमन एवं महिला आरक्षण विधेयक, 2026",
+        note: "30 नवंबर 2026 को लोकसभा में पेश हुआ। अभी कानून नहीं बना है। लोकसभा और विधानसभा में महिलाओं के लिए एक-तिहाई सीटों का प्रस्ताव है।",
+        href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
+      },
+      {
         title: "विशेष गहन पुनरीक्षण (SIR)",
         note: "आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालैंड, तेलंगाना और दिल्ली में अंतिम सूची 22 दिसंबर 2026 की है। नाम मतदाता पोर्टल पर देखें।",
         href: "/yojana/vishesh-gahan-punarikshan/",
@@ -421,6 +426,11 @@ const en: Copy = {
     heading: "On now",
     items: [
       {
+        title: "Delimitation and Women’s Reservation Bills, 2026",
+        note: "Introduced in the Lok Sabha on 30 November 2026. Not law yet. The proposal is one-third of Lok Sabha and assembly seats for women.",
+        href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
+      },
+      {
         title: "Special Intensive Revision (SIR)",
         note: "In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland, Telangana and Delhi the final roll is dated 22 December 2026. Check your name on the voter portal.",
         href: "/yojana/vishesh-gahan-punarikshan/",
@@ -698,6 +708,11 @@ const mr: Copy = {
   currentEvents: {
     heading: "सध्या सुरू आहे",
     items: [
+      {
+        title: "परिसीमन आणि महिला आरक्षण विधेयक, 2026",
+        note: "30 नोव्हेंबर 2026 रोजी लोकसभेत मांडले गेले. अद्याप कायदा नाही. लोकसभा आणि विधानसभांत महिलांसाठी एक-तृतीयांश जागांचा प्रस्ताव आहे.",
+        href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
+      },
       {
         title: "विशेष सघन पुनरीक्षण (SIR)",
         note: "आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालँड, तेलंगणा आणि दिल्लीत अंतिम यादी 22 डिसेंबर 2026 ची आहे. नाव मतदार पोर्टलवर पाहा.",

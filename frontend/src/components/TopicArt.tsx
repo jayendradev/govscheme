@@ -3,6 +3,7 @@ const topics: Record<string, string> = {
   swasthya: "/covers/cover-swasthya.jpg",
   aawas: "/covers/cover-aawas.jpg",
   mahila: "/covers/cover-mahila.jpg",
+  "mahila-sashaktikaran": "/covers/cover-mahila.jpg",
   shiksha: "/covers/cover-shiksha.jpg",
   rozgar: "/covers/cover-rozgar.jpg",
   suraksha: "/covers/cover-suraksha.jpg",
@@ -52,6 +53,7 @@ const schemes: Record<string, string> = {
   "pm-setu": "/covers/cover-shiksha.jpg",
   tdip: "/covers/cover-vitt.jpg",
   "it-hardware-pli": "/covers/cover-urja.jpg",
+  "delimitation-women-reservation-amendment-bill-2026": "/covers/scheme-delimitation-women-reservation-amendment-bill-2026.jpg",
 };
 
 const exams: Record<string, string> = {
