@@ -595,27 +595,131 @@ const en: LocalePack = {
       ],
     },
     ujjwala: {
-      title: "Pradhan Mantri Ujjwala Yojana",
+      title: "Pradhan Mantri Ujjwala Yojana (PMUY)",
       ministry: "Ministry of Petroleum and Natural Gas",
       summary:
-        "An LPG connection in the name of a woman from an eligible family. The aim is to replace a smoky stove with LPG.",
+        "A woman aged 18 or above from an eligible poor family receives an LPG connection without a security deposit. The first refill and a two-burner stove are also free. The family must not already have an LPG connection.",
       benefits: [
-        "An LPG connection in the name of an eligible woman beneficiary.",
-        "Assistance linked to the connection follows that phase’s guidelines.",
-        "Status can be checked on pmuy.gov.in.",
+        "A new LPG connection in the woman’s name, without a security deposit.",
+        "The first refill and a two-burner stove, free.",
+        "The government bears the set cost of the cylinder security deposit, regulator, pipe, consumer booklet and installation.",
+        "For 2026-27, a ₹300 subsidy on a 14.2 kg cylinder, for up to 4 refills. The amount reaches the bank account later.",
       ],
       eligibility: [
-        "An adult woman applicant, from a family that does not already have an LPG connection.",
-        "Poverty or deprivation conditions are written in the current guidelines.",
-        "A family generally receives one connection.",
+        "The woman applicant is at least 18 and from a poor family.",
+        "No family member already has an LPG connection in their name.",
+        "The specified KYC and a Deprivation Declaration are required. The oil company makes the final check.",
       ],
-      documents: ["Aadhaar", "Proof of address", "A Jan Dhan or other bank account", "A ration card or family identity, if asked for"],
+      documents: [
+        "The woman applicant’s Aadhaar, and Aadhaar of every adult family member",
+        "A ration card or another government proof of the family",
+        "Proof of the current address, if it differs from Aadhaar",
+        "Bank account, passbook or a cancelled cheque",
+        "The KYC form, a Deprivation Declaration and a passport-size photo",
+        "A migrant family without a ration card or address proof can give the specified self-declaration",
+      ],
       steps: [
-        "Go to a nearby LPG distributor, or read the process on pmuy.gov.in.",
-        "Complete KYC. The name must be the woman applicant’s.",
-        "After the connection, see the current subsidy or refill arrangement on the oil company’s site.",
+        "On pmuy.gov.in, open Apply for New Ujjwala PMUY Connection. Choose Indian Oil, Bharat Petroleum or Hindustan Petroleum.",
+        "Enter the woman applicant’s name, address, mobile number, Aadhaar and family. Submit the papers and the Deprivation Declaration.",
+        "If you cannot apply online, fill the KYC form at a nearby LPG distributor. The connection is released after verification and the pre-installation check.",
       ],
       officialName: "PMUY",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Pradhan Mantri Ujjwala Yojana (PMUY) began in May 2016. The aim is to give women from poor families a clean fuel, LPG.",
+            "An adult woman from an eligible poor family receives an LPG connection in her name without a security deposit. The first refill and a stove are also free.",
+            "The aim is to reduce smoke and household air pollution from wood, coal and dung cakes, and to give women a clean way to cook.",
+          ],
+        },
+        {
+          heading: "What comes with the connection",
+          items: [
+            "A new LPG connection in the eligible woman’s name, without a security deposit.",
+            "The first LPG refill, free.",
+            "A two-burner stove, or hotplate, free.",
+            "The government bears the set cost of the cylinder security deposit, regulator, gas pipe, LPG consumer booklet and installation.",
+            "A 5 kg or 14.2 kg cylinder can be chosen, according to eligibility and availability.",
+          ],
+          paragraphs: [
+            "The beneficiary does not pay the distributor for the connection, the first refill and the stove. A separate stamp duty, if the state charges one, may still be payable.",
+          ],
+        },
+        {
+          heading: "Refill subsidy",
+          paragraphs: [
+            "On the government information available for financial year 2026-27, the subsidy is ₹300 on a 14.2 kg LPG cylinder. It applies to a maximum of 4 refills a year. The subsidy on a 5 kg cylinder is set in proportion. The amount goes to the eligible beneficiary’s bank account by direct benefit transfer.",
+            "₹300 is not the full price of the cylinder. The prevailing retail price may have to be paid when the cylinder is booked. The eligible subsidy reaches the bank account later. Check the actual amount and the refill limit with the LPG distributor or the oil company.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "The woman applicant is at least 18.",
+            "She belongs to a poor family.",
+            "No family member already has an LPG connection in their name.",
+            "The specified KYC and family papers are submitted.",
+            "A Deprivation Declaration is given in the prescribed form for the poor-family condition.",
+          ],
+          paragraphs: [
+            "The guidelines include Scheduled Caste and Scheduled Tribe families, beneficiaries of Pradhan Mantri Awas Yojana Gramin, Most Backward Class families, Antyodaya Anna Yojana beneficiaries, tea-garden and former tea-garden tribes, forest-dwelling families, families on islands and river islands, families on the SECC list, and other poor families eligible on the 14-point Deprivation Declaration. The oil marketing company confirms eligibility from the papers and the rules.",
+          ],
+        },
+        {
+          heading: "Papers",
+          items: [
+            "The woman applicant’s Aadhaar.",
+            "Aadhaar of every adult family member.",
+            "A state ration card, or another government paper identifying the family members.",
+            "Proof of the current address, if the Aadhaar address is different.",
+            "Bank account particulars, a copy of the passbook or a cancelled cheque.",
+            "The PMUY KYC application form.",
+            "A declaration that the family is poor (Deprivation Declaration).",
+            "A passport-size photo.",
+          ],
+          paragraphs: [
+            "A migrant family without a ration card or the usual address proof can confirm the family and the address with a self-declaration in the prescribed form.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          paragraphs: [
+            "The online application is on pmuy.gov.in. Choose Apply for New Ujjwala PMUY Connection. Choose Indian Oil, Bharat Petroleum or Hindustan Petroleum. Enter the woman applicant’s name, address, mobile number, Aadhaar and family. Submit Aadhaar, a ration card or family proof, the bank particulars and the Deprivation Declaration. After verification the LPG company continues the process.",
+          ],
+          items: [
+            "If you cannot apply online, go to a nearby LPG distributor.",
+            "Collect the PMUY KYC form and enter the woman applicant’s and the family’s particulars.",
+            "Attach Aadhaar, a ration card or family proof, and the bank particulars.",
+            "Fill and submit the Deprivation Declaration.",
+            "The distributor checks the papers and the address. After the pre-installation check, the connection is released if eligibility is accepted.",
+          ],
+        },
+        {
+          heading: "Status and helplines",
+          paragraphs: [
+            "After applying, the connection status can be asked from the nearby LPG distributor, or through the information and help services on the PMUY website.",
+          ],
+          items: [
+            "1800-266-6696 — PMUY helpline",
+            "1800-233-3555 — LPG toll-free helpline",
+            "1906 — LPG emergency helpline",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Portal: https://www.pmuy.gov.in/",
+            "New connection: https://www.pmuy.gov.in/ujjwala2.html",
+            "Questions: https://www.pmuy.gov.in/faq.html",
+            "Ministry: https://mopng.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "The ₹300 subsidy is not the full price of the cylinder. The retail price may be paid at booking, and the eligible subsidy reaches the bank account later. Check the amount and the refill limit with the distributor or the oil company.",
+        "A new Ujjwala connection is not issued if anyone in the family already has an LPG connection. The oil company makes the final check.",
+      ],
     },
     mgnrega: {
       title: "MGNREGA — rural employment guarantee",

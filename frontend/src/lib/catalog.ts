@@ -163,7 +163,7 @@ function withLocalGuide(scheme: Scheme): Scheme {
     sections: scheme.sections?.length ? scheme.sections : extra.sections,
     faqs: scheme.faqs?.length ? scheme.faqs : extra.faqs,
     cautions: scheme.cautions?.length ? scheme.cautions : extra.cautions,
-    estimate: scheme.estimate?.length ? scheme.estimate : extra.estimate,
+    seo: scheme.seo || extra.seo,
   };
 }
 

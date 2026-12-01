@@ -671,7 +671,8 @@ a:hover {
 .yb-art:has(img[src*="scheme-pm-kisan"]),
 .yb-art:has(img[src*="scheme-pmay-gramin"]),
 .yb-art:has(img[src*="scheme-pmay-urban"]),
-.yb-art:has(img[src*="scheme-ayushman-bharat"]) {
+.yb-art:has(img[src*="scheme-ayushman-bharat"]),
+.yb-art:has(img[src*="scheme-ujjwala"]) {
   height: auto;
   aspect-ratio: 1024 / 576;
   min-height: 0;
@@ -687,6 +688,7 @@ a:hover {
 .yb-art img[src*="scheme-pmay-gramin"],
 .yb-art img[src*="scheme-pmay-urban"],
 .yb-art img[src*="scheme-ayushman-bharat"],
+.yb-art img[src*="scheme-ujjwala"],
 .yb-art img[src*="scheme-atal-pension"] {
   width: 100%;
   height: 100%;
