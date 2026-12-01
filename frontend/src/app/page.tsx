@@ -103,35 +103,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {catalog.schemes.some((item) => item.sections?.length) && (
-        <section className="yb-section" aria-labelledby="guide-heading">
-          <div className="yb-section-head">
-            <h2 id="guide-heading">{t.guideKicker}</h2>
-          </div>
-          <div className="yb-guide">
-            {catalog.schemes
-              .filter((item) => item.sections?.length)
-              .slice(0, 2)
-              .map((scheme) => (
-                <article key={scheme.slug} className="yb-panel yb-guide-card">
-                  <TopicArt topic={scheme.category} scheme={scheme.slug} image={scheme.image} wide />
-                  <div className="yb-guide-body">
-                  <p className="yb-kicker">
-                    {scheme.stateName || t.centralGov} · {scheme.categoryLabel}
-                  </p>
-                  <h3>
-                    <Link href={href(`/yojana/${scheme.slug}/`)}>{scheme.title}</Link>
-                  </h3>
-                  <p>{scheme.summary}</p>
-                  {scheme.overview && <FactRows rows={scheme.overview.slice(0, 4)} />}
-                  <Link href={href(`/yojana/${scheme.slug}/`)}>{t.readGuide}</Link>
-                  </div>
-                </article>
-              ))}
-          </div>
-        </section>
-      )}
-
       <section className="yb-section" aria-labelledby="central-heading">
         <div className="yb-section-head">
           <h2 id="central-heading">{t.centralSchemes}</h2>
@@ -225,17 +196,4 @@ function sideImage(path: string) {
   if (sideCovers[path]) return sideCovers[path];
   const slug = path.match(/^\/yojana\/([^/]+)\/$/)?.[1];
   return slug ? coverPath("rajya", slug) : "/covers/cover-rajya.jpg";
-}
-
-function FactRows({ rows }: { rows: { label: string; value: string }[] }) {
-  return (
-    <dl className="yb-facts">
-      {rows.map((row) => (
-        <div key={row.label}>
-          <dt>{row.label}</dt>
-          <dd>{row.value}</dd>
-        </div>
-      ))}
-    </dl>
-  );
 }
