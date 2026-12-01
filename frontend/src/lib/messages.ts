@@ -1,5 +1,5 @@
 import type { Locale } from "@/lib/locale";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_NAME, SITE_NAME_EN } from "@/lib/site";
 
 export type Copy = {
   tagline: string;
@@ -12,6 +12,7 @@ export type Copy = {
   searchPlaceholder: string;
   menu: string;
   language: string;
+  installed: string;
   homeTitle: string;
   homeLead: (date: string) => string;
   selectedLabel: string;
@@ -122,6 +123,7 @@ const hi: Copy = {
   searchPlaceholder: "योजना का नाम",
   menu: "मेनू",
   language: "भाषा",
+  installed: `${SITE_NAME} इंस्टॉल हो गया`,
   homeTitle: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
   homeLead: (date) =>
     `किसके लिए योजना है, लाभ क्या है, और वह कैसे लें। राशि और शर्त आधिकारिक पोर्टल पर जाँचें। समीक्षा ${date}।`,
@@ -390,6 +392,7 @@ const en: Copy = {
   searchPlaceholder: "Scheme name",
   menu: "Menu",
   language: "Language",
+  installed: `${SITE_NAME_EN} installed`,
   homeTitle: "Central and state government schemes, eligibility and how to get the benefit",
   homeLead: (date) =>
     `Who a scheme is for, what the benefit is, and how to get it. Check the amount and the conditions on the official portal. Reviewed ${date}.`,
@@ -658,6 +661,7 @@ const mr: Copy = {
   searchPlaceholder: "योजनेचे नाव",
   menu: "मेनू",
   language: "भाषा",
+  installed: `${SITE_NAME} इंस्टॉल झाले`,
   homeTitle: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
   homeLead: (date) =>
     `योजना कोणासाठी आहे, लाभ काय आहे, आणि तो कसा घ्यावा. रक्कम आणि अटी अधिकृत पोर्टलवर तपासा. तपासणी ${date}.`,

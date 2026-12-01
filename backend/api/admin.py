@@ -5,7 +5,7 @@ from django.conf import settings
 from django.contrib import admin
 from django.utils.html import format_html
 
-from .models import Exam, Scheme
+from .models import Scheme
 
 COVERS = Path(settings.BASE_DIR).parent / "frontend" / "public" / "covers"
 
@@ -130,6 +130,7 @@ def preview(obj, kind: str):
 @admin.register(Scheme)
 class SchemeAdmin(admin.ModelAdmin):
     list_display = ("title", "level", "state_name", "category_label", "reviewed", "featured")
+    list_editable = ("featured",)
     list_filter = ("level", "category", "featured")
     search_fields = ("title", "summary", "ministry", "state_name", "primary_keyword", "primary_keyword_en", "primary_keyword_mr")
     prepopulated_fields = {"slug": ("title",)}
@@ -137,7 +138,7 @@ class SchemeAdmin(admin.ModelAdmin):
     fieldsets = (
         (None, {"fields": ("title", "slug", "image_preview", "image", "image_url")}),
         ("विवरण", {"fields": ("level", "state_slug", "state_name", "ministry", "category", "category_label", "summary", "benefits", "eligibility", "documents", "steps")}),
-        ("आधिकारिक", {"fields": ("official_name", "official_url", "reviewed", "featured")}),
+        ("आधिकारिक", {"description": "हीरो कार्ड होम के बड़े कार्ड पर यह योजना दिखाता है। एक समय एक ही योजना पर टिक रखें।", "fields": ("official_name", "official_url", "reviewed", "featured")}),
         *SEO_FIELDSETS,
     )
 
@@ -147,23 +148,3 @@ class SchemeAdmin(admin.ModelAdmin):
             return "सहेजने के बाद चित्र यहाँ दिखेगा।"
         return preview(obj, "scheme")
 
-
-@admin.register(Exam)
-class ExamAdmin(admin.ModelAdmin):
-    list_display = ("title", "body", "category_label", "reviewed", "featured")
-    list_filter = ("category", "featured")
-    search_fields = ("title", "body", "summary", "primary_keyword", "primary_keyword_en", "primary_keyword_mr")
-    prepopulated_fields = {"slug": ("title",)}
-    readonly_fields = ("image_preview",)
-    fieldsets = (
-        (None, {"fields": ("title", "slug", "image_preview", "image", "image_url")}),
-        ("विवरण", {"fields": ("body", "category", "category_label", "summary", "education", "eligibility", "pattern")}),
-        ("आधिकारिक", {"fields": ("official_name", "official_url", "reviewed", "featured")}),
-        *SEO_FIELDSETS,
-    )
-
-    @admin.display(description="वर्तमान चित्र")
-    def image_preview(self, obj):
-        if not obj.pk:
-            return "सहेजने के बाद चित्र यहाँ दिखेगा।"
-        return preview(obj, "exam")

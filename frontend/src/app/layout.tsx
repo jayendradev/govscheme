@@ -5,6 +5,7 @@ import "@fontsource/noto-sans-devanagari/700.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import InstallNotice from "@/components/InstallNotice";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { htmlLang } from "@/lib/locale";
@@ -44,6 +45,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const locale = await getLocale();
+  const t = messages(locale);
   return (
     <html lang={htmlLang(locale)} data-bs-theme="dark">
       <head>
@@ -61,6 +63,7 @@ gtag('js', new Date());`,
           }}
         />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
       </head>
       <body>
@@ -74,6 +77,7 @@ gtag('js', new Date());`,
         </noscript>
         <SiteHeader locale={locale} />
         <main>{children}</main>
+        <InstallNotice message={t.installed} />
         <SiteFooter />
       </body>
     </html>

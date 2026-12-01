@@ -79,7 +79,11 @@ class Scheme(SeoFields, models.Model):
     image = models.FileField("चित्र फ़ाइल", upload_to="schemes/", blank=True, help_text="डिस्क से नई फ़ाइल चुनें।")
     image_url = models.URLField("चित्र URL", blank=True, help_text="या चित्र का पता चिपकाएँ। फ़ाइल चुनी हो तो वही दिखेगी।")
     reviewed = models.DateField()
-    featured = models.BooleanField(default=False)
+    featured = models.BooleanField(
+        "हीरो कार्ड",
+        default=False,
+        help_text="होम के बड़े कार्ड पर यही योजना दिखे। एक समय एक योजना पर ही टिक रखें।",
+    )
 
     class Meta:
         verbose_name = "योजना"
