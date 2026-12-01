@@ -52,7 +52,7 @@ const schemes: Record<string, string> = {
   "baba-saheb-ambedkar-rojgar-protsahan": "/covers/scheme-baba-saheb-ambedkar-rojgar-protsahan.jpg",
   "vishesh-gahan-punarikshan": "/covers/scheme-vishesh-gahan-punarikshan.jpg",
   "janganna-2027": "/covers/scheme-janganna-2027.jpg",
-  "pm-viksit-bharat-rozgar": "/covers/cover-rozgar.jpg",
+  "pm-viksit-bharat-rozgar": "/covers/scheme-pm-viksit-bharat-rozgar.jpg",
   "pm-setu": "/covers/cover-shiksha.jpg",
   tdip: "/covers/cover-vitt.jpg",
   "it-hardware-pli": "/covers/cover-urja.jpg",

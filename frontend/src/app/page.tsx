@@ -174,7 +174,7 @@ export default async function HomePage() {
 const sideCovers: Record<string, string> = {
   "https://voters.eci.gov.in/": "/covers/cover-suraksha.jpg",
   "https://censusindia.gov.in/": "/covers/cover-rajya.jpg",
-  "https://pmvbry.labour.gov.in/": "/covers/cover-rozgar.jpg",
+  "https://pmvbry.labour.gov.in/": "/covers/scheme-pm-viksit-bharat-rozgar.jpg",
   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286584": "/covers/cover-shiksha.jpg",
   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633": "/covers/cover-vitt.jpg",
   "https://www.meity.gov.in/": "/covers/cover-urja.jpg",

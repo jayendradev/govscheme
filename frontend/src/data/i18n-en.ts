@@ -5978,28 +5978,225 @@ const en: LocalePack = {
       ],
     },
     "pm-viksit-bharat-rozgar": {
-      "title": "PM Viksit Bharat Rozgar Yojana",
-      "ministry": "Ministry of Labour and Employment",
-      "summary": "An outlay of ₹99,446 crore to incentivise more than 3.5 crore jobs over two years. The job must be created between 1 August 2025 and 31 July 2027.",
-      "benefits": [
-        "The outlay is ₹99,446 crore.",
-        "An incentive for more than 3.5 crore jobs over two years.",
-        "Who receives the incentive, and how much, is on the notification at pmvbry.labour.gov.in."
+      title: "PM Viksit Bharat Rozgar Yojana",
+      ministry: "Ministry of Labour and Employment",
+      categoryLabel: "Employment",
+      pill: "Central scheme",
+      summary: "An eligible employee joining the EPFO for the first time can receive up to ₹15,000. An employer can receive up to ₹3,000 a month per employee for additional hiring. The job must start between 1 August 2025 and 31 July 2027. This is not an unemployment allowance.",
+      benefits: [
+        "An eligible employee joining the EPFO for the first time can receive an incentive equal to one month of EPF wages, up to ₹15,000. It is not a fixed payment for every employee.",
+        "For additional jobs, an eligible establishment can receive ₹1,000 to ₹3,000 a month per employee. Up to 4 years in manufacturing, and up to 2 years in other sectors.",
+        "Payment is by direct benefit transfer. This is not an unemployment allowance or a grant.",
       ],
-      "eligibility": [
-        "The new job must have been created between 1 August 2025 and 31 July 2027.",
-        "The other conditions for the employer and the new employee are in the portal’s current notification."
+      eligibility: [
+        "The job starts between 1 August 2025 and 31 July 2027, the employee contributes to the EPFO or an exempted PF trust for the first time, and gross wages at the start are up to ₹1 lakh a month.",
+        "The UAN is face-authenticated on the UMANG app. The employer files the ECR and the contribution for at least six consecutive full wage months.",
+        "The employer’s benefit is for hiring above the baseline. At least 2 extra employees if the baseline is under 50, and at least 5 if it is 50 or more.",
       ],
-      "documents": [
-        "The portal asks for the employer’s and the new employee’s particulars.",
-        "Give Aadhaar or a bank account only if the portal asks for it."
+      documents: [
+        "Employee: Aadhaar, an Aadhaar-verified UAN, face authentication on UMANG, an Aadhaar-linked bank account and the wage details.",
+        "Employer: the EPFO employer code, PAN, GSTIN where it applies, a PAN-linked bank account, appointment and wage details, the monthly ECR and the contribution. The final list follows the portal’s directions.",
       ],
-      "steps": [
-        "Open pmvbry.labour.gov.in.",
-        "See on the portal whether the establishment and the new job fall in this window.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "The employee completes the UAN and face authentication on the UMANG app. The employer files the correct particulars, the ECR and the contribution with the EPFO.",
+        "The employer checks PAN, the bank and the new hiring at https://pmvbry.labour.gov.in/. An establishment registered before 1 August 2025 may not need a fresh registration, but it still has to give these details.",
+        "Do not pay an agent. Eligibility and payment follow the EPFO record and the scheme rules.",
       ],
-      "officialName": "PMVBRY"
+      officialName: "Pradhan Mantri Viksit Bharat Rozgar Yojana",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Pradhan Mantri Viksit Bharat Rozgar Yojana is an employment-incentive scheme of the Ministry of Labour and Employment. It was first approved as the Employment Linked Incentive scheme and later given this name. It began on 15 August 2025.",
+            "The incentive is for eligible new jobs created between 1 August 2025 and 31 July 2027. The total financial outlay is ₹99,446 crore. That is not a sum paid to one person. The aim is to incentivise more than 3.5 crore employment opportunities over two years, including about 1.92 crore employees entering the formal workforce for the first time.",
+            "The EPFO implements it. Part A is for an employee taking a first job. Part B is for an employer creating additional employment. Manufacturing has a separate focus. Establishments in other sectors can also benefit if they meet the conditions.",
+            "This is not an unemployment allowance. A new job does not by itself bring the incentive.",
+          ],
+        },
+        {
+          heading: "Main benefits",
+          items: [
+            "An eligible employee joining the EPFO for the first time can receive an incentive of up to ₹15,000.",
+            "The employee’s incentive is paid in two instalments after the set service.",
+            "An eligible establishment can receive ₹1,000 to ₹3,000 a month for an additional employee.",
+            "An eligible manufacturing establishment can also receive the incentive in the third and fourth years.",
+            "More employees are brought into social security through the EPFO.",
+            "Young people taking a formal job for the first time can enter this arrangement.",
+          ],
+        },
+        {
+          heading: "The employee’s incentive",
+          paragraphs: [
+            "Under Part A, an eligible employee joining the EPFO for the first time receives an incentive equal to one month of EPF wages. The ceiling is ₹15,000. It is not a fixed payment for every employee.",
+          ],
+          items: [
+            "The employee contributes for the first time to the EPFO or an exempted PF trust.",
+            "The job started between 1 August 2025 and 31 July 2027.",
+            "The employer’s establishment is registered with the EPFO.",
+            "Gross monthly wages at the start of the job are up to ₹1 lakh.",
+            "The UAN is verified by face authentication on the UMANG app.",
+            "The employer has filed the ECR and the contribution with the EPFO for at least six consecutive full wage months.",
+          ],
+        },
+        {
+          heading: "Two instalments",
+          paragraphs: [
+            "The second instalment is worked out from the average EPF wages of 12 full wage months and the first instalment. The total incentive cannot exceed ₹15,000.",
+            "A part of the incentive is kept in a savings or deposit instrument for a set period. The whole approved amount is therefore not necessarily available to spend at once.",
+          ],
+          table: [
+            {
+              label: "First instalment",
+              value: "After six months of continuous service and the ECR, up to ₹7,500",
+            },
+            {
+              label: "Second instalment",
+              value: "After 12 months of service, the ECR and financial literacy, within a total cap of ₹15,000",
+            },
+          ],
+        },
+        {
+          heading: "How the employee is paid",
+          items: [
+            "Payment is by direct benefit transfer.",
+            "The amount goes to an Aadhaar-linked bank account.",
+            "Aadhaar seeding and the payment requirements on the account have to be met.",
+            "The EPFO record and eligibility are checked before payment.",
+          ],
+        },
+        {
+          heading: "The employer’s incentive",
+          paragraphs: [
+            "Under Part B, an eligible company, establishment or employer can receive an incentive for additional employment. It goes to one that hires above its set baseline and meets the minimum hiring and EPFO contribution conditions.",
+            "Where EPF wages are below ₹10,000, the incentive is 10 percent of those EPF wages. The ceiling in the band up to ₹10,000 is ₹1,000.",
+            "The employer’s amount goes by direct benefit transfer to the bank account linked to its PAN.",
+          ],
+          table: [
+            {
+              label: "EPF wages up to ₹10,000",
+              value: "Up to ₹1,000 a month",
+            },
+            {
+              label: "Above ₹10,000 and up to ₹20,000",
+              value: "₹2,000 a month",
+            },
+            {
+              label: "Above ₹20,000 and up to ₹1 lakh",
+              value: "₹3,000 a month",
+            },
+          ],
+        },
+        {
+          heading: "For how long",
+          items: [
+            "Up to 2 years for other eligible sectors.",
+            "Up to 4 years for an eligible manufacturing establishment.",
+            "The employee remains in continuous employment for at least six months.",
+            "The establishment files the ECR and the contribution with the EPFO for the set period.",
+          ],
+        },
+        {
+          heading: "Minimum new hiring",
+          paragraphs: [
+            "Hiring one new employee does not by itself qualify every establishment. The additional hiring has to be above the baseline. Adding people who were already working does not meet the additional-employment condition.",
+            "Example: if the baseline is 30, at least two additional employees have to be hired. The wage, EPFO contribution and continuous-employment conditions also apply to the new employees.",
+          ],
+          table: [
+            {
+              label: "Baseline below 50",
+              value: "At least 2 additional employees",
+            },
+            {
+              label: "Baseline of 50 or more",
+              value: "At least 5 additional employees",
+            },
+          ],
+        },
+        {
+          heading: "Employee eligibility",
+          items: [
+            "The job started between 1 August 2025 and 31 July 2027.",
+            "The employee contributes to the EPFO for the first time.",
+            "Gross wages at the start are up to ₹1 lakh a month.",
+            "The UAN is verified with Aadhaar and the set face authentication.",
+            "The employer has deposited the set EPFO contribution.",
+            "The six-month and 12-month service conditions are met.",
+          ],
+        },
+        {
+          heading: "Employer eligibility",
+          items: [
+            "The establishment is registered with the EPFO.",
+            "It has an EPFO employer code and a PAN.",
+            "The ECR is filed regularly for the set period.",
+            "New hiring is above the baseline headcount.",
+            "The minimum additional-hiring condition is met.",
+            "The EPFO contribution for the eligible new employees is deposited.",
+            "The establishment meets the scheme’s other financial and legal conditions.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The final requirement is set by the EPFO portal and the directions in force.",
+          ],
+          items: [
+            "Employee: Aadhaar, an Aadhaar-verified UAN, face authentication on UMANG, an Aadhaar-linked bank account, a mobile number, the job start date and the wages. Where required, the record of the financial-literacy programme.",
+            "Employer: the EPFO employer code, PAN, GSTIN where it applies, a PAN-linked bank account, appointment and wage details, the monthly ECR and contribution, the headcount and the baseline information.",
+          ],
+        },
+        {
+          heading: "What an employee does",
+          items: [
+            "Download the UMANG app.",
+            "Use the EPFO facility for the UAN and face authentication.",
+            "Verify identity through Aadhaar.",
+            "When the job starts, confirm that the employer enters the correct particulars with the EPFO.",
+            "Check that the ECR and the PF contribution are filed.",
+            "Complete six months and 12 months of service and the financial-literacy condition.",
+            "Check eligibility and payment status on the PMVBRY portal.",
+          ],
+        },
+        {
+          heading: "What an employer does",
+          paragraphs: [
+            "An establishment already registered with the EPFO before 1 August 2025 may not have to make a fresh registration, but it still has to give the PAN, GSTIN and bank details. Check the current position on the portal.",
+          ],
+          items: [
+            "Open https://pmvbry.labour.gov.in/.",
+            "Check the establishment and the EPFO particulars.",
+            "Give the PAN, GSTIN and the bank account linked to the PAN.",
+            "Keep the new hiring and the UANs in line with the EPFO record.",
+            "File the ECR on time every month and deposit the PF contribution.",
+            "Meet the additional-hiring and service-period conditions.",
+            "Check the employer-incentive status on the portal.",
+          ],
+        },
+        {
+          heading: "Does every new job qualify",
+          paragraphs: [
+            "No. A job that merely starts between 1 August 2025 and 31 July 2027 does not by itself bring the incentive.",
+            "The employee’s link to the EPFO, the wage limit, UAN verification, the ECR, the contribution and the set service period are required. The employer also has to meet the baseline and the minimum growth in employment.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Official portal: https://pmvbry.labour.gov.in/",
+            "Ministry: Ministry of Labour and Employment.",
+            "Implementation: the Employees’ Provident Fund Organisation.",
+            "UAN and face authentication: the UMANG app.",
+            "EPFO: https://www.epfindia.gov.in/",
+            "For a technical or payment problem, use the EPFO’s official complaint channel.",
+          ],
+        },
+      ],
+      cautions: [
+        "The eligible job window is 1 August 2025 to 31 July 2027. The scheme began on 15 August 2025. ₹99,446 crore is the scheme outlay, not a payment to one person.",
+        "An employee can receive up to ₹15,000. That is not a fixed payment for every employee. A part can stay in a savings or deposit instrument for a set period. A first EPFO contribution and face authentication are required.",
+        "The employer’s incentive depends on additional employment. The manufacturing period can be longer than in other sectors. A regular ECR and PF contribution are required.",
+        "This is not an unemployment allowance. Do not pay an agent. Final eligibility and payment follow the EPFO record and the official rules.",
+      ],
     },
     "pm-setu": {
       "title": "PM-SETU",
