@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#e8872d"/>
-  <text x="32" y="42" text-anchor="middle" font-size="22" font-family="sans-serif" font-weight="700" fill="#1c1208">GS</text>
+  <defs>
+    <clipPath id="gs-mark">
+      <rect width="64" height="64" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#gs-mark)">
+    <rect width="64" height="22" fill="#e8872d"/>
+    <rect y="22" width="64" height="20" fill="#f7f4ee"/>
+    <rect y="42" width="64" height="22" fill="#2f9e55"/>
+  </g>
+  <rect width="64" height="64" rx="18" fill="none" stroke="#14210f" stroke-opacity="0.16"/>
+  <text x="32" y="41" text-anchor="middle" font-size="22" font-family="sans-serif" font-weight="800" fill="#14210f">GS</text>
 </svg>

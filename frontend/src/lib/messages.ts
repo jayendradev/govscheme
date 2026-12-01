@@ -131,7 +131,7 @@ const hi: Copy = {
     items: [
       {
         title: "परिसीमन एवं महिला आरक्षण विधेयक, 2026",
-        note: "30 नवंबर 2026 को लोकसभा में पेश हुआ। अभी कानून नहीं बना है। लोकसभा और विधानसभा में महिलाओं के लिए एक-तिहाई सीटों का प्रस्ताव है।",
+        note: "1 दिसंबर 2026 को परिसीमन (द्वितीय) विधेयक लोकसभा से 363 पक्ष और 166 विरोध में पारित हुआ। अभी कानून नहीं बना है।",
         href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
       },
       {
@@ -399,7 +399,7 @@ const en: Copy = {
     items: [
       {
         title: "Delimitation and Women’s Reservation Bills, 2026",
-        note: "Introduced in the Lok Sabha on 30 November 2026. Not law yet. The proposal is one-third of Lok Sabha and assembly seats for women.",
+        note: "The Delimitation (Second) Bill passed the Lok Sabha on 1 December 2026, 363 for and 166 against. It is not law yet.",
         href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
       },
       {
@@ -667,7 +667,7 @@ const mr: Copy = {
     items: [
       {
         title: "परिसीमन आणि महिला आरक्षण विधेयक, 2026",
-        note: "30 नोव्हेंबर 2026 रोजी लोकसभेत मांडले गेले. अद्याप कायदा नाही. लोकसभा आणि विधानसभांत महिलांसाठी एक-तृतीयांश जागांचा प्रस्ताव आहे.",
+        note: "1 डिसेंबर 2026 रोजी परिसीमन (द्वितीय) विधेयक लोकसभेतून 363 बाजूने आणि 166 विरोधात पारित झाले. अद्याप कायदा नाही.",
         href: "/yojana/delimitation-women-reservation-amendment-bill-2026/",
       },
       {
