@@ -2050,9 +2050,11 @@ const en: LocalePack = {
     },
     "baba-saheb-ambedkar-rojgar-protsahan": {
       title: "Baba Saheb Ambedkar Rozgar Protsahan Yojana",
-      ministry: "Government of Uttar Pradesh, Rural Development",
+      ministry: "Department of Rural Development, Government of Uttar Pradesh",
+      categoryLabel: "Employment and self-employment",
+      pill: "State scheme",
       summary:
-        "A person in rural Uttar Pradesh who is starting their own work can receive a government grant on a bank loan. For a Scheduled Caste, Scheduled Tribe or disabled beneficiary the grant is 35 percent of the loan disbursed, up to ₹70,000. For the general category it is 25 percent, up to ₹50,000.",
+        "Baba Saheb Ambedkar Rozgar Protsahan Yojana gives a government grant on a bank loan for a business, a service or a small industry in rural Uttar Pradesh. A Scheduled Caste, Scheduled Tribe or disabled beneficiary receives 35 percent of the loan disbursed or ₹70,000, whichever is lower. The general category receives 25 percent or ₹50,000, whichever is lower. It is not a free loan.",
       benefits: [
         "Scheduled Caste, Scheduled Tribe and disabled beneficiaries: 35 percent of the loan disbursed, up to ₹70,000.",
         "General and other eligible categories: 25 percent of the loan disbursed, up to ₹50,000.",
@@ -2077,7 +2079,7 @@ const en: LocalePack = {
         "After a check at the block and the district selection committee, the bank loan is a separate process.",
         "The grant moves ahead after the loan is disbursed and the unit has started work.",
       ],
-      officialName: "Government of Uttar Pradesh",
+      officialName: "Department of Rural Development, Uttar Pradesh",
       overview: [
         { label: "Scheme", value: "Baba Saheb Ambedkar Rozgar Protsahan Yojana" },
         { label: "State", value: "Uttar Pradesh" },
@@ -2098,8 +2100,8 @@ const en: LocalePack = {
           heading: "What the scheme is",
           paragraphs: [
             "Baba Saheb Ambedkar Rozgar Protsahan Yojana is a self-employment scheme of the Rural Development Department of Uttar Pradesh. The aim is an activity that earns an income from resources in the village, local demand and the applicant’s skill.",
-            "Published accounts say it began on 25 September 1991 as Deendayal Vikas Yojana. It was later called Ambedkar Vishesh Rozgar Yojana. In November 2019 the state cabinet approved the present name and a new set of guidelines.",
-            "The whole sum is not given free. The applicant enters the process for a bank loan for the proposed work, and the grant is a set percentage of the loan that is disbursed.",
+            "It began on 25 September 1991 as Deendayal Vikas Yojana. It was later called Ambedkar Vishesh Rozgar Yojana. In November 2019 the Uttar Pradesh cabinet approved the present name and a new set of guidelines.",
+            "The whole sum is not given free. The applicant takes a bank loan, and the grant is approved on set conditions. A minimum reservation of 23 percent is described for Scheduled Caste and Scheduled Tribe beneficiaries.",
           ],
         },
         {
@@ -2117,8 +2119,17 @@ const en: LocalePack = {
         {
           heading: "A worked example",
           paragraphs: [
-            "Suppose the bank disburses ₹2,00,000 to an eligible Scheduled Caste, Scheduled Tribe or disabled applicant. Thirty-five percent is ₹70,000, which equals that category’s ceiling.",
-            "On the same ₹2,00,000 loan, 25 percent for the general category is ₹50,000. On a loan of ₹1,00,000 the same rates come to ₹35,000 and ₹25,000, because the percentage is below the ceiling. The estimator above uses this arithmetic.",
+            "The figures below are only to show the arithmetic. The actual grant depends on the loan the bank disburses, eligibility, approval of the project and the guidelines. The grant does not go above the ceiling.",
+          ],
+          table: [
+            { label: "₹1,00,000 loan, Scheduled Caste, Scheduled Tribe or disabled", value: "₹35,000" },
+            { label: "₹1,00,000 loan, general category", value: "₹25,000" },
+            { label: "₹1,50,000 loan, Scheduled Caste, Scheduled Tribe or disabled", value: "₹52,500" },
+            { label: "₹1,50,000 loan, general category", value: "₹37,500" },
+            { label: "₹2,00,000 loan, Scheduled Caste, Scheduled Tribe or disabled", value: "₹70,000" },
+            { label: "₹2,00,000 loan, general category", value: "₹50,000" },
+            { label: "₹3,00,000 loan, Scheduled Caste, Scheduled Tribe or disabled", value: "₹70,000, because 35 percent is above the ceiling" },
+            { label: "₹3,00,000 loan, general category", value: "₹50,000, because 25 percent is above the ceiling" },
           ],
         },
         {
@@ -2147,20 +2158,26 @@ const en: LocalePack = {
           ],
         },
         {
+          heading: "Margin money",
+          paragraphs: [
+            "Under the published guidelines, a project whose disbursed loan is more than ₹2.50 lakh can require the beneficiary to deposit a set margin. For the general category that is 7.5 percent of the unit cost. For a Scheduled Caste, Scheduled Tribe or disabled beneficiary it is 5 percent of the unit cost.",
+            "Ask the bank and the block development office to work out the figure for your project before you apply.",
+          ],
+        },
+        {
           heading: "Eligibility",
           paragraphs: [
-            "When a district invites applications, and whom it selects, changes with that year’s target. The conditions below come from published accounts. Match them with that district’s latest order before you fill a form.",
+            "When a district invites applications, and whom it selects, changes with that year’s target. The conditions below come from the published guidelines. Priority is not the same as selection. The final selection is by the district committee and that year’s target.",
           ],
           items: [
             "The applicant lives in a rural area of Uttar Pradesh.",
-            "Published accounts give an age of 18 to 65.",
-            "The applicant is unemployed and wants to start an activity that earns an income.",
-            "Published accounts put the family’s annual income limit at ₹2 lakh.",
-            "The scheme is not described as closed by caste, class or religion. The grant rate changes with the category.",
-            "A disabled person, a widow and a deserted woman may be given priority in selection.",
-            "An applicant trained under a state or central skill programme may also be given priority.",
-            "The application is in an individual’s name. Check the rule that applies to a group application.",
-            "Some published accounts say a person who has already taken a loan under MUDRA or another self-employment scheme may be ineligible. Confirm this in the district order.",
+            "The age is generally 18 to 65.",
+            "The family’s annual income from all sources is not more than ₹2 lakh.",
+            "The applicant is unemployed, or wants to start a new business for self-employment.",
+            "The proposed work creates a chance of employment and income in a rural area.",
+            "The applicant meets the bank’s conditions for a loan.",
+            "Where that restriction applies, a loan or grant has not already been taken under another government self-employment scheme.",
+            "Priority: Scheduled Caste and Scheduled Tribe, a disabled person, a widow, a deserted woman, and a person trained under a state or central skill programme.",
           ],
         },
         {
@@ -2197,28 +2214,38 @@ const en: LocalePack = {
         {
           heading: "An online form",
           paragraphs: [
-            "Older guidelines mention an online application, but up to this review a single working, checked application link for the whole state was not found. Do not enter Aadhaar, bank details or other personal information on a private site. Ask your block office whether this round’s form is offline or a department address is open.",
+            "Older guidelines mention an online application, but as of 1 December 2026 a single working, checked application link for the whole of Uttar Pradesh was not found. Ask your block for the current route. If a district has opened an online application, use only a government website. Do not enter Aadhaar, bank details or other personal information on a private site. Keep the receipt and a copy of the papers you submitted.",
           ],
         },
         {
           heading: "How selection works",
           paragraphs: [
-            "Submitting a form is not a guarantee of a grant. Available accounts describe a check of applications at the block and a role for the selection and implementation committee chaired by the district magistrate. Whether the project will hold, the applicant’s skill and the local need can all be weighed. The final order is in that district’s notification.",
+            "Submitting a form is not a guarantee of a grant. Applications are received at the block, eligibility and papers are checked, and the district selection and implementation committee selects the beneficiaries. An approved project goes to the bank. The bank sanctions and disburses the loan. The grant moves ahead when the set conditions are met.",
           ],
         },
         {
           heading: "Dates and the beneficiary list",
           items: [
             "Ask your block development office for the last date.",
-            "Ask the District Development Officer’s office about the status of selection.",
+            "Ask the District Development Officer or the Chief Development Officer about the status of selection.",
             "Read the notices on the district administration’s official website.",
             "Keep the receipt or the application number.",
           ],
         },
         {
-          heading: "In short",
+          heading: "Financial year 2026-27",
           paragraphs: [
-            "This is a scheme for setting up one’s own work in rural Uttar Pradesh. Published accounts provide 35 percent of the disbursed loan or a maximum of ₹70,000 for a Scheduled Caste, Scheduled Tribe or disabled beneficiary, and 25 percent or a maximum of ₹50,000 for the general category. The help is tied to a bank loan and to the district’s conditions. Before the form, confirm eligibility, papers, the target and the date at the block.",
+            "On 12 November 2026 the Government of Uttar Pradesh issued a financial sanction of ₹10 crore for the general head of this scheme for the financial year 2026-27. That shows a budget provision for the current year.",
+            "Each district’s applications, target and selection date can differ. In November 2026 Sant Kabir Nagar announced a target of 20 beneficiaries in the general category and 13 in the Scheduled Caste category, and also issued an interview date for selection. Ask the block development office, the District Development Officer or the Chief Development Officer about your district.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Government of Uttar Pradesh: https://up.gov.in/",
+            "Department of Rural Development: https://ruraldevelopment.up.gov.in/",
+            "Government-order portal: https://shasanadesh.up.gov.in/",
+            "Uttar Pradesh Economic Survey 2025-26: https://budget.up.nic.in/btn-survey/Economic_Survey_UP_2025_26.pdf",
           ],
         },
       ],
@@ -2239,7 +2266,7 @@ const en: LocalePack = {
         { q: "Is a bank loan required?", a: "Yes. This is a grant linked to a loan. Filling a form alone does not put ₹70,000 in the account." },
         { q: "What size of work can be set up?", a: "Published accounts state a project cost of up to ₹2 lakh for trade and up to ₹5 lakh for a service or an industry. Match the current ceiling at the office." },
         { q: "Where is the form submitted?", a: "At the block development office for your area. Check the receipt for a name, a post, a date and a seal." },
-        { q: "Is an online application open?", a: "Up to this review, one checked and working application link for the whole state was not found. Ask your block about the current arrangement." },
+        { q: "Is an online application open?", a: "As of 1 December 2026 one checked and working application link for the whole state was not found. Ask your block about the current route. Do not enter details on a private site." },
         { q: "Does ₹70,000 have to be repaid?", a: "It is described as a grant. A condition on recovery or adjustment can sit in the loan agreement and in the department’s order. Read the written condition before you sign." },
       ],
     },
