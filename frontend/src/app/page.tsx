@@ -186,8 +186,10 @@ const sideCovers: Record<string, string> = {
   "https://censusindia.gov.in/": "/covers/cover-rajya.jpg",
   "https://pmvbry.labour.gov.in/": "/covers/scheme-pm-viksit-bharat-rozgar.jpg",
   "https://pm-setu.skillindiadigital.gov.in/": "/covers/scheme-pm-setu.jpg",
-  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633": "/covers/cover-vitt.jpg",
-  "https://www.meity.gov.in/": "/covers/cover-urja.jpg",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633": "/covers/scheme-tdip.jpg",
+  "https://www.dot.gov.in/offerings/schemes-and-services/details/technology-development-investment-promotion-tdip-scheme-EDOwITNtQWa": "/covers/scheme-tdip.jpg",
+  "https://www.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
+  "https://ecms.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
 };
 
 function sideImage(path: string) {

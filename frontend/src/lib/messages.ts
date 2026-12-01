@@ -178,12 +178,12 @@ const hi: Copy = {
       },
       {
         title: "टीडीआईपी",
-        note: "दूरसंचार मानक, स्वदेशी नवाचार और 6G के लिए 2026 से 2031 तक ₹203 करोड़ का परिव्यय।",
+        note: "2026-27 से 2030-31 तक ₹203 करोड़। दूरसंचार मानक, 5G एडवांस्ड और 6G। यह नकद सहायता नहीं है।",
         href: "/yojana/tdip/",
       },
       {
         title: "आईटी हार्डवेयर पीएलआई 2.0 और कंपोनेंट निर्माण",
-        note: "आईटी हार्डवेयर पीएलआई 2.0 का परिव्यय ₹17,000 करोड़ है। इलेक्ट्रॉनिक्स कंपोनेंट निर्माण योजना का परिव्यय ₹22,919 करोड़ है। दोनों इलेक्ट्रॉनिक्स मंत्रालय की हैं।",
+        note: "पीएलआई 2.0 का परिव्यय ₹17,000 करोड़ और कंपोनेंट योजना का ₹40,000 करोड़। दोनों का जोड़ ₹57,000 करोड़। यह नकद योजना नहीं है।",
         href: "/yojana/it-hardware-pli/",
       },
       {
@@ -447,12 +447,12 @@ const en: Copy = {
       },
       {
         title: "TDIP",
-        note: "₹203 crore for 2026–31 for telecom standards, indigenous innovation and 6G.",
+        note: "₹203 crore from 2026-27 to 2030-31 for telecom standards, 5G Advanced and 6G. This is not a cash transfer.",
         href: "/yojana/tdip/",
       },
       {
         title: "IT hardware PLI 2.0 and component manufacturing",
-        note: "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore. The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore. Both are with MeitY.",
+        note: "PLI 2.0 has an outlay of ₹17,000 crore and the component scheme ₹40,000 crore. Together that is ₹57,000 crore. This is not a cash scheme.",
         href: "/yojana/it-hardware-pli/",
       },
       {
@@ -716,12 +716,12 @@ const mr: Copy = {
       },
       {
         title: "टीडीआयपी",
-        note: "दूरसंचार मानके, स्वदेशी नावीन्य आणि 6G साठी 2026 ते 2031 पर्यंत ₹203 कोटींची तरतूद.",
+        note: "2026-27 ते 2030-31 पर्यंत ₹203 कोटी. दूरसंचार मानके, 5G Advanced आणि 6G. ही रोख मदत नाही.",
         href: "/yojana/tdip/",
       },
       {
         title: "आयटी हार्डवेअर पीएलआय 2.0 आणि घटक निर्मिती",
-        note: "आयटी हार्डवेअर पीएलआय 2.0 ची तरतूद ₹17,000 कोटी आहे. इलेक्ट्रॉनिक्स घटक निर्मिती योजनेची तरतूद ₹22,919 कोटी आहे. दोन्ही इलेक्ट्रॉनिक्स मंत्रालयाच्या आहेत.",
+        note: "पीएलआय 2.0 ची तरतूद ₹17,000 कोटी आणि घटक योजनेची ₹40,000 कोटी. दोन्हीची बेरीज ₹57,000 कोटी. ही रोख योजना नाही.",
         href: "/yojana/it-hardware-pli/",
       },
       {

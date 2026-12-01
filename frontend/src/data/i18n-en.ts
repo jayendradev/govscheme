@@ -6446,50 +6446,434 @@ const en: LocalePack = {
     "tdip": {
       "title": "TDIP",
       "ministry": "Ministry of Communications",
-      "summary": "₹203 crore for 2026–31 for telecom standards, indigenous innovation and 6G.",
+      "categoryLabel": "Finance",
+      "pill": "Central scheme",
+      "summary": "The outlay from 2026-27 to 2030-31 is ₹203 crore. Startups, MSMEs and research bodies can seek support for eligible work on telecom standards, 5G Advanced and 6G. This is not a cash scheme for households.",
       "benefits": [
-        "The outlay for 2026 to 2031 is ₹203 crore.",
-        "The work is on telecom standards, indigenous innovation and 6G.",
-        "This is not a cash scheme for households."
+        "The five-year outlay is ₹203 crore. That is the provision for the scheme’s activities, not a fixed sum in a person’s account.",
+        "International standards meetings, technical contributions, membership, pilot projects and proof-of-concept work can fall within the support.",
+        "Global standards and indigenous work on 5G Advanced and 6G are central areas of the scheme."
       ],
       "eligibility": [
-        "Participation follows the notification of the research institutes and the Department of Telecommunications.",
-        "A family does not apply for this outlay."
+        "A household does not apply for this outlay. Support is for an eligible technical activity of an institution or a company.",
+        "DPIIT-recognised startups and Udyam-registered MSMEs can apply under some calls. Registration does not by itself approve support.",
+        "Academic institutions, research bodies, telecom service providers and industry are covered only when the guidelines for that activity treat them as eligible."
       ],
       "documents": [
-        "This is not a personal cash application."
+        "TDIP has no single personal document list.",
+        "A call may ask for registration, a DPIIT or Udyam certificate, a technical proposal and a budget. The final list is in that notice."
       ],
       "steps": [
-        "Read the description on the Press Information Bureau release.",
-        "A notice to take part in standards or research will come from the Ministry of Communications or the Department of Telecommunications.",
+        "The revised guidelines are dated 22 April 2026. Read them on the Department of Telecommunications TDIP page.",
+        "Check the open call for pilots and proof of concept at https://pilot.tcoe.in/.",
+        "See the published proposal for travel support to international 3GPP meetings at https://tsdsi.in/.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "TDIP"
+      "officialName": "TDIP",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "TDIP stands for Technology Development and Investment Promotion. It is a central-sector scheme of the Department of Telecommunications in the Ministry of Communications. The aim is to bring Indian entities into global telecom standard-setting and to support indigenous technology.",
+            "Standards for mobile networks, 5G, 6G and the internet of things are settled in international bodies. The scheme is meant to increase the participation of Indian companies, scientists and researchers in that work.",
+            "Revised guidelines were issued on 22 April 2026 by the Union Minister for Communications, Jyotiraditya M. Scindia. They widen the room for startups and MSMEs. Pilot projects, proof of concept and technology demonstrations can also receive support.",
+            "This is not a scheme that sends money to an ordinary citizen’s bank account. Support is for the technical activity of an eligible institution or company."
+          ]
+        },
+        {
+          "heading": "Main aims",
+          "items": [
+            "Increase India’s participation in global telecom standards bodies.",
+            "Encourage indigenous telecom technology and innovation.",
+            "Increase the role of Indian entities in standards and research linked to 5G Advanced and 6G.",
+            "Connect startups and MSMEs with the international standards process.",
+            "Support pilot projects and tests on real networks.",
+            "Open a path for Indian technology to reach markets by aligning it with global standards.",
+            "Help strengthen intellectual property and technical competitiveness."
+          ]
+        },
+        {
+          "heading": "Outlay and period",
+          "paragraphs": [
+            "The Department of Telecommunications page puts the total outlay at ₹203 crore over five years, from 2026-27 to 2030-31. The sum is for specified activities and support to eligible entities. It is not a fixed cash payment to a person or a company."
+          ],
+          "table": [
+            {
+              "label": "Scheme",
+              "value": "TDIP"
+            },
+            {
+              "label": "Full name",
+              "value": "Technology Development and Investment Promotion"
+            },
+            {
+              "label": "Ministry",
+              "value": "Ministry of Communications"
+            },
+            {
+              "label": "Department",
+              "value": "Department of Telecommunications"
+            },
+            {
+              "label": "Total outlay",
+              "value": "₹203 crore"
+            },
+            {
+              "label": "Period",
+              "value": "2026-27 to 2030-31"
+            },
+            {
+              "label": "Type",
+              "value": "Central sector scheme"
+            }
+          ]
+        },
+        {
+          "heading": "What the support can cover",
+          "paragraphs": [
+            "Support is for work linked to telecom standards, innovation and next-generation technology. The amount and the conditions differ by activity and by the guidelines."
+          ],
+          "items": [
+            "Attending an international technical meeting.",
+            "Submitting a technical proposal or a research contribution.",
+            "Taking a role in a study group.",
+            "Hosting an international standardisation event in India.",
+            "Membership of a standards body.",
+            "A pilot project, a proof of concept and a technology demonstration."
+          ]
+        },
+        {
+          "heading": "Ceiling on a pilot project",
+          "paragraphs": [
+            "The TDIP page of the Department of Telecommunications carries a call from Telecom Centres of Excellence India. DPIIT-recognised startups and Udyam-registered MSMEs can apply for prototyping, proof of concept, validation and pilots. The stated technology readiness level is 5 to 8.",
+            "Under that call, support is up to ₹50 lakh per project and not more than 80 percent of the approved project cost. That is a ceiling. Filing an application does not approve the sum. The rules and the online form are at https://pilot.tcoe.in/."
+          ]
+        },
+        {
+          "heading": "Who can be eligible",
+          "paragraphs": [
+            "Support can go to an eligible Indian entity working on telecom technology and standardisation. The revised guidelines widen that field. Eligibility still differs for each activity."
+          ],
+          "items": [
+            "Indian startups.",
+            "Micro, small and medium enterprises.",
+            "Universities and academic institutions.",
+            "Research and development institutions.",
+            "Telecom service providers.",
+            "Organisations in the telecom industry.",
+            "Standards development organisations and related bodies."
+          ]
+        },
+        {
+          "heading": "TSDSI membership fee",
+          "paragraphs": [
+            "On 10 July 2026 the Department of Telecommunications signed an agreement with the Telecommunications Standards Development Society, India. The Press Information Bureau release provides support on the TSDSI membership fee for eligible startups and MSMEs. It also mentions support on similar lines for 3GPP individual membership fees.",
+            "The percentages are ceilings. The support does not apply unless the membership rules and the eligibility conditions are met."
+          ],
+          "table": [
+            {
+              "label": "DPIIT-recognised startups and eligible MSMEs with annual turnover up to ₹10 crore",
+              "value": "Up to 98% of the membership fee"
+            },
+            {
+              "label": "Eligible MSMEs with annual turnover above ₹10 crore and up to ₹500 crore",
+              "value": "Up to 80% of the membership fee"
+            }
+          ]
+        },
+        {
+          "heading": "Ceiling on travel support",
+          "paragraphs": [
+            "TSDSI’s published call can cover up to 80 percent of eligible travel costs for an international 3GPP working-group or TSG meeting. The ceiling is ₹5 lakh per person for one such meeting. The proposal notice is at https://tsdsi.in/call-for-proposal-for-travel-support-for-international-3gpp/.",
+            "The July 2026 agreement also states a ceiling of ₹5 lakh per person for an international standards meeting. In both places the figure is a cap. A full payment on every trip is not assured."
+          ]
+        },
+        {
+          "heading": "Which international bodies",
+          "paragraphs": [
+            "The scheme encourages Indian entities to take part in major global telecom standards organisations. Taking part is not itself an approval of support."
+          ],
+          "items": [
+            "ITU, the International Telecommunication Union. It is a specialised agency of the United Nations that works on global standards and policy for information and communication technology.",
+            "3GPP. It is the partnership that prepares technical standards for 4G, 5G and the next generation of mobile technology.",
+            "oneM2M. It works on global standards for machine-to-machine communication and the internet of things."
+          ]
+        },
+        {
+          "heading": "Who will run it",
+          "paragraphs": [
+            "Annual activities are provided to run mainly through three bodies. They help with coordination and capacity. Approval of an applicant still follows the relevant guidelines."
+          ],
+          "items": [
+            "TSDSI, the body that develops telecom standards in India. It is an organisational partner of 3GPP and oneM2M and a sector member of the ITU.",
+            "Telecom Centres of Excellence: research, technical collaboration and calls linked to pilots.",
+            "TCIL, Telecommunications Consultants India Limited: support for implementation and related activities."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "paragraphs": [
+            "This is not a personal online form for an ordinary citizen. An application follows the institution, the project and the activity. Dates, papers and amounts need not be the same in every call."
+          ],
+          "items": [
+            "Read the TDIP guidelines of 22 April 2026 on the Department of Telecommunications website.",
+            "Check the eligibility of the institution and the proposed work in that document or in the open call.",
+            "For a pilot or a proof of concept, see https://pilot.tcoe.in/.",
+            "For travel support to a 3GPP meeting, see the TSDSI call for proposals.",
+            "Questions can be sent to the addresses published on the department’s page: adet.sri-dot@gov.in and adet-sri-dot@gov.in.",
+            "Do not pay a stranger to file the application."
+          ]
+        },
+        {
+          "heading": "Papers that may be asked for",
+          "paragraphs": [
+            "There is no single national list for an individual. The papers can change with the category. The items below are possible papers. Treat the application notice as the final list."
+          ],
+          "items": [
+            "The institution’s registration certificate.",
+            "DPIIT startup recognition, where it applies.",
+            "Udyam registration, where it applies.",
+            "PAN and the tax details that are asked for.",
+            "A technical proposal for the project.",
+            "A budget and financial particulars.",
+            "Details of membership or international participation, if the activity depends on them."
+          ]
+        },
+        {
+          "heading": "Link with the 6G direction",
+          "paragraphs": [
+            "The official release of July 2026 links this agreement with the direction of the Bharat 6G Mission. That mission is centred on 6G research in the country and a roadmap for later services. TDIP supports Indian entities taking part in global standards and technical collaboration.",
+            "The Telecom Technology Development Fund is a separate arrangement. An application to that fund is not a TDIP call. Selection under one scheme does not grant the other. The outlay also does not guarantee exports, a job, or a place in the market."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "TDIP scheme: https://www.dot.gov.in/offerings/schemes-and-services/details/technology-development-investment-promotion-tdip-scheme-EDOwITNtQWa",
+            "Department of Telecommunications: https://www.dot.gov.in/",
+            "Release of 22 April 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633",
+            "Agreement of 10 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283468",
+            "TSDSI: https://tsdsi.in/",
+            "TCoE application: https://pilot.tcoe.in/"
+          ]
+        }
+      ],
+      "cautions": [
+        "₹203 crore is the total outlay for five years. It is not a fixed sum for a company or a person.",
+        "The published TCoE call offers up to ₹50 lakh per project and up to 80 percent of the approved cost. Travel support is up to 80 percent of eligible expenses, with a ceiling of ₹5 lakh per person for one international 3GPP meeting.",
+        "Support of up to 98 percent and up to 80 percent of the TSDSI membership fee depends on the turnover band and on eligibility. It does not go automatically to every startup or MSME.",
+        "Households do not apply for cash. Do not pay an agent in the name of the scheme."
+      ]
     },
     "it-hardware-pli": {
-      "title": "IT hardware PLI 2.0 and component manufacturing",
+      "title": "IT hardware PLI 2.0 and ECMS",
       "ministry": "Ministry of Electronics and Information Technology",
-      "summary": "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore. The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore. Both are with MeitY.",
+      "categoryLabel": "Finance",
+      "pill": "Central scheme",
+      "summary": "IT Hardware PLI 2.0 has an outlay of ₹17,000 crore. The component scheme’s outlay was raised to ₹40,000 crore in the 2026-27 Budget. Together that is ₹57,000 crore. This is not a cash scheme or a free-laptop scheme for households.",
       "benefits": [
-        "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore.",
-        "The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore.",
-        "Both are with the Ministry of Electronics and Information Technology.",
-        "This is an incentive for manufacturing companies, not a cash scheme for a household."
+        "PLI 2.0 offers an average incentive of about 5 percent on incremental sales of laptops, tablets, all-in-one PCs, servers and ultra-small-form-factor devices made in India. It is not a fixed cash grant.",
+        "The component scheme can pay an incentive on turnover, on capital investment, or on both. The rate differs by target segment.",
+        "₹17,000 crore and ₹40,000 crore are the outlays of two schemes. ₹57,000 crore is not a sum payable to one company."
       ],
       "eligibility": [
-        "A company’s eligibility is in the ministry’s notification.",
-        "A person does not claim this outlay in their own name."
+        "An ordinary person or a household does not apply. The benefit can go to an eligible company that manufactures in India.",
+        "PLI 2.0 has global, hybrid and domestic categories. There is no incentive unless the investment, incremental-sales and localisation conditions are met.",
+        "Registration alone is not enough under the component scheme either. The target component and the project conditions are in the guidelines."
       ],
       "documents": [
-        "This is not a personal cash application.",
-        "The company’s papers are asked for on the ministry’s portal."
+        "The two schemes have no single personal document list.",
+        "Registration, PAN, GST, a project report, an investment plan and technical particulars may be asked for. The final list is in that portal’s notice."
       ],
       "steps": [
-        "Read the description at meity.gov.in.",
-        "See on that notification whether an application window is open.",
-        "Do not pay an agent in the name of the scheme."
+        "Read the PLI 2.0 guidelines on the ministry’s scheme page. Check there whether an application window is open.",
+        "For the component scheme, see the target segments and the current application status at https://ecms.meity.gov.in/.",
+        "Approval of an incentive follows appraisal. Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "MeitY"
+      "officialName": "MeitY",
+      "sections": [
+        {
+          "heading": "Two schemes",
+          "paragraphs": [
+            "The Ministry of Electronics and Information Technology runs two separate schemes. One is Production Linked Incentive Scheme 2.0 for IT Hardware. The other is the Electronics Component Manufacturing Scheme, called ECMS.",
+            "The first is aimed at making laptops, tablets, all-in-one PCs, servers and very small computers in India. The second is aimed at the components that go into such products, and at their supply chain.",
+            "Neither scheme sends money to an ordinary citizen’s bank account or hands out free laptops. An incentive can go to a manufacturing company that meets the stated conditions."
+          ]
+        },
+        {
+          "heading": "Outlay",
+          "paragraphs": [
+            "On 17 May 2023 the Union Cabinet approved IT Hardware PLI 2.0 with a budgetary outlay of ₹17,000 crore. The notification is dated 29 May 2023. The tenure is six years.",
+            "The component scheme was notified on 8 April 2025 with an outlay of ₹22,919 crore. The Union Budget for 2026-27 raised that outlay to ₹40,000 crore. The official factsheet of September 2026 records the higher figure.",
+            "The two current outlays add up to ₹57,000 crore. That is not one pool of money, and it is not a sum payable to a single applicant."
+          ],
+          "table": [
+            {
+              "label": "IT Hardware PLI 2.0",
+              "value": "₹17,000 crore"
+            },
+            {
+              "label": "Component scheme, now",
+              "value": "₹40,000 crore"
+            },
+            {
+              "label": "Component scheme, at the start",
+              "value": "₹22,919 crore"
+            },
+            {
+              "label": "Sum of the two current outlays",
+              "value": "₹57,000 crore"
+            },
+            {
+              "label": "PLI tenure",
+              "value": "6 years"
+            },
+            {
+              "label": "Component scheme tenure",
+              "value": "6 years, with an optional one-year gestation"
+            },
+            {
+              "label": "Capital-investment incentive",
+              "value": "5 years"
+            },
+            {
+              "label": "Ministry",
+              "value": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        },
+        {
+          "heading": "Products under PLI 2.0",
+          "paragraphs": [
+            "The target segment is laptops, tablets, all-in-one PCs, servers and ultra-small-form-factor devices. Putting parts together is not treated as enough. Localisation of components and sub-assemblies is also a condition.",
+            "The ministry’s scheme page also counts semiconductor design, integrated-circuit manufacturing and packaging as incentivised components. That is not an application to a separate semiconductor mission."
+          ]
+        },
+        {
+          "heading": "The PLI incentive",
+          "paragraphs": [
+            "The incentive is on net incremental sales, over a base year, of target goods made in India. The scheme states an average of about 5 percent. The actual rate can change with the product, the localisation and the year. The provision is for six years.",
+            "The figures below were the estimates at approval. They are not a guarantee for every company."
+          ],
+          "table": [
+            {
+              "label": "Expected incremental production",
+              "value": "₹3.35 lakh crore"
+            },
+            {
+              "label": "Expected incremental investment",
+              "value": "₹2,430 crore"
+            },
+            {
+              "label": "Expected incremental direct jobs",
+              "value": "75,000"
+            },
+            {
+              "label": "Average incentive",
+              "value": "About 5% of net incremental sales"
+            }
+          ]
+        },
+        {
+          "heading": "Ceiling on the incentive",
+          "paragraphs": [
+            "Over the whole tenure there is a ceiling on the incentive payable to one applicant, by category. Incentive for over-performance and any incentive received under PLI 1.0 count toward it. These ceilings are not a promise of payment.",
+            "On 16 November 2026 the ministry amended clause 5.19 of the operating guidelines. If an applicant meets every eligibility threshold of a higher category, that higher ceiling can apply. The change does not by itself give every company a larger incentive."
+          ],
+          "table": [
+            {
+              "label": "Global company",
+              "value": "Up to ₹4,500 crore"
+            },
+            {
+              "label": "Hybrid company",
+              "value": "Up to ₹2,250 crore"
+            },
+            {
+              "label": "Domestic company",
+              "value": "Up to ₹500 crore"
+            }
+          ]
+        },
+        {
+          "heading": "How many companies were approved",
+          "paragraphs": [
+            "The ministry’s published list names 27 companies under PLI 2.0. It includes both Indian and global manufacturers. A name on the list is not a payment of the full ceiling. The incentive follows the year’s check of sales, investment and localisation."
+          ]
+        },
+        {
+          "heading": "Target areas of the component scheme",
+          "paragraphs": [
+            "ECMS is meant to make, in India, parts and materials that have depended on imports. The official factsheet records these areas. A name in the list is not by itself an eligible product. The final segment is in the scheme guidelines."
+          ],
+          "items": [
+            "Printed circuit boards.",
+            "Camera modules and display modules.",
+            "Connectors and capacitors.",
+            "Lithium-ion cells.",
+            "Rare-earth magnets.",
+            "Enclosures for mobile phones and IT hardware.",
+            "Optical transceivers.",
+            "Supply-chain products and manufacturing machinery."
+          ]
+        },
+        {
+          "heading": "Three kinds of component incentive",
+          "paragraphs": [
+            "The Budget documents describe three kinds of incentive. The rate and the eligible investment differ by target segment. The turnover incentive runs for six years, with an optional one-year gestation. The capital-investment incentive runs for five years. The stated period is from financial year 2025-26 to 2031-32."
+          ],
+          "items": [
+            "Turnover-linked incentive: on sales of eligible goods and on performance conditions.",
+            "Capital-investment incentive: on the specified eligible investment.",
+            "Hybrid incentive: in some segments, both turnover and capital investment."
+          ]
+        },
+        {
+          "heading": "The component scheme by September 2026",
+          "paragraphs": [
+            "The factsheet of 17 September 2026 said 106 projects had been approved in 15 states. They cover 30 product domains. The approved investment is ₹69,548 crore. Those projects are expected to generate production of ₹5.34 lakh crore, 74,628 direct jobs and 2.5 lakh indirect jobs.",
+            "The same factsheet said production was under way at 38 approved plants and that 16 projects were at an advanced stage of construction or machinery installation. These are published estimates and progress figures. Every project is not assured of production or jobs on that scale."
+          ]
+        },
+        {
+          "heading": "Who can apply",
+          "paragraphs": [
+            "Neither scheme is for an individual. The applicant is an entity that makes the target goods in India. Under the PLI, the global, hybrid and domestic categories have different conditions. Under the component scheme, the form of the entity has to match the guidelines.",
+            "Being on the company register is not an approval. The investment, production, localisation and performance thresholds have to be met. Approval under one scheme is not approval under the other."
+          ]
+        },
+        {
+          "heading": "Papers and application",
+          "paragraphs": [
+            "An application follows the company and the proposed factory. The window is not open all the time. Any fee written on the portal is the fee that applies. That amount is not stated here, because the notice fixes it."
+          ],
+          "items": [
+            "PLI 2.0: open the ministry’s scheme page and read the guidelines and the application dates.",
+            "Component scheme: see the target segments and any open window at https://ecms.meity.gov.in/.",
+            "Possible papers: registration, PAN, GST, particulars of directors, a project report, an investment plan, capacity, land, building, machinery and technical particulars. Treat the portal as the final list.",
+            "Published PLI addresses: pliithw@ifciltd.com, spal.1999@meity.gov.in, nirmod.kumar@meity.gov.in and af.khan@meity.gov.in.",
+            "Approval follows appraisal by the project management agency and the competent authority. Do not pay an agent."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "Ministry: https://www.meity.gov.in/",
+            "IT Hardware PLI 2.0: https://www.meity.gov.in/offerings/schemes-and-services/details/production-linked-incentive-scheme-pli-2-0-for-it-hardware-wM0MDOtQWa",
+            "Component scheme portal: https://ecms.meity.gov.in/",
+            "Approval of 17 May 2023: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1924766",
+            "Outlay in Budget 2026-27: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221451",
+            "Factsheet of 17 September 2026: https://www.pib.gov.in/FactsheetDetails.aspx?Id=151016",
+            "List of 27 companies: https://www.meity.gov.in/static/uploads/2024/02/List-of-companies-approved-under-PLI-Scheme-2.0-for-IT-Hardware.pdf"
+          ]
+        }
+      ],
+      "cautions": [
+        "₹57,000 crore is the sum of two outlays: ₹17,000 crore for PLI 2.0 and ₹40,000 crore for the component scheme. It is not a fixed sum for a company or a person.",
+        "The PLI average is about 5 percent of incremental sales. The ceiling is ₹4,500 crore for a global company, ₹2,250 crore for a hybrid company and ₹500 crore for a domestic company. The change of 16 November 2026 applies a higher ceiling only when every condition of that category is met.",
+        "Production of ₹3.35 lakh crore, investment of ₹2,430 crore and 75,000 jobs were estimates at approval. The component scheme’s 106 projects and ₹5.34 lakh crore of production are published estimates too.",
+        "These are not cash-transfer or free-laptop schemes. Check the application window on the portal. Do not pay an agent for an approval."
+      ]
     },
     "delimitation-women-reservation-amendment-bill-2026": {
       title: "Delimitation and Women’s Reservation Bills, 2026",
