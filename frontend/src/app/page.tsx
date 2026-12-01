@@ -115,7 +115,9 @@ export default async function HomePage() {
 
       <section className="yb-section" aria-labelledby="central-heading">
         <div className="yb-section-head">
-          <h2 id="central-heading">{t.centralSchemes}</h2>
+          <h2 id="central-heading">
+            <Link href={href("/kendriya/")}>{t.centralSchemes}</Link>
+          </h2>
           <Link href={href("/kendriya/")}>{t.seeAll}</Link>
         </div>
         <div className="yb-grid">
@@ -128,7 +130,9 @@ export default async function HomePage() {
 
       <section className="yb-section" aria-labelledby="state-heading">
         <div className="yb-section-head">
-          <h2 id="state-heading">{t.stateSchemes}</h2>
+          <h2 id="state-heading">
+            <Link href={href("/rajya/")}>{t.stateSchemes}</Link>
+          </h2>
           <Link href={href("/rajya/")}>{t.chooseState}</Link>
         </div>
         <div className="yb-grid">

@@ -389,7 +389,10 @@ a:hover {
   border-radius: 18px;
 }
 
-#hero-1 {
+#hero-1,
+#central-heading,
+#state-heading,
+.yb-page-title {
   scroll-margin-top: 5.75rem;
 }
 
@@ -434,6 +437,11 @@ a:hover {
 .yb-section-head h2 {
   font-size: 1.05rem;
   margin: 0;
+}
+
+.yb-section-head h2 a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .yb-exam-link,
@@ -986,7 +994,7 @@ a:hover {
   }
 
   .yb-header.yb-open .yb-nav {
-    top: calc(100% + 3.55rem);
+    top: calc(100% + 3.75rem);
     grid-template-columns: 1fr 1fr;
     gap: 0.45rem;
     padding: 0.35rem 1rem 0.9rem;
@@ -1033,8 +1041,25 @@ a:hover {
 
 .yb-install p {
   margin: 0;
+  flex: 1;
   font-weight: 700;
   line-height: 1.35;
+}
+
+.yb-install button {
+  border: 0;
+  border-radius: 999px;
+  background: var(--yb-saffron);
+  color: #1c1208;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  flex: 0 0 auto;
+}
+
+.yb-install button.yb-install-later {
+  background: transparent;
+  color: var(--yb-text);
+  border: 1px solid var(--yb-line);
 }
 
 @media (max-width: 760px) {

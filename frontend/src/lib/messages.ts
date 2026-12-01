@@ -13,6 +13,9 @@ export type Copy = {
   menu: string;
   language: string;
   installed: string;
+  installOffer: string;
+  installAction: string;
+  installLater: string;
   homeTitle: string;
   homeLead: (date: string) => string;
   selectedLabel: string;
@@ -124,6 +127,9 @@ const hi: Copy = {
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME} इंस्टॉल हो गया`,
+  installOffer: "होम स्क्रीन पर इंस्टॉल करें",
+  installAction: "इंस्टॉल",
+  installLater: "बाद में",
   homeTitle: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
   homeLead: (date) =>
     `किसके लिए योजना है, लाभ क्या है, और वह कैसे लें। राशि और शर्त आधिकारिक पोर्टल पर जाँचें। समीक्षा ${date}।`,
@@ -393,6 +399,9 @@ const en: Copy = {
   menu: "Menu",
   language: "Language",
   installed: `${SITE_NAME_EN} installed`,
+  installOffer: "Install on your home screen",
+  installAction: "Install",
+  installLater: "Not now",
   homeTitle: "Central and state government schemes, eligibility and how to get the benefit",
   homeLead: (date) =>
     `Who a scheme is for, what the benefit is, and how to get it. Check the amount and the conditions on the official portal. Reviewed ${date}.`,
@@ -662,6 +671,9 @@ const mr: Copy = {
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME} इंस्टॉल झाले`,
+  installOffer: "होम स्क्रीनवर इंस्टॉल करा",
+  installAction: "इंस्टॉल",
+  installLater: "नंतर",
   homeTitle: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
   homeLead: (date) =>
     `योजना कोणासाठी आहे, लाभ काय आहे, आणि तो कसा घ्यावा. रक्कम आणि अटी अधिकृत पोर्टलवर तपासा. तपासणी ${date}.`,

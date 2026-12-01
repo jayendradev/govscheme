@@ -47,7 +47,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const locale = await getLocale();
   const t = messages(locale);
   return (
-    <html lang={htmlLang(locale)} data-bs-theme="dark">
+    <html lang={htmlLang(locale)} data-bs-theme="dark" data-scroll-behavior="smooth">
       <head>
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9LD6M8Z" />
         <script
@@ -59,7 +59,7 @@ gtag('js', new Date());`,
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `document.addEventListener("pointerdown",function(event){var menu=document.querySelector(".yb-lang");if(!menu||!menu.open)return;var target=event.target;if(target&&target.closest&&target.closest(".yb-lang"))return;menu.open=false;});document.addEventListener("keydown",function(event){if(event.key==="Escape"){var menu=document.querySelector(".yb-lang");if(menu)menu.open=false;return;}if(event.key!=="Home"||event.repeat||event.ctrlKey||event.metaKey||event.altKey)return;var path=location.pathname;if(path!=="/"&&path!=="/en"&&path!=="/en/"&&path!=="/mr"&&path!=="/mr/")return;var field=event.target;if(field&&(field.tagName==="INPUT"||field.tagName==="TEXTAREA"||field.tagName==="SELECT"||field.isContentEditable))return;var hero=document.getElementById("hero-1");if(!hero)return;event.preventDefault();hero.scrollIntoView({behavior:"smooth",block:"start"});});`,
+            __html: `window.__ybInstallPrompt=null;window.addEventListener("beforeinstallprompt",function(event){event.preventDefault();window.__ybInstallPrompt=event;window.dispatchEvent(new Event("yb-can-install"));});document.addEventListener("pointerdown",function(event){var menu=document.querySelector(".yb-lang");if(!menu||!menu.open)return;var target=event.target;if(target&&target.closest&&target.closest(".yb-lang"))return;menu.open=false;});document.addEventListener("keydown",function(event){if(event.key==="Escape"){var menu=document.querySelector(".yb-lang");if(menu)menu.open=false;return;}if(event.key!=="Home"||event.repeat||event.ctrlKey||event.metaKey||event.altKey)return;var path=location.pathname;if(path!=="/"&&path!=="/en"&&path!=="/en/"&&path!=="/mr"&&path!=="/mr/")return;var field=event.target;if(field&&(field.tagName==="INPUT"||field.tagName==="TEXTAREA"||field.tagName==="SELECT"||field.isContentEditable))return;var hero=document.getElementById("hero-1");if(!hero)return;event.preventDefault();hero.scrollIntoView({behavior:"smooth",block:"start"});});`,
           }}
         />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -77,7 +77,7 @@ gtag('js', new Date());`,
         </noscript>
         <SiteHeader locale={locale} />
         <main>{children}</main>
-        <InstallNotice message={t.installed} />
+        <InstallNotice offer={t.installOffer} action={t.installAction} later={t.installLater} installed={t.installed} />
         <SiteFooter />
       </body>
     </html>

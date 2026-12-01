@@ -29,6 +29,15 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
     scrollToHero();
   }
 
+  function onNavClick(event: MouseEvent, path: string) {
+    setOpen(false);
+    if (pathname !== path) return;
+    const title = document.querySelector("h1");
+    if (!title) return;
+    event.preventDefault();
+    title.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   return (
     <header className={`yb-header${open ? " yb-open" : ""}`}>
       <div className="yb-tricolor" aria-hidden>
@@ -57,7 +66,7 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
                       key={item.href}
                       href={item.href === "/" ? homeHref : href(item.href)}
                       aria-current={active ? "page" : undefined}
-                      onClick={item.href === "/" ? onHomeClick : () => setOpen(false)}
+                      onClick={item.href === "/" ? onHomeClick : (event) => onNavClick(event, item.href)}
                     >
                       {t.nav[index]}
                     </Link>
