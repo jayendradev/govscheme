@@ -145,12 +145,12 @@ const hi: Copy = {
       {
         title: "विशेष गहन पुनरीक्षण (SIR)",
         note: "मतदाता सूची की जाँच कई राज्यों में चल रही है। आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालैंड और तेलंगाना में अंतिम सूची 22 दिसंबर 2026 की है। नाम मतदाता पोर्टल पर देखें।",
-        href: "https://voters.eci.gov.in/",
+        href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "जनगणना 2027",
         note: "मकान सूची का पहला चरण अप्रैल से सितंबर 2026 में हुआ। जनसंख्या गणना की संदर्भ तिथि 1 मार्च 2027 है।",
-        href: "https://censusindia.gov.in/",
+        href: "/yojana/janganna-2027/",
       },
       {
         title: "पीएम-किसान, 24वीं किस्त",
@@ -165,12 +165,12 @@ const hi: Copy = {
       {
         title: "पीएम विकसित भारत रोजगार योजना",
         note: "₹99,446 करोड़ के परिव्यय से दो साल में 3.5 करोड़ से अधिक नौकरियों को प्रोत्साहन। नई नौकरी 1 अगस्त 2025 से 31 जुलाई 2027 के बीच बनी हो।",
-        href: "https://pmvbry.labour.gov.in/",
+        href: "/yojana/pm-viksit-bharat-rozgar/",
       },
       {
         title: "पीएम-सेतु",
         note: "1,000 सरकारी आईटीआई के उन्नयन के लिए ₹60,000 करोड़। इनमें 200 हब और 800 स्पोक आईटीआई हैं।",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286584",
+        href: "/yojana/pm-setu/",
       },
       {
         title: "पीएमएवाई-शहरी 2.0",
@@ -185,12 +185,12 @@ const hi: Copy = {
       {
         title: "टीडीआईपी",
         note: "दूरसंचार मानक, स्वदेशी नवाचार और 6G के लिए 2026 से 2031 तक ₹203 करोड़ का परिव्यय।",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633",
+        href: "/yojana/tdip/",
       },
       {
         title: "आईटी हार्डवेयर पीएलआई 2.0 और कंपोनेंट निर्माण",
         note: "आईटी हार्डवेयर पीएलआई 2.0 का परिव्यय ₹17,000 करोड़ है। इलेक्ट्रॉनिक्स कंपोनेंट निर्माण योजना का परिव्यय ₹22,919 करोड़ है। दोनों इलेक्ट्रॉनिक्स मंत्रालय की हैं।",
-        href: "https://www.meity.gov.in/",
+        href: "/yojana/it-hardware-pli/",
       },
       {
         title: "पीएम विश्वकर्मा",
@@ -423,12 +423,12 @@ const en: Copy = {
       {
         title: "Special Intensive Revision (SIR)",
         note: "The voter-list check is underway in many states. In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026. Check your name on the voter portal.",
-        href: "https://voters.eci.gov.in/",
+        href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "Census 2027",
         note: "The house-listing phase ran from April to September 2026. The population count uses 1 March 2027 as its reference date.",
-        href: "https://censusindia.gov.in/",
+        href: "/yojana/janganna-2027/",
       },
       {
         title: "PM-KISAN, 24th instalment",
@@ -443,12 +443,12 @@ const en: Copy = {
       {
         title: "PM Viksit Bharat Rozgar Yojana",
         note: "An outlay of ₹99,446 crore to incentivise more than 3.5 crore jobs over two years. The job must be created between 1 August 2025 and 31 July 2027.",
-        href: "https://pmvbry.labour.gov.in/",
+        href: "/yojana/pm-viksit-bharat-rozgar/",
       },
       {
         title: "PM-SETU",
         note: "₹60,000 crore to upgrade 1,000 government ITIs, as 200 hub ITIs and 800 spoke ITIs.",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286584",
+        href: "/yojana/pm-setu/",
       },
       {
         title: "PMAY-Urban 2.0",
@@ -463,12 +463,12 @@ const en: Copy = {
       {
         title: "TDIP",
         note: "₹203 crore for 2026–31 for telecom standards, indigenous innovation and 6G.",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633",
+        href: "/yojana/tdip/",
       },
       {
         title: "IT hardware PLI 2.0 and component manufacturing",
         note: "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore. The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore. Both are with MeitY.",
-        href: "https://www.meity.gov.in/",
+        href: "/yojana/it-hardware-pli/",
       },
       {
         title: "PM Vishwakarma",
@@ -701,12 +701,12 @@ const mr: Copy = {
       {
         title: "विशेष सघन पुनरीक्षण (SIR)",
         note: "मतदार यादीची तपासणी अनेक राज्यांत सुरू आहे. आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालँड आणि तेलंगणात अंतिम यादी 22 डिसेंबर 2026 ची आहे. नाव मतदार पोर्टलवर पाहा.",
-        href: "https://voters.eci.gov.in/",
+        href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "जनगणना 2027",
         note: "घरसूचीचा पहिला टप्पा एप्रिल ते सप्टेंबर 2026 मध्ये झाला. लोकसंख्या गणनेची संदर्भ तारीख 1 मार्च 2027 आहे.",
-        href: "https://censusindia.gov.in/",
+        href: "/yojana/janganna-2027/",
       },
       {
         title: "पीएम-किसान, 24 वा हप्ता",
@@ -721,12 +721,12 @@ const mr: Copy = {
       {
         title: "पीएम विकसित भारत रोजगार योजना",
         note: "₹99,446 कोटींच्या तरतुदीतून दोन वर्षांत 3.5 कोटींहून अधिक नोकऱ्यांना प्रोत्साहन. नवीन नोकरी 1 ऑगस्ट 2025 ते 31 जुलै 2027 दरम्यान निर्माण झालेली असावी.",
-        href: "https://pmvbry.labour.gov.in/",
+        href: "/yojana/pm-viksit-bharat-rozgar/",
       },
       {
         title: "पीएम-सेतू",
         note: "1,000 सरकारी आयटीआयच्या उन्नतीसाठी ₹60,000 कोटी. यात 200 हब आणि 800 स्पोक आयटीआय आहेत.",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286584",
+        href: "/yojana/pm-setu/",
       },
       {
         title: "पीएमएवाय-शहरी 2.0",
@@ -741,12 +741,12 @@ const mr: Copy = {
       {
         title: "टीडीआयपी",
         note: "दूरसंचार मानके, स्वदेशी नावीन्य आणि 6G साठी 2026 ते 2031 पर्यंत ₹203 कोटींची तरतूद.",
-        href: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633",
+        href: "/yojana/tdip/",
       },
       {
         title: "आयटी हार्डवेअर पीएलआय 2.0 आणि घटक निर्मिती",
         note: "आयटी हार्डवेअर पीएलआय 2.0 ची तरतूद ₹17,000 कोटी आहे. इलेक्ट्रॉनिक्स घटक निर्मिती योजनेची तरतूद ₹22,919 कोटी आहे. दोन्ही इलेक्ट्रॉनिक्स मंत्रालयाच्या आहेत.",
-        href: "https://www.meity.gov.in/",
+        href: "/yojana/it-hardware-pli/",
       },
       {
         title: "पीएम विश्वकर्मा",

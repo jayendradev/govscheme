@@ -2833,6 +2833,150 @@ const en: LocalePack = {
       ],
       "officialName": "MPLADS"
     },
+    "vishesh-gahan-punarikshan": {
+      "title": "Special Intensive Revision (SIR)",
+      "ministry": "Election Commission of India",
+      "summary": "The voter-list check is underway in many states. In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026. Check your name on the voter portal.",
+      "benefits": [
+        "This is not a cash scheme. The work is to check and correct the voter list.",
+        "Whether a name is on the roll is seen on the voter portal.",
+        "In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026."
+      ],
+      "eligibility": [
+        "Existing electors in the states where the Special Intensive Revision is running.",
+        "The rule for adding or removing a name is on that state’s notice and on the voter portal."
+      ],
+      "documents": [
+        "A voter photo identity card, or the identity paper the portal asks for.",
+        "The paper asked by the booth level officer or by the portal form is the one that applies."
+      ],
+      "steps": [
+        "Search your name on voters.eci.gov.in.",
+        "Read your state’s final-roll date and the objection window on the portal or the local notice.",
+        "Do not pay anyone to add a name to the roll."
+      ],
+      "officialName": "Voter portal"
+    },
+    "janganna-2027": {
+      "title": "Census 2027",
+      "ministry": "Ministry of Home Affairs",
+      "summary": "The house-listing phase ran from April to September 2026. The population count uses 1 March 2027 as its reference date.",
+      "benefits": [
+        "This is not a scheme that pays a cash instalment to a family.",
+        "The house-listing phase ran from April to September 2026.",
+        "The population count uses 1 March 2027 as its reference date."
+      ],
+      "eligibility": [
+        "The count covers houses and people in the country. There is no separate benefit list.",
+        "What is asked of whom is set out in the census office’s schedule."
+      ],
+      "documents": [
+        "This is not a personal cash application.",
+        "The particulars the enumerator asks for in the schedule are the ones to give."
+      ],
+      "steps": [
+        "Read the notice on censusindia.gov.in.",
+        "The house-listing phase is over. The next count is tied to the reference date of 1 March 2027.",
+        "Do not pay anyone in the name of the census."
+      ],
+      "officialName": "Census"
+    },
+    "pm-viksit-bharat-rozgar": {
+      "title": "PM Viksit Bharat Rozgar Yojana",
+      "ministry": "Ministry of Labour and Employment",
+      "summary": "An outlay of ₹99,446 crore to incentivise more than 3.5 crore jobs over two years. The job must be created between 1 August 2025 and 31 July 2027.",
+      "benefits": [
+        "The outlay is ₹99,446 crore.",
+        "An incentive for more than 3.5 crore jobs over two years.",
+        "Who receives the incentive, and how much, is on the notification at pmvbry.labour.gov.in."
+      ],
+      "eligibility": [
+        "The new job must have been created between 1 August 2025 and 31 July 2027.",
+        "The other conditions for the employer and the new employee are in the portal’s current notification."
+      ],
+      "documents": [
+        "The portal asks for the employer’s and the new employee’s particulars.",
+        "Give Aadhaar or a bank account only if the portal asks for it."
+      ],
+      "steps": [
+        "Open pmvbry.labour.gov.in.",
+        "See on the portal whether the establishment and the new job fall in this window.",
+        "Do not pay an agent in the name of the scheme."
+      ],
+      "officialName": "PMVBRY"
+    },
+    "pm-setu": {
+      "title": "PM-SETU",
+      "ministry": "Ministry of Skill Development and Entrepreneurship",
+      "summary": "₹60,000 crore to upgrade 1,000 government ITIs, as 200 hub ITIs and 800 spoke ITIs.",
+      "benefits": [
+        "₹60,000 crore to upgrade 1,000 government ITIs.",
+        "Of these, 200 are hub ITIs and 800 are spoke ITIs.",
+        "This does not send a separate cash instalment to a trainee. The upgrade is of the institute."
+      ],
+      "eligibility": [
+        "Government ITIs chosen under the scheme.",
+        "A young person’s separate form does not send this outlay into that person’s account."
+      ],
+      "documents": [
+        "This is generally not a personal cash application.",
+        "Training continues through the trainee’s own ITI."
+      ],
+      "steps": [
+        "Read the description on the Press Information Bureau release.",
+        "Ask the institute or the state skill department whether your ITI is on the hub or spoke list.",
+        "Do not pay an agent in the name of the scheme."
+      ],
+      "officialName": "PM-SETU"
+    },
+    "tdip": {
+      "title": "TDIP",
+      "ministry": "Ministry of Communications",
+      "summary": "₹203 crore for 2026–31 for telecom standards, indigenous innovation and 6G.",
+      "benefits": [
+        "The outlay for 2026 to 2031 is ₹203 crore.",
+        "The work is on telecom standards, indigenous innovation and 6G.",
+        "This is not a cash scheme for households."
+      ],
+      "eligibility": [
+        "Participation follows the notification of the research institutes and the Department of Telecommunications.",
+        "A family does not apply for this outlay."
+      ],
+      "documents": [
+        "This is not a personal cash application."
+      ],
+      "steps": [
+        "Read the description on the Press Information Bureau release.",
+        "A notice to take part in standards or research will come from the Ministry of Communications or the Department of Telecommunications.",
+        "Do not pay an agent in the name of the scheme."
+      ],
+      "officialName": "TDIP"
+    },
+    "it-hardware-pli": {
+      "title": "IT hardware PLI 2.0 and component manufacturing",
+      "ministry": "Ministry of Electronics and Information Technology",
+      "summary": "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore. The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore. Both are with MeitY.",
+      "benefits": [
+        "PLI 2.0 for IT hardware has an outlay of ₹17,000 crore.",
+        "The Electronics Component Manufacturing Scheme has an outlay of ₹22,919 crore.",
+        "Both are with the Ministry of Electronics and Information Technology.",
+        "This is an incentive for manufacturing companies, not a cash scheme for a household."
+      ],
+      "eligibility": [
+        "A company’s eligibility is in the ministry’s notification.",
+        "A person does not claim this outlay in their own name."
+      ],
+      "documents": [
+        "This is not a personal cash application.",
+        "The company’s papers are asked for on the ministry’s portal."
+      ],
+      "steps": [
+        "Read the description at meity.gov.in.",
+        "See on that notification whether an application window is open.",
+        "Do not pay an agent in the name of the scheme."
+      ],
+      "officialName": "MeitY"
+    },
   },
   exams: {
     "upsc-cse": {

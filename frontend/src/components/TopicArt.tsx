@@ -46,6 +46,12 @@ const schemes: Record<string, string> = {
   orunodoi: "/covers/scheme-orunodoi.jpg",
   karunya: "/covers/scheme-karunya.jpg",
   "baba-saheb-ambedkar-rojgar-protsahan": "/covers/scheme-baba-saheb-ambedkar-rojgar-protsahan.jpg",
+  "vishesh-gahan-punarikshan": "/covers/cover-suraksha.jpg",
+  "janganna-2027": "/covers/cover-rajya.jpg",
+  "pm-viksit-bharat-rozgar": "/covers/cover-rozgar.jpg",
+  "pm-setu": "/covers/cover-shiksha.jpg",
+  tdip: "/covers/cover-vitt.jpg",
+  "it-hardware-pli": "/covers/cover-urja.jpg",
 };
 
 const exams: Record<string, string> = {
