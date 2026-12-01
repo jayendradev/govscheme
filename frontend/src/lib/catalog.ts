@@ -208,6 +208,7 @@ const centralLeadSlugs = [
   "atal-pension",
   "ayushman-bharat",
   "jan-aushadhi",
+  "mudra",
   "pmay-gramin",
   "pmay-urban",
   "ujjwala",

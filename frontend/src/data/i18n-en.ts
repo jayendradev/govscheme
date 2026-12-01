@@ -1622,55 +1622,557 @@ const en: LocalePack = {
     },
     mudra: {
       title: "Pradhan Mantri MUDRA Yojana",
-      ministry: "Ministry of Finance",
-      summary:
-        "A loan from a bank or a microfinance institution for a small non-corporate business. The amount is split into three categories: Shishu, Kishore and Tarun.",
+      ministry: "Ministry of Finance, Department of Financial Services",
+      categoryLabel: "Finance",
+      pill: "Central scheme",
+      summary: "An eligible small business can get a loan of up to ₹20 lakh without collateral security. Shishu is up to ₹50,000, Kishore up to ₹5 lakh and Tarun up to ₹10 lakh. Tarun Plus, up to ₹20 lakh, follows a successfully repaid Tarun loan. This is not a grant.",
       benefits: [
-        "Shishu: up to ₹50,000.",
-        "Kishore: above ₹50,000 and up to ₹5 lakh.",
-        "Tarun: above ₹5 lakh and up to ₹10 lakh.",
-        "This is not a grant. The loan has to be repaid. The bank sets the interest.",
+        "An eligible enterprise can get a business loan of up to ₹20 lakh under Shishu, Kishore, Tarun or Tarun Plus. Not every applicant receives ₹20 lakh.",
+        "Separate collateral is not asked up to the set limit. An approved loan has to be repaid. The bank sets the interest.",
+        "The loan can start a business, expand one, or pay for machinery, raw material and working capital.",
       ],
       eligibility: [
-        "A small manufacturing, trading or service enterprise that is not a corporate body.",
-        "The bank sanctions the loan after looking at income, experience and the ability to repay.",
-        "Filling a form on the portal does not by itself sanction a loan.",
+        "An Indian citizen whose business earns an income and is a covered activity.",
+        "A small non-corporate manufacturing, trading or service enterprise. Some allied activities such as dairy, poultry and beekeeping can also qualify.",
+        "An application is not a sanction. The bank checks viability, income, existing loans and the ability to repay.",
       ],
       documents: [
-        "Proof of identity and address",
-        "Proof or a plan of the business",
-        "Bank details",
-        "The bank will state any extra papers needed for that loan category",
+        "Aadhaar, PAN, proof of identity and address, a bank account, the business address and a business plan.",
+        "A machinery quotation, bank statements and an income record can be asked for. The final list depends on the bank and the category.",
       ],
       steps: [
-        "See the category and the participating banks on mudra.org.in.",
-        "Apply at your bank branch. Do not send a processing fee to an agent.",
-        "Read the interest, tenure and security conditions in the sanction letter.",
+        "See the categories and participating banks at https://www.mudra.org.in/. An application can start at a bank branch, an eligible NBFC or MFI, or at https://www.jansamarth.in/.",
+        "Submit the papers and the business plan. A form on the portal is not a sanction.",
+        "Read the interest, instalment, tenure and charges in the sanction letter and the Key Facts Statement. Do not pay an unknown agent.",
       ],
-      officialName: "PMMY — MUDRA",
+      officialName: "Pradhan Mantri MUDRA Yojana",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The full name is the Pradhan Mantri Micro Units Development and Refinance Agency Yojana. It is a scheme of the Department of Financial Services in the Ministry of Finance. It began on 8 April 2015.",
+            "The aim is to offer loans through banks to small businesses, self-employed people and micro enterprises that do not easily get credit from ordinary banking.",
+            "Banks, regional rural banks, small finance banks, non-banking financial companies and microfinance institutions lend to eligible applicants.",
+            "The loan can start a business, expand an existing one, buy machinery and equipment, buy raw material and meet working-capital needs. Manufacturing, trade, services, and some allied activities such as dairy, poultry and beekeeping can be covered.",
+            "This is not a grant or free assistance. An approved loan has to be repaid on the set interest and repayment terms.",
+          ],
+        },
+        {
+          heading: "How much",
+          paragraphs: [
+            "The amount is set in four categories. The ceiling is not a sum every applicant receives. The amount follows the business need and the bank’s check.",
+          ],
+          table: [
+            {
+              label: "Shishu",
+              value: "Up to ₹50,000",
+            },
+            {
+              label: "Kishore",
+              value: "Above ₹50,000 and up to ₹5 lakh",
+            },
+            {
+              label: "Tarun",
+              value: "Above ₹5 lakh and up to ₹10 lakh",
+            },
+            {
+              label: "Tarun Plus",
+              value: "Above ₹10 lakh and up to ₹20 lakh",
+            },
+          ],
+        },
+        {
+          heading: "Shishu",
+          paragraphs: [
+            "Shishu is for a small business that needs a modest sum to start or to meet early costs. The loan in this category can be at most ₹50,000.",
+          ],
+          items: [
+            "A small shop.",
+            "Tailoring and embroidery.",
+            "A mobile-repair shop.",
+            "A cart or a small food stall.",
+            "A small household production unit.",
+          ],
+        },
+        {
+          heading: "Kishore",
+          paragraphs: [
+            "Kishore is for a business that has started and needs more capital to grow. The amount can be above ₹50,000 and up to ₹5 lakh.",
+          ],
+          items: [
+            "Expanding a grocery shop.",
+            "Small machinery.",
+            "Expanding a beauty parlour or a salon.",
+            "Food processing.",
+            "Expanding a small service centre.",
+          ],
+        },
+        {
+          heading: "Tarun",
+          paragraphs: [
+            "Tarun is for an entrepreneur who needs more finance to take the business to a larger scale. The amount can be above ₹5 lakh and up to ₹10 lakh.",
+          ],
+          items: [
+            "A small manufacturing unit.",
+            "Furniture making.",
+            "Machinery and equipment.",
+            "Expanding transport or a business service.",
+            "Expanding an existing shop or production unit.",
+          ],
+        },
+        {
+          heading: "Tarun Plus",
+          paragraphs: [
+            "Tarun Plus has applied since 24 October 2024. It is for entrepreneurs who earlier took a Tarun loan and repaid it successfully.",
+            "The amount can be above ₹10 lakh and up to ₹20 lakh. A previous Tarun loan and its successful repayment are required. The bank’s sanction and the other conditions apply.",
+            "A loan of up to ₹20 lakh is not available to every new applicant.",
+          ],
+        },
+        {
+          heading: "Main benefits",
+          items: [
+            "An eligible entrepreneur can get a business loan in one of four categories. ₹20 lakh is the ceiling.",
+            "Separate collateral is not asked up to the set limit.",
+            "Finance can help start a new income-earning business.",
+            "The loan can pay for machinery, equipment, raw material and expansion.",
+            "Working capital can meet day-to-day needs.",
+            "A woman entrepreneur can apply if she meets the conditions.",
+            "Dairy, poultry and beekeeping can get finance under the set rules.",
+          ],
+        },
+        {
+          heading: "Who can apply",
+          paragraphs: [
+            "The scheme is mainly for non-corporate, non-farm micro and small businesses. Some income-earning activities allied to agriculture are also included.",
+            "An application does not assure a sanction. The bank or the lender checks viability, income, existing loans and the ability to repay.",
+          ],
+          items: [
+            "An individual entrepreneur.",
+            "A small shopkeeper or trader.",
+            "A small manufacturer or artisan.",
+            "A service business.",
+            "A self-employed person.",
+            "A small proprietorship or partnership.",
+            "An eligible allied activity such as dairy, poultry or beekeeping.",
+            "Another eligible micro enterprise.",
+          ],
+        },
+        {
+          heading: "Conditions",
+          items: [
+            "The applicant is an Indian citizen.",
+            "The business earns an income and is a covered activity.",
+            "The loan proposal matches the business need.",
+            "The papers and information the bank asks for are available.",
+            "The credit check and the repayment-capacity conditions are met.",
+          ],
+        },
+        {
+          heading: "Interest",
+          paragraphs: [
+            "There is no single fixed interest rate for every bank. The rate follows the lender’s policy, the amount, the business risk, the applicant’s credit profile and the directions in force.",
+            "Before borrowing, get this in writing from the bank: the annual interest rate, the full tenure, the monthly instalment, the processing fee and other charges, a moratorium if one applies, and the terms for repaying early.",
+            "Ask for the Key Facts Statement. It sets out the interest, the repayment and the charges that apply.",
+            "A MUDRA loan is not interest-free. There is no guaranteed uniform rate or subsidy for every applicant.",
+          ],
+        },
+        {
+          heading: "Security",
+          paragraphs: [
+            "Eligible loans do not require collateral security. A house, land or other property generally does not have to be mortgaged separately.",
+            "The bank can create a primary security over machinery, equipment, a vehicle or another business asset bought with the loan. The bank’s other conditions still apply. The absence of collateral does not end the duty to repay.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The list can differ by bank and by loan category. The bank can ask for more papers.",
+          ],
+          items: [
+            "Aadhaar card.",
+            "PAN card.",
+            "Proof of identity and address.",
+            "Bank-account details or a passbook.",
+            "The business address and proof of the business.",
+            "A business plan or a project report.",
+            "A quotation for machinery or equipment, where it applies.",
+            "Earlier bank statements.",
+            "An income or turnover record, if one is available.",
+            "Registration papers of a partnership or a company, where they apply.",
+          ],
+        },
+        {
+          heading: "Applying at a bank",
+          items: [
+            "Go to a nearby bank branch.",
+            "Ask which categories are available.",
+            "Choose Shishu, Kishore, Tarun or Tarun Plus according to the need.",
+            "Fill in the personal and business details on the form.",
+            "Submit the papers and the business plan.",
+            "The bank checks the application, the viability and the ability to repay.",
+            "On sanction, the bank gives a sanction letter and the terms.",
+            "After the terms are accepted, the amount is released by the set process.",
+          ],
+        },
+        {
+          heading: "Jan Samarth portal",
+          paragraphs: [
+            "An eligible applicant can start by looking at the business loans on Jan Samarth. Even after an application on the portal, the bank or the lender concerned gives the final sanction.",
+          ],
+          items: [
+            "Open https://www.jansamarth.in/.",
+            "Choose Business Activity or Business Loan.",
+            "Check whether the Pradhan Mantri MUDRA Yojana is available.",
+            "Fill in the personal and business details.",
+            "Provide the papers the portal asks for.",
+            "Submit the application and complete the bank process.",
+          ],
+        },
+        {
+          heading: "Which businesses",
+          paragraphs: [
+            "Eligible income-earning small businesses and micro enterprises can borrow. The rows below are examples. The final eligibility and sanction follow the bank and the rules.",
+          ],
+          table: [
+            {
+              label: "Grocery shop",
+              value: "Stock and expansion of the shop",
+            },
+            {
+              label: "Tailoring centre",
+              value: "Sewing machines and equipment",
+            },
+            {
+              label: "Beauty parlour",
+              value: "Equipment and expansion of the shop",
+            },
+            {
+              label: "Mobile repair",
+              value: "Machines and tools",
+            },
+            {
+              label: "Food processing",
+              value: "Machinery and raw material",
+            },
+            {
+              label: "Dairy",
+              value: "An eligible activity linked to keeping animals",
+            },
+            {
+              label: "Poultry",
+              value: "A shed and equipment",
+            },
+            {
+              label: "Beekeeping",
+              value: "Equipment and the production setup",
+            },
+            {
+              label: "Small manufacturing unit",
+              value: "Machinery and working capital",
+            },
+            {
+              label: "Transport service",
+              value: "An eligible business vehicle and operations",
+            },
+          ],
+        },
+        {
+          heading: "A complaint",
+          items: [
+            "First contact the manager of the bank branch concerned.",
+            "File a complaint on the bank’s official grievance channel.",
+            "If the bank does not resolve it, the Reserve Bank of India’s complaint system can be used.",
+            "See scheme information at https://www.mudra.org.in/.",
+          ],
+        },
+      ],
+      cautions: [
+        "This is a business loan that has to be repaid, not a grant. The ceiling is ₹20 lakh. Tarun Plus requires a Tarun loan that was repaid successfully.",
+        "The bank or the lender sets the interest. There is no guaranteed uniform rate or subsidy. An application is not itself a sanction.",
+        "No collateral does not end the duty to repay. Read the interest, instalment, tenure and charges in the sanction letter and the Key Facts Statement.",
+        "Do not pay an unknown agent to get a loan sanctioned. Apply only through a bank or an authorised digital platform.",
+      ],
     },
     "fasal-bima": {
       title: "Pradhan Mantri Fasal Bima Yojana",
       ministry: "Ministry of Agriculture and Farmers Welfare",
-      summary:
-        "Insurance for crop loss from sowing to harvest. The farmer’s share of the premium is kept limited. A claim depends on the area and the crop notification.",
+      categoryLabel: "Agriculture",
+      pill: "Central scheme",
+      summary: "Insurance for a notified crop in a notified area. The farmer’s premium is at most 2% for kharif foodgrain and oilseeds, 1.5% for rabi, and 5% for annual commercial and horticultural crops. An approved claim is paid into the bank account.",
       benefits: [
-        "A sum insured for a notified loss from a natural disaster, pest or disease.",
-        "The farmer’s premium on food grains and oilseeds is kept low. See the current rate on the portal.",
-        "The claim is paid into the bank account.",
+        "A claim can arise for crop loss from a notified risk. Not every loss is covered.",
+        "The farmer’s premium is at most 2% for kharif, 1.5% for rabi, and 5% for annual commercial and horticultural crops. The Centre and the state pay the rest as a subsidy.",
+        "An approved claim is paid into the registered bank account.",
       ],
       eligibility: [
-        "A farmer sowing a notified crop in a notified area.",
-        "A bank often adds a loanee farmer automatically. A non-loanee farmer applies within a separate time limit.",
-        "Only a state that has implemented the scheme for that season gives the cover.",
+        "A farmer growing a notified crop in a notified area, with an insurable interest in that crop.",
+        "Own land, sharecropping, a lease or rented cultivation. Both loanee and non-loanee farmers. State-accepted papers where they are required.",
+        "The scheme is voluntary. If the crop is not notified in the district, that crop cannot be insured.",
       ],
-      documents: ["Proof of sowing or a land record", "Aadhaar and a bank account", "Details of the crop and the area"],
+      documents: [
+        "Aadhaar, a bank account, a land record or proof of possession, and the sown crop and area.",
+        "For a sharecropper or tenant, a state-accepted lease, contract or proof of cultivation. The final list depends on the state notification.",
+      ],
       steps: [
-        "See your district’s notified crops and the last date on pmfby.gov.in.",
-        "A non-loanee farmer applies through a bank, a Common Service Centre or the portal.",
-        "Report the loss within the set time. Track the claim status on the portal.",
+        "On https://pmfby.gov.in/ see the state, district, season and notified crop. The last date changes with the state and the season.",
+        "A non-loanee farmer applies and pays the premium through the portal, a CSC, a bank branch, a PACS or an authorised insurance channel.",
+        "Report a localised calamity, or a set post-harvest loss, within 72 hours.",
       ],
-      officialName: "PMFBY",
+      officialName: "Pradhan Mantri Fasal Bima Yojana",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Pradhan Mantri Fasal Bima Yojana is the crop insurance scheme of the Ministry of Agriculture and Farmers Welfare. It began on 18 February 2016. The aim is to give farmers financial protection when a natural disaster, adverse weather, a pest or a crop disease causes a loss.",
+            "An eligible farmer growing a notified crop in a notified area can insure it. Once the premium is paid within the set time, cover follows the scheme rules. A claim follows the rules and the assessment of the loss.",
+            "The cover can include some losses before sowing, damage to the standing crop, and a loss after harvest in the set circumstances.",
+            "The Centre, the state governments, insurance companies and the related financial institutions run it together. For each season the state notifies the crop, the area, the insurance company and the last date to apply.",
+          ],
+        },
+        {
+          heading: "Main benefits",
+          paragraphs: [
+            "A benefit can reach an eligible insured farmer for a notified crop and a covered risk. Not every loss becomes a claim on its own.",
+          ],
+          items: [
+            "A claim can arise when a notified crop is lost to a risk included in the scheme.",
+            "The farmer’s premium is at most 1.5%, 2% or 5%, depending on the crop.",
+            "Loss from drought, flood, hail, a cyclone and other notified risks can be covered.",
+            "Widespread damage to a notified crop from pests and diseases can be covered.",
+            "A claim can arise, on the set conditions, when adverse weather prevents sowing or transplanting in a notified area.",
+            "Cover can apply when a set natural event damages a crop left to dry in the field after harvest.",
+            "An approved claim is paid into the farmer’s registered bank account.",
+          ],
+        },
+        {
+          heading: "The farmer’s premium",
+          paragraphs: [
+            "The Centre and the states pay, as a subsidy, the gap between the farmer’s premium and the insurer’s actual actuarial rate.",
+            "In ordinary states that subsidy is shared 50:50 between the Centre and the state. In the north-eastern and the specified Himalayan states the Centre and the state share it 90:10.",
+            "Example: if the sum insured for a kharif foodgrain is ₹50,000, the farmer’s premium is at most ₹1,000. The actual amount follows the notified sum insured and the rules in force.",
+          ],
+          table: [
+            {
+              label: "Kharif foodgrain and oilseeds",
+              value: "At most 2% of the sum insured",
+            },
+            {
+              label: "Rabi foodgrain and oilseeds",
+              value: "At most 1.5% of the sum insured",
+            },
+            {
+              label: "Annual commercial and horticultural crops",
+              value: "At most 5% of the sum insured",
+            },
+          ],
+        },
+        {
+          heading: "Prevented sowing",
+          paragraphs: [
+            "A claim can arise, on the set conditions, when adverse weather, low rainfall or another notified circumstance stops most insured farmers in an area from sowing or transplanting.",
+            "In that situation a claim of up to 25% of the sum insured can be payable.",
+          ],
+        },
+        {
+          heading: "Standing crop",
+          paragraphs: [
+            "Cover can apply to a standing crop from sowing to harvest when a notified risk causes the loss. An ordinary yield loss is assessed through crop cutting experiments in the notified insurance unit, and by the set technical methods.",
+          ],
+          items: [
+            "Drought and a shortfall of rain.",
+            "Flood and inundation.",
+            "A cyclone and a severe storm.",
+            "Hail.",
+            "Natural fire caused by lightning.",
+            "A landslide.",
+            "A widespread attack of pests or disease.",
+          ],
+        },
+        {
+          heading: "Localised calamity",
+          paragraphs: [
+            "A natural event that hits one field or a limited area can be covered as a localised calamity. The loss on that field is assessed by the set process.",
+          ],
+          items: [
+            "Hail.",
+            "A landslide.",
+            "Inundation.",
+            "A cloudburst.",
+            "Natural fire caused by lightning.",
+          ],
+        },
+        {
+          heading: "After harvest",
+          paragraphs: [
+            "Cover can apply when a set natural event damages a harvested crop left in the open in the field to dry.",
+            "This is generally available for at most 14 days after harvest. It depends on the notified crop and the set risks.",
+          ],
+        },
+        {
+          heading: "What is not covered",
+          paragraphs: [
+            "Not every crop loss is insured. A claim does not arise for theft, deliberate damage, war, riots and the other excluded risks that are set out.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The benefit can reach a farmer who grows a notified crop in a notified area and has an insurable interest in that crop. Being a farmer is not enough. If that crop is not notified in the district, PMFBY cover is not available for it.",
+          ],
+          items: [
+            "A farmer cultivating his or her own land.",
+            "A sharecropper.",
+            "A farmer cultivating leased land.",
+            "A tenant and a sharecropper, where the papers set by the state are available.",
+            "An eligible farmer who has taken a KCC or a crop loan.",
+            "A farmer without a crop loan.",
+          ],
+        },
+        {
+          heading: "Conditions",
+          items: [
+            "The farmer cultivates in a notified area of the state.",
+            "The crop is notified for that season.",
+            "The crop and the sown area are stated correctly.",
+            "There is valid proof of the land or of the right to cultivate.",
+            "The application and the premium are completed by the last date.",
+          ],
+        },
+        {
+          heading: "Loanee farmers",
+          paragraphs: [
+            "The scheme is voluntary for every farmer. A farmer who has taken a short-term crop loan or a KCC for a notified crop is insured through the bank by the set process.",
+            "A loanee farmer who does not want the cover must give an opt-out declaration at the bank at least 7 days before the set time. If there is no opt-out in time, the insurance can be done under the rules in force. Confirm the premium deduction and the cover with the bank.",
+          ],
+        },
+        {
+          heading: "Non-loanee farmers",
+          paragraphs: [
+            "A farmer who has not taken a crop loan from a bank can insure voluntarily.",
+          ],
+          items: [
+            "The official PMFBY portal.",
+            "A Common Service Centre.",
+            "A bank branch or a PACS.",
+            "An authorised insurance company or intermediary.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The final list can differ with the state notification and the farmer’s category.",
+          ],
+          items: [
+            "Aadhaar card or Aadhaar number.",
+            "A bank passbook or the account details.",
+            "A land record, khatauni or proof of possession.",
+            "Details of the sown crop and the area.",
+            "A sowing certificate or a self-declaration.",
+            "A mobile number.",
+            "For a sharecropper or tenant, a state-accepted lease, contract or other proof of cultivation.",
+          ],
+        },
+        {
+          heading: "How to apply online",
+          paragraphs: [
+            "An application can also be filed through a CSC, a bank or an authorised insurance channel. Check that season’s last date before applying.",
+          ],
+          items: [
+            "Open https://pmfby.gov.in/.",
+            "Choose Farmer Corner or the farmer application option.",
+            "Log in or register with the mobile number and the details asked for.",
+            "Choose the state, district, season and crop.",
+            "Fill in the land, the sown area and the bank account.",
+            "Upload Aadhaar, the land record, the bank passbook and the other papers required.",
+            "Check the premium shown and pay it.",
+            "Keep the receipt and the application number.",
+          ],
+        },
+        {
+          heading: "Reporting a loss",
+          paragraphs: [
+            "If a local natural calamity, or a set post-harvest risk, damages the insured crop, report it in time. For a localised calamity and for an individual post-harvest loss, the report should go in within 72 hours of the event.",
+            "A yield shortfall in a standing crop across a wide area is assessed by a separate process. The 72-hour rule is especially for a localised calamity and an individual post-harvest loss.",
+            "When a claim is approved, the amount is paid into the registered bank account.",
+          ],
+          items: [
+            "The Crop Insurance mobile app.",
+            "The insurer’s toll-free number.",
+            "The designated central call centre for PMFBY.",
+            "The bank branch concerned.",
+            "The local agriculture department or the district officer.",
+            "An authorised channel of the insurance company.",
+            "Keep ready the application number, the insured crop, the affected field and area, the date of the loss and the bank account.",
+            "Keep photos and video of the affected crop, the khasra or survey number, the application number, the insurance receipt and the reference number of the report.",
+          ],
+        },
+        {
+          heading: "How to see the status",
+          items: [
+            "Open https://pmfby.gov.in/.",
+            "Choose Farmer Corner or Application Status.",
+            "Enter the application number or the details asked for.",
+            "Complete the OTP or the other check.",
+            "See the available status of the application and the claim. A bank, a CSC or the insurer can also give the information.",
+          ],
+        },
+        {
+          heading: "Technology",
+          paragraphs: [
+            "The scheme uses more technology so that loss assessment and claims are more transparent.",
+          ],
+          items: [
+            "YES-TECH: yield estimation based on technology.",
+            "WINDS: a weather information network and data system.",
+            "National Crop Insurance Portal: a digital record of applications, premium and claims.",
+            "Crop Insurance app: for reporting a crop loss.",
+          ],
+        },
+        {
+          heading: "Budget and figures",
+          paragraphs: [
+            "The Union Budget for 2026-27 allocates ₹12,200 crore for the scheme. That is not a payment to a household.",
+            "The figures in the government information issued on 29 August 2026 are totals of insured applications and of claims paid. They are not a count of separate people, and they are not the number of beneficiaries in the current season.",
+          ],
+          table: [
+            {
+              label: "Budget allocation for 2026-27",
+              value: "₹12,200 crore",
+            },
+            {
+              label: "Insured farmer applications from kharif 2016 to rabi 2025-26",
+              value: "More than 92.46 crore",
+            },
+            {
+              label: "Applications that received a claim payment",
+              value: "More than 26.33 crore",
+            },
+            {
+              label: "Claims paid",
+              value: "More than ₹2.06 lakh crore",
+            },
+          ],
+        },
+        {
+          heading: "Official pages",
+          paragraphs: [
+            "See eligibility, the notified crop, the last date, the premium and the application status on the official portal. The insurer, the crop and the last date can differ for each state and season. Do not treat an old season’s date as the current one.",
+          ],
+          items: [
+            "Official website: https://pmfby.gov.in/",
+            "Farmer application: Farmer Corner on the portal.",
+            "Mobile app: Crop Insurance app.",
+            "A complaint: the complaint and contact options on the portal, or the insurance company concerned.",
+          ],
+        },
+      ],
+      cautions: [
+        "The scheme is voluntary for every farmer. A farmer with a KCC or a crop loan can also opt out by the set process. Where an opt-out applies, it has to be given at the bank at least 7 days before the set time.",
+        "Only a notified crop in a notified area is insured. The last date changes with the state and the season. Keep the premium and application receipt.",
+        "Report a localised calamity, or a set post-harvest loss, within 72 hours. A yield shortfall in a standing crop across a wide area is assessed by a separate process.",
+        "A wrong crop, area or land detail can affect a claim. Avoid a double entry for the same field and crop. A claim is approved according to the assessment of the loss and the rules.",
+        "Not every loss is covered. A claim does not arise for theft, deliberate damage, war, riots and the other excluded risks that are set out.",
+      ],
     },
     "pm-poshan": {
       title: "PM POSHAN scheme",
