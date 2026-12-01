@@ -328,7 +328,7 @@ a:hover {
 }
 
 .yb-follow-card {
-  flex: 1;
+  flex: 0 0 auto;
   display: flex;
   flex-direction: column;
   padding: 0;
@@ -338,8 +338,16 @@ a:hover {
 .yb-follow-body {
   display: flex;
   flex-direction: column;
-  flex: 1;
   padding: 1rem 1.1rem 1.15rem;
+}
+
+.yb-follow-body > p {
+  margin-bottom: 0.7rem;
+}
+
+.yb-follow-body > .yb-follow-ministry {
+  margin-top: 0.15rem;
+  margin-bottom: 0;
 }
 
 .yb-follow-card h2 {

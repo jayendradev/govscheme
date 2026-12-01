@@ -88,7 +88,7 @@ export default async function HomePage() {
                 {t.reviewed} {formatReviewed(follow.reviewed, locale)}
               </p>
               <p>{follow.summary}</p>
-              <p className="yb-meta mt-auto mb-0">{follow.ministry}</p>
+              <p className="yb-meta yb-follow-ministry mb-0">{follow.ministry}</p>
               </div>
             </article>
           )}
