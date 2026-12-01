@@ -747,26 +747,135 @@ const en: LocalePack = {
     },
     "jan-dhan": {
       title: "Pradhan Mantri Jan Dhan Yojana",
-      ministry: "Ministry of Finance",
+      ministry: "Ministry of Finance, Department of Financial Services",
+      categoryLabel: "Finance",
+      pill: "Central scheme",
       summary:
-        "A basic savings account for a person who does not have a bank account. Money from government schemes can come straight into the account.",
+        "The Pradhan Mantri Jan Dhan Yojana began on 28 August 2014. A person without a bank account can open a basic savings account with no minimum balance. Eligible RuPay cards on accounts opened after 28 August 2018 carry accident cover up to ₹2 lakh. An overdraft of up to ₹10,000 is a bank credit facility, not a free grant.",
       benefits: [
-        "A basic account that can be opened with a zero balance.",
-        "A RuPay debit card.",
-        "Accident insurance and an overdraft linked to the account, subject to conditions. See the current limit in the bank’s information.",
+        "No minimum balance is required. A basic savings account without an account-opening fee, and a free RuPay debit card.",
+        "Accident cover up to ₹2 lakh on the RuPay card of an eligible account opened after 28 August 2018. Accounts opened earlier may still have the older cover of ₹1 lakh under the old conditions.",
+        "An overdraft of up to ₹10,000 on an eligible account. It is a bank credit facility. At least six months of satisfactory operation and the bank’s conditions apply. Generally one member in a family.",
       ],
       eligibility: [
-        "An Indian citizen who does not already have an account under this scheme.",
-        "A person generally opens one Jan Dhan account.",
-        "The bank branch states the separate conditions for a minor’s account.",
+        "An Indian citizen who does not already have a bank account. One person opens one basic Jan Dhan account.",
+        "There is no maximum age for opening the account. No minimum balance has to be kept.",
+        "A minor’s account can follow the bank’s ordinary rules and a separate process. The facilities of an adult account holder do not arrive automatically.",
       ],
-      documents: ["Aadhaar", "If there is no Aadhaar, an identity and address the bank accepts"],
+      documents: [
+        "If Aadhaar is available, the bank can open the account with Aadhaar e-KYC. Otherwise a voter card, PAN, passport, driving licence, MGNREGA job card or an NPR letter, where the bank accepts it.",
+        "A passport-size photograph and the bank’s account-opening form. The bank can ask for further KYC.",
+      ],
       steps: [
-        "Go to any bank branch or a banking correspondent.",
-        "Open the account with Aadhaar and add a mobile number.",
-        "To receive scheme money, keep the account linked to Aadhaar and DBT active.",
+        "Go to a nearby bank branch or a Bank Mitra. An online application is not required. Fill the Jan Dhan form and submit the KYC.",
+        "After verification the basic savings account is opened. The bank explains the RuPay card.",
+        "For government DBT, complete Aadhaar seeding and NPCI mapping separately. Opening the account does not bring the money of every scheme. Helplines: 1800 11 0001 and 1800 180 1111.",
       ],
-      officialName: "PMJDY",
+      officialName: "Jan Dhan portal",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Pradhan Mantri Jan Dhan Yojana is the Government of India’s financial-inclusion scheme. It began on 28 August 2014. The aim is to bring into banking the people who do not have a bank account.",
+            "An eligible person can open a basic savings bank account at a bank branch or through a banking correspondent, a Bank Mitra. The account does not require a minimum balance.",
+            "The account comes with a RuPay debit card, accident cover on set conditions, and an overdraft of up to ₹10,000 for an eligible account holder. Assistance from a government scheme can arrive in the same account by DBT when that scheme’s eligibility and payment conditions are met.",
+          ],
+        },
+        {
+          heading: "Accident cover",
+          paragraphs: [
+            "The cover is on the RuPay debit card and on the insurance rules. Opening the account does not by itself approve every claim. The card has to be active and the set conditions have to be met. A condition of at least one successful financial or non-financial transaction on the card in the 90 days before the date of the accident can apply.",
+          ],
+          table: [
+            { label: "Eligible account opened after 28 August 2018", value: "Accident cover up to ₹2 lakh on the RuPay card" },
+            { label: "Account opened before 28 August 2018", value: "The older cover of up to ₹1 lakh can apply under the old conditions" },
+          ],
+        },
+        {
+          heading: "The ₹10,000 overdraft",
+          paragraphs: [
+            "Under an overdraft an eligible account holder can withdraw more than the balance in the account. Under Jan Dhan this can be up to ₹10,000. It is not a free grant. The amount withdrawn has to be repaid to the bank on the set conditions. The bank makes the final decision on approval and on the amount available.",
+          ],
+          items: [
+            "The account has been operated satisfactorily for at least six months.",
+            "The bank’s eligibility and transaction conditions are met.",
+            "Generally one member of a family receives the facility.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The scheme is for Indian citizens who do not already have a bank account. A minor’s account can follow the bank’s ordinary rules and a separate process. A minor does not automatically receive the facilities of an adult Jan Dhan account holder.",
+          ],
+          items: [
+            "The applicant is an Indian citizen.",
+            "The applicant does not already have a bank account.",
+            "One person opens one basic Jan Dhan account.",
+            "There is no maximum age for opening the account.",
+            "No minimum balance has to be kept.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The account is opened with KYC. If Aadhaar is available, the bank can use Aadhaar e-KYC. If it is not, another official document the bank accepts can be used. The bank can ask for further information.",
+          ],
+          items: [
+            "An Aadhaar card or an Aadhaar number.",
+            "A voter card, PAN, passport or driving licence.",
+            "An MGNREGA job card, or a letter issued by the National Population Register.",
+            "A passport-size photograph and the bank’s account-opening form.",
+          ],
+        },
+        {
+          heading: "How to open the account",
+          paragraphs: ["This scheme does not require an online application. Go to a nearby bank branch or an authorised Bank Mitra."],
+          items: [
+            "Choose a public or private bank branch, or a Bank Mitra.",
+            "Take the Pradhan Mantri Jan Dhan Yojana account-opening form.",
+            "Enter the name, address, date of birth, mobile number and the other particulars asked for.",
+            "Submit Aadhaar or another valid proof of identity and address.",
+            "The bank checks the KYC.",
+            "After the check, the basic savings account is opened. The bank explains the account and the issue of the RuPay card.",
+          ],
+        },
+        {
+          heading: "Aadhaar and DBT",
+          paragraphs: [
+            "For DBT from a government scheme, Aadhaar seeding and NPCI mapping on the account should be in order. At the branch, fill the Aadhaar-seeding or DBT-linking form, give the Aadhaar and the account particulars, and confirm both statuses with the bank.",
+            "Opening the account and receiving government DBT are two different steps. A Jan Dhan account does not by itself bring the money of every government scheme. That scheme’s eligibility also has to be met, and the account has to be entered correctly for the payment.",
+          ],
+        },
+        {
+          heading: "Which schemes can pay into the account",
+          paragraphs: [
+            "If the person is eligible and the account is entered correctly, a Jan Dhan account can be used for these payments. The list is a set of examples. The money arrives only when that scheme’s own eligibility is met.",
+          ],
+          items: [
+            "Pradhan Mantri Kisan Samman Nidhi.",
+            "An eligible subsidy under the Pradhan Mantri Ujjwala Yojana.",
+            "A social-security pension.",
+            "A scholarship.",
+            "MGNREGA wages.",
+            "Other eligible government DBT.",
+            "The account can also be used to enrol in PMJJBY, PMSBY and the Atal Pension Yojana.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Jan Dhan portal: https://www.pmjdy.gov.in/",
+            "Department of Financial Services: https://www.financialservices.gov.in/",
+            "Toll-free: 1800 11 0001",
+            "Toll-free: 1800 180 1111",
+          ],
+        },
+      ],
+      cautions: [
+        "The ₹2 lakh accident cover is on the RuPay card of an eligible account opened after 28 August 2018, and it follows the insurance conditions. Accounts opened earlier can have the older cover of ₹1 lakh. Opening the account does not create every claim.",
+        "The ₹10,000 overdraft is not free money. It is a bank credit facility. The amount has to be repaid, and the bank decides the approval.",
+        "Open the account at a bank branch or with a Bank Mitra. Do not enter Aadhaar on a private site. Do not pay anyone in the name of the scheme.",
+      ],
     },
     "atal-pension": {
       title: "Atal Pension Yojana",

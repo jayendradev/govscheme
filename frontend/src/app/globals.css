@@ -682,6 +682,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-mukhyamantri-samuhik-vivah"]),
 .yb-art:has(img[src*="scheme-up-nirashrit-mahila-pension"]),
 .yb-art:has(img[src*="scheme-baba-saheb-ambedkar-rojgar"]),
+.yb-art:has(img[src*="scheme-jan-dhan"]),
 .yb-art:has(img[src*="scheme-delimitation-women-reservation"]) {
   height: auto;
   aspect-ratio: 1024 / 576;
@@ -708,6 +709,7 @@ a:hover {
 .yb-art img[src*="scheme-mukhyamantri-samuhik-vivah"],
 .yb-art img[src*="scheme-up-nirashrit-mahila-pension"],
 .yb-art img[src*="scheme-baba-saheb-ambedkar-rojgar"],
+.yb-art img[src*="scheme-jan-dhan"],
 .yb-art img[src*="scheme-delimitation-women-reservation"],
 .yb-art img[src*="scheme-atal-pension"] {
   width: 100%;
