@@ -1017,27 +1017,107 @@ const en: LocalePack = {
       ],
     },
     "pm-surya-ghar": {
-      title: "PM Surya Ghar — free electricity scheme",
+      title: "PM Surya Ghar — Muft Bijli Yojana",
       ministry: "Ministry of New and Renewable Energy",
+      categoryLabel: "Energy",
+      pill: "Central scheme",
       summary:
-        "Central assistance for putting solar panels on a house roof. Reducing the electricity bill, and selling extra power, is tied to the state’s electricity department.",
+        "The PM Surya Ghar Muft Bijli Yojana began in February 2024. The aim is rooftop solar on one crore homes. In general states the central subsidy is at most ₹78,000 for 3 kilowatts or more. It is ₹30,000 for 1 kilowatt and ₹60,000 for 2 kilowatts. The target is to meet a household need of up to 300 units a month from solar generation. The relief depends on what the system generates and what the home uses.",
       benefits: [
-        "A subsidy for a rooftop solar system, according to capacity.",
-        "The application and the choice of vendor happen on the national portal.",
-        "The current subsidy slab is the rate published on the portal. The amount there is final.",
+        "In general states, ₹30,000 for 1 kilowatt, ₹60,000 for 2 kilowatts, and at most ₹78,000 for 3 kilowatts or more.",
+        "The subsidy goes to the bank account after installation and verification. The application is on pmsuryaghar.gov.in.",
+        "The power is used in the home. Surplus power can go to the grid under net metering and the DISCOM’s rules.",
       ],
       eligibility: [
-        "An Indian citizen who can install the system on the roof of their own house.",
-        "The home electricity connection must be active.",
-        "The portal sets the conditions for one house.",
+        "An Indian citizen whose home has a valid domestic electricity connection from the local DISCOM.",
+        "There is space on the roof, or permission to use it. The system meets the set technical standards.",
+        "Registration on the national portal and installation by a listed vendor. Uttar Pradesh is in the general category.",
       ],
-      documents: ["Electricity bill", "Aadhaar", "Bank account", "Proof of roof ownership or permission, if asked for"],
+      documents: [
+        "The electricity consumer number, the bill, a mobile number and a bank account.",
+        "Aadhaar or another identity, and the bank and identity verification needed for the subsidy.",
+        "Permission to use the roof if the applicant is not the owner.",
+      ],
       steps: [
-        "Register on pmsuryaghar.gov.in.",
-        "Choose a vendor listed on the portal. Do not pay an advance to an outside agent.",
-        "After installation and inspection, the subsidy comes into the account. See the status on the portal.",
+        "On pmsuryaghar.gov.in, choose the state and the DISCOM and register with the consumer number and mobile number. Complete the application and the technical approval.",
+        "Have a listed vendor install the system to the standard. Apply for net metering. Let the DISCOM finish inspection and commissioning.",
+        "Enter the bank particulars on the portal. After verification the eligible subsidy goes to the account.",
       ],
       officialName: "PM Surya Ghar",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "PM Surya Ghar: Muft Bijli Yojana is a scheme of the central government. It began in February 2024. The aim is rooftop solar on one crore homes and some relief in the electricity bill.",
+            "An eligible domestic consumer receives a central subsidy for rooftop solar. In general states the ceiling is ₹78,000 for 3 kilowatts or more.",
+            "The power is used in the home. Surplus power can go to the grid under the local DISCOM’s rules and net metering.",
+          ],
+        },
+        {
+          heading: "How much subsidy",
+          paragraphs: [
+            "This rate is for general states and union territories. Above 3 kilowatts the ceiling is still ₹78,000. Uttar Pradesh is in the general category, so this rate applies there.",
+            "The rate is different in Uttarakhand, Himachal Pradesh, Jammu and Kashmir, Ladakh and the northeastern states. Check the final amount on pmsuryaghar.gov.in.",
+          ],
+          table: [
+            { label: "1 kilowatt", value: "₹30,000" },
+            { label: "2 kilowatts", value: "₹60,000" },
+            { label: "3 kilowatts", value: "₹78,000" },
+            { label: "More than 3 kilowatts", value: "At most ₹78,000" },
+          ],
+        },
+        {
+          heading: "The bill and 300 units",
+          paragraphs: [
+            "Solar generation at home can reduce the power bought from the grid. The scheme’s aim is to enable a family to meet a need of up to 300 units a month from solar generation.",
+            "Three hundred units is the target of meeting the home’s electricity need from solar generation. The relief depends on what the system generates and what the household uses. Surplus power can go to the grid under net metering and the DISCOM’s rules in force. The subsidy goes to the bank account after installation and verification.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "The applicant is an Indian citizen.",
+            "The home has a valid domestic electricity connection from the local DISCOM.",
+            "There is space on the roof for the system, or permission to use the roof.",
+            "The system is installed to the scheme’s technical standards.",
+            "For the subsidy, registration on the national portal and installation by a listed vendor are required.",
+            "The connection also meets the scheme’s other conditions.",
+          ],
+        },
+        {
+          heading: "Documents",
+          items: [
+            "The electricity consumer number and the electricity bill.",
+            "Aadhaar or another identity that is needed.",
+            "Bank-account particulars and a mobile number.",
+            "Bank and identity verification for the subsidy.",
+            "Permission to use the roof if the applicant is not the owner.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Open pmsuryaghar.gov.in.",
+            "Choose the state and the DISCOM and register with the consumer number and mobile number.",
+            "Submit the application and complete the technical approval.",
+            "Choose a vendor listed on the portal.",
+            "Have the rooftop solar installed to the set standards.",
+            "After installation, apply for net metering.",
+            "Let the DISCOM finish inspection and commissioning.",
+            "Enter the bank account and the required particulars on the portal.",
+            "After verification the eligible subsidy goes to the bank account.",
+          ],
+        },
+        {
+          heading: "Official page",
+          items: ["National portal: https://pmsuryaghar.gov.in/"],
+        },
+      ],
+      cautions: [
+        "₹78,000 is not a fixed sum for every system. In general states it is the maximum subsidy for 3 kilowatts or more. One kilowatt is ₹30,000 and two kilowatts are ₹60,000.",
+        "Three hundred units is the target of meeting the electricity need from solar generation. The relief depends on what the system generates and what the home uses.",
+        "Have the system installed only by a vendor listed on pmsuryaghar.gov.in. Do not pay an advance in the name of the subsidy.",
+      ],
     },
     "jal-jeevan": {
       title: "Jal Jeevan Mission",

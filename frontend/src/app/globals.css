@@ -695,6 +695,12 @@ a:hover {
   min-height: 0;
 }
 
+.yb-art:has(img[src*="scheme-pm-surya-ghar"]) {
+  height: auto;
+  aspect-ratio: 1024 / 577;
+  min-height: 0;
+}
+
 .yb-art img[src*="scheme-pm-kisan"],
 .yb-art img[src*="scheme-pmay-gramin"],
 .yb-art img[src*="scheme-pmay-urban"],
@@ -711,7 +717,8 @@ a:hover {
 .yb-art img[src*="scheme-baba-saheb-ambedkar-rojgar"],
 .yb-art img[src*="scheme-jan-dhan"],
 .yb-art img[src*="scheme-delimitation-women-reservation"],
-.yb-art img[src*="scheme-atal-pension"] {
+.yb-art img[src*="scheme-atal-pension"],
+.yb-art img[src*="scheme-pm-surya-ghar"] {
   width: 100%;
   height: 100%;
   object-fit: contain;
