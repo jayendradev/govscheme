@@ -55,6 +55,11 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`,
           }}
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `document.addEventListener("pointerdown",function(event){var menu=document.querySelector(".yb-lang");if(!menu||!menu.open)return;var target=event.target;if(target&&target.closest&&target.closest(".yb-lang summary"))return;menu.open=false;});document.addEventListener("keydown",function(event){if(event.key!=="Escape")return;var menu=document.querySelector(".yb-lang");if(menu)menu.open=false;});`,
+          }}
+        />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="manifest" href="/manifest.json" />
       </head>
