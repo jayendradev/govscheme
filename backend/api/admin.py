@@ -2,7 +2,7 @@ import urllib.request
 from pathlib import Path
 
 from django.conf import settings
-from django.contrib import admin
+from django.contrib import admin, messages
 from django.utils.html import format_html
 
 from .models import Scheme
@@ -129,9 +129,9 @@ def preview(obj, kind: str):
 
 @admin.register(Scheme)
 class SchemeAdmin(admin.ModelAdmin):
-    list_display = ("title", "level", "state_name", "category_label", "reviewed", "featured")
-    list_editable = ("featured",)
+    list_display = ("title", "level", "state_name", "category_label", "reviewed", "hero_label")
     list_filter = ("level", "category", "featured")
+    actions = ("make_hero",)
     search_fields = ("title", "summary", "ministry", "state_name", "primary_keyword", "primary_keyword_en", "primary_keyword_mr")
     prepopulated_fields = {"slug": ("title",)}
     readonly_fields = ("image_preview",)
@@ -141,6 +141,22 @@ class SchemeAdmin(admin.ModelAdmin):
         ("आधिकारिक", {"description": "हीरो कार्ड होम के बड़े कार्ड पर यह योजना दिखाता है। एक समय एक ही योजना पर टिक रखें।", "fields": ("official_name", "official_url", "reviewed", "featured")}),
         *SEO_FIELDSETS,
     )
+
+    @admin.display(description="हीरो कार्ड")
+    def hero_label(self, obj):
+        if obj.featured:
+            return format_html('<strong style="color:#1b7a34">हाँ</strong>')
+        return "नहीं"
+
+    @admin.action(description="चुनी हुई योजना को हीरो कार्ड बनाएँ")
+    def make_hero(self, request, queryset):
+        scheme = queryset.first()
+        if queryset.count() != 1 or scheme is None:
+            self.message_user(request, "हीरो कार्ड के लिए सूची में से एक ही योजना चुनें।", level=messages.WARNING)
+            return
+        Scheme.objects.exclude(pk=scheme.pk).update(featured=False)
+        Scheme.objects.filter(pk=scheme.pk).update(featured=True)
+        self.message_user(request, f"«{scheme.title}» अब होम का हीरो कार्ड है। होम लगभग एक मिनट में बदलेगा।")
 
     @admin.display(description="वर्तमान चित्र")
     def image_preview(self, obj):
