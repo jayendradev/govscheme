@@ -121,6 +121,15 @@ class Exam(SeoFields, models.Model):
 
 
 class Headline(models.Model):
+    SIDE = "side"
+    HERO1 = "hero1"
+    HERO2 = "hero2"
+    SLOT_CHOICES = [
+        (SIDE, "सुर्खियों में"),
+        (HERO1, "हीरो कार्ड 1"),
+        (HERO2, "हीरो कार्ड 2"),
+    ]
+
     title = models.CharField("शीर्षक", max_length=300)
     note = models.TextField("एक पंक्ति")
     href = models.CharField(
@@ -133,6 +142,13 @@ class Headline(models.Model):
     title_mr = models.CharField("शीर्षक (मराठी)", max_length=300, blank=True)
     note_mr = models.TextField("एक पंक्ति (मराठी)", blank=True)
     position = models.PositiveIntegerField("क्रम", default=0, help_text="छोटा नंबर सूची में ऊपर दिखता है।")
+    slot = models.CharField(
+        "कहाँ दिखाएँ",
+        max_length=12,
+        choices=SLOT_CHOICES,
+        default=SIDE,
+        help_text="हीरो कार्ड 1 होम का बड़ा ऊपर वाला कार्ड है। हीरो कार्ड 2 उसके ठीक नीचे वाला कार्ड है। लिंक किसी योजना का हो, जैसे /yojana/pm-kisan/।",
+    )
     visible = models.BooleanField("दिखाएँ", default=True)
 
     class Meta:

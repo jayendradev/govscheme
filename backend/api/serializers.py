@@ -51,7 +51,7 @@ class HeadlineSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Headline
-        fields = ["title", "note", "href", "titleEn", "noteEn", "titleMr", "noteMr", "position"]
+        fields = ["title", "note", "href", "titleEn", "noteEn", "titleMr", "noteMr", "position", "slot"]
 
 
 class ExamSerializer(serializers.ModelSerializer):

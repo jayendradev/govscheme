@@ -50,9 +50,16 @@ export default async function HomePage() {
     );
   const catalog = await loadCatalog();
   const headlines = await loadHeadlines(locale);
-  const events = headlines ?? t.currentEvents.items;
-  const lead = featuredScheme(catalog);
-  const follow = findScheme(catalog, "ayushman-bharat");
+  const events = (headlines ?? t.currentEvents.items.map((item) => ({ ...item, slot: "side" as const }))).filter(
+    (item) => item.slot !== "hero1" && item.slot !== "hero2",
+  );
+  const schemeFromHref = (path: string) => {
+    const slug = path.match(/^\/yojana\/([^/]+)\/?$/)?.[1];
+    return slug ? findScheme(catalog, slug) : undefined;
+  };
+  const lead = schemeFromHref(headlines?.find((item) => item.slot === "hero1")?.href || "") || featuredScheme(catalog);
+  const follow =
+    schemeFromHref(headlines?.find((item) => item.slot === "hero2")?.href || "") || findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
 
   return (

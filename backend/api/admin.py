@@ -167,14 +167,20 @@ class SchemeAdmin(admin.ModelAdmin):
 
 @admin.register(Headline)
 class HeadlineAdmin(admin.ModelAdmin):
-    list_display = ("title", "href", "position", "visible")
+    list_display = ("title", "slot", "href", "position", "visible")
     list_editable = ("position", "visible")
     list_display_links = ("title",)
+    radio_fields = {"slot": admin.HORIZONTAL}
     search_fields = ("title", "note", "title_en", "title_mr")
     ordering = ("position", "id")
     fieldsets = (
-        (None, {"fields": ("title", "note", "href", "position", "visible")}),
+        (None, {"fields": ("slot", "title", "note", "href", "position", "visible")}),
         ("English", {"fields": ("title_en", "note_en"), "classes": ("collapse",)}),
         ("मराठी", {"fields": ("title_mr", "note_mr"), "classes": ("collapse",)}),
     )
+
+    def save_model(self, request, obj, form, change):
+        super().save_model(request, obj, form, change)
+        if obj.slot in (Headline.HERO1, Headline.HERO2):
+            Headline.objects.filter(slot=obj.slot).exclude(pk=obj.pk).update(slot=Headline.SIDE)
 
