@@ -160,8 +160,8 @@ const hi: Copy = {
         href: "/yojana/pm-viksit-bharat-rozgar/",
       },
       {
-        title: "पीएम-सेतु",
-        note: "1,000 सरकारी आईटीआई के उन्नयन के लिए ₹60,000 करोड़। इनमें 200 हब और 800 स्पोक आईटीआई हैं।",
+        title: "पीएम-सेतु योजना",
+        note: "पाँच वर्षों में 1,000 सरकारी आईटीआई के उन्नयन के लिए ₹60,000 करोड़। 200 हब और 800 स्पोक। यह नकद सहायता नहीं है।",
         href: "/yojana/pm-setu/",
       },
       {
@@ -429,7 +429,7 @@ const en: Copy = {
       },
       {
         title: "PM-SETU",
-        note: "₹60,000 crore to upgrade 1,000 government ITIs, as 200 hub ITIs and 800 spoke ITIs.",
+        note: "₹60,000 crore over five years to upgrade 1,000 government ITIs: 200 hubs and 800 spokes. This is not a cash transfer.",
         href: "/yojana/pm-setu/",
       },
       {
@@ -696,8 +696,8 @@ const mr: Copy = {
         href: "/yojana/pm-viksit-bharat-rozgar/",
       },
       {
-        title: "पीएम-सेतू",
-        note: "1,000 सरकारी आयटीआयच्या उन्नतीसाठी ₹60,000 कोटी. यात 200 हब आणि 800 स्पोक आयटीआय आहेत.",
+        title: "पीएम-सेतू योजना",
+        note: "पाच वर्षांत 1,000 सरकारी आयटीआयच्या उन्नतीसाठी ₹60,000 कोटी. 200 हब आणि 800 स्पोक. ही रोख मदत नाही.",
         href: "/yojana/pm-setu/",
       },
       {

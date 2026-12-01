@@ -127,12 +127,23 @@ a:hover {
   display: grid;
   place-items: center;
   flex: 0 0 42px;
-  background: linear-gradient(160deg, var(--yb-saffron), #b85a12);
-  color: #1a1208;
-  font-weight: 700;
+  background: linear-gradient(
+    to bottom,
+    var(--yb-saffron) 0 34%,
+    var(--yb-white) 34% 66%,
+    var(--yb-green) 66% 100%
+  );
+  color: #14210f;
+  font-weight: 800;
   font-size: 0.95rem;
   letter-spacing: 0;
   text-decoration: none;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.16);
+}
+
+.yb-mark:hover {
+  color: #14210f;
 }
 
 .yb-brand small {
@@ -690,6 +701,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-fasal-bima"]),
 .yb-art:has(img[src*="scheme-mudra"]),
 .yb-art:has(img[src*="scheme-pm-viksit-bharat-rozgar"]),
+.yb-art:has(img[src*="scheme-pm-setu"]),
 .yb-art:has(img[src*="scheme-jan-dhan"]),
 .yb-art:has(img[src*="scheme-ladli-behna"]),
 .yb-art:has(img[src*="scheme-delimitation-women-reservation"]) {
@@ -732,6 +744,7 @@ a:hover {
 .yb-art img[src*="scheme-fasal-bima"],
 .yb-art img[src*="scheme-mudra"],
 .yb-art img[src*="scheme-pm-viksit-bharat-rozgar"],
+.yb-art img[src*="scheme-pm-setu"],
 .yb-art img[src*="scheme-jan-dhan"],
 .yb-art img[src*="scheme-ladli-behna"],
 .yb-art img[src*="scheme-delimitation-women-reservation"],

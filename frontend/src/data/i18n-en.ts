@@ -6199,28 +6199,249 @@ const en: LocalePack = {
       ],
     },
     "pm-setu": {
-      "title": "PM-SETU",
-      "ministry": "Ministry of Skill Development and Entrepreneurship",
-      "summary": "₹60,000 crore to upgrade 1,000 government ITIs, as 200 hub ITIs and 800 spoke ITIs.",
-      "benefits": [
-        "₹60,000 crore to upgrade 1,000 government ITIs.",
-        "Of these, 200 are hub ITIs and 800 are spoke ITIs.",
-        "This does not send a separate cash instalment to a trainee. The upgrade is of the institute."
+      title: "PM-SETU",
+      ministry: "Ministry of Skill Development and Entrepreneurship",
+      categoryLabel: "Education",
+      pill: "Central scheme",
+      summary: "₹60,000 crore over five years to upgrade 1,000 government ITIs, as 200 hubs and 800 spokes. The training target is about 20 lakh young people. This is not a cash transfer.",
+      benefits: [
+        "Modern machines, laboratories, smart classrooms and industry-focused courses in selected government ITIs.",
+        "1,000 institutes: 200 hubs and 800 spokes. Five National Skill Training Institutes will also be upgraded.",
+        "₹60,000 crore is the outlay for upgrading institutes. It is not cash paid into a young person’s account.",
       ],
-      "eligibility": [
-        "Government ITIs chosen under the scheme.",
-        "A young person’s separate form does not send this outlay into that person’s account."
+      eligibility: [
+        "The benefit is for selected government ITIs, their students and trainers, and five NSTIs.",
+        "Not every government ITI is included automatically. Selection follows the state or Union Territory process.",
+        "Training follows the institute’s ordinary admission process. There is no separate personal application for the ₹60,000 crore.",
       ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "Training continues through the trainee’s own ITI."
+      documents: [
+        "PM-SETU does not have one uniform list of personal documents.",
+        "ITI admission usually asks for identity, education certificates, a photograph and whatever the state notification requires. Check that notification for the final list.",
       ],
-      "steps": [
-        "Read the description on the Press Information Bureau release.",
-        "Ask the institute or the state skill department whether your ITI is on the hub or spoke list.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Read the scheme at https://pm-setu.skillindiadigital.gov.in/.",
+        "Ask the state skill department, the ITI directorate or the principal whether the institute is a selected hub or spoke.",
+        "Take admission through the institute’s ordinary process. Do not pay an agent in the name of the scheme.",
       ],
-      "officialName": "PM-SETU"
+      officialName: "PM-SETU",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The full name is Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs. It belongs to the Ministry of Skill Development and Entrepreneurship. The Union government approved it on 7 May 2025. The Prime Minister launched it in New Delhi on 4 October 2025.",
+            "The aim is to develop government Industrial Training Institutes with current technology and the needs of industry, so that young people have a better chance of a job or self-employment after training.",
+            "The scheme rests on a partnership between government institutes and industry. Industry is expected to help improve courses, machinery, laboratories and how institutes are run.",
+            "It does not send money to a person’s bank account. The main benefit is better training, modern machines, new courses and a link with industry at the government ITIs that are selected.",
+          ],
+        },
+        {
+          heading: "Main aims",
+          items: [
+            "Modernise 1,000 government ITIs.",
+            "Skill training matched to what industry needs.",
+            "Modern machines, tools and laboratories.",
+            "Smart classrooms and digital teaching material.",
+            "Job-focused courses in new and emerging fields.",
+            "Cooperation between industry and training institutes.",
+            "Better technical and teaching capacity among trainers.",
+            "Stronger employability and practical skill among young people.",
+          ],
+        },
+        {
+          heading: "The ₹60,000 crore outlay",
+          paragraphs: [
+            "The outlay over five years is ₹60,000 crore. The Centre does not provide the whole amount. State governments and industry partners also contribute. The money is for upgrading institutes and the training system, not a payment to one young person.",
+          ],
+          table: [
+            {
+              label: "Central government",
+              value: "₹30,000 crore",
+            },
+            {
+              label: "State governments",
+              value: "₹20,000 crore",
+            },
+            {
+              label: "Industry partners",
+              value: "₹10,000 crore",
+            },
+            {
+              label: "Total outlay",
+              value: "₹60,000 crore",
+            },
+          ],
+        },
+        {
+          heading: "200 hub ITIs",
+          paragraphs: [
+            "The 1,000 government ITIs will be developed on a hub and spoke model. Two hundred hub ITIs are to become the main institutes for modern skill training.",
+          ],
+          items: [
+            "Modern machinery and tools.",
+            "Advanced laboratories.",
+            "Smart classrooms.",
+            "Digital training material.",
+            "New industry-focused courses.",
+            "Advanced training for trainers.",
+            "Cooperation with industry.",
+          ],
+        },
+        {
+          heading: "800 spoke ITIs",
+          paragraphs: [
+            "Eight hundred spoke ITIs will be linked to the hub institutes. The aim is to carry better skill training to young people in the surrounding areas.",
+            "Quality, equipment and courses at these institutes are also to be improved to match what industry needs.",
+          ],
+        },
+        {
+          heading: "Five NSTIs",
+          paragraphs: [
+            "A second part raises the capacity of five National Skill Training Institutes. The plan is to develop National Centres of Excellence for Skilling for particular sectors. The aim is to train trainers in current technology and better teaching methods.",
+          ],
+          items: [
+            "NSTI Bhubaneswar.",
+            "NSTI Chennai.",
+            "NSTI Hyderabad.",
+            "NSTI Kanpur.",
+            "NSTI Ludhiana.",
+          ],
+        },
+        {
+          heading: "What a young person gets",
+          paragraphs: [
+            "Young people receive better facilities at the institute, not a direct cash payment. Admission or training at an ITI does not guarantee a job. The chance depends on skill, the course, vacancies and the employer’s selection.",
+          ],
+          items: [
+            "Practical training on new machines and tools.",
+            "Courses in new and emerging fields that industry is asking for.",
+            "Smart classrooms and digital training material.",
+            "Practice in modern laboratories.",
+            "Training with industry partners.",
+            "A better chance of apprenticeship on eligible courses.",
+            "Career counselling, placement support and employment-related services.",
+          ],
+        },
+        {
+          heading: "Who is covered",
+          paragraphs: [
+            "This is mainly a scheme to upgrade government ITIs and skill-training institutes. No person receives the ₹60,000 crore as direct financial help.",
+          ],
+          items: [
+            "Government ITIs selected for the scheme.",
+            "Students of selected hub and spoke ITIs.",
+            "Eligible young people who join a new or upgraded course.",
+            "Trainers, according to the needs of training and the institute.",
+            "The five included NSTIs and their trainer-training programmes.",
+          ],
+        },
+        {
+          heading: "Does a student apply separately",
+          paragraphs: [
+            "A student does not file a separate personal application for the ₹60,000 crore institutional upgrade. To train at an ITI that is being upgraded, complete that institute’s and that course’s ordinary admission process.",
+          ],
+          items: [
+            "Whether the chosen ITI is selected under the scheme.",
+            "Whether it is a hub or a spoke.",
+            "Whether the trade or course is available.",
+            "The education and age conditions.",
+            "The length of training and the last date for admission.",
+            "Whether practical training and apprenticeship are provided.",
+          ],
+        },
+        {
+          heading: "Papers for admission",
+          paragraphs: [
+            "There is no single personal document list for PM-SETU. Ordinary ITI admission can ask for the papers below, according to the state or the institute. Check the state’s ITI admission notification for the final list.",
+          ],
+          items: [
+            "Aadhaar or another identity proof.",
+            "Education certificates and mark sheets.",
+            "A passport-size photograph.",
+            "Proof of residence, where required.",
+            "A caste certificate, if a reservation benefit is claimed.",
+            "A disability certificate, where it applies.",
+            "A mobile number and an email address.",
+          ],
+        },
+        {
+          heading: "How to find a selected ITI",
+          paragraphs: [
+            "An institute can be selected before every new facility is actually running. Confirm the current position with the institute.",
+          ],
+          items: [
+            "Open https://pm-setu.skillindiadigital.gov.in/ and read the information that is available on institutes.",
+            "Contact the state skill-development department or the ITI directorate.",
+            "Ask the principal or office of the government ITI whether it has been selected as a hub or a spoke.",
+            "Take new-course and admission details from that institute.",
+          ],
+        },
+        {
+          heading: "Role of states and industry",
+          paragraphs: [
+            "The scheme is being carried out with the Centre, the states and industry partners. Selected ITI clusters are also to be managed through a special purpose vehicle with industry partners.",
+          ],
+          items: [
+            "States identify suitable government ITIs, prepare the upgrade plan, coordinate with industry partners, and watch quality and progress.",
+            "Industry partners contribute to modernisation, identify machinery and technical needs, help build courses, and connect training with jobs.",
+          ],
+        },
+        {
+          heading: "Period and target",
+          paragraphs: [
+            "The scheme runs for five years. The aim is to prepare young people for work through modern facilities and industry-focused courses. About 20 lakh young people is a training target, not a payment to one person.",
+          ],
+          table: [
+            {
+              label: "Ministry",
+              value: "Ministry of Skill Development and Entrepreneurship",
+            },
+            {
+              label: "Total outlay",
+              value: "₹60,000 crore",
+            },
+            {
+              label: "Period",
+              value: "5 years",
+            },
+            {
+              label: "Government ITIs",
+              value: "1,000",
+            },
+            {
+              label: "Hub ITIs",
+              value: "200",
+            },
+            {
+              label: "Spoke ITIs",
+              value: "800",
+            },
+            {
+              label: "NSTIs",
+              value: "5",
+            },
+            {
+              label: "Training target",
+              value: "About 20 lakh young people",
+            },
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "PM-SETU portal: https://pm-setu.skillindiadigital.gov.in/",
+            "Ministry of Skill Development and Entrepreneurship: https://www.msde.gov.in/",
+            "Press Information Bureau: https://www.pib.gov.in/",
+            "Directorate General of Training: https://dgt.gov.in/",
+            "For a selected ITI, new courses and whether training is available, ask the state skill department or that government ITI.",
+          ],
+        },
+      ],
+      cautions: [
+        "This is not personal cash assistance or a scholarship. ₹60,000 crore is the outlay for upgrading institutes and the skill-training system.",
+        "1,000 government ITIs are proposed: 200 hubs and 800 spokes. Five NSTIs will also be upgraded. Do not assume every government ITI is included.",
+        "Admission follows the ordinary state or institute process. Completing training does not guarantee a job.",
+        "Do not pay an agent to arrange admission or a benefit in the name of the scheme.",
+      ],
     },
     "tdip": {
       "title": "TDIP",
