@@ -1317,30 +1317,139 @@ const en: LocalePack = {
     },
     "kanya-sumangala": {
       title: "Mukhyamantri Kanya Sumangala Yojana",
-      ministry: "Government of Uttar Pradesh, Women Welfare",
+      ministry: "Department of Women and Child Development, Government of Uttar Pradesh",
+      categoryLabel: "Women and children",
+      pill: "State scheme",
       summary:
-        "Financial assistance in stages for a girl in Uttar Pradesh, from birth through graduation. See each stage’s amount and conditions on the official portal.",
+        "The Mukhyamantri Kanya Sumangala Yojana began on 1 April 2019. From the financial year 2024-25 an eligible girl can receive ₹25,000 in six stages, from birth to higher education. Earlier the total was ₹15,000. Each stage is paid separately, through PFMS, after verification.",
       benefits: [
-        "Assistance at set stages such as birth, immunisation, school admission and further study.",
-        "The amount goes to the girl or the guardian’s account, after that stage is verified.",
+        "₹25,000 in six stages: ₹5,000 at birth, ₹2,000 for full immunisation up to one year, ₹3,000 in class 1, ₹3,000 in class 6, ₹5,000 in class 9, and ₹7,000 on admission to a degree or a recognised diploma of at least two years.",
+        "The amount is not paid all at once. Each stage is paid when that stage’s conditions are met.",
+        "From the financial year 2024-25 the assistance per girl was raised from ₹15,000 to ₹25,000.",
       ],
       eligibility: [
-        "A girl resident of Uttar Pradesh.",
-        "The family income limit, and the study or health condition of the stage, are written on the portal.",
-        "The benefit of one stage is not a guarantee of the next. Each stage is verified separately.",
+        "The family is permanently resident in Uttar Pradesh and has proof of residence. Annual income is not more than ₹3 lakh.",
+        "A family can receive the benefit for at most two daughters, and the family has at most two children. For the birth stage, the girl was born on or after 1 April 2019.",
+        "A third daughter can also be eligible under the rules when the second delivery is of twins, or when the first delivery is one daughter and the second is twin daughters. A legally adopted orphan girl, counted with biological daughters, can take the number of eligible girls to at most two.",
       ],
       documents: [
-        "Aadhaar of the girl and of the parents",
-        "Proof of birth",
-        "Bank account",
-        "The marksheet or immunisation record for that stage",
+        "Proof of residence in Uttar Pradesh, Aadhaar of a parent or guardian, a bank passbook and a mobile number.",
+        "A death certificate if the mother or the father is not alive. The girl’s Aadhaar, where that stage requires it.",
+        "By stage: a birth-certificate number, an immunisation card, school-admission proof or a unique ID, and for higher education a marksheet, the institution’s ID and the admission-fee receipt.",
       ],
       steps: [
-        "See the open stage and the last date on mksy.up.gov.in.",
-        "Fill the application through an anganwadi or the portal.",
-        "See the reason for a rejection online and correct the documents.",
+        "On mksy.up.gov.in, open Citizen Services. For a first visit, register, verify the mobile number with the OTP, and add the girl’s particulars after login.",
+        "Choose the current stage, upload the papers and a recent photograph, submit the application and keep the application number.",
+        "See the status on the same portal. After approval the amount goes to the account through PFMS. If a parent applies, the mother’s account has priority. An adult girl applying herself can apply only for the sixth stage.",
       ],
       officialName: "Kanya Sumangala portal",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Mukhyamantri Kanya Sumangala Yojana is a scheme of the Government of Uttar Pradesh. It is meant to encourage the birth of daughters, improve their health and education, and give a family financial help for a daughter’s future.",
+            "It began on 1 April 2019. An eligible girl earlier received ₹15,000 in all. From the financial year 2024-25 the amount was raised to ₹25,000 per girl.",
+            "The assistance runs in six stages, from birth to higher education. The amount for a stage goes to the bank account when that stage’s conditions are met. The six stages are not paid together.",
+          ],
+        },
+        {
+          heading: "The six stages",
+          paragraphs: [
+            "Each stage is verified on its own. Approval of one stage does not open the next stage by itself.",
+          ],
+          table: [
+            { label: "First stage", value: "Birth on or after 1 April 2019 — ₹5,000" },
+            { label: "Second stage", value: "Full immunisation up to one year — ₹2,000" },
+            { label: "Third stage", value: "Admission to class 1 — ₹3,000" },
+            { label: "Fourth stage", value: "Admission to class 6 — ₹3,000" },
+            { label: "Fifth stage", value: "Admission to class 9 — ₹5,000" },
+            { label: "Sixth stage", value: "After class 10 or 12, admission to a degree, or to a recognised diploma of at least two years — ₹7,000" },
+            { label: "Total", value: "Six stages — ₹25,000" },
+          ],
+        },
+        {
+          heading: "Purpose",
+          items: [
+            "A more positive view of the birth of daughters.",
+            "Help in checking female foeticide and discrimination against girls.",
+            "Encouragement of immunisation and health.",
+            "Encouragement to continue school and higher education.",
+            "Help in checking practices such as child marriage.",
+            "A chance for a girl to become self-reliant.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "The family is permanently resident in Uttar Pradesh and has proof of residence there.",
+            "The family’s annual income is not more than ₹3 lakh.",
+            "A family can receive the benefit for at most two daughters.",
+            "The family has at most two children.",
+            "For the first stage, the birth stage, the girl was born on or after 1 April 2019.",
+            "The immunisation, school-admission or higher-education condition of that stage is met.",
+          ],
+          paragraphs: [
+            "If the second delivery is of twins and one or both are girls, a third daughter can also receive the benefit under the rules. If the first delivery is one daughter and the second is twin daughters, all three can be eligible. A legally adopted orphan girl, counted with biological daughters, can take the number of eligible girls to at most two. These cases are checked under the department’s rules.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: [
+            "The final list depends on the stage and on the instructions on the portal.",
+          ],
+          items: [
+            "Registration: proof of residence in Uttar Pradesh, Aadhaar of a parent or guardian, a scanned copy of the bank passbook, and a mobile number.",
+            "A death certificate if the mother or the father is not alive. The girl’s Aadhaar, where that stage requires it.",
+            "First stage: the birth-certificate number and a recent photograph.",
+            "Second stage: the full immunisation card and a recent photograph.",
+            "Third and fourth stages: proof of admission to class 1 or class 6, or the Student Unique ID of a government school.",
+            "Fifth stage: proof of admission to class 9.",
+            "Sixth stage: the class 10 or 12 marksheet, the institution’s ID, and the receipt for the degree or diploma admission fee.",
+          ],
+        },
+        {
+          heading: "Online application",
+          items: [
+            "Open mksy.up.gov.in and choose Citizen Services.",
+            "For a first visit, choose First Time User – Register Yourself.",
+            "Fill in the name, mobile number, parent or guardian, the number of children and the residence.",
+            "Verify the mobile number with the OTP. A login ID and a password are issued.",
+            "After login, add the girl’s name, date of birth, parents and bank account.",
+            "Choose the current stage: birth, immunisation, school admission or higher education.",
+            "Upload that stage’s papers and a recent photograph.",
+            "Check the particulars, submit, and keep the application number.",
+            "Officers verify the application. If the eligibility and the papers are in order, the amount goes to the bank account through PFMS.",
+          ],
+        },
+        {
+          heading: "Status and the account",
+          paragraphs: [
+            "To see the status, log in at mksy.up.gov.in and open the application or the report. If a particular is incomplete, correct it as the portal instructs.",
+          ],
+          items: [
+            "If a parent applies, the mother’s bank account has priority.",
+            "If the mother has no account, the father’s account can be accepted.",
+            "If neither parent is there, the guardian’s bank particulars can be given.",
+            "An adult girl can apply herself and give her own account.",
+            "If the girl herself is the applicant, she can apply only for the sixth stage.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Scheme portal: https://mksy.up.gov.in/",
+            "Citizen login: https://mksy.up.gov.in/women_welfare/citizen/guest_login.php",
+            "Application process PDF: https://mksy.up.gov.in/women_welfare/pdf/MKSY-Citizen-Process.pdf",
+            "Women welfare department: https://mahilakalyan.up.nic.in/",
+            "Government of Uttar Pradesh: https://up.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "The ₹25,000 is not paid all at once. Each stage is paid after its own verification.",
+        "For the birth stage, the birth is on or after 1 April 2019. The family’s annual income is not more than ₹3 lakh.",
+        "Apply only on mksy.up.gov.in. Do not pay anyone in the name of the scheme.",
+      ],
     },
     chiranjeevi: {
       title: "Mukhyamantri Chiranjeevi Swasthya Yojana",
