@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from .models import Exam, Scheme
+from .models import Exam, Headline, Scheme
 
 
 class SchemeSerializer(serializers.ModelSerializer):
@@ -41,6 +41,17 @@ class SchemeSerializer(serializers.ModelSerializer):
 
     def get_seo(self, obj: Scheme) -> dict:
         return seo_payload(obj)
+
+
+class HeadlineSerializer(serializers.ModelSerializer):
+    titleEn = serializers.CharField(source="title_en")
+    noteEn = serializers.CharField(source="note_en")
+    titleMr = serializers.CharField(source="title_mr")
+    noteMr = serializers.CharField(source="note_mr")
+
+    class Meta:
+        model = Headline
+        fields = ["title", "note", "href", "titleEn", "noteEn", "titleMr", "noteMr", "position"]
 
 
 class ExamSerializer(serializers.ModelSerializer):

@@ -11,6 +11,7 @@ import {
   stateSchemes,
 } from "@/lib/catalog";
 import { formatReviewed } from "@/lib/format";
+import { loadHeadlines } from "@/lib/headlines";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
@@ -48,6 +49,8 @@ export default async function HomePage() {
       </Link>
     );
   const catalog = await loadCatalog();
+  const headlines = await loadHeadlines(locale);
+  const events = headlines ?? t.currentEvents.items;
   const lead = featuredScheme(catalog);
   const follow = findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
@@ -94,7 +97,7 @@ export default async function HomePage() {
         <div className="yb-side">
           <article className="yb-panel">
             <h2>{t.currentEvents.heading}</h2>
-            {t.currentEvents.items.map(sideLink)}
+            {events.map(sideLink)}
           </article>
           <article className="yb-panel">
             <h2>{t.majorSchemes.heading}</h2>

@@ -118,3 +118,27 @@ class Exam(SeoFields, models.Model):
 
     def __str__(self):
         return self.title
+
+
+class Headline(models.Model):
+    title = models.CharField("शीर्षक", max_length=300)
+    note = models.TextField("एक पंक्ति")
+    href = models.CharField(
+        "लिंक",
+        max_length=300,
+        help_text="साइट का पता लिखें, जैसे /yojana/pm-kisan/। बाहर की साइट के लिए पूरा https पता।",
+    )
+    title_en = models.CharField("शीर्षक (English)", max_length=300, blank=True)
+    note_en = models.TextField("एक पंक्ति (English)", blank=True)
+    title_mr = models.CharField("शीर्षक (मराठी)", max_length=300, blank=True)
+    note_mr = models.TextField("एक पंक्ति (मराठी)", blank=True)
+    position = models.PositiveIntegerField("क्रम", default=0, help_text="छोटा नंबर सूची में ऊपर दिखता है।")
+    visible = models.BooleanField("दिखाएँ", default=True)
+
+    class Meta:
+        verbose_name = "सुर्खी"
+        verbose_name_plural = "सुर्खियों में"
+        ordering = ["position", "id"]
+
+    def __str__(self):
+        return self.title

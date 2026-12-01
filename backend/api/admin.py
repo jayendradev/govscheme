@@ -5,7 +5,7 @@ from django.conf import settings
 from django.contrib import admin, messages
 from django.utils.html import format_html
 
-from .models import Scheme
+from .models import Headline, Scheme
 
 COVERS = Path(settings.BASE_DIR).parent / "frontend" / "public" / "covers"
 
@@ -163,4 +163,18 @@ class SchemeAdmin(admin.ModelAdmin):
         if not obj.pk:
             return "सहेजने के बाद चित्र यहाँ दिखेगा।"
         return preview(obj, "scheme")
+
+
+@admin.register(Headline)
+class HeadlineAdmin(admin.ModelAdmin):
+    list_display = ("title", "href", "position", "visible")
+    list_editable = ("position", "visible")
+    list_display_links = ("title",)
+    search_fields = ("title", "note", "title_en", "title_mr")
+    ordering = ("position", "id")
+    fieldsets = (
+        (None, {"fields": ("title", "note", "href", "position", "visible")}),
+        ("English", {"fields": ("title_en", "note_en"), "classes": ("collapse",)}),
+        ("मराठी", {"fields": ("title_mr", "note_mr"), "classes": ("collapse",)}),
+    )
 
