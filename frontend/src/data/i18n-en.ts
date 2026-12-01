@@ -226,24 +226,140 @@ const en: LocalePack = {
       title: "Atal Pension Yojana",
       ministry: "Ministry of Finance",
       summary:
-        "A pension scheme for people working in the unorganised sector. Someone who joins between the ages of 18 and 40 receives the chosen pension after the age of 60.",
+        "An eligible Indian citizen joins between the ages of 18 and 40 and contributes until 60. After that the chosen minimum pension, from ₹1,000 to ₹5,000 a month, is paid for life.",
       benefits: [
-        "A monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000, after the age of 60.",
-        "The contribution depends on age and the pension chosen.",
-        "On the subscriber’s death, the pension can continue for the spouse. The detail is in the scheme document.",
+        "A minimum monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 after 60, for life.",
+        "The central government guarantees that minimum. If the investment falls short, the shortfall follows the scheme rule.",
+        "On the subscriber’s death the spouse receives the same pension for life. If both die, the nominee receives the corpus set by the rules.",
       ],
       eligibility: [
-        "Age 18 to 40 years.",
-        "A bank or post-office account.",
-        "Income-tax payers generally do not join this scheme. Read the current rule on the Jansuraksha portal.",
+        "An Indian citizen. The scheme is not limited to the unorganised sector.",
+        "Age 18 to 40 when the account is opened.",
+        "A savings account in a bank or a post office.",
+        "From 1 October 2022 an income-tax payer cannot open a new account. A member who joined by 30 September 2022 can keep contributing.",
       ],
-      documents: ["Aadhaar", "Bank account", "Mobile number"],
+      documents: [
+        "Details of the bank or post-office savings account",
+        "Aadhaar or another identity, where the branch asks",
+        "Mobile number",
+        "The nominee’s name and the particulars asked for",
+        "The spouse’s particulars, where they apply",
+        "The registration form and any declaration that is asked for",
+      ],
       steps: [
-        "Ask for the Atal Pension Yojana form at your bank branch.",
-        "Choose the pension amount. The contribution will be deducted from the account automatically.",
-        "See the rules and the contribution table on jansuraksha.gov.in.",
+        "Collect the form at the bank or post office where the savings account is held. Some banks also enrol through internet or mobile banking. Ask your own bank.",
+        "Fill in personal particulars, date of birth, mobile number, the savings account and the nominee. Choose a pension from ₹1,000 to ₹5,000.",
+        "Authorise a monthly, quarterly or half-yearly auto-debit and submit the form.",
+        "Keep the Permanent Retirement Account Number (PRAN) issued after enrolment. The full table by age is on the PFRDA page.",
       ],
-      officialName: "Atal Pension Yojana",
+      officialName: "PFRDA — Atal Pension Yojana",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Atal Pension Yojana is a voluntary pension scheme of the Government of India. It started on 1 June 2015. The Pension Fund Regulatory and Development Authority (PFRDA) runs it.",
+            "Daily-wage workers, drivers, people who keep livestock, beedi workers, auto drivers, street vendors, mine workers, washermen, fishers, small shopkeepers, porters, road workers, farm labourers, hawkers, brick-kiln workers and domestic workers are common examples. The scheme is not limited to the unorganised sector. Any other Indian citizen who meets the conditions can join.",
+            "The account opens between the ages of 18 and 40. Contributions run until 60. After that the chosen minimum pension, from ₹1,000 to ₹5,000 a month, is paid for life.",
+          ],
+        },
+        {
+          heading: "How much is paid each month",
+          paragraphs: [
+            "The monthly amount depends on the age when the account is opened and on the pension wanted after 60. Joining younger means a smaller contribution. Opening the account later raises it.",
+            "The rows below are only the monthly contribution at age 18. Paying until 60 means 42 years. The full table for other ages is on the PFRDA page.",
+          ],
+          table: [
+            { label: "Pension ₹1,000, for 42 years", value: "₹42 a month" },
+            { label: "Pension ₹2,000, for 42 years", value: "₹84 a month" },
+            { label: "Pension ₹3,000, for 42 years", value: "₹126 a month" },
+            { label: "Pension ₹4,000, for 42 years", value: "₹168 a month" },
+            { label: "Pension ₹5,000, for 42 years", value: "₹210 a month" },
+          ],
+        },
+        {
+          heading: "How long the contribution runs",
+          paragraphs: [
+            "Contributions continue until the age of 60. An account opened at 18 runs for 42 years, one opened at 30 runs for 30 years, and one opened at 40 runs for 20 years.",
+            "Payment can be monthly, quarterly or half-yearly. The amount is debited from the bank or post-office savings account.",
+          ],
+        },
+        {
+          heading: "When the pension starts",
+          paragraphs: [
+            "The chosen monthly pension starts after the age of 60 and continues for life. The slabs are ₹1,000, ₹2,000, ₹3,000, ₹4,000 and ₹5,000 a month.",
+            "This is a guaranteed minimum pension. If the investment falls short of that minimum, the central government makes up the gap under the scheme rule.",
+          ],
+        },
+        {
+          heading: "If the subscriber dies",
+          paragraphs: [
+            "If the person already drawing the pension dies, the spouse receives the same monthly pension for life. If both die, the nominee receives the corpus fixed by the rules up to the age of 60.",
+            "If death is before 60, the spouse has two choices: keep contributing for the remaining period and draw the pension for life once the original subscriber would have turned 60, or take the corpus. If an unmarried subscriber dies, the corpus is returned to the nominee.",
+          ],
+        },
+        {
+          heading: "Who can open an account",
+          items: [
+            "An Indian citizen.",
+            "At least 18 and at most 40 years old at the time of application.",
+            "A savings account in a bank or a post office.",
+            "From 1 October 2022 a person who is or has been an income-tax payer cannot open a new account.",
+            "A member who joined by 30 September 2022 can keep contributing to that account even if they pay income tax. The bar is on a new account.",
+            "The spouse of an income-tax payer can open an account in their own name if they are not an income-tax payer and meet the other conditions.",
+          ],
+        },
+        {
+          heading: "Charge if an instalment is missed",
+          paragraphs: [
+            "The contribution is debited from the savings account. If the balance is short on the due date, overdue interest applies to each delayed monthly contribution. The PFRDA rule is ₹1 a month for every ₹100 or part of it. That amount is added to the pension corpus.",
+            "Example: a monthly contribution of ₹150 that is one month late draws ₹2 of overdue interest, because ₹150 contains two parts of ₹100.",
+            "Missing one instalment does not close the account at once. The account can be brought up to date by paying the arrears and the overdue interest. A long gap can lead to maintenance and other applicable charges.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: [
+            "The bank or post office asks for the form. A passport photograph, PAN and an email address are not treated here as compulsory for every applicant. Give what the branch asks for.",
+          ],
+          items: [
+            "Savings-account particulars",
+            "Aadhaar or another identity, where it is required",
+            "Mobile number",
+            "The nominee’s name and the particulars asked for",
+            "The spouse’s particulars, where they apply",
+            "The registration form and any declaration that is asked for",
+          ],
+        },
+        {
+          heading: "How to open the account",
+          items: [
+            "Go to the bank branch or post office that holds the savings account and ask for the form.",
+            "Fill in personal particulars, the account, date of birth, mobile number and the nominee. Choose a pension from ₹1,000 to ₹5,000.",
+            "Authorise a monthly, quarterly or half-yearly auto-debit and submit the form.",
+            "Keep the Permanent Retirement Account Number (PRAN) issued after enrolment.",
+            "Some banks also enrol through internet or mobile banking. Ask your own bank.",
+          ],
+        },
+        {
+          heading: "Tax",
+          paragraphs: [
+            "Contributions may qualify for a benefit under section 80CCD of the income-tax law. The real limit depends on the tax regime for that year. The old and the new regimes do not treat the deduction the same way.",
+            "It is not correct to say that every account holder definitely receives an extra deduction of ₹50,000. Check that year’s rule, or a tax adviser, before claiming it.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "PFRDA scheme and contribution chart: https://pfrda.org.in/en/web/pfrda/schemes/atal-pension-yojana-apy",
+            "PFRDA questions: https://pfrda.org.in/web/pfrda/w/faqs/atal-pension-yojana",
+            "Department of Financial Services: https://financialservices.gov.in/atal-pension-yojana",
+          ],
+        },
+      ],
+      cautions: [
+        "The table above is only for age 18. Match the amount for your own age with the PFRDA table.",
+        "The account is opened at a bank or a post office. Do not pay an agent in the name of the scheme.",
+      ],
     },
     "pm-surya-ghar": {
       title: "PM Surya Ghar — free electricity scheme",

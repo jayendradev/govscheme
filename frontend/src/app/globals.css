@@ -672,8 +672,15 @@ a:hover {
   min-height: 0;
 }
 
+.yb-art:has(img[src*="scheme-atal-pension"]) {
+  height: auto;
+  aspect-ratio: 1024 / 575;
+  min-height: 0;
+}
+
 .yb-art img[src*="scheme-pm-kisan"],
-.yb-art img[src*="scheme-ayushman-bharat"] {
+.yb-art img[src*="scheme-ayushman-bharat"],
+.yb-art img[src*="scheme-atal-pension"] {
   width: 100%;
   height: 100%;
   object-fit: contain;
