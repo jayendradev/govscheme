@@ -1,9 +1,8 @@
 import Link from "next/link";
 
-import Disclaimer from "@/components/Disclaimer";
 import ExamCard from "@/components/ExamCard";
 import SchemeCard from "@/components/SchemeCard";
-import TopicArt from "@/components/TopicArt";
+import TopicArt, { coverPath } from "@/components/TopicArt";
 import {
   centralSchemes,
   featuredScheme,
@@ -21,6 +20,17 @@ export default async function HomePage() {
   const locale = await getLocale();
   const t = messages(locale);
   const href = (path: string) => localizePath(locale, path);
+  const sideBody = (item: { title: string; note: string; href: string }) => (
+    <>
+      <span className="yb-side-thumb">
+        <img src={sideImage(item.href)} alt="" />
+      </span>
+      <span className="yb-side-copy">
+        <strong>{item.title}</strong>
+        <span className="yb-meta">{item.note}</span>
+      </span>
+    </>
+  );
   const sideLink = (item: { title: string; note: string; href: string }) =>
     item.href.startsWith("http") ? (
       <a
@@ -30,13 +40,11 @@ export default async function HomePage() {
         target="_blank"
         rel="noopener noreferrer"
       >
-        <strong>{item.title}</strong>
-        <span className="yb-meta">{item.note}</span>
+        {sideBody(item)}
       </a>
     ) : (
       <Link key={item.href} className="yb-exam-link" href={href(item.href)}>
-        <strong>{item.title}</strong>
-        <span className="yb-meta">{item.note}</span>
+        {sideBody(item)}
       </Link>
     );
   const catalog = await loadCatalog();
@@ -77,10 +85,10 @@ export default async function HomePage() {
                 <Link href={href(`/yojana/${follow.slug}/`)}>{follow.title}</Link>
               </h2>
               <p className="yb-meta">
-                {follow.ministry} · {t.reviewed} {formatReviewed(follow.reviewed, locale)}
+                {t.reviewed} {formatReviewed(follow.reviewed, locale)}
               </p>
               <p>{follow.summary}</p>
-              <Disclaimer />
+              <p className="yb-meta mt-auto mb-0">{follow.ministry}</p>
               </div>
             </article>
           )}
@@ -125,8 +133,6 @@ export default async function HomePage() {
           </div>
         </section>
       )}
-
-      <Disclaimer />
 
       <section className="yb-section" aria-labelledby="central-heading">
         <div className="yb-section-head">
@@ -208,6 +214,21 @@ export default async function HomePage() {
       </section>
     </div>
   );
+}
+
+const sideCovers: Record<string, string> = {
+  "https://voters.eci.gov.in/": "/covers/cover-suraksha.jpg",
+  "https://censusindia.gov.in/": "/covers/cover-rajya.jpg",
+  "https://pmvbry.labour.gov.in/": "/covers/cover-rozgar.jpg",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286584": "/covers/cover-shiksha.jpg",
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254633": "/covers/cover-vitt.jpg",
+  "https://www.meity.gov.in/": "/covers/cover-urja.jpg",
+};
+
+function sideImage(path: string) {
+  if (sideCovers[path]) return sideCovers[path];
+  const slug = path.match(/^\/yojana\/([^/]+)\/$/)?.[1];
+  return slug ? coverPath("rajya", slug) : "/covers/cover-rajya.jpg";
 }
 
 function FactRows({ rows }: { rows: { label: string; value: string }[] }) {

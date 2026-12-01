@@ -112,6 +112,12 @@ export type Copy = {
   name: string;
   message: string;
   openEmail: string;
+  terms: string;
+  termsTitle: string;
+  termsDescription: string;
+  termsDate: string;
+  termsSections: { heading: string; body: string }[];
+  termsContactBefore: string;
   notFoundTitle: string;
   notFoundBody: string;
   homePage: string;
@@ -339,6 +345,57 @@ const hi: Copy = {
   name: "नाम",
   message: "संदेश",
   openEmail: "ईमेल खोलें",
+  terms: "नियम और शर्तें",
+  termsTitle: "नियम और शर्तें",
+  termsDescription: `${SITE_NAME} का उपयोग करने के नियम। यह साइट किसी मंत्रालय की वेबसाइट नहीं है।`,
+  termsDate: "लागू तिथि: 1 दिसंबर 2026",
+  termsSections: [
+    {
+      heading: "सहमति",
+      body: `इस वेबसाइट को खोलने या पढ़ने से आप ये नियम मानते हैं। यदि कोई नियम स्वीकार नहीं है, तो ${SITE_NAME} का उपयोग न करें।`,
+    },
+    {
+      heading: "हम कौन हैं",
+      body: `${SITE_NAME} एक निजी सूचना साइट है। यहाँ केंद्र और राज्य की योजनाओं और परीक्षाओं के लेख हैं, सरल भाषा में। यह किसी मंत्रालय, विभाग या आयोग की वेबसाइट नहीं है, और किसी सरकारी कार्यालय से संबद्ध या अनुमोदित नहीं है।`,
+    },
+    {
+      heading: "केवल जानकारी",
+      body: "लेख सामान्य जानकारी के लिए हैं। राशि, आयु, पात्रता, तारीख और आवेदन का तरीका विभाग बिना सूचना के बदल सकता है। फॉर्म भरने या दस्तावेज़ जमा करने से पहले उसी पृष्ठ पर दिए आधिकारिक पोर्टल की अधिसूचना पढ़ें।",
+    },
+    {
+      heading: "सलाह नहीं",
+      body: "यहाँ का लेख कानूनी, वित्तीय, भर्ती या आधिकारिक सलाह नहीं है। इस जानकारी पर किया गया कोई काम आपकी अपनी जिम्मेदारी है।",
+    },
+    {
+      heading: "पाठक की जिम्मेदारी",
+      body: "साइट का उपयोग केवल वैध काम के लिए करें। लेख को बिना अनुमति कॉपी या दोबारा प्रकाशित न करें। साइट को नुकसान पहुँचाने, हैक करने या सेवा रोकने की कोशिश न करें।",
+    },
+    {
+      heading: "लेख पर अधिकार",
+      body: "जब तक अलग से न लिखा हो, इस साइट के लेख, पाठ और डिज़ाइन इस वेबसाइट के हैं। व्यक्तिगत पढ़ने के लिए पृष्ठ खोल सकते हैं और लिंक साझा कर सकते हैं। बिना लिखित अनुमति पूरा लेख दोबारा छापना मना है।",
+    },
+    {
+      heading: "बाहरी लिंक",
+      body: "योजना और परीक्षा के पृष्ठ आधिकारिक पोर्टल से जुड़े रहते हैं। उन साइटों की सामग्री, गोपनीयता और उपलब्धता हमारे नियंत्रण में नहीं है। वहाँ जाना आपके अपने विवेक पर है। आवेदन, शुल्क और दस्तावेज़ केवल उसी आधिकारिक पते पर जमा करें।",
+    },
+    {
+      heading: "साइट का खुलना",
+      body: "हम साइट को खुला रखने की कोशिश करते हैं। रखरखाव या तकनीकी रुकावट से पृष्ठ कुछ समय के लिए बंद रह सकता है। निर्बाध पहुँच का वादा नहीं है।",
+    },
+    {
+      heading: "दायित्व की सीमा",
+      body: "कानून जिस सीमा तक अनुमति दे, इस साइट के उपयोग या यहाँ लिखी जानकारी पर भरोसा करने से हुई प्रत्यक्ष या अप्रत्यक्ष हानि के लिए साइट उत्तरदायी नहीं है। आवेदन से पहले आधिकारिक सूचना स्वयं जाँचें।",
+    },
+    {
+      heading: "नियमों में बदलाव",
+      body: "ये नियम बिना पूर्व सूचना के बदले जा सकते हैं। नया पाठ इस पृष्ठ पर आने के साथ लागू होगा।",
+    },
+    {
+      heading: "कानून",
+      body: "ये नियम भारत के कानून के अनुसार पढ़े जाएँगे। इस साइट के उपयोग से जुड़ा विवाद भारत के उपयुक्त न्यायालय के क्षेत्र में होगा।",
+    },
+  ],
+  termsContactBefore: "इन नियमों पर प्रश्न हो तो लिखें:",
   notFoundTitle: "पृष्ठ नहीं मिला",
   notFoundBody: `यह पता ${SITE_NAME} पर नहीं है। खोज खोलें, या मुखपृष्ठ पर लौटें।`,
   homePage: "मुखपृष्ठ",
@@ -566,6 +623,57 @@ const en: Copy = {
   name: "Name",
   message: "Message",
   openEmail: "Open email",
+  terms: "Terms",
+  termsTitle: "Terms and conditions",
+  termsDescription: `The rules for using ${SITE_NAME}. This site is not a ministry website.`,
+  termsDate: "Effective date: 1 December 2026",
+  termsSections: [
+    {
+      heading: "Agreement",
+      body: `By opening or reading this website you accept these terms. If you do not accept a term, do not use ${SITE_NAME}.`,
+    },
+    {
+      heading: "Who we are",
+      body: `${SITE_NAME} is a private information site. It publishes articles on central and state schemes and on examinations, in plain language. It is not the website of a ministry, a department or a commission, and it is not affiliated with or endorsed by a government office.`,
+    },
+    {
+      heading: "Information only",
+      body: "The articles are general information. An amount, an age, eligibility, a date or the way to apply can change without notice. Before you submit a form or a document, read the notification on the official portal linked from that page.",
+    },
+    {
+      heading: "Not advice",
+      body: "An article here is not legal, financial, recruitment or official advice. Anything you do on the basis of this information is your own responsibility.",
+    },
+    {
+      heading: "Your responsibilities",
+      body: "Use the site only for a lawful purpose. Do not copy or republish an article without permission. Do not try to damage, hack or interrupt the site.",
+    },
+    {
+      heading: "Rights in the articles",
+      body: "Unless a page says otherwise, the articles, the text and the design of this website belong to this website. You may open a page for personal reading and you may share a link. Republishing a whole article without written permission is not allowed.",
+    },
+    {
+      heading: "External links",
+      body: "Scheme and exam pages link to official portals. The content, privacy practices and availability of those sites are outside our control. Opening them is your own choice. Submit an application, a fee or a document only at that official address.",
+    },
+    {
+      heading: "Availability",
+      body: "We try to keep the site open. Maintenance or a technical fault can take a page offline for a time. Uninterrupted access is not promised.",
+    },
+    {
+      heading: "Limit of liability",
+      body: "To the extent the law allows, the site is not liable for a direct or indirect loss from using the site or from relying on what is written here. Check the official notice yourself before you apply.",
+    },
+    {
+      heading: "Changes",
+      body: "These terms can change without advance notice. The new text applies when it is published on this page.",
+    },
+    {
+      heading: "Law",
+      body: "These terms are read under the law of India. A dispute about the use of this site falls within the jurisdiction of the appropriate courts in India.",
+    },
+  ],
+  termsContactBefore: "For a question about these terms, write to:",
   notFoundTitle: "Page not found",
   notFoundBody: `This address is not on ${SITE_NAME}. Open search, or return to the home page.`,
   homePage: "Home page",
@@ -793,6 +901,57 @@ const mr: Copy = {
   name: "नाव",
   message: "संदेश",
   openEmail: "ईमेल उघडा",
+  terms: "नियम व अटी",
+  termsTitle: "नियम व अटी",
+  termsDescription: `${SITE_NAME} वापरण्याचे नियम. ही साइट एखाद्या मंत्रालयाची वेबसाइट नाही.`,
+  termsDate: "लागू तारीख: 1 डिसेंबर 2026",
+  termsSections: [
+    {
+      heading: "संमती",
+      body: `ही वेबसाइट उघडणे किंवा वाचणे म्हणजे तुम्ही हे नियम मान्य करता. एखादा नियम मान्य नसेल तर ${SITE_NAME} वापरू नका.`,
+    },
+    {
+      heading: "आम्ही कोण",
+      body: `${SITE_NAME} ही खाजगी माहिती साइट आहे. येथे केंद्र आणि राज्य योजना आणि परीक्षांचे लेख सोप्या भाषेत आहेत. ही एखाद्या मंत्रालय, विभाग किंवा आयोगाची वेबसाइट नाही, आणि कोणत्याही सरकारी कार्यालयाशी संलग्न किंवा मान्यताप्राप्त नाही.`,
+    },
+    {
+      heading: "फक्त माहिती",
+      body: "लेख सामान्य माहितीसाठी आहेत. रक्कम, वय, पात्रता, तारीख आणि अर्जाची पद्धत विभाग न सांगता बदलू शकतो. फॉर्म किंवा कागदपत्र जमा करण्यापूर्वी त्या पानावरील अधिकृत पोर्टलची अधिसूचना वाचा.",
+    },
+    {
+      heading: "सल्ला नाही",
+      body: "येथील लेख कायदेशीर, आर्थिक, भरती किंवा अधिकृत सल्ला नाही. या माहितीवर केलेले कोणतेही काम तुमची स्वतःची जबाबदारी आहे.",
+    },
+    {
+      heading: "वाचकाची जबाबदारी",
+      body: "साइट फक्त कायदेशीर कामासाठी वापरा. लेखाची परवानगीशिवाय नक्कल किंवा पुनर्प्रकाशन करू नका. साइटला हानी, हॅक किंवा सेवा बंद करण्याचा प्रयत्न करू नका.",
+    },
+    {
+      heading: "लेखावरील हक्क",
+      body: "अन्यथा लिहिले नसेल तर या साइटचे लेख, मजकूर आणि रचना या वेबसाइटची आहे. वैयक्तिक वाचनासाठी पृष्ठ उघडू शकता आणि दुवा शेअर करू शकता. लेखी परवानगीशिवाय संपूर्ण लेख पुन्हा छापणे मना आहे.",
+    },
+    {
+      heading: "बाह्य दुवे",
+      body: "योजना आणि परीक्षेची पाने अधिकृत पोर्टलशी जोडलेली असतात. त्या साइटची सामग्री, गोपनीयता आणि उपलब्धता आमच्या नियंत्रणात नाही. तेथे जाणे तुमच्या स्वतःच्या विवेकावर आहे. अर्ज, शुल्क आणि कागदपत्र फक्त त्या अधिकृत पत्त्यावर जमा करा.",
+    },
+    {
+      heading: "साइट उघडी राहणे",
+      body: "आम्ही साइट उघडी ठेवण्याचा प्रयत्न करतो. देखभाल किंवा तांत्रिक अडथळ्यामुळे पृष्ठ काही काळ बंद राहू शकते. अखंड उपलब्धतेचे वचन नाही.",
+    },
+    {
+      heading: "जबाबदारीची मर्यादा",
+      body: "कायदा ज्या मर्यादेपर्यंत परवानगी देतो, या साइटच्या वापरातून किंवा येथे लिहिलेल्या माहितीवर विश्वास ठेवण्यातून झालेल्या प्रत्यक्ष किंवा अप्रत्यक्ष हानीसाठी साइट जबाबदार नाही. अर्जापूर्वी अधिकृत सूचना स्वतः तपासा.",
+    },
+    {
+      heading: "नियमांतील बदल",
+      body: "हे नियम पूर्वसूचनेशिवाय बदलू शकतात. नवीन मजकूर या पानावर आल्यावर लागू होतो.",
+    },
+    {
+      heading: "कायदा",
+      body: "हे नियम भारताच्या कायद्यानुसार वाचले जातील. या साइटच्या वापराशी संबंधित वाद भारतातील योग्य न्यायालयाच्या क्षेत्रात असेल.",
+    },
+  ],
+  termsContactBefore: "या नियमांवर प्रश्न असल्यास लिहा:",
   notFoundTitle: "पान सापडले नाही",
   notFoundBody: `हा पत्ता ${SITE_NAME} वर नाही. शोध उघडा, किंवा मुख्यपृष्ठावर परत या.`,
   homePage: "मुख्यपृष्ठ",

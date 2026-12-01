@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import BackButton from "@/components/BackButton";
-import Disclaimer from "@/components/Disclaimer";
 import ExamCard from "@/components/ExamCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import { examsInCategory, findExam, loadBaseCatalog, loadCatalog } from "@/lib/catalog";
@@ -79,7 +78,6 @@ export default async function ExamPage({ params }: Props) {
           {exam.body} · {t.reviewed} {formatReviewed(exam.reviewed, locale)}
         </p>
         <p className="lead">{exam.summary}</p>
-        <Disclaimer />
         <h2>{t.education}</h2>
         <p>{exam.education}</p>
         <h2>{t.ageRules}</h2>

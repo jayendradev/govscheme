@@ -314,7 +314,7 @@ a:hover {
 
 .yb-hero {
   display: grid;
-  grid-template-columns: 1.4fr 0.8fr;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
   align-items: stretch;
   gap: 1rem;
   margin: 1rem 0 1.5rem;
@@ -339,7 +339,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 1rem 1.1rem 0.2rem;
+  padding: 1rem 1.1rem 1.15rem;
 }
 
 .yb-follow-card h2 {
@@ -350,12 +350,6 @@ a:hover {
 
 .yb-follow-card h2 a {
   text-decoration: none;
-}
-
-.yb-follow-card .yb-note {
-  margin: auto -1.1rem -1rem;
-  border: 0;
-  border-radius: 0 0 18px 18px;
 }
 
 .yb-hero-card,
@@ -398,6 +392,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  min-width: 0;
 }
 
 .yb-panel {
@@ -417,13 +412,45 @@ a:hover {
 }
 
 .yb-exam-link {
-  display: block;
-  padding: 0.7rem 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
   border-top: 1px solid var(--yb-line);
 }
 
 .yb-exam-link strong {
   display: block;
+  line-height: 1.35;
+}
+
+.yb-side-thumb {
+  flex: 0 0 92px;
+  width: 92px;
+  height: 68px;
+  min-width: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #243024;
+}
+
+.yb-side-thumb img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.yb-side-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.yb-side-copy .yb-meta {
+  display: block;
+  margin-top: 0.2rem;
 }
 
 .yb-section {
@@ -807,7 +834,7 @@ a:hover {
 @media (max-width: 991px) {
   .yb-hero,
   .yb-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 
@@ -889,6 +916,6 @@ a:hover {
 @media (max-width: 760px) {
   .yb-hero,
   .yb-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }

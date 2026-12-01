@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import BackButton from "@/components/BackButton";
-import Disclaimer from "@/components/Disclaimer";
 import SchemeCard from "@/components/SchemeCard";
 import SubsidyEstimate from "@/components/SubsidyEstimate";
 import TopicArt, { coverPath } from "@/components/TopicArt";
@@ -119,7 +118,6 @@ export default async function SchemePage({ params }: Props) {
           {scheme.ministry} · {t.reviewed} {formatReviewed(scheme.reviewed, locale)}
         </p>
         <p className="lead">{scheme.summary}</p>
-        <Disclaimer />
         {scheme.overview && scheme.overview.length > 0 && (
           <>
             <h2>{t.overview}</h2>
