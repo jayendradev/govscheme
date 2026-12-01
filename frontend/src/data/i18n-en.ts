@@ -4964,7 +4964,7 @@ const en: LocalePack = {
       categoryLabel: "Health",
       pill: "Central scheme",
       summary:
-        "The Pradhan Mantri Bhartiya Janaushadhi Pariyojana began in August 2019. It is a scheme of the Department of Pharmaceuticals in the Ministry of Chemicals and Fertilizers. PMBI runs it. A Janaushadhi Kendra sells generic medicines at a lower price. By March 2026 there were more than 18,000 kendras, and the target is 25,000 by March 2027. Buying a medicine does not need a separate registration. A new kendra opens through an application on janaushadhi.gov.in and approval by PMBI.",
+        "A Janaushadhi Kendra sells generic medicines at a lower price. By March 2026 there were more than 18,000 kendras, and the target is 25,000 by March 2027. Buying a medicine does not need a separate registration.",
       benefits: [
         "The price can generally be 50 to 80 percent lower than a comparable branded medicine. Check each pack on the official list.",
         "Every batch is tested in an NABL-accredited laboratory. The March 2026 government note listed 2,110 medicines and 315 surgical items.",
