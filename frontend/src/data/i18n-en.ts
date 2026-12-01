@@ -1117,11 +1117,11 @@ const en: LocalePack = {
       categoryLabel: "Housing",
       pill: "Central scheme",
       summary:
-        "The Jal Jeevan Mission began in August 2019. It is the Ministry of Jal Shakti’s programme to bring safe drinking water by tap to rural homes. A functional connection means at least 55 litres per person per day, BIS 10500 quality and a regular supply. On 10 March 2026 the Cabinet approved Jal Jeevan Mission 2.0 until December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. The money is not paid into a bank account.",
+        "The Jal Jeevan Mission began in August 2019 with the aim of water in every home. It is the Ministry of Jal Shakti’s programme to bring safe drinking water by tap to rural homes. The guidelines generally set at least 55 litres per person per day and the drinking-water standard BIS 10500. On 10 March 2026 the Cabinet approved Jal Jeevan Mission 2.0 until December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. The money is not paid into a bank account.",
       benefits: [
-        "A functional household tap connection for an eligible rural home. The standard is at least 55 litres per person per day, BIS 10500 quality and a regular supply. Fitting a tap by itself is not enough.",
-        "Pipelines, a water source, a tank and treatment. Monitoring of the source and of the water supplied. Protection of the water source.",
-        "A tap near the home reduces the time and effort of fetching water from far away. The gram panchayat and the water committee have a role in running the supply.",
+        "A working household tap connection for an eligible rural home, with a regular supply and checks on water quality.",
+        "Pipelines, a water source, a tank and treatment. A tap near the home reduces the time and effort of fetching water from far away.",
+        "The gram panchayat and the water committee have a role in running and maintaining the supply.",
       ],
       eligibility: [
         "The family lives in a rural area and the home does not have a working household tap connection.",
@@ -1133,9 +1133,9 @@ const en: LocalePack = {
         "Take the local list from the gram panchayat or the rural water supply department.",
       ],
       steps: [
-        "See your village’s progress on jaljeevanmission.gov.in. Village-wise status is at https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx. The figures can change with the date of the report.",
-        "For a connection, ask the gram panchayat, the village water and sanitation committee or the rural water supply department about the local process.",
-        "If water does not come, the pressure is low or the quality is poor, complain to the gram panchayat, the water committee or the drinking-water department. Keep the reference number. There is not one national complaint number for every state.",
+        "See your village’s progress at https://jaljeevanmission.gov.in/. Village-wise status is at https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx.",
+        "For a connection, ask the gram panchayat, the pradhan, the village water and sanitation committee or the rural water supply department for the local process and the documents.",
+        "If water does not come, the pressure is low or the quality is poor, complain to the gram panchayat, the water committee, or the block and district drinking-water department. Keep the receipt. Take the helpline from your state’s department.",
       ],
       officialName: "Jal Jeevan Mission",
       sections: [
@@ -1143,37 +1143,29 @@ const en: LocalePack = {
           heading: "What the mission is",
           paragraphs: [
             "The Jal Jeevan Mission is the Ministry of Jal Shakti’s rural drinking-water programme. It began in August 2019, with the aim of water in every home. The target is to bring enough safe drinking water, regularly, by tap to every rural home.",
-            "The Centre and the states together build the village pipeline, the water source, the tank, treatment and the household tap connection.",
-            "The connection means a Functional Household Tap Connection: a tap at home that supplies water of the prescribed quality, in an adequate quantity, on a regular basis. The availability of the source, monitoring of quality and local operation are also part of the mission. The gram panchayat, the village water and sanitation committee, the water committee and the local community take part.",
-          ],
-        },
-        {
-          heading: "How much water",
-          paragraphs: [
-            "Quantity, quality and a regular supply are all required for a functional connection. Fitting a tap at the home is not enough by itself. Water of the set quantity and quality also has to arrive regularly.",
+            "The Centre and the states together build the village pipeline, the water source, treatment and the household tap connection.",
+            "The connection means a Functional Household Tap Connection: a tap at home that supplies water of the prescribed quality, in an adequate quantity, on a regular basis. The gram panchayat, the village water and sanitation committee, the water committee and the local community take part.",
           ],
           table: [
-            { label: "Quantity", value: "At least 55 litres per person per day" },
+            { label: "Quantity", value: "Generally at least 55 litres per person per day" },
             { label: "Quality", value: "Drinking-water standard BIS 10500" },
-            { label: "Supply", value: "Regular over a long period" },
           ],
         },
         {
-          heading: "What it aims to provide",
+          heading: "Benefits",
           items: [
             "Drinking water by tap to the home of an eligible rural family.",
-            "A service level of at least 55 litres per person per day.",
-            "Regular testing of the source and of the water supplied.",
+            "A system that supplies enough water on a regular basis.",
+            "Testing and monitoring of the source and of the water supplied.",
             "Less time and effort spent fetching water from far away.",
             "Development of pipelines, sources, tanks and treatment.",
-            "A role for the gram panchayat and the water committee in operation and maintenance.",
-            "Protection of the water source, so that water remains available for a long time.",
+            "A role for the gram panchayat and the local committee in operation and maintenance.",
           ],
         },
         {
           heading: "Who is eligible",
           paragraphs: [
-            "The mission is for household tap connections in rural areas. Priority and order follow the village water-supply plan, the resources available and the state’s rules. Filling one common online form does not produce a connection at once. Urban drinking-water schemes are separate.",
+            "The mission is for household tap connections in rural areas. Priority and process follow the village water-supply plan, the resources available and the state’s rules. Filling one common online form does not produce a connection at once. Urban drinking-water schemes are separate.",
           ],
           items: [
             "The family lives in a rural area.",
@@ -1185,7 +1177,7 @@ const en: LocalePack = {
         {
           heading: "Documents",
           paragraphs: [
-            "There is no single personal document list or application process for the whole country. The gram panchayat or the rural water supply department can ask for information according to the local need. Take the list from them before applying.",
+            "There is no single personal document list or application process for the whole country. The gram panchayat or the rural water supply department can ask for information as needed. Take the list from them before applying.",
           ],
           items: [
             "Identity of the head of the family or the applicant.",
@@ -1201,33 +1193,39 @@ const en: LocalePack = {
             "Check the mission’s progress and the tap-connection status in your village.",
             "If the home has no connection, contact the gram panchayat, the pradhan or the village water and sanitation committee.",
             "Ask the rural water supply department for the local process and the documents.",
-            "Submit the application or request under the set process.",
-            "The work follows the village’s approved plan, the supply that is available and the department’s work plan.",
+            "Submit the application or request under the set process. The work follows the village’s approved plan and the system that is available.",
           ],
         },
         {
           heading: "Village status",
           paragraphs: [
-            "The official dashboard shows household tap connections and the supply status by state, district and village. The figures can change with the government report and the date of the update.",
+            "The official dashboard shows household tap connections and the supply status by state, district and village.",
           ],
-          items: ["Dashboard: https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx"],
+          items: [
+            "Open https://jaljeevanmission.gov.in/.",
+            "Choose the dashboard or village-wise progress.",
+            "Choose the state, then the district and the village.",
+            "See the household tap connections and the water-supply status.",
+            "Dashboard: https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx",
+          ],
         },
         {
           heading: "A complaint",
           paragraphs: [
-            "After a connection is fitted, a complaint can be made if water does not come regularly, the pressure is low or the quality is poor. See the helpline and any online facility on the state’s rural water supply department or the official portal. There is not one national complaint number for every state.",
+            "After a connection is fitted, a complaint can be made if water does not come regularly, the pressure is low or the quality is poor. Take the helpline and any online facility from your state’s rural water supply department or the official portal.",
           ],
           items: [
             "Tell the gram panchayat or the water committee first.",
             "Contact the pump operator or the rural water supply department.",
-            "If needed, register the complaint with the block officer or the district drinking-water department.",
+            "If needed, register the complaint with the block or district drinking-water department.",
             "Keep the receipt or the reference number.",
           ],
         },
         {
           heading: "Jal Jeevan Mission 2.0",
           paragraphs: [
-            "On 10 March 2026 the Union Cabinet approved continuation of the mission until December 2028 and an improvement in how it is carried out. The new phase is called Jal Jeevan Mission 2.0. It stresses regular supply, water quality and long-term upkeep, along with tap connections.",
+            "On 10 March 2026 the Union Cabinet approved continuation of the mission until December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. The new phase stresses regular supply, water quality and long-term upkeep, along with pipelines and connections.",
+            "Sujalam Bharat is the common national digital framework of this phase. The plan is to give every village a separate Sujal Gaon or Service Area ID and to map the supply digitally from the source to the tap at home.",
           ],
           table: [
             { label: "Start", value: "August 2019" },
@@ -1239,18 +1237,11 @@ const en: LocalePack = {
           ],
           items: [
             "Regular supply of safe drinking water to rural homes.",
-            "Operation and upkeep of the supply.",
-            "Regular monitoring of water quality.",
+            "Better upkeep of the water supply.",
+            "Monitoring of water quality.",
             "Sustainability and protection of water sources.",
             "Participation of gram panchayats and local communities.",
             "A digital record and monitoring of the village water supply.",
-            "A stronger institutional arrangement for water supply.",
-          ],
-        },
-        {
-          heading: "Sujalam Bharat",
-          paragraphs: [
-            "Under Jal Jeevan Mission 2.0 there is a decision to keep a common national digital framework called Sujalam Bharat. The plan is to give every village a separate Sujal Gaon or Service Area ID and to map the supply digitally from the source to the tap at home. That helps record and watch the source, the pipeline, the supply and the service in one place.",
           ],
         },
         {
@@ -1263,8 +1254,8 @@ const en: LocalePack = {
       ],
       cautions: [
         "A connection follows the village’s approved plan and the state’s rules. One common online form does not produce a connection at once. The documents asked for do not have to be the same in every village.",
-        "Fitting a tap is not enough by itself. A regular quantity and BIS 10500 quality are also required. This is not cash assistance. The money is not paid into a bank account. Urban schemes are separate.",
-        "Do not pay a stranger or a fake app in the name of a connection. If a fee is asked, confirm it with the gram panchayat or the rural water supply department.",
+        "This is a rural household drinking-water system. The money is not paid into a bank account. Urban drinking-water schemes are separate.",
+        "Do not pay a stranger or a fake app in the name of a connection. If a fee is asked, confirm it with the gram panchayat or the department. A complaint about supply and quality can still be made locally after the connection is fitted.",
       ],
     },
     "pm-vishwakarma": {
