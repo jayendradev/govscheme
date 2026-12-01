@@ -14,17 +14,9 @@ export function middleware(request: NextRequest) {
   if (match) {
     const locale = match[1];
     const stripped = withSlash(pathname.slice(match[0].length) || "/");
-    const url = request.nextUrl.clone();
-    url.pathname = stripped;
-    // The server listens on 127.0.0.1. Next renames that host to localhost,
-    // and nginx marks the request https. The rewrite then points at
-    // https://localhost:3010, which Next tries to proxy, so /en and /mr 500.
-    if (url.hostname === "localhost" && url.protocol === "https:") {
-      url.hostname = "127.0.0.1";
-    }
     headers.set("x-yb-lang", locale);
     headers.set("x-yb-path", stripped);
-    return NextResponse.rewrite(url, { request: { headers } });
+    return NextResponse.next({ request: { headers } });
   }
 
   headers.set("x-yb-lang", "hi");
