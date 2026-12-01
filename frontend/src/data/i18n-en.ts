@@ -61,51 +61,253 @@ const en: LocalePack = {
   },
   schemes: {
     "pm-kisan": {
-      title: "Pradhan Mantri Kisan Samman Nidhi",
+      title: "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
       ministry: "Ministry of Agriculture and Farmers Welfare",
       summary:
-        "Eligible landholding farmer families receive ₹6,000 a year as income support. The amount goes to the bank account in three equal instalments.",
+        "Eligible landholding farmer families receive ₹6,000 a year. The amount goes to the bank account in three instalments of ₹2,000. The scheme has run since 1 December 2018 and the central government pays the cost.",
       benefits: [
         "₹6,000 a year, in three instalments of ₹2,000.",
-        "Payment is made by direct benefit transfer to an Aadhaar-linked bank account.",
+        "The amount is sent by direct benefit transfer to an Aadhaar-linked bank account.",
+        "The central government pays the whole cost.",
         "Instalment status can be seen on pmkisan.gov.in.",
       ],
       eligibility: [
-        "Eligible landholding farmer families in the country.",
-        "Income-tax payers, holders of constitutional posts and institutional landholders are generally excluded.",
-        "The state government verifies a family’s eligibility. The final list on the official portal is the one that counts.",
+        "Farmer families whose names are on cultivable land in the land records of the state or the Union territory, and who meet the other conditions.",
+        "A family means the husband, the wife and minor children. The state or the Union territory identifies and verifies them.",
+        "Institutional landholders, holders of constitutional posts, ministers, members of Parliament and of state legislatures, mayors, chairpersons of district panchayats, regular government employees, retired people with a monthly pension of ₹10,000 or more, people who paid income tax in the previous assessment year, and registered doctors, engineers, lawyers, chartered accountants and architects in practice are generally out.",
+        "Multi-tasking staff, Class IV and Group D are exempt from the employee and pension exclusions.",
       ],
-      documents: ["Aadhaar", "Land record", "A bank account that is linked to Aadhaar and active for DBT", "Mobile number"],
+      documents: [
+        "Aadhaar",
+        "A land record, such as the khatauni or the state’s record",
+        "Bank account and IFSC",
+        "Mobile number",
+        "The family particulars that are asked for",
+        "Aadhaar seeding and NPCI mapping must be in order for direct benefit transfer",
+      ],
       steps: [
-        "Open new farmer registration on pmkisan.gov.in, or go to a nearby Common Service Centre.",
-        "Enter Aadhaar, land and bank details as they appear in the records.",
-        "After state verification, check the instalment status on the portal.",
-        "A problem with e-KYC or the bank account can stop an instalment. See the reason on the portal and correct it.",
+        "Open New Farmer Registration on pmkisan.gov.in. Choose rural or urban. Enter Aadhaar, mobile number, state and the other particulars asked for.",
+        "Enter land and bank details as they appear in the records and submit. The state or the Union territory verifies the application.",
+        "Use Know Your Status with the registration number to see registration and payment. If you cannot fill the form yourself, go to a nearby Common Service Centre.",
+        "e-KYC is required. Complete it by OTP on the portal, by biometrics at a Common Service Centre, or through the PM-KISAN app. An incomplete e-KYC can stop an instalment.",
       ],
       officialName: "PM-KISAN",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Eligible landholding farmer families receive ₹6,000 a year for cultivation and farm needs. The amount is sent to the bank account in three equal instalments of ₹2,000.",
+            "The scheme has been in force since 1 December 2018. The central government pays the whole cost.",
+          ],
+        },
+        {
+          heading: "Eligibility",
+          paragraphs: [
+            "The benefit goes to farmer families whose names are entered on cultivable land in the land records of the state or the Union territory, and who meet the other conditions. A family means the husband, the wife and minor children. The state government or the Union territory administration identifies and verifies them.",
+            "Some cases in which ownership of the land was obtained after 1 February 2019 are checked separately. Inheritance and other special cases follow the government guidelines.",
+          ],
+        },
+        {
+          heading: "Who is left out",
+          items: [
+            "Institutional landholders.",
+            "Present or former holders of a constitutional post.",
+            "Present or former ministers, members of Parliament, members of a state legislature, mayors of municipal corporations and chairpersons of district panchayats.",
+            "Serving or retired officers and employees of central and state ministries, departments, offices, public undertakings and government autonomous bodies, and regular employees of local bodies. Multi-tasking staff, Class IV and Group D are not excluded by this category.",
+            "Retired pensioners whose monthly pension is ₹10,000 or more. Multi-tasking staff, Class IV and Group D of that category are exempt.",
+            "People who paid income tax in the previous assessment year.",
+            "Registered doctors, engineers, lawyers, chartered accountants and architects who practise their profession.",
+          ],
+        },
+        {
+          heading: "Papers",
+          items: [
+            "Aadhaar",
+            "A land record, such as the khatauni or the state’s record",
+            "Bank account and IFSC",
+            "Mobile number",
+            "The personal and family particulars that are asked for",
+          ],
+          paragraphs: [
+            "The bank account and the Aadhaar particulars have to be correct for the payment. Also check Aadhaar seeding of the account and NPCI mapping for direct benefit transfer.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Open New Farmer Registration on pmkisan.gov.in.",
+            "Choose rural or urban. Enter Aadhaar, mobile number, state and the other particulars asked for.",
+            "Enter land and bank details as they stand in the records, then submit. Officers of the state or the Union territory verify the application.",
+            "On Know Your Status, enter the registration number and the captcha to see the position. If the number is not known, use the option on the portal.",
+            "If you cannot fill the form online, go to a nearby Common Service Centre.",
+          ],
+        },
+        {
+          heading: "e-KYC",
+          paragraphs: [
+            "e-KYC is required for a registered beneficiary. If it is not complete, an instalment can stop. Also check mistakes in the bank account, Aadhaar seeding, the land record and the other particulars.",
+          ],
+          items: [
+            "OTP on the portal, from the mobile number linked to Aadhaar.",
+            "Biometrics at a nearby Common Service Centre.",
+            "The PM-KISAN mobile app and an authorised user service, where they are available.",
+          ],
+        },
+        {
+          heading: "The 24th instalment",
+          paragraphs: [
+            "According to the official PM-KISAN portal, the Prime Minister released the 24th instalment on 30 October 2026. It went to eligible farmers.",
+            "If the instalment has not reached the account, see the payment status and the reason on Know Your Status.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Portal: https://pmkisan.gov.in/",
+            "Questions: https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf",
+            "Guidelines: https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+          ],
+        },
+      ],
+      cautions: [
+        "Rules on the land record and the date of ownership also apply. Match a case in which the land was obtained after 1 February 2019 with the guidelines on the portal.",
+        "Check registration and status only on pmkisan.gov.in or at a Common Service Centre. Do not pay an agent in the name of the scheme.",
+      ],
     },
     "ayushman-bharat": {
-      title: "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana",
+      title: "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
       ministry: "Ministry of Health and Family Welfare",
       summary:
-        "Eligible families get health cover of up to ₹5 lakh a year for hospital admission. Treatment at empanelled hospitals is free through the card.",
+        "Eligible families get health cover of up to ₹5 lakh a year for hospital admission. Treatment at empanelled government and private hospitals is cashless. From 29 October 2024 every senior citizen aged 70 or above is included.",
       benefits: [
-        "Cover of up to ₹5 lakh per family per year, for secondary and tertiary admission.",
-        "Empanelled government and private hospitals.",
-        "Check eligibility on pmjay.gov.in by looking up the family.",
+        "Health cover of up to ₹5 lakh a year for an eligible family.",
+        "Cashless treatment at empanelled government and private hospitals.",
+        "Illnesses that existed before joining are covered from day one.",
+        "From 29 October 2024 every senior citizen aged 70 or above is included.",
       ],
       eligibility: [
-        "Cover goes only to families that are on the scheme list.",
-        "In some states a local health scheme is linked with this cover.",
-        "Not being on the list does not turn into cover by filling an application. Check eligibility first.",
+        "For the regular benefit the family name has to be on the PM-JAY beneficiary list. Eligibility follows the government database and the state’s rules.",
+        "A low income or a ration card does not by itself prove eligibility.",
+        "Every Indian senior citizen aged 70 or above is eligible. There is no income or pension limit. They receive an Ayushman Vay Vandana card.",
       ],
-      documents: ["Aadhaar or an identity the scheme accepts", "Mobile number", "The result of the family eligibility check"],
+      documents: [
+        "Aadhaar or another valid identity",
+        "Mobile number",
+        "Family identity and eligibility particulars",
+        "A ration card or another government family record, where it is required",
+        "Aadhaar and Aadhaar-based e-KYC are required for the Vay Vandana card",
+      ],
       steps: [
-        "Check the family’s eligibility on pmjay.gov.in or the Ayushman app.",
-        "If eligible, ask about the card status at a nearby Ayushman centre or an empanelled hospital.",
-        "Before admission, see on the portal whether the hospital is empanelled.",
+        "Log in with a mobile number on beneficiary.nha.gov.in.",
+        "Search the family by state, scheme and the identity particulars.",
+        "If the name is on the list, complete e-KYC. Download the Ayushman card after it is approved.",
+        "A person aged 70 or above can use the same portal, the Ayushman app, a Common Service Centre or an empanelled hospital.",
       ],
-      officialName: "PM-JAY",
+      officialName: "AB-PMJAY",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) gives eligible families health cover of up to ₹5 lakh a year for treatment that needs hospital admission.",
+            "At empanelled government and private hospitals the treatment is cashless. The hospital is not paid directly at the time of admission. The cover is for the medical procedures set by the scheme.",
+            "From 29 October 2024 every senior citizen aged 70 or above is included, without regard to income.",
+          ],
+        },
+        {
+          heading: "Benefits",
+          items: [
+            "Health cover of up to ₹5 lakh a year for an eligible family.",
+            "Eligible treatment at an empanelled hospital is cashless.",
+            "Both empanelled government and private hospitals.",
+            "Because of portability, treatment at any empanelled hospital in India.",
+            "An illness that existed before joining is covered from the first day.",
+            "A regular PM-JAY family has no limit on the number, age or sex of members.",
+          ],
+          paragraphs: [
+            "A defined package can also include related medical expenses for 3 days before admission and 15 days after discharge.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "Regular beneficiaries are identified from the government eligibility database and the rules. The scheme is mainly for socio-economically vulnerable and eligible families.",
+          ],
+          items: [
+            "The family name has to be on the PM-JAY beneficiary list.",
+            "Eligibility is decided from the government database and the state rules that apply.",
+            "Some states and Union territories have joined their own health scheme with PM-JAY. Extra state categories can apply there.",
+          ],
+        },
+        {
+          heading: "Age 70 and above",
+          paragraphs: [
+            "From 29 October 2024 every Indian senior citizen aged 70 or above is included. There is no income, pension or means limit. They receive a separate Ayushman Vay Vandana card.",
+          ],
+          items: [
+            "If the family is already in PM-JAY, members aged 70 or above get a separate additional cover of up to ₹5 lakh a year for themselves.",
+            "If the family is not in PM-JAY, senior citizens aged 70 or above get cover of up to ₹5 lakh a year on a family basis.",
+            "The existing cover of members under 70 stays separate. The senior citizens’ additional cover is not shared with the rest of the family.",
+            "People who have private health insurance or ESIC cover can also be eligible in this category.",
+            "Beneficiaries of CGHS, ECHS or Ayushman CAPF choose either their present scheme or AB-PMJAY.",
+          ],
+        },
+        {
+          heading: "Papers",
+          items: [
+            "Aadhaar or another valid identity",
+            "Mobile number",
+            "Family identity and eligibility particulars",
+            "A ration card or another government family record, where it is required",
+          ],
+          paragraphs: [
+            "For a Vay Vandana card at age 70 or above, Aadhaar and Aadhaar-based e-KYC are required. The guidelines treat Aadhaar as the necessary document for enrolment in this category.",
+          ],
+        },
+        {
+          heading: "How to get the card",
+          items: [
+            "Open beneficiary.nha.gov.in.",
+            "Log in with a mobile number and fill in the particulars asked for.",
+            "Search your name and the names of family members by state, scheme and identity particulars.",
+            "If the name is on the list, complete e-KYC and the verification the portal asks for.",
+            "After the card is approved, download the Ayushman card where that option is available.",
+          ],
+          paragraphs: [
+            "A person aged 70 or above can use the same portal, the Ayushman app, a nearby Common Service Centre or an empanelled hospital for the Vay Vandana card.",
+          ],
+        },
+        {
+          heading: "Hospitals",
+          items: [
+            "The hospital has to be empanelled under PM-JAY.",
+            "The illness or the treatment has to be in the scheme’s health benefit package.",
+            "Contact the Ayushman Mitra or the help desk at the hospital.",
+            "Have the card and eligibility verified before admission.",
+          ],
+          paragraphs: ["See the hospital list on Hospital Search on the official PM-JAY portal."],
+        },
+        {
+          heading: "A complaint",
+          items: [
+            "National helpline: 14555",
+            "Website: https://pmjay.gov.in/",
+            "Contact the Ayushman Mitra at a nearby empanelled hospital.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Portal: https://pmjay.gov.in/",
+            "Beneficiary portal: https://beneficiary.nha.gov.in/",
+            "National Health Authority: https://nha.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "A low income or a ration card does not by itself prove eligibility. Look up the family on beneficiary.nha.gov.in before applying for a card.",
+        "Before admission the hospital has to be empanelled and the treatment has to be in the health benefit package.",
+        "Beneficiaries of CGHS, ECHS or Ayushman CAPF choose either their present government health scheme or AB-PMJAY.",
+      ],
     },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin",

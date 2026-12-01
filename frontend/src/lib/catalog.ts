@@ -226,8 +226,28 @@ export async function loadCatalog(): Promise<Catalog> {
   return applyLocale(base, locale);
 }
 
+const centralLeadSlugs = [
+  "pm-kisan",
+  "atal-pension",
+  "ayushman-bharat",
+  "pmay-gramin",
+  "pmay-urban",
+  "ujjwala",
+  "jan-dhan",
+  "pm-surya-ghar",
+];
+
 export function centralSchemes(catalog: Catalog): Scheme[] {
-  return catalog.schemes.filter((item) => item.level === "central");
+  const schemes = catalog.schemes.filter((item) => item.level === "central");
+  const rank = new Map(centralLeadSlugs.map((slug, index) => [slug, index]));
+  return [...schemes].sort((a, b) => {
+    const aRank = rank.get(a.slug);
+    const bRank = rank.get(b.slug);
+    if (aRank !== undefined && bRank !== undefined) return aRank - bRank;
+    if (aRank !== undefined) return -1;
+    if (bRank !== undefined) return 1;
+    return 0;
+  });
 }
 
 export function stateSchemes(catalog: Catalog): Scheme[] {

@@ -72,25 +72,23 @@ export default async function HomePage() {
             </span>
           </Link>
           {follow && follow.slug !== lead.slug && (
-            <article className="yb-panel yb-follow-card">
+            <Link className="yb-panel yb-follow-card" href={href(`/yojana/${follow.slug}/`)}>
               <TopicArt topic={follow.category} scheme={follow.slug} image={follow.image} wide />
               <div className="yb-follow-body">
               <p className="yb-crumb">
-                <Link href={href("/kendriya/")}>{t.centralGov}</Link>
+                {t.centralGov}
                 {" / "}
-                <Link href={href(`/vishay/${follow.category}/`)}>{follow.categoryLabel}</Link>
+                {follow.categoryLabel}
               </p>
               <span className="yb-pill">{t.centralScheme}</span>
-              <h2>
-                <Link href={href(`/yojana/${follow.slug}/`)}>{follow.title}</Link>
-              </h2>
+              <h2>{follow.title}</h2>
               <p className="yb-meta">
                 {t.reviewed} {formatReviewed(follow.reviewed, locale)}
               </p>
               <p>{follow.summary}</p>
               <p className="yb-meta yb-follow-ministry mb-0">{follow.ministry}</p>
               </div>
-            </article>
+            </Link>
           )}
         </div>
         <div className="yb-side">
@@ -140,9 +138,7 @@ export default async function HomePage() {
           <Link href={href("/kendriya/")}>{t.seeAll}</Link>
         </div>
         <div className="yb-grid">
-          {centralSchemes(catalog)
-            .filter((scheme) => scheme.slug !== lead.slug && scheme.slug !== follow?.slug)
-            .slice(0, 6)
+          {centralSchemes(catalog).slice(0, 6)
             .map((scheme) => (
               <SchemeCard key={scheme.slug} scheme={scheme} />
             ))}
