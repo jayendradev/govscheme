@@ -1114,71 +1114,447 @@ const en: LocalePack = {
     "jal-jeevan": {
       title: "Jal Jeevan Mission",
       ministry: "Ministry of Jal Shakti",
+      categoryLabel: "Housing",
+      pill: "Central scheme",
       summary:
-        "A mission to bring drinking water by tap to rural homes. The connection is given through the gram panchayat and the water department’s plan. An individual form can differ from place to place.",
+        "The Jal Jeevan Mission began in August 2019. It is the Ministry of Jal Shakti’s programme to bring safe drinking water by tap to rural homes. On 10 March 2026 the Cabinet extended it to December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. A connection follows the village’s approved plan. The money is not paid into a bank account.",
       benefits: [
-        "A working household tap connection for an eligible rural home.",
-        "Water quality is tested at the village and laboratory level.",
-        "The status of your village can be seen on the Jal Jeevan Mission portal.",
+        "A functional household tap connection for an eligible rural home. The guidelines generally set a service level of at least 55 litres per person per day.",
+        "Pipelines, a water source, a tank and treatment. Monitoring of water quality.",
+        "A tap near the home reduces the time and effort of fetching water from far away. The gram panchayat and the local committee have a role in running the supply.",
       ],
       eligibility: [
-        "A home in a rural settlement that does not yet have a household tap connection.",
-        "Priority and order are set by the village action plan.",
-        "Cities have separate water schemes.",
+        "The family lives in a rural area and the home does not have a working household tap connection.",
+        "A Jal Jeevan Mission scheme is in place or proposed in the village or habitation. The connection follows the approved plan and the state’s rules.",
+        "Cities have separate drinking-water schemes.",
       ],
-      documents: ["Family and address identity", "The form asked for by the gram panchayat"],
+      documents: [
+        "There is no single document list for the whole country. Identity of the family, the home and address, and the gram panchayat’s form can be asked for.",
+        "Take the local list from the gram panchayat or the rural water supply department.",
+      ],
       steps: [
-        "See your village’s progress on jaljeevanmission.gov.in.",
-        "For a connection, ask the gram panchayat or the rural water supply department about the local application process.",
-        "If water does not come after the connection, register a complaint at that same office. Match any demand for payment on an app with the portal.",
+        "See your village’s progress on jaljeevanmission.gov.in. Village-wise status is at https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx.",
+        "For a connection, ask the gram panchayat, the village water and sanitation committee or the rural water supply department about the local process.",
+        "If water does not come, the pressure is low or the quality is poor, complain to the gram panchayat, the water committee or the drinking-water department. Keep the reference number. Do not pay a stranger in the name of a connection.",
       ],
       officialName: "Jal Jeevan Mission",
+      sections: [
+        {
+          heading: "What the mission is",
+          paragraphs: [
+            "The Jal Jeevan Mission is the Ministry of Jal Shakti’s rural drinking-water programme. It began in August 2019, with the aim of water in every home. The target is to bring enough safe drinking water, regularly, by tap to every rural home.",
+            "The Centre and the state governments build the supply together. That includes the village pipeline, the water source, treatment and a household tap connection.",
+            "The connection means a Functional Household Tap Connection: a tap at home that supplies water of the prescribed quality, in an adequate quantity, on a regular basis.",
+          ],
+        },
+        {
+          heading: "How much water",
+          paragraphs: [
+            "The guidelines generally set a service level of at least 55 litres per person per day. The supply is also checked against the prescribed drinking-water standards.",
+            "The gram panchayat, the village water and sanitation committee, the water committee and the local community take part in running and maintaining the supply.",
+          ],
+        },
+        {
+          heading: "What it aims to provide",
+          items: [
+            "Drinking water by tap to the home of an eligible rural family.",
+            "A system that supplies water regularly and in an adequate quantity.",
+            "Monitoring of the quality of the source and of the water supplied.",
+            "Less time and effort spent fetching water from far away.",
+            "Development of pipelines, sources, tanks and treatment.",
+            "A role for the gram panchayat and the local committee in operation and maintenance.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The mission is for household tap connections in rural areas. Priority and order follow the village water-supply plan, the resources available and the state’s rules. Filling one common online form does not produce a connection at once. Urban drinking-water schemes are separate.",
+          ],
+          items: [
+            "The family lives in a rural area.",
+            "The home does not already have a working household tap connection.",
+            "A Jal Jeevan Mission scheme is in place or proposed in that village or habitation.",
+            "The connection can be given under the village’s approved plan and the local rules.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "There is no single personal document list or application process for the whole country. The gram panchayat or the rural water supply department can ask for information according to the local need. Take the list from them before applying.",
+          ],
+          items: [
+            "Identity of the head of the family or the applicant.",
+            "Details of the home and the address.",
+            "Details of the family.",
+            "The application form of the gram panchayat or the department.",
+          ],
+        },
+        {
+          heading: "How to get a connection",
+          items: [
+            "Open https://jaljeevanmission.gov.in/.",
+            "Check the mission’s progress and the tap-connection status in your village.",
+            "If the home has no connection, contact the gram panchayat, the pradhan or the village water and sanitation committee.",
+            "Ask the rural water supply department for the local process and the documents.",
+            "Submit the application or request under the set process. The work follows the village’s approved plan and the system that is available.",
+          ],
+        },
+        {
+          heading: "Village status",
+          paragraphs: [
+            "The official dashboard shows household tap connections and the supply status of a village. Choose the state, the district and the village.",
+          ],
+          items: ["Dashboard: https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx"],
+        },
+        {
+          heading: "A complaint",
+          paragraphs: [
+            "After a connection is fitted, a complaint can be made if water does not come regularly, the pressure is low or the quality is poor. See the helpline and any online facility on the state’s rural water supply department or the official portal. One national number does not apply in every state.",
+          ],
+          items: [
+            "Tell the gram panchayat or the water committee first.",
+            "Contact the pump operator or the rural water supply department.",
+            "If needed, register the complaint with the block or district drinking-water department.",
+            "Keep the receipt or the reference number.",
+          ],
+        },
+        {
+          heading: "Extended to December 2028",
+          paragraphs: [
+            "On 10 March 2026 the Union Cabinet approved continuation of the Jal Jeevan Mission until December 2028. The new phase stresses regular supply, water quality and long-term upkeep of the system, along with pipelines and connections.",
+          ],
+          table: [
+            { label: "Extension", value: "December 2028" },
+            { label: "Total outlay", value: "₹8.69 lakh crore" },
+            { label: "Central assistance", value: "₹3.59 lakh crore" },
+          ],
+          items: [
+            "Regular supply of safe drinking water to rural homes.",
+            "Upkeep of the supply system.",
+            "Monitoring of water quality.",
+            "Sustainability and protection of water sources.",
+            "Participation of gram panchayats and local communities.",
+            "A digital record and monitoring of the village water supply.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Jal Jeevan Mission: https://jaljeevanmission.gov.in/",
+            "Village-wise status: https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx",
+          ],
+        },
+      ],
+      cautions: [
+        "A connection follows the village’s approved plan and the state’s rules. One common online form does not produce a connection at once. The documents asked for do not have to be the same in every village.",
+        "This is a rural household drinking-water system. The money is not paid into a bank account. Urban drinking-water schemes are separate.",
+        "Do not pay a stranger or a fake app in the name of a connection. If a fee is asked, confirm it with the gram panchayat or the rural water supply department.",
+      ],
     },
     "pm-vishwakarma": {
       title: "PM Vishwakarma",
       ministry: "Ministry of Micro, Small and Medium Enterprises",
+      categoryLabel: "Employment",
+      pill: "Central scheme",
       summary:
-        "A scheme of skill training, a toolkit and concessional credit for traditional artisans and craftspeople. The trade has to be on the scheme list.",
+        "PM Vishwakarma began on 17 September 2023. This central-sector scheme of the Ministry of Micro, Small and Medium Enterprises is for artisans in 18 traditional trades. It can provide a training stipend of ₹500 a day, a toolkit e-voucher of up to ₹15,000, and a collateral-free loan of up to ₹3 lakh in all at 5% interest. Registration is at a Common Service Centre. Registration does not by itself approve the loan.",
       benefits: [
-        "Basic skill training and a certificate.",
-        "Assistance for a toolkit.",
-        "A loan at a concessional interest rate, in stages. See the current amount and interest rate on the portal.",
+        "A PM Vishwakarma certificate and identity card after verification. Basic training of 5 to 7 days, and advanced training of 15 days or more. A stipend of ₹500 a day during training, paid by DBT when the set conditions are met.",
+        "A toolkit incentive of up to ₹15,000 for modern tools, through an e-voucher. It is not an ordinary cash payment.",
+        "An enterprise-development loan of up to ₹3 lakh in all, in two tranches. The first is ₹1 lakh (18 months) and the second is ₹2 lakh (30 months). Concessional interest is 5%. No collateral. The bank’s approval is separate.",
       ],
       eligibility: [
-        "An artisan working in a traditional trade included in the scheme.",
-        "Active work at the time of registration.",
-        "Generally one beneficiary from a family.",
+        "An Indian citizen, at least 18 years old, self-employed with hands and tools in one of the 18 notified trades. The work is active at the time of registration.",
+        "One member from a family. The family covers the husband, the wife and unmarried children. A government employee and the members of that family are not eligible.",
+        "No loan in the last five years under a similar credit scheme such as PMEGP, PM SVANidhi or MUDRA. A MUDRA or PM SVANidhi loan that has been fully repaid can meet the rule.",
       ],
-      documents: ["Aadhaar", "Bank account", "Mobile number", "Local verification of the work"],
+      documents: [
+        "Aadhaar and a mobile number linked to Aadhaar.",
+        "Bank-account details.",
+        "A ration card or family details, and details of the traditional trade. Verification can ask for more.",
+      ],
       steps: [
-        "See on pmvishwakarma.gov.in whether your trade is on the list.",
-        "Register through a Common Service Centre. The gram or urban body verifies it.",
-        "Move ahead only after the training and loan stage opens on the portal.",
+        "See on pmvishwakarma.gov.in whether the trade is on the list. Registration is at a nearby Common Service Centre with Aadhaar biometrics. A form filled at home does not complete it.",
+        "The gram panchayat or the urban local body verifies the application. The district implementation committee then examines it. The screening committee gives the final approval.",
+        "After approval and the conditions, the process for training, the toolkit and the loan moves ahead. The official page is https://pmvishwakarma.gov.in/.",
       ],
       officialName: "PM Vishwakarma",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "PM Vishwakarma is a central-sector scheme of the Ministry of Micro, Small and Medium Enterprises. It began on 17 September 2023. It is for traditional artisans and craftspeople who work with their hands and tools and are self-employed in the unorganised sector.",
+            "The scheme covers 18 notified trades. It includes skill training, a modern toolkit, a concessional loan, an incentive for digital transactions and help with marketing.",
+            "The outlay for 2023-24 to 2027-28 is ₹13,000 crore. That is the budget of the mission, not a sum for one artisan.",
+          ],
+        },
+        {
+          heading: "Training and identity",
+          paragraphs: [
+            "After registration and verification the beneficiary receives a PM Vishwakarma certificate and an identity card.",
+            "Basic training is 5 to 7 days. Advanced training is 15 days or more. The stipend during training is ₹500 a day. It is paid by DBT into the bank account when the set training and certification conditions are met.",
+          ],
+        },
+        {
+          heading: "The ₹15,000 toolkit",
+          paragraphs: [
+            "An eligible artisan can receive a toolkit incentive of up to ₹15,000 for modern tools. The amount is given through an e-voucher under the set process, not as ordinary cash.",
+          ],
+        },
+        {
+          heading: "A loan up to ₹3 lakh",
+          paragraphs: [
+            "An enterprise-development loan for the business and for tools can be up to ₹3 lakh in all. It is a collateral-free institutional loan. The concessional interest is 5%. Approval rests with the bank or the financial institution and with the scheme rules. Registration alone does not approve the loan.",
+            "The first tranche requires completed basic training. The second tranche requires satisfactory repayment of the first, and also either the adoption of digital transactions or completed advanced training.",
+          ],
+          table: [
+            { label: "First tranche", value: "Up to ₹1 lakh, repayment 18 months" },
+            { label: "Second tranche", value: "Up to ₹2 lakh, repayment 30 months" },
+            { label: "Interest", value: "Concessional 5%" },
+          ],
+        },
+        {
+          heading: "Digital payments and the market",
+          paragraphs: [
+            "An eligible digital transaction can draw an incentive of ₹1 per transaction. The ceiling is 100 eligible transactions in a month.",
+            "Help with reaching the market can cover branding, promotion, quality certification, packaging, exhibitions and trade fairs, and a link to GeM and other e-commerce. These follow eligibility and the arrangement that is available.",
+          ],
+        },
+        {
+          heading: "The 18 trades",
+          paragraphs: [
+            "The work has to be one of these notified trades. Running any small business does not by itself create eligibility.",
+          ],
+          items: [
+            "Carpenter.",
+            "Boat maker.",
+            "Armourer.",
+            "Blacksmith.",
+            "Hammer and tool-kit maker.",
+            "Locksmith.",
+            "Goldsmith.",
+            "Potter.",
+            "Sculptor and stone carver.",
+            "Cobbler and footwear artisan.",
+            "Mason.",
+            "Basket, mat and broom maker.",
+            "Traditional doll and toy maker.",
+            "Barber.",
+            "Garland maker.",
+            "Washerman.",
+            "Tailor.",
+            "Fishing-net maker.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "The applicant is an Indian citizen and at least 18 years old.",
+            "The applicant works with hands and tools in one of the 18 notified trades.",
+            "The applicant is self-employed in the unorganised sector, and that work is active at registration.",
+            "One member from a family. The family covers the husband, the wife and unmarried children.",
+            "A person in government service, and the members of that family, are not eligible.",
+            "No loan in the last five years for self-employment or business under a similar credit scheme such as PMEGP, PM SVANidhi or MUDRA.",
+            "A MUDRA or PM SVANidhi loan that has been fully repaid can meet the scheme rule.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "Registration is at a Common Service Centre. Aadhaar biometric verification is done there. Verification can ask for further information.",
+          ],
+          items: [
+            "An Aadhaar card.",
+            "A mobile number linked to Aadhaar.",
+            "Bank-account details.",
+            "A ration card or family details.",
+            "Details of the traditional trade.",
+          ],
+        },
+        {
+          heading: "Registration",
+          paragraphs: [
+            "The application is made at a Common Service Centre. Filling an ordinary online form at home does not complete the registration.",
+          ],
+          items: [
+            "Check the trade on https://pmvishwakarma.gov.in/.",
+            "Go to a nearby Common Service Centre.",
+            "Complete biometric verification with Aadhaar and the Aadhaar-linked mobile number.",
+            "Give personal details, the family, the bank account and the trade.",
+            "The operator submits the application. Collect the registration details.",
+            "The gram panchayat or the urban local body verifies it.",
+            "The district implementation committee examines it and recommends it. The screening committee gives the final approval.",
+          ],
+        },
+        {
+          heading: "After the application",
+          paragraphs: [
+            "Training, the toolkit and the loan do not arrive together as soon as the application is filed. There are three checks: the local body, the district implementation committee, and the screening committee. The next step moves only after approval and the conditions that apply.",
+          ],
+        },
+        {
+          heading: "Official page",
+          items: ["PM Vishwakarma: https://pmvishwakarma.gov.in/"],
+        },
+      ],
+      cautions: [
+        "The toolkit assistance is up to ₹15,000 through an e-voucher. It is not ordinary cash. The stipend of ₹500 a day is paid by DBT after the set training and certification.",
+        "₹3 lakh is the ceiling of the whole loan. The first tranche is up to ₹1 lakh and the second is up to ₹2 lakh. Interest is 5%. Registration does not by itself approve the loan.",
+        "One member from a family. A government employee and the members of that family are not eligible. Do not pay a Common Service Centre more than the lawful fee in the name of registration.",
+      ],
     },
     "e-shram": {
       title: "e-Shram portal",
       ministry: "Ministry of Labour and Employment",
+      categoryLabel: "Employment",
+      pill: "Central scheme",
       summary:
-        "A national database of unorganised workers. Registration gives a 12-digit Universal Account Number, so a worker can keep their details in one place.",
+        "The e-Shram portal began on 26 August 2021. It is the Ministry of Labour and Employment’s national database of unorganised workers. Registration is free. An eligible worker receives a 12-digit Universal Account Number (UAN). Social security, a pension or insurance follows the separate eligibility and enrolment of the scheme concerned.",
       benefits: [
-        "Free registration and an e-Shram card.",
-        "Any accident-insurance arrangement follows the portal’s current scheme.",
-        "The card does not by itself open a monthly pension. Benefits that are open are written on the portal.",
+        "Registration is free. An eligible worker receives an e-Shram card and a 12-digit UAN.",
+        "The UAN stays valid for life. Employment, skill and related details stay linked to one identity.",
+        "On the e-Shram One-Stop-Solution a worker can see enrolment and benefit status for integrated schemes. Enrolment follows that scheme’s own eligibility.",
+        "It opens a route to employment and skill services. A record of migrant workers helps schemes reach them across states.",
       ],
       eligibility: [
-        "An unorganised worker aged 16 to 59.",
-        "A regular member of EPFO or ESIC generally stays outside this registration.",
-        "A mobile number linked to Aadhaar is required.",
+        "A worker in the unorganised sector.",
+        "Age 16 to 59.",
+        "Not a member of EPFO or ESIC.",
+        "Not an income-tax payer.",
+        "Not a member of a government-funded NPS.",
       ],
-      documents: ["Aadhaar", "Bank account", "A mobile number linked to Aadhaar"],
+      documents: [
+        "An Aadhaar card or an Aadhaar number.",
+        "A mobile number linked to Aadhaar. If it is not linked, biometric verification at a CSC or a State Seva Kendra.",
+        "Bank-account details and the IFSC.",
+        "Occupation and work details.",
+      ],
       steps: [
-        "Register yourself on eshram.gov.in, or go to a Common Service Centre. A centre should not charge more than the lawful fee.",
-        "Fill the occupation and income details correctly.",
-        "Download and keep the UAN and the card.",
+        "On eshram.gov.in choose Register on e-Shram or Self Registration. Registration opens at https://register.eshram.gov.in/.",
+        "Enter the Aadhaar-linked mobile number, the captcha and the OTP. Fill personal details, address, education, occupation, skills, the bank account and the IFSC.",
+        "After submission the UAN is issued. Download the card from the profile. If you cannot do it yourself, go to a CSC or a State Seva Kendra. Helpline 14434.",
       ],
-      officialName: "e-Shram",
+      officialName: "e-Shram portal",
+      sections: [
+        {
+          heading: "What the portal is",
+          paragraphs: [
+            "The e-Shram portal is an initiative of the Ministry of Labour and Employment. It began on 26 August 2021. Its work is to build the National Database of Unorganised Workers.",
+            "After registration the worker receives a 12-digit Universal Account Number. The number stays valid for life. Employment, skill and related details stay linked to that identity.",
+            "Registration is also meant to help a worker reach the social-security, employment, skill and welfare schemes of the Centre and the states. Each scheme’s benefit follows that scheme’s own eligibility.",
+          ],
+        },
+        {
+          heading: "The UAN and the e-Shram card",
+          paragraphs: [
+            "Every registered worker receives a separate 12-digit UAN. The card is downloaded from the profile. A digital copy can be kept on the phone, and a print can be taken when it is needed.",
+          ],
+          table: [
+            { label: "UAN", value: "12 digits, valid for life" },
+            { label: "Fee", value: "No government registration fee on the portal" },
+            { label: "Card", value: "Downloaded from the profile after registration" },
+          ],
+        },
+        {
+          heading: "What registration provides",
+          items: [
+            "Registration is free.",
+            "A unique 12-digit UAN is issued.",
+            "An eligible worker can see social-security and welfare schemes in one place.",
+            "On the e-Shram One-Stop-Solution, enrolment and benefit status of integrated schemes can be seen.",
+            "A record of migrant workers helps schemes reach them in different states.",
+            "It opens a route to employment and skill-development services.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "Registration is for a worker in the unorganised sector. Construction workers, domestic workers, sanitation workers, street and cart vendors, agricultural labourers, rickshaw and auto drivers, small shopkeepers, self-employed people, migrant workers, gig and platform workers, and other unorganised workers can register when they meet the conditions. Agricultural labourers and landless farmers can also register on the set conditions.",
+          ],
+          items: [
+            "The applicant works in the unorganised sector.",
+            "Age is 16 to 59.",
+            "The applicant is not a member of EPFO or ESIC.",
+            "The applicant is not an income-tax payer.",
+            "The applicant is not a member of a government-funded NPS.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "Online registration asks for Aadhaar and bank details. If the mobile number is not linked to Aadhaar, registration can be done with biometric verification at a nearby Common Service Centre (CSC) or a State Seva Kendra (SSK).",
+          ],
+          items: [
+            "An Aadhaar card or an Aadhaar number.",
+            "A mobile number linked to Aadhaar.",
+            "Bank-account details.",
+            "The bank’s IFSC.",
+            "Occupation and work details.",
+          ],
+        },
+        {
+          heading: "Online registration",
+          paragraphs: [
+            "Registration is done on the official website. If you cannot do it yourself, take help at a CSC or a State Seva Kendra. A centre should not charge more than the lawful fee.",
+          ],
+          items: [
+            "Open https://eshram.gov.in/.",
+            "Choose Register on e-Shram or Self Registration. The registration portal opens at https://register.eshram.gov.in/.",
+            "Enter the Aadhaar-linked mobile number and the captcha. Verify with the OTP sent to the mobile.",
+            "Fill personal details, address, education, occupation and skills.",
+            "Enter the bank-account details and the IFSC.",
+            "Check the details and submit the application.",
+            "After registration the UAN is issued. Then download the e-Shram card.",
+          ],
+        },
+        {
+          heading: "Download the card",
+          paragraphs: [
+            "A worker who is already registered can download the card from the official website.",
+          ],
+          items: [
+            "Open https://eshram.gov.in/.",
+            "Go to Already Registered or Update Profile.",
+            "Enter the UAN or the Aadhaar details that are asked for.",
+            "Complete verification with the OTP.",
+            "Open the profile and download the e-Shram card.",
+          ],
+        },
+        {
+          heading: "Integrated schemes",
+          paragraphs: [
+            "Several government schemes are linked on the One-Stop-Solution. The list below is a set of examples. A benefit is paid when that scheme’s eligibility and application process are completed. e-Shram registration is not by itself enrolment in all of these schemes.",
+          ],
+          items: [
+            "Pradhan Mantri Shram Yogi Maandhan (PM-SYM).",
+            "One Nation One Ration Card (ONORC).",
+            "Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGA).",
+            "Pradhan Mantri Awas Yojana–Gramin (PMAY-G).",
+            "National Career Service (NCS).",
+            "National Social Assistance Programme (NSAP).",
+            "Skill India Digital Hub (SIDH).",
+          ],
+        },
+        {
+          heading: "Pension and insurance",
+          paragraphs: [
+            "A monthly pension is tied to separate enrolment in a scheme such as the Pradhan Mantri Shram Yogi Maandhan (PM-SYM). That scheme has its own age, contribution and eligibility conditions. Accident insurance or other cash assistance also depends on the rules and the enrolment of the scheme concerned.",
+          ],
+        },
+        {
+          heading: "Helpline",
+          items: [
+            "Helpline: 14434",
+            "e-Shram: https://eshram.gov.in/",
+            "Registration: https://register.eshram.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "Registration is free. A CSC or a State Seva Kendra should not charge more than the lawful fee. Do not give an OTP or confidential bank details to a stranger.",
+        "Once the UAN is issued, a fresh registration is not required. Keep the mobile number, address and occupation up to date. The portal has not announced a fixed last date for registration.",
+        "Monthly cash assistance, a pension and accident insurance do not start by registration alone. For an amount such as ₹1,000 or ₹3,000, check the separate eligibility and enrolment of the scheme concerned.",
+      ],
     },
     "national-scholarship": {
       title: "National Scholarship Portal",
@@ -1264,25 +1640,115 @@ const en: LocalePack = {
     "pm-poshan": {
       title: "PM POSHAN scheme",
       ministry: "Ministry of Education",
+      categoryLabel: "Education",
+      pill: "Central scheme",
       summary:
-        "A hot cooked meal for children in government and government-aided schools. This is not a cash scheme you apply for from home. The meal is given at school.",
+        "The Pradhan Mantri Poshan Shakti Nirman scheme was brought in during 2021 as the new form of the mid-day meal. This centrally sponsored scheme of the Ministry of Education gives a hot cooked meal on every working day to children in balvatika and classes 1 to 8 in government and government-aided schools. The meal is given at school. The money is not paid into a bank account.",
       benefits: [
-        "A meal with the set nutrition for primary and upper-primary classes.",
-        "In some states, an extra arrangement of a menu item, an egg or fruit.",
-        "If the meal is not given, tell the head of the school or the district education officer.",
+        "One hot cooked meal on every school working day. For balvatika and classes 1–5: 450 kilocalories and 12 grams of protein. For classes 6–8: 700 kilocalories and 20 grams of protein.",
+        "The state or Union Territory sets the menu according to local food, availability and eating habits. An egg, fruit or other supplement is not a uniform requirement in every state.",
+        "The meal goes to a child enrolled at the school. Parents generally do not file a separate online application or an income certificate.",
       ],
       eligibility: [
-        "A child studying in a school covered by the scheme.",
-        "A separate family form generally does not have to be filled.",
-        "The class and the type of school are set by the state’s list.",
+        "The child studies in a government or government-aided school that is covered by the scheme.",
+        "The child is enrolled in balvatika or in classes 1 to 8.",
+        "The meal is given on the school’s working days.",
       ],
-      documents: ["The child’s enrolment at the school"],
+      documents: [
+        "A separate personal application is generally not required. Enrolment at the school is what matters.",
+        "At admission the state or the school can ask for identity, date of birth, the guardian and residence. The list is not the same everywhere.",
+      ],
       steps: [
-        "Make sure the child is enrolled in a school under the scheme.",
-        "Complain to the school management committee about quality, or about the meal stopping.",
-        "The rules can be read on pmposhan.education.gov.in.",
+        "Enrol the child in a government or government-aided school and confirm with the school that PM POSHAN is running there.",
+        "On a working day the meal is given at school at the set time. Ask the school for the menu.",
+        "If the meal is not given or the quality is poor, tell the head teacher and the school management committee. If that does not resolve it, contact the block education officer or the district education officer. The rules are at https://pmposhan.education.gov.in/.",
       ],
-      officialName: "PM POSHAN",
+      officialName: "Pradhan Mantri Poshan Shakti Nirman",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The short name of the Pradhan Mantri Poshan Shakti Nirman scheme is PM POSHAN. It was earlier called the mid-day meal. The new form was brought in during 2021.",
+            "It is a centrally sponsored scheme of the Ministry of Education. The Centre and the states share the funds and the administration. Day-to-day running is with the state governments and the Union Territories.",
+            "The aim is to improve children’s nutrition, to encourage enrolment and attendance, and to support a better setting for study.",
+          ],
+        },
+        {
+          heading: "The meal",
+          paragraphs: [
+            "An eligible child receives one hot cooked meal on every school working day. The state or Union Territory sets the menu according to local food, what is available and local eating habits.",
+            "Grain, pulses, vegetables and oil are included to the set standard. Some states also give an egg, fruit or another supplement from their own arrangement. These are not a uniform requirement across the country. Salt and spices are used as needed.",
+          ],
+        },
+        {
+          heading: "Nutrition standard",
+          paragraphs: [
+            "The quantities are per child per day. Balvatika and the primary classes share one standard. The upper-primary standard is separate.",
+          ],
+          table: [
+            { label: "Balvatika and classes 1–5", value: "450 kilocalories, protein 12 grams, foodgrain 100 grams, pulses 20 grams, vegetables 50 grams, oil and fat 5 grams" },
+            { label: "Classes 6–8", value: "700 kilocalories, protein 20 grams, foodgrain 150 grams, pulses 30 grams, vegetables 75 grams, oil and fat 7.5 grams" },
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The benefit is given through the school. Parents generally do not file a separate online application or a family income certificate.",
+          ],
+          items: [
+            "The child studies in a school covered by the scheme.",
+            "The school is government or government-aided.",
+            "The child is enrolled in balvatika or in classes 1 to 8.",
+            "The meal is given on the school’s working days.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "A separate personal application for the scheme is generally not required. Enrolment at the school is what matters. At admission the state or the school can ask for papers under its ordinary rules. The list is not the same everywhere.",
+          ],
+          items: [
+            "The child’s identity and date of birth.",
+            "Details of the parents or the guardian.",
+            "Residence details.",
+            "The school’s admission form.",
+          ],
+        },
+        {
+          heading: "How the meal is given",
+          items: [
+            "Enrol the child in a government or government-aided school.",
+            "Confirm with the school that PM POSHAN is running there.",
+            "Take the meal and menu details from the school.",
+            "On a working day the meal is given at school at the set time.",
+          ],
+        },
+        {
+          heading: "A complaint",
+          paragraphs: [
+            "A parent can complain if the meal is not given, the quality is poor or the set arrangement is not followed. Watching the running of the scheme and the quality of the meal is the responsibility of the state or Union Territory.",
+          ],
+          items: [
+            "Tell the head teacher or the head of the school first.",
+            "Place the complaint before the school management committee.",
+            "If it is not resolved, contact the block education officer or the district education officer.",
+            "Keep the date of the complaint and any proof you have.",
+          ],
+        },
+        {
+          heading: "Official page",
+          items: [
+            "Scheme: Pradhan Mantri Poshan Shakti Nirman",
+            "Earlier name: mid-day meal",
+            "Portal: https://pmposhan.education.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "The meal is given on a school working day. The money is not paid into the child’s or the family’s bank account.",
+        "An egg, fruit or other extra item depends on the state’s menu. These are not a uniform requirement across the country.",
+        "Complain about quality or distribution to the head teacher, the school management committee and the education department. Do not pay anyone in the name of the meal.",
+      ],
     },
     "ladki-bahin": {
       title: "Mukhyamantri Majhi Ladki Bahin Yojana",
