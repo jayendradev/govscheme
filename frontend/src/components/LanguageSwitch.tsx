@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 import { hreflang, LOCALES, localizePath, stripLocale, type Locale } from "@/lib/locale";
@@ -15,7 +14,7 @@ export default function LanguageSwitch({ locale, label }: { locale: Locale; labe
       <summary aria-label={label}>{current.short}</summary>
       <div className="yb-lang-menu">
         {LOCALES.map((item) => (
-          <Link
+          <a
             key={item.id}
             href={localizePath(item.id, pathname)}
             hrefLang={hreflang(item.id)}
@@ -27,7 +26,7 @@ export default function LanguageSwitch({ locale, label }: { locale: Locale; labe
             }}
           >
             {item.label}
-          </Link>
+          </a>
         ))}
       </div>
     </details>
