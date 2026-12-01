@@ -670,15 +670,10 @@ a:hover {
 
 .yb-art:has(img[src*="scheme-pm-kisan"]),
 .yb-art:has(img[src*="scheme-pmay-gramin"]),
-.yb-art:has(img[src*="scheme-pmay-urban"]) {
-  height: auto;
-  aspect-ratio: 1024 / 576;
-  min-height: 0;
-}
-
+.yb-art:has(img[src*="scheme-pmay-urban"]),
 .yb-art:has(img[src*="scheme-ayushman-bharat"]) {
   height: auto;
-  aspect-ratio: 1024 / 512;
+  aspect-ratio: 1024 / 576;
   min-height: 0;
 }
 
