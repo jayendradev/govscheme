@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 
 import LanguageSwitch from "@/components/LanguageSwitch";
 import { localizePath, stripLocale, type Locale } from "@/lib/locale";
@@ -14,6 +14,20 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
   const t = messages(locale);
   const href = (path: string) => localizePath(locale, path);
+  const homeHref = href("/#hero-1");
+
+  function scrollToHero() {
+    const hero = document.getElementById("hero-1");
+    if (hero) hero.scrollIntoView({ behavior: "smooth", block: "start" });
+    else window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function onHomeClick(event: MouseEvent) {
+    setOpen(false);
+    if (pathname !== "/") return;
+    event.preventDefault();
+    scrollToHero();
+  }
 
   return (
     <header className={`yb-header${open ? " yb-open" : ""}`}>
@@ -24,13 +38,13 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
       </div>
       <div className="yb-shell yb-header-row">
         <div className="yb-brand">
-          <Link href={href("/")} className="yb-mark" aria-label={SITE_NAME} onClick={() => setOpen(false)}>
+          <Link href={homeHref} className="yb-mark" aria-label={SITE_NAME} onClick={onHomeClick}>
             GS
           </Link>
           <div className="yb-brand-copy">
             <div className="yb-name-line">
               <div className="yb-title-block">
-                <Link href={href("/")} className="yb-brand-name" onClick={() => setOpen(false)}>
+                <Link href={homeHref} className="yb-brand-name" onClick={onHomeClick}>
                   {SITE_NAME}
                 </Link>
                 <small>{t.tagline}</small>
@@ -41,9 +55,9 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
                   return (
                     <Link
                       key={item.href}
-                      href={href(item.href)}
+                      href={item.href === "/" ? homeHref : href(item.href)}
                       aria-current={active ? "page" : undefined}
-                      onClick={() => setOpen(false)}
+                      onClick={item.href === "/" ? onHomeClick : () => setOpen(false)}
                     >
                       {t.nav[index]}
                     </Link>

@@ -59,7 +59,7 @@ gtag('js', new Date());`,
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `document.addEventListener("pointerdown",function(event){var menu=document.querySelector(".yb-lang");if(!menu||!menu.open)return;var target=event.target;if(target&&target.closest&&target.closest(".yb-lang"))return;menu.open=false;});document.addEventListener("keydown",function(event){if(event.key!=="Escape")return;var menu=document.querySelector(".yb-lang");if(menu)menu.open=false;});`,
+            __html: `document.addEventListener("pointerdown",function(event){var menu=document.querySelector(".yb-lang");if(!menu||!menu.open)return;var target=event.target;if(target&&target.closest&&target.closest(".yb-lang"))return;menu.open=false;});document.addEventListener("keydown",function(event){if(event.key==="Escape"){var menu=document.querySelector(".yb-lang");if(menu)menu.open=false;return;}if(event.key!=="Home"||event.repeat||event.ctrlKey||event.metaKey||event.altKey)return;var path=location.pathname;if(path!=="/"&&path!=="/en"&&path!=="/en/"&&path!=="/mr"&&path!=="/mr/")return;var field=event.target;if(field&&(field.tagName==="INPUT"||field.tagName==="TEXTAREA"||field.tagName==="SELECT"||field.isContentEditable))return;var hero=document.getElementById("hero-1");if(!hero)return;event.preventDefault();hero.scrollIntoView({behavior:"smooth",block:"start"});});`,
           }}
         />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

@@ -72,7 +72,7 @@ export default async function HomePage() {
 
       <section className="yb-hero" aria-label={t.selectedLabel}>
         <div className="yb-hero-main">
-          <Link className="yb-hero-card" href={href(`/yojana/${lead.slug}/`)}>
+          <Link id="hero-1" className="yb-hero-card" href={href(`/yojana/${lead.slug}/`)}>
             <TopicArt topic={lead.category} scheme={lead.slug} image={lead.image} wide />
             <span className="yb-card-body">
               <span className="yb-pill">{t.centralPill(lead.categoryLabel)}</span>

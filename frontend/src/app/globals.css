@@ -389,6 +389,10 @@ a:hover {
   border-radius: 18px;
 }
 
+#hero-1 {
+  scroll-margin-top: 5.75rem;
+}
+
 .yb-hero-card {
   padding: 0;
   box-shadow: var(--yb-shadow);
