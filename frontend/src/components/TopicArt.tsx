@@ -40,6 +40,8 @@ const schemes: Record<string, string> = {
   "gruha-lakshmi": "/covers/scheme-gruha-lakshmi.jpg",
   subhadra: "/covers/scheme-subhadra.jpg",
   "kanya-sumangala": "/covers/scheme-kanya-sumangala.jpg",
+  "mukhyamantri-samuhik-vivah-yojana-2026": "/covers/scheme-mukhyamantri-samuhik-vivah-yojana-2026.jpg",
+  "up-nirashrit-mahila-pension-yojana-2026": "/covers/scheme-up-nirashrit-mahila-pension-yojana-2026.jpg",
   chiranjeevi: "/covers/scheme-chiranjeevi.jpg",
   "magalir-urimai": "/covers/scheme-magalir-urimai.jpg",
   "lakshmir-bhandar": "/covers/scheme-lakshmir-bhandar.jpg",

@@ -1451,6 +1451,240 @@ const en: LocalePack = {
         "Apply only on mksy.up.gov.in. Do not pay anyone in the name of the scheme.",
       ],
     },
+    "mukhyamantri-samuhik-vivah-yojana-2026": {
+      title: "Mukhyamantri Samuhik Vivah Yojana",
+      ministry: "Department of Social Welfare, Government of Uttar Pradesh",
+      categoryLabel: "Women and children",
+      pill: "State scheme",
+      summary:
+        "The Mukhyamantri Samuhik Vivah Yojana is for the marriage of daughters in economically weak families in Uttar Pradesh. The wedding is held at a mass ceremony. The 2026-27 budget announced raising the assistance from ₹51,000 to ₹1.01 lakh per couple. How that amount is split will be set by a separate government order. Apply on cmsvy.upsdc.gov.in.",
+      benefits: [
+        "The 2026-27 budget announced ₹1.01 lakh per couple. Earlier the assistance was ₹51,000.",
+        "The fixed cash assistance goes to the eligible girl’s bank account. Household goods and gifts are a separate head.",
+        "The government bears the cost of the mass ceremony, food and the pandal.",
+        "General, Other Backward Class, Scheduled Caste, Scheduled Tribe and minority families can be included when they meet the conditions.",
+        "Under the rules, the remarriage of a destitute widow and of a legally divorced woman can also be included.",
+      ],
+      eligibility: [
+        "The family is permanently resident in Uttar Pradesh. Annual income is not more than ₹3 lakh, and the family is economically weak.",
+        "At the time of marriage the girl is at least 18 and the boy is at least 21.",
+        "Assistance for the same marriage has not already been taken from another government marriage scheme. The application has particulars and papers for both the bride and the groom.",
+      ],
+      documents: [
+        "Bride: Aadhaar, proof of residence in Uttar Pradesh, an income certificate, a bank passbook, proof of age, a photograph and a mobile number. A caste certificate where it applies.",
+        "Groom: Aadhaar or another valid identity, proof of age, residence particulars and a photograph.",
+        "For a widow, the former husband’s death certificate. For a divorced woman, the court’s divorce order. For an applicant with a disability, the prescribed disability certificate, where it applies.",
+      ],
+      steps: [
+        "On cmsvy.upsdc.gov.in choose new registration. Enter the names, dates of birth, address, mobile number and income of the bride and the groom, and the bride’s bank, branch and IFSC.",
+        "Upload the papers asked for, submit the application and keep the application number. Verification is by the gram panchayat, the urban local body or the district social-welfare department.",
+        "The advice is to finish the application at least 7 days before the ceremony date. Check the district deadline and the ceremony date separately. If the status is not online, ask the district social-welfare office.",
+      ],
+      officialName: "Samuhik Vivah portal",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Mukhyamantri Samuhik Vivah Yojana is a social-welfare scheme of the Government of Uttar Pradesh. The aim is that a shortage of money should not stand in the way of a daughter’s marriage in an economically weak family.",
+            "Marriages of eligible families are held at a mass ceremony. Scheduled Caste, Scheduled Tribe, Other Backward Class, general and minority families can be included when they meet the income and age conditions.",
+            "The Department of Social Welfare runs the scheme. The 2026-27 budget announced raising the assistance from ₹51,000 to ₹1.01 lakh per couple. That is an announcement. How much reaches the account, and how much is spent on goods and the ceremony, will be set by a separate government order.",
+          ],
+        },
+        {
+          heading: "₹1.01 lakh and the earlier split",
+          paragraphs: [
+            "An April 2025 announcement described a split of ₹1 lakh per couple. Later reports described a revised split of ₹64,000, ₹21,000 and ₹15,000. The item-wise split of the 2026-27 announcement of ₹1.01 lakh will come in an order separate from both of those figures.",
+            "Before applying, check the amount in force and its split with the district social-welfare department or on cmsvy.upsdc.gov.in.",
+          ],
+          table: [
+            { label: "April 2025, into the girl’s account", value: "₹60,000" },
+            { label: "April 2025, gifts and household goods", value: "₹25,000" },
+            { label: "April 2025, ceremony", value: "₹15,000" },
+            { label: "April 2025, total", value: "₹1,00,000" },
+            { label: "Later reports, into the girl’s account", value: "₹64,000" },
+            { label: "Later reports, gift goods", value: "₹21,000" },
+            { label: "Later reports, ceremony", value: "₹15,000" },
+            { label: "Budget 2026-27, announced per couple", value: "₹1.01 lakh" },
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The remarriage of a destitute widow and of a legally divorced woman can also be included under the rules. Such an application can be asked for a death certificate or the court’s divorce order.",
+          ],
+          items: [
+            "The family is permanently resident in Uttar Pradesh.",
+            "The family’s annual income is not more than ₹3 lakh, and the family is economically weak.",
+            "At the time of marriage the girl is at least 18.",
+            "At the time of marriage the boy is at least 21.",
+            "Assistance for the same marriage has not already been taken from another government marriage-assistance scheme.",
+            "The application has particulars and papers for both the bride and the groom.",
+            "General, Other Backward Class, Scheduled Caste, Scheduled Tribe and minority families can apply when they meet the conditions.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: ["The final list depends on the application portal and the district social-welfare office."],
+          items: [
+            "Bride: Aadhaar, a residence certificate of Uttar Pradesh, an income certificate, a bank passbook, proof of date of birth or age, a passport-size photograph and a mobile number.",
+            "A caste certificate where it applies.",
+            "Groom: Aadhaar or another valid identity, proof of age, residence particulars and a passport-size photograph.",
+            "A widow: the former husband’s death certificate.",
+            "A divorced woman: the court’s divorce order.",
+            "An applicant with a disability: the prescribed disability certificate, where it applies.",
+          ],
+        },
+        {
+          heading: "Online application",
+          items: [
+            "Open cmsvy.upsdc.gov.in and choose new registration.",
+            "Enter the names, dates of birth, address, mobile number, family income and the other particulars asked for.",
+            "Enter the bride’s bank, branch and IFSC correctly.",
+            "Upload the papers asked for, including Aadhaar, the income certificate, proof of residence, proof of age and the bank passbook.",
+            "Check the form, submit it and keep the application number or the receipt.",
+            "The gram panchayat, the urban local body or the district social-welfare department verifies the application. If found eligible, the applicant can be included in the scheduled mass-marriage programme.",
+            "The advice is to finish the application at least 7 days before the scheduled ceremony date. Check the district deadline and the available date separately.",
+          ],
+        },
+        {
+          heading: "Status and offline help",
+          paragraphs: [
+            "For the status, open application status or login on cmsvy.upsdc.gov.in and enter the application number and the particulars asked for. If a paper is incomplete, correct it as the office directs. If the status is not online, contact the district social-welfare office.",
+          ],
+          items: [
+            "Rural area: the gram panchayat or the block development officer’s office.",
+            "Urban area: the municipal corporation, the municipality or the nagar panchayat.",
+            "The district social-welfare officer’s office.",
+            "These offices can be asked about the application, the papers and the date of an upcoming mass-marriage ceremony.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Scheme portal: https://cmsvy.upsdc.gov.in/",
+            "Social Welfare Department, Uttar Pradesh: https://socialwelfare.up.gov.in/",
+            "Government of Uttar Pradesh: https://up.gov.in/",
+            "Information and Public Relations Department, Uttar Pradesh: https://information.up.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "₹1.01 lakh is the announcement in the 2026-27 budget. In April 2025 the split of ₹1 lakh was described as ₹60,000, ₹25,000 and ₹15,000. Later reports said ₹64,000, ₹21,000 and ₹15,000. Check the amount in force with the district or on the portal before applying.",
+        "At the time of marriage the girl is at least 18 and the boy is at least 21. The family’s annual income is not more than ₹3 lakh.",
+        "Apply only on cmsvy.upsdc.gov.in. Do not pay anyone in the name of the scheme. Assistance for the same marriage should not already have been taken from another government marriage scheme.",
+      ],
+    },
+    "up-nirashrit-mahila-pension-yojana-2026": {
+      title: "Nirashrit Mahila Pension Yojana",
+      ministry: "Department of Women Welfare, Government of Uttar Pradesh",
+      categoryLabel: "Women and children",
+      pill: "State scheme",
+      summary:
+        "The Nirashrit Mahila Pension Yojana is for women in Uttar Pradesh whose husband has died and who do not have enough income to live on. It is also called the widow pension. As of 1 December 2026 the pension is ₹1,000 a month. The amount goes to the bank account by DBT. Apply on sspy-up.gov.in.",
+      benefits: [
+        "An eligible woman receives ₹1,000 a month. A full year of pension comes to ₹12,000.",
+        "The amount goes to the beneficiary’s bank account by DBT. Department documents describe payment in four quarterly instalments, so one quarter can be ₹3,000.",
+        "Media reports in October 2026 discussed raising the pension to ₹1,500. No final order for that increase was available on 1 December 2026, so the current amount is ₹1,000.",
+      ],
+      eligibility: [
+        "The applicant is permanently resident in Uttar Pradesh. Her husband has died. She is at least 18 at the time of application.",
+        "The annual income of the applicant and her family, from all sources, is not more than ₹2 lakh.",
+        "She is not receiving a pension from any other central or state pension scheme. The bank account is active and in her name.",
+      ],
+      documents: [
+        "The applicant’s Aadhaar, the husband’s death certificate, proof of residence in Uttar Pradesh and an income certificate.",
+        "A bank passbook, the account number, bank, branch, IFSC, a passport-size photograph and a mobile number.",
+        "The name, date of birth and bank particulars match across the papers.",
+      ],
+      steps: [
+        "On sspy-up.gov.in choose the destitute-women pension and open the online application or new registration.",
+        "Enter the name, date of birth, address, the husband’s particulars, mobile number, income and a bank account in her own name. Upload Aadhaar, the death certificate, the income certificate, the passbook and a photograph.",
+        "Keep the application number. See the status on the same portal. If something is missing, ask the district women-welfare office. The helpline is 1800-419-0001.",
+      ],
+      officialName: "Integrated social pension portal",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Nirashrit Mahila Pension Yojana is a scheme of the Government of Uttar Pradesh. It is also called the widow pension. It is for women whose husband has died and who do not have enough income to live on.",
+            "As of 1 December 2026 an eligible woman receives ₹1,000 a month. A full year of pension comes to ₹12,000. The amount goes to the beneficiary’s bank account by DBT.",
+            "The Department of Women Welfare runs the scheme. The application is on the integrated social pension portal, sspy-up.gov.in.",
+          ],
+        },
+        {
+          heading: "The talk of ₹1,500",
+          paragraphs: [
+            "Media reports in October 2026 discussed raising the old-age, destitute-women and disability pensions from ₹1,000 to ₹1,500 a month.",
+            "The official information available does not include a final approval or an order bringing that increase into force. As of 1 December 2026 the pension is ₹1,000 a month. This page will change when a departmental notification applies a new amount.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: ["Being a widow is not enough for the pension. Residence, income and the rule on other pensions also have to be met."],
+          items: [
+            "The applicant is permanently resident in Uttar Pradesh.",
+            "Her husband has died.",
+            "She is at least 18 at the time of application.",
+            "The annual income of the applicant and her family, from all sources, is not more than ₹2 lakh.",
+            "She is not receiving a pension from any other pension scheme of the central or state government.",
+            "She has an active bank account, and it is in her name.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: ["The list asked for on the portal is the final one. The name, date of birth and bank account should match across the papers."],
+          items: [
+            "The woman’s Aadhaar card.",
+            "The husband’s death certificate.",
+            "A residence certificate of Uttar Pradesh.",
+            "An income certificate.",
+            "A bank passbook, the account number, the bank’s name, the branch and the IFSC.",
+            "A passport-size photograph and a mobile number.",
+          ],
+        },
+        {
+          heading: "Online application",
+          items: [
+            "Open sspy-up.gov.in and choose the destitute-women pension.",
+            "Open the online application or new registration.",
+            "Enter the name, date of birth, address, the husband’s particulars, mobile number and the family’s income.",
+            "Enter the account number, bank, branch and IFSC. The account is in the applicant’s name.",
+            "Upload Aadhaar, the husband’s death certificate, the income certificate, the bank passbook and a photograph.",
+            "Check the form, submit it and keep the application number.",
+            "Officers verify the application. If she is found eligible, she can be included in the scheme.",
+          ],
+        },
+        {
+          heading: "Status and payment",
+          paragraphs: [
+            "For the status, open the destitute-women pension on sspy-up.gov.in, choose applicant login or application status, and enter the registration number. If a gap appears, contact the district women-welfare office.",
+            "Department documents describe payment through PFMS in four quarterly instalments. At ₹1,000 a month, one quarter can be ₹3,000. The date of credit depends on the payment process and verification.",
+          ],
+          items: [
+            "Whether the bank account is active.",
+            "Whether Aadhaar is linked to the bank account.",
+            "Whether the DBT and NPCI mapping is correct.",
+            "Whether verification of the application and the beneficiary is complete.",
+            "What the payment status shows on the portal.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Online application: https://sspy-up.gov.in/",
+            "Department of Women Welfare: https://mahilakalyan.up.nic.in/",
+            "Government of Uttar Pradesh: https://up.gov.in/",
+            "Helpline: 1800-419-0001",
+            "Email: widowpensionmahilakalyan@gmail.com",
+          ],
+        },
+      ],
+      cautions: [
+        "As of 1 December 2026 the pension is ₹1,000 a month. No final order was available for the discussed rise to ₹1,500. Do not treat that figure as the amount in force.",
+        "Being a widow is not enough. She is permanently resident in Uttar Pradesh, at least 18, the annual income of the applicant and her family from all sources is not more than ₹2 lakh, and she is not receiving another government pension.",
+        "Apply only on sspy-up.gov.in. The bank account is in the applicant’s name. Do not pay anyone in the name of the scheme.",
+      ],
+    },
     chiranjeevi: {
       title: "Mukhyamantri Chiranjeevi Swasthya Yojana",
       ministry: "Government of Rajasthan, Medical and Health",
