@@ -3495,52 +3495,275 @@ const en: LocalePack = {
       "officialName": "MPLADS"
     },
     "vishesh-gahan-punarikshan": {
-      "title": "Special Intensive Revision (SIR)",
-      "ministry": "Election Commission of India",
-      "summary": "The voter-list check is underway in many states. In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026. Check your name on the voter portal.",
-      "benefits": [
-        "This is not a cash scheme. The work is to check and correct the voter list.",
-        "Whether a name is on the roll is seen on the voter portal.",
-        "In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026."
+      title: "Special Intensive Revision (SIR)",
+      ministry: "Election Commission of India",
+      categoryLabel: "Voter awareness",
+      pill: "Election process",
+      summary:
+        "The Special Intensive Revision checks and corrects the voter list. It is not a cash benefit. In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland, Telangana and Delhi the final roll is dated 22 December 2026.",
+      benefits: [
+        "This is not a cash scheme. The work is to make the voter list accurate and current.",
+        "Add eligible names, and check names of people who have died, shifted, or been entered more than once.",
+        "In seven places the final roll is to be published on 22 December 2026. A later order can change the dates.",
       ],
-      "eligibility": [
-        "Existing electors in the states where the Special Intensive Revision is running.",
-        "The rule for adding or removing a name is on that state’s notice and on the voter portal."
+      eligibility: [
+        "The applicant is an Indian citizen, at least 18 on the qualifying date, and ordinarily resident in that constituency.",
+        "The name is not wrongly duplicated on another roll, and the law has not disqualified the person from being an elector.",
+        "A person who is already registered should also check the name and the particulars.",
       ],
-      "documents": [
-        "A voter photo identity card, or the identity paper the portal asks for.",
-        "The paper asked by the booth level officer or by the portal form is the one that applies."
+      documents: [
+        "A voter identity card, if there is one.",
+        "Aadhaar, where the set process accepts it. Aadhaar alone does not add the name.",
+        "Proof of date of birth or age, and a residence paper, where required.",
+        "Not every elector has to give every paper. Which paper is needed depends on the officer’s direction and the person’s situation.",
       ],
-      "steps": [
-        "Search your name on voters.eci.gov.in.",
-        "Read your state’s final-roll date and the objection window on the portal or the local notice.",
-        "Do not pay anyone to add a name to the roll."
+      steps: [
+        "On voters.eci.gov.in, search under Search in Electoral Roll with the EPIC number or the name. Check the name, age, assembly constituency and polling station.",
+        "Form 6 to add a name, Form 7 to remove a name or file an objection, and Form 8 for a correction or a shift. Apply on the portal or with the ERO or AERO.",
+        "If the name is missing from the draft roll, file a claim in time and keep the receipt. Ask the booth level officer, the district election office, or helpline 1950.",
       ],
-      "officialName": "Voter portal"
+      officialName: "Voter portal",
+      sections: [
+        {
+          heading: "What this process is",
+          paragraphs: [
+            "The Special Intensive Revision (SIR) is the Election Commission of India’s drive to check, verify and correct the voter list. The aim is a more accurate roll, the inclusion of eligible names, and the removal of errors such as names of people who have died, shifted, or been entered twice.",
+            "Booth level officers go house to house and verify the particulars and the enumeration form. An elector can also check the particulars and, where needed, file the set form to add, remove or correct a name.",
+            "This is not a cash benefit or a welfare scheme. It is the election process for updating the voter list.",
+          ],
+        },
+        {
+          heading: "Date of the final roll",
+          paragraphs: [
+            "Under the Election Commission’s revised schedule, the final voter list in these seven states and Union territories is to be published on 22 December 2026: Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland, Telangana and Delhi. A later order can change these dates.",
+          ],
+          items: [
+            "Distribution and collection of enumeration forms: 18 to 30 November 2026.",
+            "Deadline for disposing of the forms received: 10 December 2026.",
+            "Last date for disposing of claims and objections: 15 December 2026.",
+            "Publication of the final voter list: 22 December 2026.",
+          ],
+        },
+        {
+          heading: "What is checked",
+          items: [
+            "Eligible citizens’ names are on the roll.",
+            "A check of the names of electors who have died.",
+            "A check of the records of electors who have shifted permanently.",
+            "Identification of names entered at more than one place.",
+            "Correction of mistakes in the name, age, address and other particulars.",
+            "Inclusion of eligible new electors.",
+          ],
+        },
+        {
+          heading: "Who can be included",
+          paragraphs: [
+            "Every eligible Indian citizen who meets the legal conditions can have the name entered. A person who is already registered should also check the name and the particulars.",
+          ],
+          items: [
+            "The applicant is an Indian citizen.",
+            "The person is at least 18 on the relevant qualifying date.",
+            "The person is ordinarily resident in that constituency.",
+            "The name is not wrongly duplicated on another constituency’s roll.",
+            "The law has not disqualified the person from being an elector.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: [
+            "The set enumeration form and the verification process apply. Identity or eligibility papers can be asked for when needed. Not every elector has to submit every paper. Which paper is required depends on the electoral officer’s direction and the elector’s situation. An Aadhaar card alone does not enter the name on the roll.",
+          ],
+          items: [
+            "A voter identity card, if there is one.",
+            "Aadhaar, where the set process accepts it.",
+            "Proof of date of birth or age, where required.",
+            "A residence paper, where required.",
+            "Another document the Election Commission accepts.",
+          ],
+        },
+        {
+          heading: "How to check your name",
+          items: [
+            "Open voters.eci.gov.in.",
+            "Under Search in Electoral Roll, search with the EPIC number, or with the name and the other particulars asked for.",
+            "Check the name, age, assembly constituency, polling station and the other particulars.",
+            "If there is a mistake, file the related correction.",
+            "See the application status on Track Application Status.",
+          ],
+        },
+        {
+          heading: "If the name is missing",
+          items: [
+            "Form 6: to add a new name.",
+            "Form 7: to remove a name, or to object to one, for a specified reason.",
+            "Form 8: to correct the name, address or other particulars, and for a shift.",
+          ],
+          paragraphs: [
+            "The application can be made on the voter portal, or with the Electoral Registration Officer or the Assistant Electoral Registration Officer. If the name is missing from the draft roll, file a claim within the set time and keep the receipt or the application number.",
+          ],
+        },
+        {
+          heading: "The booth level officer",
+          paragraphs: [
+            "If the enumeration form has not arrived, the booth level officer has not visited, or there is confusion about the papers, contact the officer for your area. Information is also available from the Electoral Registration Officer or the district election office. The helpline is 1950. Check an application or a complaint on the voter portal.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Election Commission: https://www.eci.gov.in/",
+            "Voter portal: https://voters.eci.gov.in/",
+            "Search a name: https://electoralsearch.eci.gov.in/",
+            "Helpline: 1950",
+          ],
+        },
+      ],
+      cautions: [
+        "The dates are from the revised schedule. A later order can change them.",
+        "Do not pay a stranger to add or remove a name. File a claim or a correction only on the voter portal or at the election office.",
+      ],
     },
     "janganna-2027": {
-      "title": "Census 2027",
-      "ministry": "Ministry of Home Affairs",
-      "summary": "The house-listing phase ran from April to September 2026. The population count uses 1 March 2027 as its reference date.",
-      "benefits": [
-        "This is not a scheme that pays a cash instalment to a family.",
-        "The house-listing phase ran from April to September 2026.",
-        "The population count uses 1 March 2027 as its reference date."
+      title: "Census 2027",
+      ministry: "Ministry of Home Affairs",
+      categoryLabel: "National programme",
+      pill: "National programme",
+      summary:
+        "Census 2027 collects information on the country’s population, houses and households. In Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand the house-to-house population count runs from 1 December 2026 to 4 January 2027. In the other states and Union territories self-enumeration is from 10 to 24 January 2027.",
+      benefits: [
+        "This is not a cash scheme. The work is to collect information on population, houses and households.",
+        "The house-listing phase ran in a 30-day window set by each state between 1 April and 30 September 2026.",
+        "The reference date is 5 January 2027 in Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand. Elsewhere it is 1 March 2027.",
       ],
-      "eligibility": [
-        "The count covers houses and people in the country. There is no separate benefit list.",
-        "What is asked of whom is set out in the census office’s schedule."
+      eligibility: [
+        "The count covers rural and urban households in the notified area, including people in slums, rented houses and their own houses.",
+        "It is not based on a beneficiary list or an individual application. Enumerators collect the information house to house.",
       ],
-      "documents": [
-        "This is not a personal cash application.",
-        "The particulars the enumerator asks for in the schedule are the ones to give."
+      documents: [
+        "This is not an application for a personal benefit. No single document is mandatory for everyone.",
+        "Online self-enumeration needs a mobile number and the basic particulars the portal asks for.",
+        "Give any extra paper only as the official instruction says. Do not share bank details, an OTP or a password.",
       ],
-      "steps": [
-        "Read the notice on censusindia.gov.in.",
-        "The house-listing phase is over. The next count is tied to the reference date of 1 March 2027.",
-        "Do not pay anyone in the name of the census."
+      steps: [
+        "During the 15-day window for your area, complete self-enumeration on se.census.gov.in with a mobile number and keep the Self-Enumeration ID.",
+        "If you have not done self-enumeration, the enumerator will collect the information at home. Ask to see the identity card and give the SE ID.",
+        "House-to-house counting in Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand runs from 1 December 2026 to 4 January 2027. In the other states it runs from 25 January to 28 February 2027.",
       ],
-      "officialName": "Census"
+      officialName: "Census of India",
+      sections: [
+        {
+          heading: "What this process is",
+          paragraphs: [
+            "Census 2027 is the national process for collecting figures on population, households, housing, education, work and social and economic conditions. It is conducted by the Office of the Registrar General and Census Commissioner of India under the Ministry of Home Affairs.",
+            "This round is also being run digitally. During the set period a person can complete self-enumeration online.",
+            "There are two phases: the houselisting and housing census, and the population enumeration. This is not an application for cash help or a subsidy.",
+          ],
+        },
+        {
+          heading: "Houselisting",
+          paragraphs: [
+            "The first phase ran in a 30-day period set by the states and Union territories between 1 April and 30 September 2026. A 15-day online self-enumeration window was also provided in that phase.",
+          ],
+          items: [
+            "Condition and type of the house.",
+            "Wall and roof.",
+            "Amenities available to the household.",
+            "Drinking water and electricity.",
+            "Toilet and bathroom.",
+            "Kitchen and the fuel used for cooking.",
+            "Some household assets.",
+          ],
+        },
+        {
+          heading: "Population enumeration",
+          paragraphs: [
+            "The second phase collects demographic, social and economic particulars of every person and household. It covers age, sex, education, marital status, work, migration and the other prescribed topics. Caste enumeration is part of this phase.",
+          ],
+        },
+        {
+          heading: "Dates of the population count",
+          paragraphs: [
+            "In Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand, online self-enumeration was from 16 to 30 November 2026. The house-to-house count runs from 1 December 2026 to 4 January 2027. Revision is from 5 to 9 January 2027. The reference date is midnight of 5 January 2027.",
+            "In the other states and Union territories, online self-enumeration is from 10 to 24 January 2027. The house-to-house count runs from 25 January to 28 February 2027. Revision is from 1 to 5 March 2027. The reference date is midnight of 1 March 2027.",
+            "Ladakh, and the notified snowbound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand, follow a separate schedule. For Manipur, do not treat the general schedule as applicable until a separate notification is issued.",
+          ],
+        },
+        {
+          heading: "Purpose",
+          items: [
+            "To find the country’s total population.",
+            "To collect rural and urban population figures.",
+            "To assess housing conditions and amenities.",
+            "To collect education and literacy figures.",
+            "To collect information on work and economic activity.",
+            "To study migration and social structure.",
+            "To provide figures for schemes and development policy.",
+          ],
+        },
+        {
+          heading: "Who is counted",
+          paragraphs: [
+            "Everyone and every household living in the notified area is counted. This is not based on a beneficiary list or an individual application. Enumerators collect the information house to house in their area.",
+          ],
+          items: [
+            "Rural households.",
+            "Urban households.",
+            "People living in slums.",
+            "Households in rented houses.",
+            "Households in their own houses.",
+            "People in other notified residential situations.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: [
+            "The census is not an application for a personal benefit or a subsidy. No single document is stated as mandatory for every person. The enumerator asks for household and housing particulars on the prescribed questionnaire.",
+            "Online self-enumeration needs a mobile number and the basic particulars the portal asks for. Give any extra information or paper only as the related official instruction says.",
+          ],
+        },
+        {
+          heading: "Online self-enumeration",
+          paragraphs: [
+            "A person can enter the household and housing particulars online. The facility stays open only during the 15 days set for that state or area. If self-enumeration is not done, the enumerator collects the information at home.",
+          ],
+          items: [
+            "Open se.census.gov.in.",
+            "Fill in the particulars asked for and complete verification with a mobile number.",
+            "Answer the prescribed questions on household members and the house.",
+            "Check the particulars and submit the form.",
+            "Keep the Self-Enumeration ID and show it to the enumerator who visits.",
+          ],
+        },
+        {
+          heading: "When an enumerator visits",
+          items: [
+            "Ask to see the official identity card.",
+            "Give correct answers about the household and the house.",
+            "If you completed self-enumeration, give the SE ID.",
+            "Check the particulars after they are recorded.",
+            "Do not share bank details, an OTP or a password.",
+          ],
+        },
+        {
+          heading: "Confidentiality",
+          paragraphs: [
+            "Personal and household information collected under the Census Act, 1948 is kept confidential. It is used for statistics and development planning. Information at the individual level is not published.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Census of India: https://censusindia.gov.in/",
+            "Self-enumeration: https://se.census.gov.in/",
+            "Ministry of Home Affairs: https://www.mha.gov.in/",
+          ],
+        },
+      ],
+      cautions: [
+        "Ladakh, and the notified snowbound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand, follow a separate schedule. For Manipur, do not treat the general schedule as applicable until a separate notification is issued.",
+        "Self-enumeration is available only during the 15 days set for that area.",
+        "Do not pay anyone in the name of the census. Do not share bank details, an OTP or a password.",
+      ],
     },
     "pm-viksit-bharat-rozgar": {
       "title": "PM Viksit Bharat Rozgar Yojana",

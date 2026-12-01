@@ -112,7 +112,7 @@ export default async function SchemePage({ params }: Props) {
           {" / "}
           <Link href={localizePath(locale, `/vishay/${scheme.category}/`)}>{scheme.categoryLabel}</Link>
         </p>
-        <span className="yb-pill">{scheme.level === "state" ? t.stateScheme : t.centralScheme}</span>
+        <span className="yb-pill">{scheme.pill || (scheme.level === "state" ? t.stateScheme : t.centralScheme)}</span>
         <h1>{scheme.title}</h1>
         <p className="yb-meta">
           {scheme.ministry} · {t.reviewed} {formatReviewed(scheme.reviewed, locale)}

@@ -23,6 +23,8 @@ export type ArticleText = {
   steps?: string[];
   pattern?: string[];
   officialName?: string;
+  categoryLabel?: string;
+  pill?: string;
   overview?: Fact[];
   sections?: GuideSection[];
   faqs?: Faq[];

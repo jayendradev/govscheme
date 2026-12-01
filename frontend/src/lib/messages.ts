@@ -144,12 +144,12 @@ const hi: Copy = {
     items: [
       {
         title: "विशेष गहन पुनरीक्षण (SIR)",
-        note: "मतदाता सूची की जाँच कई राज्यों में चल रही है। आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालैंड और तेलंगाना में अंतिम सूची 22 दिसंबर 2026 की है। नाम मतदाता पोर्टल पर देखें।",
+        note: "आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालैंड, तेलंगाना और दिल्ली में अंतिम सूची 22 दिसंबर 2026 की है। नाम मतदाता पोर्टल पर देखें।",
         href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "जनगणना 2027",
-        note: "मकान सूची का पहला चरण अप्रैल से सितंबर 2026 में हुआ। जनसंख्या गणना की संदर्भ तिथि 1 मार्च 2027 है।",
+        note: "गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-बर्फीले इलाकों में घर-घर गणना 1 दिसंबर 2026 से 4 जनवरी 2027 तक है। अन्य राज्यों में स्व-गणना 10 से 24 जनवरी 2027 है।",
         href: "/yojana/janganna-2027/",
       },
       {
@@ -422,12 +422,12 @@ const en: Copy = {
     items: [
       {
         title: "Special Intensive Revision (SIR)",
-        note: "The voter-list check is underway in many states. In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland and Telangana the final roll is dated 22 December 2026. Check your name on the voter portal.",
+        note: "In Andhra Pradesh, Haryana, Jharkhand, Maharashtra, Nagaland, Telangana and Delhi the final roll is dated 22 December 2026. Check your name on the voter portal.",
         href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "Census 2027",
-        note: "The house-listing phase ran from April to September 2026. The population count uses 1 March 2027 as its reference date.",
+        note: "In Goa, Punjab, Uttar Pradesh and the non-snowbound areas of Uttarakhand the house-to-house count runs from 1 December 2026 to 4 January 2027. Elsewhere, self-enumeration is from 10 to 24 January 2027.",
         href: "/yojana/janganna-2027/",
       },
       {
@@ -700,12 +700,12 @@ const mr: Copy = {
     items: [
       {
         title: "विशेष सघन पुनरीक्षण (SIR)",
-        note: "मतदार यादीची तपासणी अनेक राज्यांत सुरू आहे. आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालँड आणि तेलंगणात अंतिम यादी 22 डिसेंबर 2026 ची आहे. नाव मतदार पोर्टलवर पाहा.",
+        note: "आंध्र प्रदेश, हरियाणा, झारखंड, महाराष्ट्र, नागालँड, तेलंगणा आणि दिल्लीत अंतिम यादी 22 डिसेंबर 2026 ची आहे. नाव मतदार पोर्टलवर पाहा.",
         href: "/yojana/vishesh-gahan-punarikshan/",
       },
       {
         title: "जनगणना 2027",
-        note: "घरसूचीचा पहिला टप्पा एप्रिल ते सप्टेंबर 2026 मध्ये झाला. लोकसंख्या गणनेची संदर्भ तारीख 1 मार्च 2027 आहे.",
+        note: "गोवा, पंजाब, उत्तर प्रदेश आणि उत्तराखंडच्या बिगर-बर्फाच्छादित भागांत घरोघरी गणना 1 डिसेंबर 2026 ते 4 जानेवारी 2027 आहे. इतर राज्यांत स्व-गणना 10 ते 24 जानेवारी 2027 आहे.",
         href: "/yojana/janganna-2027/",
       },
       {

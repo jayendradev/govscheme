@@ -17,6 +17,7 @@ export type Scheme = {
   ministry: string;
   category: string;
   categoryLabel: string;
+  pill?: string;
   summary: string;
   benefits: string[];
   eligibility: string[];
@@ -110,7 +111,8 @@ function applyLocale(catalog: Catalog, locale: Exclude<Locale, "hi">): Catalog {
         documents: text?.documents?.length ? text.documents : item.documents,
         steps: text?.steps?.length ? text.steps : item.steps,
         officialName: text?.officialName || item.officialName,
-        categoryLabel: pack.categories[item.category] || item.categoryLabel,
+        categoryLabel: text?.categoryLabel || pack.categories[item.category] || item.categoryLabel,
+        pill: text?.pill || item.pill,
         stateName: item.stateSlug ? pack.states[item.stateSlug] || item.stateName : item.stateName,
         overview: text?.overview?.length ? text.overview : item.overview,
         sections: text?.sections?.length ? text.sections : item.sections,
@@ -163,7 +165,9 @@ function withLocalGuide(scheme: Scheme): Scheme {
     sections: scheme.sections?.length ? scheme.sections : extra.sections,
     faqs: scheme.faqs?.length ? scheme.faqs : extra.faqs,
     cautions: scheme.cautions?.length ? scheme.cautions : extra.cautions,
+    estimate: scheme.estimate?.length ? scheme.estimate : extra.estimate,
     seo: scheme.seo || extra.seo,
+    pill: scheme.pill || extra.pill,
   };
 }
 
