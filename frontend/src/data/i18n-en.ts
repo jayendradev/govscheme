@@ -6054,23 +6054,226 @@ const en: LocalePack = {
     "mplads": {
       "title": "Members of Parliament Local Area Development Scheme",
       "ministry": "Ministry of Statistics and Programme Implementation",
-      "summary": "A Member of Parliament recommends durable public works in the constituency. The annual ceiling and the works that are allowed are published on the portal. A person does not claim this money to repair a private house.",
+      "categoryLabel": "Housing",
+      "pill": "Central scheme",
+      "summary": "Each Member of Parliament has an annual limit of ₹5 crore. The money is not paid into the MP’s or a citizen’s account. The MP recommends durable public works and the district authority sanctions them.",
       "benefits": [
-        "A public work recorded on the portal."
+        "A recommendation can cover a public road, school, health facility, drinking water, sanitation or a community asset.",
+        "The annual limit is the same ₹5 crore for a Lok Sabha member and a Rajya Sabha member.",
+        "From 1 April 2023 the recommendation, the funds and the progress are recorded on the eSAKSHI portal."
       ],
       "eligibility": [
-        "The work has to be for public use and must not be on the scheme’s prohibited list."
+        "A citizen does not apply for this ₹5 crore. The Member of Parliament makes the recommendation.",
+        "The work has to be a durable public use and must not be on the prohibited list.",
+        "An immovable asset is on government land. A movable asset is only for a government or government-aided institution."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "This is not a personal cash application. The Member of Parliament recommends the work on the portal.",
+        "The district authority checks the land, the technical estimate and the user agency’s agreement to maintain the asset."
       ],
       "steps": [
-        "Read the description at https://mplads.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Give your MP a written proposal for a public need. A recommendation is not guaranteed.",
+        "The MP recommends it on eSAKSHI. The district authority sanctions or rejects it within 45 days.",
+        "See recommended and sanctioned works on mplads.gov.in and mplads.mospi.gov.in."
       ],
-      "officialName": "MPLADS"
+      "officialName": "MPLADS",
+      "overview": [
+        {
+          "label": "Scheme",
+          "value": "A central sector scheme, fully funded by the Centre. Announced on 23 December 1993. With this ministry since October 1994."
+        },
+        {
+          "label": "Annual limit",
+          "value": "₹5 crore for each MP. The same limit since 2011–12. On 5 May 2026 the Cabinet continued it from 2026–27 to 2030–31."
+        },
+        {
+          "label": "Who receives the money",
+          "value": "Not the MP’s or a citizen’s private account. From 1 April 2023, a drawing limit of ₹5 crore at the start of the year."
+        },
+        {
+          "label": "Sanction",
+          "value": "The district authority. Sanction or rejection within 45 days of the recommendation. Model-code days are not counted."
+        },
+        {
+          "label": "Portal",
+          "value": "MPLADS-eSAKSHI, from 1 April 2023."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme is for",
+          "paragraphs": [
+            "The Members of Parliament Local Area Development Scheme lets an MP recommend development works according to local needs. The emphasis is a durable public asset whose use is not closed to a section of society.",
+            "The Ministry of Rural Development administered it at first. Since October 1994 it has been with the Ministry of Statistics and Programme Implementation. The guidelines now published apply from 1 April 2023. On 29 July 2026 the ministry told the Lok Sabha that a revision is being prepared to match the continuation from 2026–27 to 2030–31. Until a new file is issued, the 2023 guidelines are the published rules."
+          ]
+        },
+        {
+          "heading": "How the ₹5 crore is used",
+          "paragraphs": [
+            "The annual limit is ₹5 crore for every MP. It is the same for the Lok Sabha and the Rajya Sabha. Population, or whether the constituency is rural or urban, does not change it. Until 2022–23 the amount went in two instalments. From 1 April 2023, eSAKSHI authorises one drawing limit of ₹5 crore at the start of the year, or at the start of the member’s term.",
+            "The money is not paid to the MP personally, and a citizen does not apply for it. Sanctioned public works stay inside this limit. Interest and a redistributed amount can also be counted in what may be sanctioned that year.",
+            "The poster says ₹10 lakh is administrative expenditure and ₹4.90 crore is for works. That matches the older rule, under which 2 percent of the annual limit was administrative. The guidelines of 1 April 2023 run administrative accounts by percentage. The central nodal agency gets 0.1 percent of the authorisation, the state nodal department 0.1 percent, the nodal district 0.8 percent, and the district to which a work is sent 1 percent of that recommendation. Those accounts are for monitoring, audit, stationery and the facilitation centre, not for the MP’s private expenses. A district or an agency cannot levy a further charge."
+          ],
+          "table": [
+            {
+              "label": "Annual limit per MP",
+              "value": "₹5 crore. Not a cash transfer."
+            },
+            {
+              "label": "Central nodal agency",
+              "value": "Administrative drawing limit, 0.1 percent of the authorisation."
+            },
+            {
+              "label": "State nodal department",
+              "value": "0.1 percent of the authorisation received."
+            },
+            {
+              "label": "Nodal district",
+              "value": "0.8 percent of the authorisation received."
+            },
+            {
+              "label": "Implementing district",
+              "value": "1 percent of the recommendation sent to that district."
+            }
+          ]
+        },
+        {
+          "heading": "Where an MP can recommend work",
+          "paragraphs": [
+            "An elected Lok Sabha member recommends works in the constituency. If it lies in one district, that district is the nodal district. If it spreads over more than one, one of them is chosen. An elected Rajya Sabha member chooses a nodal district in the state of election and can recommend works in that state. A nominated Rajya Sabha member can choose any district in the country and recommend works anywhere.",
+            "A recommendation outside the usual area is also possible, but all such recommendations in one financial year are limited to ₹25 lakh. Calamity areas have a separate chapter. If the estimate is higher than the figure the MP indicated, the work is sanctioned only when the MP agrees to meet the full estimate."
+          ]
+        },
+        {
+          "heading": "Works that can be taken up",
+          "paragraphs": [
+            "The principle is a durable public asset whose use is not restricted to one section of society. The list is illustrative. A new work can be added if it meets those principles and the central nodal agency includes it. Falling in a category does not by itself mean sanction. Land, a technical check and the guidelines have to be met.",
+            "A sanction is normally not below ₹2.5 lakh. If the district authority considers a smaller work to be of public benefit, it can sanction it with the reasons recorded. Repair and renovation of a public immovable asset can be recommended up to ₹50 lakh in a year for all such repairs together, and only after a reasonable gap since the last construction or repair."
+          ],
+          "items": [
+            "Public and community buildings, safety and public convenience.",
+            "Education, public health, drinking water and sanitation.",
+            "Irrigation, drainage, flood control, agriculture, animal husbandry and public energy systems.",
+            "Railways, roads, bridges, pathways, sports grounds, parks and public recreation.",
+            "Assistive devices for persons with disabilities, only after identification by the Chief Medical Officer’s committee and distribution at a public function. No cash grant and no recurring expense."
+          ]
+        },
+        {
+          "heading": "Works that are not allowed",
+          "paragraphs": [
+            "Building or repairing a private house is not part of this scheme. A residential building for a government organisation or a public undertaking is also not allowed. Work for a private or commercial establishment, an asset for an individual or a family, grants, loans, a contribution to a relief fund, purchase of land or compensation, reimbursement of a completed work, religious works, welcome gates, an unauthorised colony and every kind of recurring expense are prohibited.",
+            "Operation and maintenance of the finished asset are not paid from this fund. Before sanction, the user agency has to agree in writing to maintain it at its own cost. The fund cannot be pooled with corporate social responsibility money. It can be pooled with a central or state scheme and with a local body’s work. The other scheme’s money is used first, and this fund fills the gap at the end.",
+            "A registered trust or society can receive assistance for a durable community asset. One MP can recommend up to ₹50 lakh in a year to all trusts together, and up to ₹1 crore to one trust during the whole term. The MP or a family member must not be an office-bearer of that trust. Housing cooperatives are not eligible."
+          ]
+        },
+        {
+          "heading": "From recommendation to the work",
+          "paragraphs": [
+            "The MP looks at local demand and the district’s shelf of projects and recommends the work on eSAKSHI. The shelf is only suggestive. The MP can go beyond it if the work fits the chapter. The district authority gives technical, financial and administrative sanction. The MP does not issue the sanction and does not become the implementing agency.",
+            "Sanction or rejection should be issued within 45 days of the recommendation. Days of the election model code are not counted. If a work cannot be done, the reasons have to be told to the MP. The sanction letter states a completion period, which should generally not exceed one year. In difficult or hilly places a longer period has to be justified in the letter.",
+            "The agency is chosen under the state’s rules. For work in the domain of the railways or the archaeological department, that central organisation has to be the agency. The user agency runs and maintains the asset."
+          ],
+          "table": [
+            {
+              "label": "Member of Parliament",
+              "value": "Recommends the work."
+            },
+            {
+              "label": "Ministry",
+              "value": "Guidelines and monitoring."
+            },
+            {
+              "label": "State nodal department",
+              "value": "Coordination in the state."
+            },
+            {
+              "label": "District authority",
+              "value": "Scrutiny, sanction and monitoring."
+            },
+            {
+              "label": "Implementing agency",
+              "value": "Executes the sanctioned work."
+            },
+            {
+              "label": "User agency",
+              "value": "Operation and maintenance, at its own cost."
+            }
+          ]
+        },
+        {
+          "heading": "How a citizen can place a proposal",
+          "paragraphs": [
+            "For a public need such as a road, a drain, drinking water, a school, a health centre or a community building, a written proposal can be given to the MP. Keep the place, the public benefit and any note from the local body. Take a receipt. The status can be asked at the district’s MPLADS facilitation centre or the district magistrate’s office.",
+            "This is a way to place a request. Neither the MP’s recommendation nor the district’s sanction is guaranteed. Do not pay an agent in the name of the scheme."
+          ]
+        },
+        {
+          "heading": "Where to see the records",
+          "paragraphs": [
+            "Since 1 April 2023 the funds and the monitoring of works are on eSAKSHI. The public dashboard can show recommended, sanctioned and completed works by MP, state and district. Not every older record from before that date is on the portal in one form. For an older work, ask the district authority.",
+            "The nodal district’s facilitation centre shows ongoing and completed works, the financial position and the guidelines. Its email should be public, and a query should be answered within a reasonable time."
+          ]
+        },
+        {
+          "heading": "What the limit used to be",
+          "paragraphs": [
+            "In 1993–94 the limit was ₹5 lakh a year. It became ₹1 crore in 1994–95, ₹2 crore in 1998–99, and ₹5 crore from 2011–12. During Covid the scheme was suspended from 6 April 2020 to 9 November 2021. No funds were allocated for 2020–21. From 10 November 2021 to 31 March 2022, ₹2 crore was allocated for each MP.",
+            "Written replies in the Lok Sabha on 22 July 2026 and 29 July 2026 said there is no proposal under consideration to raise the annual limit. MPs have suggested an increase, and the ministry keeps examining suggestions."
+          ],
+          "table": [
+            {
+              "label": "1993–94",
+              "value": "₹5 lakh per MP."
+            },
+            {
+              "label": "1994–95",
+              "value": "₹1 crore."
+            },
+            {
+              "label": "1998–99",
+              "value": "₹2 crore."
+            },
+            {
+              "label": "From 2011–12",
+              "value": "₹5 crore. Continued until 2030–31."
+            },
+            {
+              "label": "6 April 2020 to 9 November 2021",
+              "value": "Scheme suspended. No allocation in 2020–21."
+            }
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "Portal: https://mplads.gov.in/",
+            "eSAKSHI: https://mplads.mospi.gov.in/",
+            "Guidelines, 1 April 2023: https://www.mplads.gov.in/MPLADS/UploadedFiles/MPLADSGuidelinesApril2023.pdf",
+            "Ministry: https://www.mospi.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a citizen apply for the ₹5 crore?",
+          "a": "No. It is the MP’s recommendation limit. A citizen can give the MP a written proposal for a public work. A recommendation and a sanction are not guaranteed."
+        },
+        {
+          "q": "Can a private house be repaired?",
+          "a": "No. Residential buildings and private assets are not created under this scheme. Repair of a public immovable asset can be recommended within a combined limit of ₹50 lakh in a year."
+        },
+        {
+          "q": "Is ₹4.90 crore the fixed ceiling for works?",
+          "a": "No. The annual limit is ₹5 crore. The ₹10 lakh administrative figure is from the older 2 percent rule. The 2023 guidelines divide administrative accounts by percentage."
+        }
+      ],
+      "cautions": [
+        "₹5 crore is not an amount that arrives in an MP’s or a citizen’s bank account. There is no application to file for it.",
+        "The poster’s ₹10 lakh and ₹4.90 crore match the older split. Under the 2023 guidelines, administrative spending uses percentage accounts.",
+        "A private house, cash assistance, recurring expenses and maintenance are not met from this fund. Assistive devices for persons with disabilities have separate conditions.",
+        "The 45 days and the one year are periods in the guidelines. An incomplete recommendation, a land dispute or a missing clearance can delay a work.",
+        "Do not pay an agent in the name of the scheme."
+      ]
     },
     "vishesh-gahan-punarikshan": {
       title: "Special Intensive Revision (SIR)",
