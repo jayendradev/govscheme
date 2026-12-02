@@ -5913,23 +5913,146 @@ const en: LocalePack = {
     "pm-adarsh-gram": {
       "title": "Pradhan Mantri Adarsh Gram Yojana",
       "ministry": "Ministry of Social Justice and Empowerment",
-      "summary": "A gap-filling scheme for villages where Scheduled Caste residents meet the notified share of the population. The money is used for services the village lacks.",
+      "categoryLabel": "Housing",
+      "pill": "Centrally sponsored scheme",
+      "summary": "Work in a Scheduled Caste majority village now sits in the Adarsh Gram component of PM-AJAY. Gap-filling pays for the village’s community works. It is not a household cash instalment. By 8 September 2026, 18,093 villages had been declared Adarsh Grams.",
       "benefits": [
-        "Supplementary money for a notified gap in the village."
+        "The May 2023 guideline writes ₹21 lakh from the Centre for a newly selected village. ₹20 lakh is for missing community works. ₹1 lakh is administration.",
+        "After five years, if the conditions are met, a further round is ₹10 lakh. Of that, ₹9.50 lakh is works and ₹0.50 lakh is administration.",
+        "By 8 September 2026, 18,093 villages were declared Adarsh Grams. 47,243 villages were in the component. 27,032 village plans were ready."
       ],
       "eligibility": [
-        "A village selected into the scheme. A family does not fill a separate national form."
+        "In the May 2023 rule, Scheduled Caste population above 40 percent and total population at least 500. The latest census.",
+        "Being eligible and being selected are separate. Selection follows the Scheduled Caste population in descending order.",
+        "A household has no cash application."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "The village’s needs and its development plan are made on https://pmagy.gov.in/.",
+        "There is no separate national form for a household."
       ],
       "steps": [
-        "Read the description at https://socialjustice.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Choose the state and the district on the portal and see whether the village is on the list.",
+        "If it was selected, ask the pradhan for the development plan and the approved works.",
+        "Do not pay an agent in the name of selection or money."
       ],
-      "officialName": "PMAGY"
+      "officialName": "PMAGY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "Financial year 2009–10. From 2021–22 it is the Adarsh Gram component of PM-AJAY. The old special central assistance and the Babu Jagjivan Ram hostel scheme came into the same merger."
+        },
+        {
+          "label": "Money",
+          "value": "The guideline calls the scheme centrally sponsored and writes that the funds are 100 percent from the Centre. A state may add its own. Upkeep after a work is the state’s."
+        },
+        {
+          "label": "A new village",
+          "value": "₹21 lakh. ₹20 lakh gap-filling. ₹1 lakh administration, split among the Centre, the state, the district and the village as 1:1:1:2."
+        },
+        {
+          "label": "Declaration",
+          "value": "The maximum score is 100. When the village is free of open defecation and the score is 70 or more, the district sends a proposal. The state declares it."
+        },
+        {
+          "label": "8 September 2026",
+          "value": "47,243 villages in the component. 18,093 Adarsh Grams. 46,944 works completed. 27,032 village plans. More than 47.79 lakh people."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "It is now a component of PM-AJAY",
+          "paragraphs": [
+            "Pradhan Mantri Adarsh Gram Yojana began in financial year 2009–10 for villages with a large Scheduled Caste population. In financial year 2021–22 it was brought into Pradhan Mantri Anusuchit Jaati Abhyuday Yojana, PM-AJAY. The same merger took in the special central assistance to the Scheduled Caste sub-plan and the Babu Jagjivan Ram hostel scheme.",
+            "The May 2023 guideline splits the work three ways. Up to 50 percent of the money given to a state can go to gap-filling in selected Adarsh Gram villages. Up to 5 percent goes to administration, monitoring and evaluation. The balance goes to grant projects, shared among states by the Scheduled Caste population. Hostels are a separate component. This page is about Adarsh Gram.",
+            "The guideline calls the scheme centrally sponsored and also writes that its funds are 100 percent from the Centre. A state may add its own money if it wishes. After a work is built, the state or the implementing body looks after it."
+          ]
+        },
+        {
+          "heading": "Which village can be selected",
+          "paragraphs": [
+            "Under the May 2023 rule, the first villages are those where the Scheduled Caste population is more than 40 percent and the total population is at least 500. The base is the latest available census. Selection follows the Scheduled Caste population in descending order. Once those villages are covered, villages at or below 40 percent can also be taken if the number of Scheduled Caste persons is high. The ministry will fix the measure for that second round later.",
+            "The note of 28 September 2026 writes the infrastructure eligibility as 40 percent or more and a total population of at least 500. Being on the eligible list and being selected in a given year are separate. Each year’s number depends on the state’s readiness, the funds and the earlier use.",
+            "A proposal to declare an Adarsh Gram is made when the village is free of open defecation and the score is 70 or more. The maximum score is 100. Each of the fifty indicators can give 2 points when it meets the benchmark. The district committee sends the proposal. The state government makes the declaration. The reply of 3 August 2026 asked states to check a self-declaration."
+          ]
+        },
+        {
+          "heading": "The money is for the village’s works",
+          "paragraphs": [
+            "For a newly selected village, the May 2023 rule writes ₹21 lakh from the Centre. ₹20 lakh is for community works that an existing central or state scheme does not build, and that are one-time. ₹1 lakh is for administration, training, awareness and the portal. The split is 1:1:1:2 among the Centre, the state, the district and the village. This is not a cash instalment in a household account.",
+            "On selection, a first instalment of ₹0.80 lakh arrives, so that the needs, the village plan and the unit’s expenses can proceed. When the gram sabha finalises the plan, the rule provides a second instalment of ₹20 lakh. After the district committee’s approval, the state gives this gap-filling to the district administration. The money is to be spent within two years of the release date. The indicators are watched for another three years after that.",
+            "When five years are complete and the conditions are met, a further round is ₹10 lakh. ₹9.50 lakh is works and ₹0.50 lakh is administration. The first instalment of that round is ₹0.40 lakh. A state is expected to add at least three to four times the gap-filling sum from other schemes. That is an expectation, not money already gathered in every village."
+          ]
+        },
+        {
+          "heading": "The village plan and 8 September 2026",
+          "paragraphs": [
+            "The development plan of a selected village is a sketch of about five years. The village committee writes the needs. The gram sabha approves it. The district committee checks that other schemes are joined in. The plan then becomes part of the gram panchayat development plan. The portal is https://pmagy.gov.in/.",
+            "There are fifty indicators in ten areas: drinking water and sanitation, education, health and nutrition, social security, roads and housing, electricity and clean fuel, agriculture, financial inclusion, digital access, and livelihood and skill. These are measures. They are not a promise that every construction happens in every village in the same year.",
+            "The note of 28 September 2026, as on 8 September 2026, writes 47,243 villages in the component, 18,093 declared Adarsh Grams, 46,944 development works completed, 27,032 village plans ready, and more than 47.79 lakh people benefiting. The Rajya Sabha reply of 3 August 2026 had 47,328 selected villages. Identified works were 3,28,131 and completed works 46,642. Saturated beneficiaries were 47,59,399 out of 1,10,51,213 identified. These are reports of different dates."
+          ],
+          "table": [
+            {
+              "label": "Villages in the component",
+              "value": "47,243. 8 September 2026."
+            },
+            {
+              "label": "Declared Adarsh Grams",
+              "value": "18,093. The same date."
+            },
+            {
+              "label": "Works completed",
+              "value": "46,944. A report."
+            },
+            {
+              "label": "Village plans ready",
+              "value": "27,032."
+            },
+            {
+              "label": "3 August 2026",
+              "value": "47,328 villages selected."
+            },
+            {
+              "label": "Sum for a new village",
+              "value": "₹21 lakh. The May 2023 rule. Not a household instalment."
+            }
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The pradhan, the block development officer, the district social welfare officer and the district administration. See the list at https://pmagy.gov.in/ by choosing the state and the district. The ministry is https://socialjustice.gov.in/. This page does not give Uttar Pradesh its own count.",
+            "In December 2026 a household has no application. In the grant component, priority goes to Scheduled Caste families whose yearly income is not more than ₹2.50 lakh. That is a separate component from this village sum. This page has no helpline number. Do not pay an agent."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does ₹21 lakh arrive in a household account?",
+          "a": "No. The May 2023 rule writes ₹21 lakh for the community works and the administration of a newly selected village."
+        },
+        {
+          "q": "Has every village above 40 percent been selected?",
+          "a": "No. That is eligibility. Selection follows the descending order and the funds of that year."
+        },
+        {
+          "q": "Are 18,093 the selected villages of the whole country?",
+          "a": "No. Those are the villages declared Adarsh Grams by 8 September 2026. The same note puts 47,243 villages in the component. The 3 August reply had 47,328 selected."
+        },
+        {
+          "q": "Are 46,944 works finished?",
+          "a": "The note of 28 September 2026 reports them as completed. That is a report. This page has no separate check of each work."
+        },
+        {
+          "q": "Can I apply in my own name?",
+          "a": "This component has no household application. See the village’s status with the pradhan and on pmagy.gov.in."
+        }
+      ],
+      "cautions": [
+        "₹21 lakh and ₹10 lakh are the written sums for a selected village’s works and administration. They are not a household cash instalment.",
+        "The funds are 100 percent from the Centre. Up to 50 percent is a ceiling on a state’s allocation that can go to Adarsh Gram gap-filling.",
+        "47,243 and 18,093 are dated 8 September 2026. 47,328 is dated 3 August 2026.",
+        "A score of 70 is the declaration benchmark. More than 40 percent population is eligibility, not selection by itself."
+      ]
     },
     "deendayal-antyodaya": {
       "title": "Deendayal Antyodaya Yojana",
