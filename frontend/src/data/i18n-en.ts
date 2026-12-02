@@ -5770,25 +5770,145 @@ const en: LocalePack = {
       ]
     },
     "sansad-adarsh-gram": {
-      "title": "Sansad Adarsh Gram Yojana",
+      "title": "Saansad Adarsh Gram Yojana",
       "ministry": "Ministry of Rural Development",
-      "summary": "A Member of Parliament adopts one gram panchayat as a model village. Development is done by bringing existing schemes to that village. There is no separate cash application.",
+      "categoryLabel": "Housing",
+      "pill": "Central scheme",
+      "summary": "A Member of Parliament adopts one gram panchayat. There is no fund under this name. The work is done by joining schemes that already run. By 30 April 2025, 3,361 panchayats had been identified. A resident has no cash application.",
       "benefits": [
-        "Existing schemes are brought together in the adopted village."
+        "Works of road, water, schooling, health and livelihood in the chosen panchayat, where they are in the village plan.",
+        "The money comes from MGNREGA, PMGSY, MPLADS and the state’s schemes. There is no extra SAGY instalment.",
+        "By 30 April 2025, 3,130 village plans were on the portal. 2,32,521 works were reported complete. That is a report."
       ],
       "eligibility": [
-        "Only the gram panchayat a Member of Parliament has adopted."
+        "A Lok Sabha member chooses a rural panchayat inside the constituency. In a city constituency, one from a nearby rural area.",
+        "A Rajya Sabha member chooses a rural panchayat in a district of the state they were elected from. A nominated member may choose any district in the country.",
+        "Not their own village, and not their spouse’s village. A resident does not apply in their own name."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "There is no household form. The district collector’s committee approves the village plan.",
+        "See whether a village was chosen at https://saanjhi.gov.in/ by selecting the state and the district."
       ],
       "steps": [
-        "Read the description at https://saanjhi.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
+        "Ask the pradhan whether the panchayat was adopted, and ask for a copy of the village plan.",
+        "Place a need in the gram sabha. If a work is delayed, write to the district collector.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "SAGY"
+      "officialName": "SAGY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "11 October 2014. Ministry of Rural Development. The other name is Saanjhi."
+        },
+        {
+          "label": "Unit",
+          "value": "The gram panchayat. The population guide is 3,000 to 5,000 in the plains, and 1,000 to 3,000 in the hills, a tribal area and a difficult area. If the size is not there, two or three neighbouring panchayats can be one unit."
+        },
+        {
+          "label": "Goal",
+          "value": "One by 2016. Three by March 2019. Then one a year until 2024. That is the guideline’s goal, not work every member has finished."
+        },
+        {
+          "label": "Money",
+          "value": "No separate central fund. The reply of 28 March 2023 said no additional sum is given, and the money raised is not kept in a central account."
+        },
+        {
+          "label": "30 April 2025",
+          "value": "3,361 panchayats identified. 3,130 village plans on the portal. 2,62,525 works written. 2,32,521 reported complete. 6,549 reported in progress."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "How a member chooses a village",
+          "paragraphs": [
+            "The member makes the choice. A Lok Sabha member takes a gram panchayat inside the constituency. If the constituency is a city and has no panchayat, they take one from a nearby rural area. A Rajya Sabha member takes a rural panchayat in a district of the state they were elected from. A nominated member may take a rural panchayat in any district of the country.",
+            "Their own village and their spouse’s village are not chosen. The population figure is a guide, not a hard wall. It is 3,000 to 5,000 in the plains, and 1,000 to 3,000 in the hills, a tribal area and a difficult area. In a district of large panchayats, one close to that size may be taken. In a district of small panchayats, two or three neighbours can form one unit. That is in the amendment of 3 August 2017."
+          ]
+        },
+        {
+          "heading": "Money does not come under this name",
+          "paragraphs": [
+            "The scheme is entirely convergence. Work in the chosen village comes from central and state schemes that already run, from the panchayat’s own income and from finance-commission grants. A gap may be filled from MPLADS, and that is not a new SAGY sum. An MLA’s fund is used only if the MLA agrees. CSR, a cooperative, a voluntary body, and the village’s labour or material can also be added.",
+            "On 28 March 2023 the ministry wrote that no additional money is given under this scheme, and that it does not keep a central account of sums raised from various sources. The same reply said 26 schemes of 17 ministries were asked to give priority to a SAGY village. A list of 127 central schemes and 1,806 state schemes is a list, not a sum of money.",
+            "Neither every member nor every panchayat receives a fixed amount under this name. The budget is the budget of the scheme that is actually doing the work."
+          ]
+        },
+        {
+          "heading": "The village plan and the watch on it",
+          "paragraphs": [
+            "Every chosen panchayat gets a village development plan. It covers the village’s condition, water, roads, the school, health, livelihood and the needs of poorer households. The district collector sets up a working group of officers and outside people. The district committee approves the plan, after hearing the member. After approval, each work takes its own administrative and technical sanction under the rules of its own scheme.",
+            "The district collector is the nodal officer. There is a charge officer for each panchayat. The monthly review is chaired by the member. The head of the panchayat is also invited. The state committee meets at least once a quarter."
+          ]
+        },
+        {
+          "heading": "How many villages were chosen",
+          "paragraphs": [
+            "On the Ministry of Rural Development dashboard, as on 30 April 2025, 3,361 gram panchayats had been identified. Village plans for 3,130 had been uploaded. The plans listed 2,62,525 works. 2,32,521 were reported complete and 6,549 were reported in progress. These are departmental reports. The number does not by itself prove that every listed work is finished on the ground.",
+            "The Saanjhi chart of 8 August 2023 shows 1,440 villages for 2014–19 and 1,921 for 2019–24. The sum is 3,361, which matches the later dashboard. 1,440 is the count of the first stretch, not the national total. The guidelines asked each member for up to eight panchayats by 2024. 3,361 is short of that full goal."
+          ],
+          "table": [
+            {
+              "label": "Panchayats chosen",
+              "value": "3,361. 30 April 2025."
+            },
+            {
+              "label": "Village plans on the portal",
+              "value": "3,130."
+            },
+            {
+              "label": "Works listed",
+              "value": "2,62,525."
+            },
+            {
+              "label": "Reported complete",
+              "value": "2,32,521. A report."
+            },
+            {
+              "label": "Reported in progress",
+              "value": "6,549."
+            },
+            {
+              "label": "The 2014–19 stretch",
+              "value": "1,440. The chart of 8 August 2023."
+            }
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The pradhan, the block development officer, the district development officer and the district collector. Uttar Pradesh is in the scheme. This page does not give the state its own current count. Choose the state and the district at https://saanjhi.gov.in/. The ministry is https://rural.gov.in/.",
+            "In December 2026 a resident has no application. A new village is chosen by the member. The written goal ran until 2024. Do not pay an agent. This page has no national helpline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a household receive cash from this scheme?",
+          "a": "No. There is no separate central fund. The work is paid by other schemes and by local means."
+        },
+        {
+          "q": "Can I get my own village adopted?",
+          "a": "A resident does not apply. The member chooses, and cannot take their own village or their spouse’s village."
+        },
+        {
+          "q": "Are 1,440 the villages of the whole country?",
+          "a": "No. That is the chart’s count for 2014–19. The panchayats identified by 30 April 2025 were 3,361."
+        },
+        {
+          "q": "Are 2,32,521 works finished?",
+          "a": "The dashboard reports them as complete. That is a departmental report. This page has no separate check of each work."
+        },
+        {
+          "q": "How many villages are there in Uttar Pradesh?",
+          "a": "This page does not give the state a separate total. Ask the member, the district collector, and look on saanjhi.gov.in."
+        }
+      ],
+      "cautions": [
+        "SAGY has no fund of its own. The MPLADS limit is not a new instalment of this scheme.",
+        "3,361, 3,130, 2,62,525, 2,32,521 and 6,549 are dashboard counts. They are not cash.",
+        "1,440 is the stretch from 2014 to 2019. It is not the national total.",
+        "The population figure is a guide. There is no application by a resident."
+      ]
     },
     "pm-adarsh-gram": {
       "title": "Pradhan Mantri Adarsh Gram Yojana",
@@ -5812,51 +5932,289 @@ const en: LocalePack = {
       "officialName": "PMAGY"
     },
     "deendayal-antyodaya": {
-      "title": "Deendayal Antyodaya Yojana — National Rural Livelihoods Mission",
+      "title": "Deendayal Antyodaya Yojana",
       "ministry": "Ministry of Rural Development",
-      "summary": "A mission that links self-help groups of rural poor women to organisation, training and concessional credit. Assistance applies to the group and its members.",
+      "categoryLabel": "Women and children",
+      "pill": "Centrally sponsored scheme",
+      "summary": "A mission of self-help groups of rural poor women. The revolving fund is the group’s corpus. A bank loan is repaid. By 12 November 2026 there were 10.13 crore members and 94.40 lakh groups. There is no cash instalment for a household.",
       "benefits": [
-        "Formation of a group, a revolving fund and support for a bank loan.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "An eligible group can receive a one-time revolving fund of ₹20,000 to ₹30,000. That is the group’s corpus, not a cash instalment in a member’s account.",
+        "The 2026–27 budget note states 7 percent on a women group’s bank loan up to ₹3 lakh. The loan is repaid.",
+        "3.76 crore Lakhpati Didis by June 2026. The name is the household’s yearly income, not a deposit of ₹1 lakh."
       ],
       "eligibility": [
-        "A rural poor woman, according to the state rural livelihoods mission."
+        "A woman from a rural poor household. Identification is through the gram sabha and the gram panchayat. Aadhaar alone does not open a loan.",
+        "A usual group has 10 to 20 members. In a difficult area, a group of persons with disabilities, and a remote tribal group, the minimum is 5.",
+        "Up to 30 percent of a group may be households a little above the poverty line, when the other members agree."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "An identity paper, a mobile number, a bank account and residence. The final list changes with the state and the kind of support.",
+        "The group’s record of meetings, savings and internal loans. A livelihood plan can also be asked for a bank loan."
       ],
       "steps": [
-        "Open https://aajeevika.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Ask the pradhan, the block mission unit, or a women’s group that already meets. In Uttar Pradesh the portal is https://upsrlm.org/.",
+        "Stay in the meetings and the savings. When the account and the books are ready, ask the mission about the fund or a bank loan.",
+        "Do not pay an agent in the name of the scheme. This page has no helpline number."
       ],
-      "officialName": "DAY-NRLM"
+      "officialName": "DAY-NRLM",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "3 June 2011. The restructuring of Swarnajayanti Gram Swarozgar Yojana took effect on 1 April 2013. The name Deendayal Antyodaya Yojana dates from 29 March 2016."
+        },
+        {
+          "label": "Share",
+          "value": "Centrally sponsored. General states 60:40. The North East and Sikkim 90:10. The Centre meets the cost in the Union Territories. Uttar Pradesh is in the 60:40 group."
+        },
+        {
+          "label": "Budget 2026–27",
+          "value": "The Centre’s budget estimate is ₹19,200 crore. The note provisions ₹300 crore for rural self-employment training institutes and ₹750 crore for Deen Dayal Upadhyaya Grameen Kaushalya Yojana."
+        },
+        {
+          "label": "12 November 2026",
+          "value": "About 10.13 crore members. 94.40 lakh self-help groups."
+        },
+        {
+          "label": "Lakhpati Didi",
+          "value": "3.76 crore by June 2026. 5.70 crore marked as potential. The target is six crore by March 2029."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "How a group is formed",
+          "paragraphs": [
+            "The mission brings rural poor households into self-help groups. A usual group has 10 to 20 women. In a difficult area, a group with members who have a disability, and a remote tribal area, the number can be as low as 5. A group of persons with disabilities, elders and transgenders may also include men.",
+            "The five practices are a regular meeting, regular savings, internal lending, recovery and clean books. The group then joins a village organisation and a cluster federation.",
+            "A target household is identified from a deprivation in the socio-economic caste census, and, where the state has done a participatory identification, from that list. The gram sabha sees the list and the gram panchayat approves it. Up to 30 percent of a group’s membership may be households a little above the poverty line, when the other members agree. The framework writes coverage aims for Scheduled Castes and Scheduled Tribes, minorities and persons with a disability. Those aims are not a wall that keeps out another poor woman."
+          ]
+        },
+        {
+          "heading": "The fund and the bank loan",
+          "paragraphs": [
+            "The revolving fund is a group corpus of ₹20,000 to ₹30,000. In the Reserve Bank circular of 1 April 2025 it is for groups that have been running for three or six months, follow the five practices, and have not received this fund before. No capital subsidy is given to any group.",
+            "The community investment fund passes through the village or cluster federation and stays with the federation. The federation can lend it to a group or use it for shared work. It is not a cash sum placed in a member’s account.",
+            "A bank loan is not a grant. The group repays it. The 2026–27 budget note says women groups can take a loan up to ₹3 lakh at 7 percent, and a loan up to ₹5 lakh at a rate linked to the bank’s one-year MCLR. The circular of 1 April 2025 opens the year 2025–26 further: above ₹3 lakh and up to ₹5 lakh, the rate is the one-year MCLR, another external benchmark, or 10 percent, whichever is lower. In that year the bank receives interest support of 4.5 percent on the outstanding up to ₹3 lakh and 5 percent on the slice above that up to ₹5 lakh. That support goes to the bank, not as separate cash to the woman. It applies while the account stays standard.",
+            "For a loan, the group’s books are active for at least six months, the five practices are running, and the NABARD grading is met. On a cash-credit limit, banks are told to keep the first year’s drawing power at six times the existing corpus or at least ₹1.5 lakh, whichever is higher. The second year is eight times or at least ₹3 lakh. The third year is at least ₹6 lakh, read with the micro-credit plan. These are measures given to the bank. This page does not say every group has received those sums. A member who defaults on purpose is not given the bank loan.",
+            "For a member of a group older than two years that has been repaying on time, if her enterprise is running, a bank may consider an individual loan up to ₹10 lakh. That is a permission, not a right. Under the Women Enterprise Acceleration Fund, prompt individual repayment has 2 percent interest support, with an outstanding ceiling of ₹1.5 lakh, for up to three years, and only once. On such a loan up to ₹5 lakh, the guarantee fee can be returned to the bank."
+          ]
+        },
+        {
+          "heading": "Lakhpati Didi",
+          "paragraphs": [
+            "Lakhpati Didi sits on the same group network. The name means that the member’s household income for the year, after expenses, is at least ₹1 lakh and holds across a season or a business cycle. The government does not send ₹1 lakh to every such household.",
+            "The announcement was on 15 August 2023. The first target was two crore. In February 2024 it was raised to three crore. The note of 15 November 2026 writes a target of six crore by March 2029. By June 2026, 3.76 crore women were reported at this mark and 5.70 crore were reported as potential. The review of 3 September 2026 had put the count at about 3.5 crore.",
+            "One study by IIM Ahmedabad had 6,531 respondents in 17 states and Union Territories. It reported a 61 percent rise in average monthly household income and a 61.7 percent rise in average monthly savings. That is the average in that study. It is not every household’s result."
+          ]
+        },
+        {
+          "heading": "How many women have joined",
+          "paragraphs": [
+            "The note of 15 November 2026, as on 12 November 2026, writes about 10.13 crore members and 94.40 lakh groups. The review of 3 September 2026 reported more than 10 crore women, 92 to 93 lakh groups, and cumulative bank credit of more than ₹13.67 lakh crore. A figure of ₹14 lakh crore is not in that review. The same meeting stated a target, over the next five years, of ₹10 lakh crore of loans to groups and ₹1 lakh crore to individual members. A target is not a sum already distributed.",
+            "The central budget estimate for 2026–27 is ₹19,200 crore. The revised estimate for 2025–26 is ₹16,000 crore and the actual expenditure for 2024–25 is ₹14,705.30 crore. These are the ministry’s accounts. They are not a woman’s instalment."
+          ],
+          "table": [
+            {
+              "label": "Members",
+              "value": "About 10.13 crore. 12 November 2026."
+            },
+            {
+              "label": "Groups",
+              "value": "94.40 lakh. The same date."
+            },
+            {
+              "label": "Cumulative bank credit",
+              "value": "More than ₹13.67 lakh crore. The review of 3 September 2026."
+            },
+            {
+              "label": "Lakhpati Didi",
+              "value": "3.76 crore. June 2026."
+            },
+            {
+              "label": "Centre’s budget estimate",
+              "value": "₹19,200 crore. 2026–27. An allocation."
+            }
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The pradhan, the block mission management unit, the district mission unit and the state rural livelihoods mission. The Uttar Pradesh portal is https://upsrlm.org/. The national portal is https://aajeevika.gov.in/. The ministry is https://rural.gov.in/. This page does not give the state its own member count.",
+            "In December 2026 there is no separate national form for every woman. Membership of a group, and eligibility for a fund or a loan, are checked separately. A complaint about the bank goes to that branch. Do not pay an agent. This page has no helpline number."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a household receive a cash instalment?",
+          "a": "No. The revolving fund is the group’s corpus. A bank loan is repaid. There is no capital subsidy."
+        },
+        {
+          "q": "Does Aadhaar by itself bring a loan?",
+          "a": "No. Membership, the books and the bank’s check are separate."
+        },
+        {
+          "q": "Is 7 percent a cash support?",
+          "a": "No. It is the rate on a bank loan up to ₹3 lakh, as written in the 2026–27 budget note. The principal is repaid."
+        },
+        {
+          "q": "Does ₹1 lakh arrive in a Lakhpati Didi’s account?",
+          "a": "No. It is a mark for the household’s yearly income after expenses. The count by June 2026 was 3.76 crore."
+        },
+        {
+          "q": "Is the bank credit ₹14 lakh crore for the 10.13 crore members?",
+          "a": "These are not figures from one day. The members and the groups are as on 12 November 2026. Credit of more than ₹13.67 lakh crore was in the review of 3 September 2026."
+        }
+      ],
+      "cautions": [
+        "₹20,000 to ₹30,000 is the ceiling of the group’s corpus. It is not a cash instalment for every woman.",
+        "₹19,200 crore is the Centre’s budget estimate for 2026–27. 60:40 is the share for a general state.",
+        "4.5 percent and 5 percent are the interest support paid to the bank for 2025–26.",
+        "3.76 crore is the June 2026 count. It is not a deposit of ₹1 lakh. More than ₹13.67 lakh crore is the credit figure from 3 September 2026."
+      ]
     },
     "ddu-gky": {
       "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
       "ministry": "Ministry of Rural Development",
-      "summary": "Residential skill training and placement for rural poor youth. Training is given by an authorised project agency.",
+      "categoryLabel": "Employment",
+      "pill": "Centrally sponsored scheme",
+      "summary": "Skill training for poor rural youth. An approved centre does not charge a training fee. A job is not guaranteed. DDU-GKY 2.0 counts a placement over six months. The note of 24 September 2026 reports 18.47 lakh trained.",
       "benefits": [
-        "The project provides training without a fee.",
-        "Placement is part of the agency’s target. This page does not promise a job.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "An approved project charges no fee for training, the exam, the certificate or placement. That is written in the questions of 6 January 2022.",
+        "A placed candidate receives ₹1,270 a month for six months, a total of ₹7,620. Staying 365 days brings ₹5,000, with a break of up to 60 days.",
+        "A three-month course has at least 576 hours. Of those, 396 are technical and 180 are other compulsory subjects."
       ],
       "eligibility": [
-        "A youth from a rural poor family, generally aged 15 to 35. Check the state guide for an age relaxation."
+        "A youth from a poor rural household, generally aged 15 to 35.",
+        "The upper age is 45 for a woman, a Particularly Vulnerable Tribal Group, a person with a disability, a transgender person, a rehabilitated bonded labourer, a person affected by trafficking, a person affected by manual scavenging, and a person living with HIV.",
+        "Poverty is identified by the participatory list. Until then, a BPL card, an Antyodaya ration card, RSBY, a household in the village self-help group, or at least 15 days of MGNREGA in the previous 12 months."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Identity, age, schooling, residence, a bank account and the poverty record. A photograph can be asked for.",
+        "The final list changes with the course and the category. The minimum schooling is the one that course sets."
       ],
       "steps": [
-        "Open https://ddugky.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "See the state and the centre at https://kaushal.rural.gov.in/. Ask whether the centre belongs to an approved project.",
+        "Register with the papers, finish the training and sit the assessment.",
+        "Do not pay an agent for a fee or a job. This page has no helpline number."
       ],
-      "officialName": "DDU-GKY"
+      "officialName": "DDU-GKY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "25 September 2014. Inside the National Rural Livelihoods Mission. The new framework was notified in May 2025."
+        },
+        {
+          "label": "Type",
+          "value": "Centrally sponsored. Led by the state, with a project agency. Training runs from three to twelve months."
+        },
+        {
+          "label": "Budget 2026–27",
+          "value": "The Centre’s provision is ₹750 crore. It sits inside the Deendayal Antyodaya Yojana budget. It is not a youth’s instalment."
+        },
+        {
+          "label": "Since the start",
+          "value": "The note of 24 September 2026: more than 18.47 lakh trained, more than 12.43 lakh placed, more than 800 roles."
+        },
+        {
+          "label": "Target for 2026–28",
+          "value": "More than 9 lakh training targets for 31 states and Union Territories. That is not training already finished."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Training under DDU-GKY 2.0",
+          "paragraphs": [
+            "The scheme was placed on Antyodaya Diwas, 25 September 2014, with new guidelines. Its root was the special projects of Swarnajayanti Gram Swarozgar Yojana. The DDU-GKY 2.0 guidelines were notified in May 2025. The portal is https://kaushal.rural.gov.in/. The older portal is https://ddugky.gov.in/.",
+            "A course can run from three to twelve months. A three-month course has a minimum of 576 hours: 396 hours of training in that trade and 180 hours of other compulsory subjects. Of those 180, English communication is 60, employability and life skills 60, computer and digital literacy 30, and entrepreneurship 30.",
+            "In the ministry’s questions of 6 January 2022, an approved centre charges nothing for training, registration, the exam, the certificate or placement. Passing needs at least 70 percent in the final exam. That is an exam rule. It is not a placement percentage. Boarding and meals belong to a residential project. Not every course is residential."
+          ]
+        },
+        {
+          "heading": "Who can join",
+          "paragraphs": [
+            "The written age is 15 to 35, from a poor rural household. The upper age is 45 for a woman, a Particularly Vulnerable Tribal Group, a person with a disability, a transgender person, a rehabilitated bonded labourer, a person affected by trafficking, a person affected by manual scavenging, and a person living with HIV.",
+            "The intended route is participatory identification. In the questions of 6 January 2022, until that list exists, one of these is enough: a BPL card, an Antyodaya or BPL ration card, a Rashtriya Swasthya Bima Yojana card, a household of a member of a self-help group registered in the village, or a household with at least 15 days of MGNREGA work in the previous 12 months.",
+            "Every project has a coverage aim of 50 percent Scheduled Castes and Scheduled Tribes, 33 percent women and 5 percent persons with a disability. That is a coverage aim. A poor youth outside those groups is not automatically kept out. Himayat takes rural and urban youth of Jammu and Kashmir and Ladakh, both below and above the poverty line, and the Centre meets its full cost. Roshni is residential training in Left-Wing Extremism districts notified by the Ministry of Home Affairs, with a 40 percent aim for women, and it has been extended to aspirational districts."
+          ]
+        },
+        {
+          "heading": "The job and the support after it",
+          "paragraphs": [
+            "Earlier, a placement was counted as three months of continuous work. Under DDU-GKY 2.0 the minimum period is six months. Both continuous and broken spells count. Wage work, self-employment and gig work can all be counted. That is a counting rule. It is not a promise that every youth gets a chosen company or a fixed wage.",
+            "The year-end note of 1 January 2026 writes a project aim of at least 70 percent placement. Within that, at least 50 percent is wage employment and at most 20 percent is self-employment. The wage is the minimum wage or higher. The later 2.0 note also counts gig work.",
+            "In the note of 24 September 2026, a placed candidate receives ₹1,270 a month for six months. The total is ₹7,620. A candidate who stays in work for 365 days, with a break of not more than 60 days, receives ₹5,000 as retention support. Further skilling after twelve months is written in. These sums belong to a placed candidate who meets the condition. Enrolment alone does not pay them.",
+            "A migration support centre can sit in the home state and in the state of work. A centre’s yearly spending can rise from the earlier ₹10 lakh to as much as ₹30 lakh. That is the centre’s budget, not a youth’s instalment. A job fair can spend up to ₹50,000 at gram-panchayat level and ₹1 lakh at block level, on the condition of 100 and 200 placements. In a difficult area the project agency can receive an extra 10 percent of the base training cost. That too is not the youth’s cash."
+          ]
+        },
+        {
+          "heading": "How many youth have joined",
+          "paragraphs": [
+            "The note of 24 September 2026, since the start in 2014–15, reports more than 18.47 lakh youth trained and more than 12.43 lakh placed. The roles are more than 800 and the sectors 36. Among women, more than 9.71 lakh were trained and more than 6.34 lakh were placed. The same day it writes more than 749 approved projects, more than 760 running centres and more than 455 agencies in 31 states and Union Territories.",
+            "The note of 25 September 2026 says more than 9 lakh targets for 2026–28 were allotted to 31 states and Union Territories. Twenty-four states had given 5.6 lakh targets to more than 1,200 projects. In October 2026, 2,015 batches, about 70,000 youth, were expected to start. These are targets and expected starts. They are not a count of youth who have finished training."
+          ],
+          "table": [
+            {
+              "label": "Trained",
+              "value": "More than 18.47 lakh. The note of 24 September 2026."
+            },
+            {
+              "label": "Placed",
+              "value": "More than 12.43 lakh. The same note."
+            },
+            {
+              "label": "Women",
+              "value": "More than 9.71 lakh trained. More than 6.34 lakh placed."
+            },
+            {
+              "label": "Target for 2026–28",
+              "value": "More than 9 lakh. A target allotted to 31 states."
+            },
+            {
+              "label": "October 2026",
+              "value": "2,015 batches. About 70,000 youth expected to start."
+            },
+            {
+              "label": "Budget 2026–27",
+              "value": "₹750 crore. The Centre’s provision."
+            }
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The gram panchayat, the block and district mission units, the state rural livelihoods mission, and an approved training centre. The Uttar Pradesh mission is https://upsrlm.org/. This page does not give the state its own count of people trained.",
+            "If a centre asks for money, does not train, or makes a false promise of a job, take a written reply and write to the district mission and the state mission. The portal has a complaint path. Keep the receipt. In December 2026 this page has no helpline number."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the training free?",
+          "a": "An approved project charges nothing for training, the exam, the certificate or placement. That is in the questions of 6 January 2022. Do not pay an unapproved centre."
+        },
+        {
+          "q": "Is a job assured?",
+          "a": "No. The agency tries to connect a candidate. A chosen company or a fixed wage is not guaranteed."
+        },
+        {
+          "q": "Does every youth receive ₹7,620?",
+          "a": "No. That is six months of support for a placed candidate, at ₹1,270 a month. ₹5,000 is for someone who stays 365 days and whose break is not more than 60 days."
+        },
+        {
+          "q": "Have 70,000 youth already finished training?",
+          "a": "No. That was the number expected to start a batch in October 2026. More than 9 lakh is a two-year target that has been allotted."
+        },
+        {
+          "q": "Must a candidate be 18 by the end of training?",
+          "a": "The rules on this page are 15 to 35 years, and 45 for the named groups. A separate condition of 18 years at the end of training was not found in these notes."
+        }
+      ],
+      "cautions": [
+        "₹7,620 and ₹5,000 are conditional support for a placed candidate. They are not an instalment for every trainee.",
+        "₹750 crore is the Centre’s provision for 2026–27. ₹50,000 and ₹1 lakh are job-fair budgets. ₹30 lakh is a migration centre’s budget.",
+        "18.47 lakh and 12.43 lakh are the cumulative counts in the note of 24 September 2026. 9 lakh and 70,000 are a target and an expected start.",
+        "50 percent, 33 percent and 5 percent are a project’s coverage aims. Seventy percent in the exam is not a placement promise."
+      ]
     },
     "pmjjby": {
       "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
