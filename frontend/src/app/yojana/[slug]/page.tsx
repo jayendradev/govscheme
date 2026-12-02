@@ -7,7 +7,7 @@ import SchemeCard from "@/components/SchemeCard";
 import SubsidyEstimate from "@/components/SubsidyEstimate";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import { findScheme, loadBaseCatalog, loadCatalog, relatedSchemes } from "@/lib/catalog";
-import { formatReviewed } from "@/lib/format";
+import { formatReviewed, isStaleReview } from "@/lib/format";
 import type { Fact } from "@/lib/i18n-pack";
 import { htmlLang, localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
@@ -115,7 +115,13 @@ export default async function SchemePage({ params }: Props) {
         <span className="yb-pill">{scheme.pill || (scheme.level === "state" ? t.stateScheme : t.centralScheme)}</span>
         <h1>{scheme.title}</h1>
         <p className="yb-meta">
-          {scheme.ministry} · {t.reviewed} {formatReviewed(scheme.reviewed, locale)}
+          {scheme.ministry}
+          {!isStaleReview(scheme.reviewed) && (
+            <>
+              {" · "}
+              {t.reviewed} {formatReviewed(scheme.reviewed, locale)}
+            </>
+          )}
         </p>
         <p className="lead">{scheme.summary}</p>
         {scheme.overview && scheme.overview.length > 0 && (

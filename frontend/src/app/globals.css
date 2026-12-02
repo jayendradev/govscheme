@@ -317,6 +317,10 @@ a:hover {
   margin: 0 0 0.4rem;
 }
 
+.yb-band h1 {
+  font-size: clamp(1.55rem, 2.6vw, 2.25rem);
+}
+
 .yb-lead {
   color: var(--yb-muted);
   max-width: 46rem;
@@ -966,10 +970,49 @@ a:hover {
   line-height: 1.55;
 }
 
+.yb-footer .yb-shell {
+  container-type: inline-size;
+}
+
+.yb-footer p {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: safe center;
+  align-items: center;
+  gap: clamp(0.15rem, 0.7cqi, 0.55rem);
+  margin: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.yb-footer p::-webkit-scrollbar {
+  display: none;
+}
+
 .yb-footer a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0.38em 0.52em;
+  border: 1px solid var(--yb-line);
+  border-radius: 999px;
+  background: var(--yb-surface);
   color: var(--yb-text);
+  font-weight: 700;
+  font-size: clamp(0.53rem, 2.55cqi, 0.92rem);
+  line-height: 1.25;
   text-decoration: none;
-  margin-right: 1rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.yb-footer a:hover,
+.yb-footer a:focus-visible {
+  background: var(--yb-saffron);
+  border-color: var(--yb-saffron);
+  color: #1c1208;
 }
 
 .yb-empty {

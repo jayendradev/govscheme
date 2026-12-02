@@ -6,6 +6,10 @@ const MONTHS: Record<Locale, string[]> = {
   en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
 };
 
+export function isStaleReview(iso: string): boolean {
+  return iso === "2026-11-19";
+}
+
 export function formatReviewed(iso: string, locale: Locale = "hi"): string {
   const [year, month, day] = iso.split("-").map(Number);
   if (!year || !month || !day) return iso;

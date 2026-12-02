@@ -11,7 +11,7 @@ import {
   orderedStates,
   stateSchemes,
 } from "@/lib/catalog";
-import { formatReviewed } from "@/lib/format";
+import { formatReviewed, isStaleReview } from "@/lib/format";
 import { loadHeadlines } from "@/lib/headlines";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
@@ -89,9 +89,11 @@ export default async function HomePage() {
               </p>
               <span className="yb-pill">{t.centralScheme}</span>
               <h2>{follow.title}</h2>
-              <p className="yb-meta">
-                {t.reviewed} {formatReviewed(follow.reviewed, locale)}
-              </p>
+              {!isStaleReview(follow.reviewed) && (
+                <p className="yb-meta">
+                  {t.reviewed} {formatReviewed(follow.reviewed, locale)}
+                </p>
+              )}
               <p>{follow.summary}</p>
               <p className="yb-meta yb-follow-ministry mb-0">{follow.ministry}</p>
               </div>

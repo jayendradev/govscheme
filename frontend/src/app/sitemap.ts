@@ -18,6 +18,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/rajya/",
     "/about/",
     "/niti/",
+    "/asvikaran/",
+    "/gopniyata/",
     "/shartein/",
     "/sampark/",
     ...catalog.schemes.map((scheme) => `/yojana/${scheme.slug}/`),

@@ -11,13 +11,13 @@ export default async function SiteFooter() {
   return (
     <footer className="yb-footer">
       <div className="yb-shell">
-        <p className="yb-footer-note">{t.footer}</p>
         <p>
           <Link href={href("/about/")}>{t.about}</Link>
           <Link href={href("/niti/")}>{t.policy}</Link>
+          <Link href={href("/asvikaran/")}>{t.disclaimerNav}</Link>
+          <Link href={href("/gopniyata/")}>{t.privacyNav}</Link>
           <Link href={href("/shartein/")}>{t.terms}</Link>
           <Link href={href("/sampark/")}>{t.contact}</Link>
-          <Link href={href("/kendriya/")}>{t.centralSchemes}</Link>
         </p>
       </div>
     </footer>
