@@ -959,6 +959,13 @@ a:hover {
   color: var(--yb-muted);
 }
 
+.yb-footer-note {
+  max-width: 68rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
 .yb-footer a {
   color: var(--yb-text);
   text-decoration: none;

@@ -116,9 +116,9 @@ export type Copy = {
 
 const hi: Copy = {
   tagline: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
-  metaTitle: `${SITE_NAME} — पात्रता और लाभ कैसे लें`,
+  metaTitle: "सरकारी योजनाएँ 2026: पात्रता, लाभ और आवेदन प्रक्रिया | AlertBrief",
   metaDescription:
-    "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें। हर पृष्ठ आधिकारिक पोर्टल से जुड़ा है। राशि और शर्त वहीं जाँचें।",
+    "केंद्र और राज्य सरकार की योजनाओं की जानकारी हिंदी में पढ़ें। जानें पात्रता, लाभ, जरूरी दस्तावेज, आवेदन प्रक्रिया और आधिकारिक पोर्टल।",
   ogLocale: "hi_IN",
   nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ"],
   mainNav: "मुख्य",
@@ -130,7 +130,7 @@ const hi: Copy = {
   installOffer: "होम स्क्रीन पर इंस्टॉल करें",
   installAction: "इंस्टॉल",
   installLater: "बाद में",
-  homeTitle: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
+  homeTitle: "सरकारी योजनाएँ – पात्रता, लाभ और आवेदन कैसे करें",
   homeLead: (date) =>
     `किसके लिए योजना है, लाभ क्या है, और वह कैसे लें। राशि और शर्त आधिकारिक पोर्टल पर जाँचें। समीक्षा ${date}।`,
   selectedLabel: "चयनित योजना और अभी के काम",
@@ -208,7 +208,7 @@ const hi: Copy = {
   disclaimer:
     "यह सामान्य जानकारी है, सरकारी आदेश नहीं। आवेदन, शुल्क या दस्तावेज़ जमा करने से पहले उसी पृष्ठ पर दिए आधिकारिक लिंक की अधिसूचना पढ़ें। यह साइट राशि या चयन का वादा नहीं करती।",
   footer:
-    "किसी मंत्रालय की आधिकारिक वेबसाइट नहीं है। यहाँ दी जानकारी संक्षेप है। राशि, आयु, तिथि और पात्रता बदल सकती है। आवेदन केवल आधिकारिक पोर्टल पर करें।",
+    "अस्वीकरण (Disclaimer): AlertBrief किसी सरकारी मंत्रालय या विभाग की आधिकारिक वेबसाइट नहीं है। यहाँ दी गई जानकारी सरकारी योजनाओं को सरल भाषा में समझाने के उद्देश्य से प्रकाशित की जाती है। योजनाओं की राशि, पात्रता, आयु सीमा और आवेदन की तिथियाँ समय-समय पर बदल सकती हैं। आवेदन करने से पहले संबंधित विभाग के आधिकारिक पोर्टल पर नवीनतम जानकारी और पात्रता की पुष्टि अवश्य करें। AlertBrief पर किसी भी योजना के लिए आवेदन स्वीकार नहीं किए जाते।",
   about: "हमारे बारे में",
   policy: "संपादकीय नीति",
   contact: "संपर्क",
@@ -380,9 +380,9 @@ const hi: Copy = {
 
 const en: Copy = {
   tagline: "Central and state government schemes, eligibility and how to get the benefit",
-  metaTitle: `${SITE_NAME} — eligibility and how to get the benefit`,
+  metaTitle: "Government schemes 2026: eligibility, benefits and how to apply | AlertBrief",
   metaDescription:
-    "Central and state government schemes, eligibility and how to get the benefit. Every page links to the official portal. Check the amount and the conditions there.",
+    "Read central and state government schemes in English. See who is eligible, what the benefit is, which papers are needed, how to apply, and the official portal.",
   ogLocale: "en_IN",
   nav: ["Home", "Central", "States"],
   mainNav: "Main",
@@ -394,7 +394,7 @@ const en: Copy = {
   installOffer: "Install on your home screen",
   installAction: "Install",
   installLater: "Not now",
-  homeTitle: "Central and state government schemes, eligibility and how to get the benefit",
+  homeTitle: "Government schemes – eligibility, benefits and how to apply",
   homeLead: (date) =>
     `Who a scheme is for, what the benefit is, and how to get it. Check the amount and the conditions on the official portal. Reviewed ${date}.`,
   selectedLabel: "Selected scheme and what is on now",
@@ -472,7 +472,7 @@ const en: Copy = {
   disclaimer:
     "This is general information, not a government order. Before you apply, pay a fee, or submit documents, read the notification on the official link given on that page. This site does not promise an amount or a selection.",
   footer:
-    "is not an official website of any ministry. The information here is a summary. Amounts, age, dates and eligibility can change. Apply only on the official portal.",
+    "Disclaimer: AlertBrief is not the official website of any government ministry or department. The information here explains government schemes in plain language. Amounts, eligibility, age limits and application dates can change from time to time. Before you apply, confirm the latest information and eligibility on the official portal of the department concerned. AlertBrief does not accept an application for any scheme.",
   about: "About",
   policy: "Editorial policy",
   contact: "Contact",
@@ -644,9 +644,9 @@ const en: Copy = {
 
 const mr: Copy = {
   tagline: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
-  metaTitle: `${SITE_NAME} — पात्रता आणि लाभ कसा घ्यावा`,
+  metaTitle: "सरकारी योजना 2026: पात्रता, लाभ आणि अर्ज प्रक्रिया | AlertBrief",
   metaDescription:
-    "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा. प्रत्येक पान अधिकृत पोर्टलशी जोडलेले आहे. रक्कम आणि अटी तेथे तपासा.",
+    "केंद्र आणि राज्य सरकारच्या योजनांची माहिती मराठीत वाचा. पात्रता, लाभ, आवश्यक कागदपत्रे, अर्ज प्रक्रिया आणि अधिकृत पोर्टल जाणून घ्या.",
   ogLocale: "mr_IN",
   nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना"],
   mainNav: "मुख्य",
@@ -658,7 +658,7 @@ const mr: Copy = {
   installOffer: "होम स्क्रीनवर इंस्टॉल करा",
   installAction: "इंस्टॉल",
   installLater: "नंतर",
-  homeTitle: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
+  homeTitle: "सरकारी योजना – पात्रता, लाभ आणि अर्ज कसा करावा",
   homeLead: (date) =>
     `योजना कोणासाठी आहे, लाभ काय आहे, आणि तो कसा घ्यावा. रक्कम आणि अटी अधिकृत पोर्टलवर तपासा. तपासणी ${date}.`,
   selectedLabel: "निवडक योजना आणि सध्या सुरू असलेले काम",
@@ -736,7 +736,7 @@ const mr: Copy = {
   disclaimer:
     "ही सामान्य माहिती आहे, सरकारी आदेश नाही. अर्ज, शुल्क किंवा कागदपत्रे देण्यापूर्वी त्याच पानावरील अधिकृत दुव्याची अधिसूचना वाचा. ही साइट रक्कम किंवा निवडीचे वचन देत नाही.",
   footer:
-    "कोणत्याही मंत्रालयाची अधिकृत वेबसाइट नाही. येथील माहिती संक्षेप आहे. रक्कम, वय, तारीख आणि पात्रता बदलू शकते. अर्ज फक्त अधिकृत पोर्टलवर करा.",
+    "अस्वीकरण (Disclaimer): AlertBrief कोणत्याही सरकारी मंत्रालय किंवा विभागाची अधिकृत वेबसाइट नाही. येथे दिलेली माहिती सरकारी योजना सोप्या भाषेत समजावण्यासाठी प्रकाशित केली जाते. योजनांची रक्कम, पात्रता, वयोमर्यादा आणि अर्जाच्या तारखा वेळोवेळी बदलू शकतात. अर्ज करण्यापूर्वी संबंधित विभागाच्या अधिकृत पोर्टलवर नवीनतम माहिती आणि पात्रता तपासा. AlertBrief वर कोणत्याही योजनेसाठी अर्ज स्वीकारले जात नाहीत.",
   about: "आमच्याबद्दल",
   policy: "संपादकीय धोरण",
   contact: "संपर्क",
