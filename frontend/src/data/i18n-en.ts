@@ -715,27 +715,253 @@ const en: LocalePack = {
       ],
     },
     mgnrega: {
-      title: "MGNREGA — rural employment guarantee",
-      ministry: "Ministry of Rural Development",
-      summary:
-        "A rural household has a legal right to ask for at least 100 days of unskilled wage work in a financial year. If work is not given, an unemployment allowance can arise.",
-      benefits: [
-        "Unskilled manual work for adult members of the household.",
-        "Wages at the rate notified by the state, paid straight into the account.",
-        "The work record sits on the job card and the NREGA portal.",
-      ],
-      eligibility: [
-        "A household in a rural area.",
-        "The member asking for work must be an adult and a local resident.",
-        "The gram panchayat issues the job card.",
-      ],
-      documents: ["Aadhaar", "Local verification of residence", "A bank or post-office account", "A family photograph, if the panchayat asks"],
-      steps: [
-        "Apply for a job card at the gram panchayat.",
-        "Register a demand for work in writing.",
-        "See the muster roll and wage status on nrega.nic.in.",
-      ],
-      officialName: "MGNREGA",
+    "title": "MGNREGA and VB-G RAM G",
+    "ministry": "Ministry of Rural Development",
+    "categoryLabel": "Employment",
+    "pill": "Central scheme",
+    "summary": "From 1 July 2026 the VB-G RAM G Act replaces the MGNREGA Act. An eligible rural household can ask for 125 days of unskilled wage work in a financial year. This is not cash paid without work.",
+    "benefits": [
+      "A legal guarantee of 125 days of unskilled wage work for the household in one financial year.",
+      "Wages at the notified daily rate, paid into a bank or post-office account.",
+      "If work is not given within 15 days, an unemployment allowance can arise under the state’s rules."
+    ],
+    "eligibility": [
+      "A rural household whose adult members are willing to do unskilled manual work.",
+      "The member who asks for work must be named on the household card.",
+      "The 125 days are the household total, not a separate quota for each member."
+    ],
+    "documents": [
+      "Names, ages and address of the adult members.",
+      "Photographs, and a bank or post-office account. An Aadhaar number is entered on the card if the person has one."
+    ],
+    "steps": [
+      "If there is no job card, give the household details at the gram panchayat for a Gramin Rozgar Guarantee Card.",
+      "Ask for work orally, in writing, on Form 6, or through an authorised digital channel, and keep the dated receipt.",
+      "Check wages and the muster roll on nrega.nic.in and at the gram panchayat."
+    ],
+    "officialName": "NREGA portal",
+    "overview": [
+      {
+        "label": "New law",
+        "value": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025. Act 36 of 2025."
+      },
+      {
+        "label": "In force",
+        "value": "1 July 2026 in the rural areas of every state and Union territory. Notification of 11 May 2026."
+      },
+      {
+        "label": "Old law",
+        "value": "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 stands repealed from that date."
+      },
+      {
+        "label": "Guarantee",
+        "value": "125 days of unskilled wage work for an eligible rural household in one financial year."
+      },
+      {
+        "label": "Time for work",
+        "value": "Within 15 days of the demand. If work is not given, an unemployment allowance can arise."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What applies from 1 July 2026",
+        "paragraphs": [
+          "The Mahatma Gandhi National Rural Employment Guarantee Act was passed in 2005. Under it, a rural household could ask for at least 100 days of unskilled work in a financial year.",
+          "It is replaced by the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025. The short name is VB-G RAM G. The President assented on 20 December 2025.",
+          "A Ministry of Rural Development notification of 11 May 2026 brought the Act into force on 1 July 2026 in rural areas across the country. The 2005 Act stands repealed from that date.",
+          "MGNREGA works that were already under way on 1 July 2026 can be carried on under the new Act, so a public asset is not left unfinished."
+        ]
+      },
+      {
+        "heading": "Who the 125 days are for",
+        "paragraphs": [
+          "The Act provides every eligible rural household with at least 125 days of wage employment in a financial year, where adult members volunteer for unskilled manual work.",
+          "The 125 days are the household total. Each adult does not get a separate 125 days. Wages are due for the days actually worked. The household is not paid for 125 days without doing the work.",
+          "The Centre or a state may, within its economic capacity, offer work beyond 125 days. That extra period is not part of the guarantee."
+        ],
+        "table": [
+          {
+            "label": "Work guarantee",
+            "value": "125 days for the household in one financial year. Before 1 July 2026 the guarantee was 100 days."
+          },
+          {
+            "label": "Work",
+            "value": "Unskilled manual labour. No separate skill or training is required."
+          },
+          {
+            "label": "Where to ask",
+            "value": "The gram panchayat. Orally, in writing, on the existing Form 6, or through an authorised digital channel."
+          },
+          {
+            "label": "Time limit",
+            "value": "15 days from the application. For an advance demand, the later of the two dates."
+          }
+        ]
+      },
+      {
+        "heading": "Who can ask for work",
+        "paragraphs": [
+          "Eligibility belongs to the household, not to one named person. A household living in a rural area, whose adult members are willing to do unskilled manual work, comes under this Act.",
+          "Work goes to a member whose name is on the household’s Gramin Rozgar Guarantee Card. More than one adult in the same household can ask for work until the household’s 125 days are used."
+        ]
+      },
+      {
+        "heading": "The card and the old job card",
+        "paragraphs": [
+          "The new card is the Gramin Rozgar Guarantee Card. The gram panchayat issues it. An adult member submits names, ages and the address. After the enquiry the panchayat considers necessary, the card should be issued within 15 days of the application. It carries a unique number, the adult members, photographs, the bank or post-office account, and the Aadhaar number if the person has one.",
+          "The card is valid for three years and may be renewed after verification. It is cancelled only if it is a duplicate, the whole household has permanently left the panchayat area, or every adult member of the household has died.",
+          "A special card of a distinct colour is provided for a single woman, a person with disability, a person above sixty, a released bonded labourer, a person from a Particularly Vulnerable Tribal Group, and a transgender person. The distinction is in allocation of work, evaluation and worksite facilities. It does not change the wage rate.",
+          "An existing MGNREGA job card for which e-KYC is complete stays valid until the new card is issued. Waiting for the new card is not a reason to refuse work. That is stated in the Ministry’s questions and answers of 11 May 2026 and in the release of 30 June 2026."
+        ]
+      },
+      {
+        "heading": "How to ask for work",
+        "paragraphs": [
+          "An adult named on the card can demand work. The demand may be oral at the gram panchayat, in writing, on the existing Form 6, or through an authorised digital channel to the Programme Officer or an authorised person.",
+          "Every application has to be registered, and a receipt with the date has to be issued. The receipt fixes the 15-day count and supports a later complaint."
+        ]
+      },
+      {
+        "heading": "Fifteen days and the unemployment allowance",
+        "paragraphs": [
+          "Work has to be given within 15 days of the application. For an advance application, the count starts from the date for which work was sought, and the later of the two dates applies.",
+          "If work is not given in that time, the applicant is entitled to a daily unemployment allowance. The state notifies the rate in consultation with the State Council. The rate cannot be less than one-fourth of the notified wage for the first 30 days of the financial year, and not less than one-half for the remaining period. The state pays it, and the state may set conditions of eligibility. The allowance does not arrive in the account by itself. Keep the demand record and the receipt."
+        ]
+      },
+      {
+        "heading": "The wage rate",
+        "paragraphs": [
+          "The rate is not the same across the country. The Centre notifies it by area. Notification S.O. 3518(E) of 30 June 2026 applies from 1 July 2026. It sets ₹300 a day as an interim base, so no notified rate is below ₹300.",
+          "This is the wage for a day of unskilled work. It is not a fixed income for the year. The 2026-27 rate for Uttar Pradesh is ₹300 a day. Check the notification before payment, because some states have more than one area rate."
+        ],
+        "table": [
+          {
+            "label": "Uttar Pradesh",
+            "value": "₹300 a day"
+          },
+          {
+            "label": "Bihar",
+            "value": "₹300 a day"
+          },
+          {
+            "label": "Madhya Pradesh",
+            "value": "₹300 a day"
+          },
+          {
+            "label": "Rajasthan",
+            "value": "₹300 a day"
+          },
+          {
+            "label": "Punjab",
+            "value": "₹360 a day"
+          },
+          {
+            "label": "Karnataka",
+            "value": "₹382 a day"
+          },
+          {
+            "label": "Kerala",
+            "value": "₹401 a day"
+          },
+          {
+            "label": "Haryana",
+            "value": "₹409 a day"
+          }
+        ]
+      },
+      {
+        "heading": "Payment and delay",
+        "paragraphs": [
+          "Wages are to be paid weekly, and not later than a fortnight after the day the work was done. The money goes to the worker’s bank or post-office account, unless the Centre exempts a case.",
+          "If wages are not paid within 15 days of the muster roll closing, compensation is 0.05 percent of the unpaid wages for each day of delay beyond the sixteenth day after closure. The state bears this delay compensation. There is also a provision to recover it from the functionary or agency responsible. It does not arrive on its own. Check the closure date and the payment date on the portal."
+        ]
+      },
+      {
+        "heading": "What work is taken up",
+        "paragraphs": [
+          "Works come from the gram panchayat plan and are aggregated at block, district and state into a national rural-infrastructure list. The Act stresses four kinds of public work. Maintenance of assets already created, and individual works the Centre separately notifies, such as eligible housing or sanitation, can also be taken up. Which work opens in a village depends on the approved plan."
+        ],
+        "items": [
+          "Water security: ponds, recharge, rainwater harvesting, irrigation and related public works.",
+          "Rural infrastructure: roads, culverts, panchayat buildings, anganwadis, school kitchens and public village facilities.",
+          "Livelihood infrastructure: public works linked to farming, livestock, storage, markets and groups.",
+          "Extreme weather: rural assets linked to flood, waterlogging and drought."
+        ]
+      },
+      {
+        "heading": "The pause in the peak farming season",
+        "paragraphs": [
+          "So that farms have labour for sowing and harvesting, the state has to notify in advance a period that adds up to sixty days in a financial year. Works under this Act are not started or carried on during that notified period.",
+          "Different districts, blocks or panchayats can have different notifications. The pause does not cover the whole year or a whole season by itself. Ask the state notification and the gram panchayat for the dates."
+        ]
+      },
+      {
+        "heading": "Attendance and the worksite",
+        "paragraphs": [
+          "Workers, functionaries and transactions are identified through a biometric system. The Centre specifies how that system works. The muster roll is kept in English and the local language, and the attendance detail goes into the management system.",
+          "The worksite should have safe drinking water, shade and rest for children, and a first-aid box for minor injuries. If five or more children under five are at the site with the women, one of those women is deputed to look after the children and is paid wages.",
+          "Information on the work, wages and material is displayed at the worksite and on the digital portal."
+        ]
+      },
+      {
+        "heading": "How the cost is shared",
+        "paragraphs": [
+          "This is a centrally sponsored scheme. The Act splits the cost as follows. A state can also have to meet spending above its share. The unemployment allowance and the delay compensation are borne by the state."
+        ],
+        "table": [
+          {
+            "label": "North-eastern states, Himalayan states and Jammu and Kashmir",
+            "value": "Centre 90 percent, state or Union territory 10 percent."
+          },
+          {
+            "label": "Other states and Union territories with a legislature",
+            "value": "Centre 60 percent, state or Union territory 40 percent. Uttar Pradesh is in this group."
+          },
+          {
+            "label": "Union territories without a legislature",
+            "value": "The Centre bears the scheme expenditure."
+          }
+        ]
+      },
+      {
+        "heading": "Records and complaints",
+        "paragraphs": [
+          "Old MGNREGA records and the new scheme’s records can appear separately on the portal. Choose the financial year and the scheme name. The gram panchayat can show the muster roll, the demand for work and the payment.",
+          "A dispute about the panchayat’s work goes to the Programme Officer. The officer enters it in a complaint register and disposes of it within seven days. Complaints are taken at the ward, panchayat, block and district. A written, oral, telephone or online complaint should get a dated receipt. Each district also has an ombudsperson."
+        ]
+      },
+      {
+        "heading": "Official pages",
+        "items": [
+          "Portal: https://nrega.nic.in/",
+          "Ministry: https://rural.gov.in/",
+          "Questions and answers: https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511",
+          "Commencement notification: https://egazette.gov.in/WriteReadData/2026/272413.pdf",
+          "Wage rates, 30 June 2026: https://mnregaweb4.nic.in/vbgeticket/Circulars/2Wage_Rate_notification_for_FY_2026-27_under_VB-GRAMG.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does each person get 125 days separately?",
+        "a": "No. The 125 days are the rural household’s total for one financial year. Adult members of that household can ask for work within that total."
+      },
+      {
+        "q": "Does the old job card still work?",
+        "a": "An MGNREGA job card whose e-KYC is complete stays valid for asking for work until the new Gramin Rozgar Guarantee Card is issued."
+      },
+      {
+        "q": "What is one day’s wage in Uttar Pradesh?",
+        "a": "From 1 July 2026 the notified rate in Uttar Pradesh is ₹300 a day. It is for a day on which work was done. The amount is not paid for a day without work."
+      }
+    ],
+    "cautions": [
+      "The 125 days are a legal guarantee of work, not cash paid without work. Wages are for the days of unskilled work actually done.",
+      "₹300 is the interim base and the notified daily rate for Uttar Pradesh. It is not a fixed yearly income. Check the notification for your own state.",
+      "An unemployment allowance arises only when work is not given within 15 days of a registered demand. The Act sets a floor for the rate. The state can set conditions of eligibility.",
+      "Works under this Act do not run on the sowing and harvesting days the state notifies. Those notified days can add up to sixty days in a year.",
+      "Do not pay an agent in the name of work or a card. The application goes through the panchayat, Form 6 or an authorised digital channel."
+    ]
     },
     "jan-dhan": {
       title: "Pradhan Mantri Jan Dhan Yojana",

@@ -194,6 +194,7 @@ const sideCovers: Record<string, string> = {
   "https://www.dot.gov.in/offerings/schemes-and-services/details/technology-development-investment-promotion-tdip-scheme-EDOwITNtQWa": "/covers/scheme-tdip.jpg",
   "https://www.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
   "https://ecms.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
+  "https://nrega.nic.in/": "/covers/scheme-mgnrega.jpg",
 };
 
 function sideImage(path: string) {
