@@ -20,6 +20,12 @@ const topics: Record<string, string> = {
 
 const schemes: Record<string, string> = {
   "pm-kisan": "/covers/scheme-pm-kisan.jpg",
+  pmksy: "/covers/scheme-pmksy.jpg",
+  "pm-kusum": "/covers/scheme-pm-kusum.jpg",
+  rkvy: "/covers/scheme-rkvy.jpg",
+  "pm-aasha": "/covers/scheme-pm-aasha.jpg",
+  "pm-matsya": "/covers/scheme-pm-matsya.jpg",
+  "pashu-bima": "/covers/scheme-pashu-bima.jpg",
   "ayushman-bharat": "/covers/scheme-ayushman-bharat.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",

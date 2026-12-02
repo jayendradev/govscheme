@@ -3952,146 +3952,923 @@ const en: LocalePack = {
     },
     "pmksy": {
       "title": "Pradhan Mantri Krishi Sinchayee Yojana",
-      "ministry": "Ministry of Agriculture and Farmers Welfare",
-      "summary": "A central irrigation scheme to extend water to farms. It covers drip and sprinkler irrigation, water sources and district irrigation plans.",
+      "ministry": "Ministry of Jal Shakti and Ministry of Rural Development",
+      "categoryLabel": "Agriculture",
+      "pill": "Central scheme",
+      "summary": "A central irrigation scheme running since 1 July 2015. State projects carry water to farms, develop water sources and treat watersheds. It is not a uniform cash payment into every farmer’s account. Drip and sprinkler assistance has been under Per Drop More Crop in PM-RKVY since 2022–23.",
       "benefits": [
-        "Support for an irrigation source and for micro-irrigation.",
-        "Work follows the district irrigation plan and the state’s target.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Unfinished major and medium irrigation projects, minor irrigation, water sources and watershed work.",
+        "The benefit comes through a project. There is no rule of a uniform cash instalment.",
+        "Financial assistance for drip and sprinkler is no longer a component of this scheme."
       ],
       "eligibility": [
-        "A farmer, a water-user group, or the applicant named in the state notification.",
-        "The department can ask for the land and water record."
+        "There is no single personal application for the whole country. A state government proposes an irrigation project.",
+        "A farmer who wants drip or sprinkler applies under the state’s Per Drop More Crop rules.",
+        "A project check looks at technical feasibility and the water that is available."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "The state department decides the papers for an irrigation project. There is no national list.",
+        "Micro-irrigation usually asks for Aadhaar, the land record and a bank account. The district list is the final one."
       ],
       "steps": [
-        "Open https://pmksy.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
+        "For a canal, a pond or a watershed, ask the district irrigation office, the agriculture office or the gram panchayat.",
+        "For drip or sprinkler, follow the state agriculture or horticulture process. Do not buy the equipment before sanction.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "PMKSY"
+      "officialName": "PMKSY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "1 July 2015. The aim is to extend irrigation and to use the available water more carefully."
+        },
+        {
+          "label": "2026–27 allocation",
+          "value": "₹6,587 crore in the Union Budget. This is the scheme’s budget allocation, not a sum for one farmer’s account."
+        },
+        {
+          "label": "2021–26 outlay",
+          "value": "The outlay for continuing the scheme is ₹93,068.56 crore. That is a spending ceiling, not a personal payment."
+        },
+        {
+          "label": "Central assistance",
+          "value": "The 30 June 2026 government note says more than ₹64,407 crore since 2016–17. The same note dates that count to August 2025."
+        },
+        {
+          "label": "Progress",
+          "value": "Up to August 2025, more than 2.7 crore farmers, and 246.1 lakh hectares of irrigation potential created or restored. That is a total across years."
+        },
+        {
+          "label": "Drip and sprinkler",
+          "value": "A component from 2015–16 to 2021–22. From 2022–23 it is in the Pradhan Mantri Rashtriya Krishi Vikas Yojana (PM-RKVY)."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme does",
+          "paragraphs": [
+            "Pradhan Mantri Krishi Sinchayee Yojana is the central scheme for extending irrigation and using water more carefully. State governments and their departments carry out the work, so there is no one form for every farmer in the country.",
+            "The 2026–27 budget sets aside ₹6,587 crore for the scheme. The outlay for continuing it through 2021–26 is ₹93,068.56 crore. Both figures describe the programme. There is no rule that this money is paid into a farmer’s account."
+          ]
+        },
+        {
+          "heading": "Which components are running now",
+          "paragraphs": [
+            "The 30 June 2026 government note describes three current directions. The Accelerated Irrigation Benefits Programme is for unfinished major and medium projects. Har Khet Ko Pani is for minor irrigation and water sources. Watershed development is for rainfed and degraded land. Per Drop More Crop is not a fourth current component."
+          ],
+          "items": [
+            "Accelerated Irrigation Benefits Programme (AIBP): major and medium projects, including national projects. Since 2016–17 this component has received ₹21,023 crore of central assistance, and 1.73 crore farmers are counted among the beneficiaries.",
+            "In 2025–26 the Modernization of Command Area Development and Water Management (M-CADWM) was taken up as a sub-scheme of PMKSY-AIBP. The initial outlay is ₹1,600 crore. The aim is to carry water from major and medium projects to the field through pipes and micro-irrigation.",
+            "Har Khet Ko Pani (HKKP): surface and groundwater minor irrigation. The note says 3,462 surface minor irrigation and repair, renovation and restoration schemes have been completed. They created 5.93 lakh hectares of irrigation potential. Groundwater work added 88.55 thousand hectares.",
+            "Watershed development: the productive capacity of rainfed and degraded land. Since 2016–17, ₹12,432.09 crore of central assistance, and 13.4 lakh farmers counted as beneficiaries."
+          ]
+        },
+        {
+          "heading": "How a farmer receives the benefit",
+          "paragraphs": [
+            "The benefit is tied to an irrigation project. That can be a canal or a distribution system, a pond or a water source, or better water availability in a watershed. A fixed cash sum, or a subsidy in every farmer’s account, is not a condition of this scheme.",
+            "The count up to August 2025 mentions more than 2.7 crore farmers and 246.1 lakh hectares of irrigation potential. Do not read that as one year’s work or one farmer’s income."
+          ]
+        },
+        {
+          "heading": "Drip and sprinkler sit in another scheme",
+          "paragraphs": [
+            "Financial assistance for drip and sprinkler on a farm comes from Per Drop More Crop. From 2015–16 to 2021–22 it was a component of this scheme. From 2022–23 the Department of Agriculture and Farmers Welfare runs it under PM-RKVY.",
+            "Drip carries water near the plant’s root. A sprinkler spreads water over the field like a shower. The 30 June 2026 note says 110.92 lakh hectares have come under micro-irrigation since the scheme began, about 7.98 per cent of the net sown area. The same note mentions annual assistance for about 9.3 lakh farmers."
+          ],
+          "table": [
+            {
+              "label": "Small and marginal farmers",
+              "value": "55 per cent of the eligible unit cost"
+            },
+            {
+              "label": "Other farmers",
+              "value": "45 per cent of the eligible unit cost"
+            },
+            {
+              "label": "Ceiling for one beneficiary",
+              "value": "5 hectares in all, whether the land is in one place or in several"
+            },
+            {
+              "label": "Again on the same land",
+              "value": "After the micro-irrigation system’s projected life of 7 years"
+            },
+            {
+              "label": "Drip in place of a sprinkler",
+              "value": "The difference in assistance can be available on the same field after at least 3 years. The 7-year wait does not apply in every case."
+            },
+            {
+              "label": "Centre and state share",
+              "value": "The assistance is shared 60:40 in other states, 90:10 in the North Eastern and Himalayan states, and the Centre meets the whole expense in the Union Territories."
+            },
+            {
+              "label": "Higher unit cost",
+              "value": "The unit cost used for the calculation is 25 per cent higher in the North Eastern and Himalayan states and in Jammu and Kashmir and Ladakh. It is 15 per cent higher in states where micro-irrigation has spread less."
+            },
+            {
+              "label": "A state’s top-up",
+              "value": "A state may add assistance from its own budget. The actual sanction depends on the state’s rules, the budget and the check."
+            }
+          ]
+        },
+        {
+          "heading": "Where an application is made",
+          "paragraphs": [
+            "A state government proposes a large irrigation project. A farmer can ask the district irrigation office, the agriculture office, the gram panchayat or a water-users’ group about work in the area. Asking is not a guarantee of a recommendation or a sanction.",
+            "For drip or sprinkler, follow the state’s Per Drop More Crop process in the agriculture or horticulture department. The guidelines require Aadhaar-linked registration and direct benefit transfer. Buying the equipment before the department’s sanction does not promise the assistance.",
+            "In Uttar Pradesh, the block agriculture office, the district agriculture officer or the district horticulture officer can explain micro-irrigation. For a canal, ask the irrigation department. The state site is https://upagriculture.com/. Confirm at the office whether an application is open in your district."
+          ],
+          "items": [
+            "Scheme portals: https://pmksy.gov.in/ and https://pmksy.mowr.gov.in/",
+            "Watershed component: https://wdcpmksy.dolr.gov.in/",
+            "Ministry of Jal Shakti: https://jalshakti-dowr.gov.in/",
+            "Department of Agriculture and Farmers Welfare: https://agriwelfare.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does every farmer receive money in the account?",
+          "a": "No. This is a programme of irrigation projects and water sources. ₹6,587 crore is the 2026–27 budget allocation, not cash assistance for one farmer."
+        },
+        {
+          "q": "Is the drip subsidy still inside this scheme?",
+          "a": "Not since 2022–23. It is Per Drop More Crop, run under PM-RKVY. Small and marginal farmers can receive 55 per cent of the eligible unit cost, other farmers 45 per cent, up to 5 hectares for one beneficiary."
+        },
+        {
+          "q": "Is there one portal that takes every application?",
+          "a": "There is no such national form. For a canal or a project, ask the district irrigation office. For drip and sprinkler, ask your state’s agriculture or horticulture department."
+        },
+        {
+          "q": "If I buy the equipment before sanction, will the assistance still come?",
+          "a": "That is not promised. Confirm the process and the permission with the department first."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "The gram panchayat, the block agriculture or horticulture office, the district agriculture officer, or the district irrigation office. Keep the receipt or the reference number. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "₹6,587 crore and ₹93,068.56 crore are the programme’s allocation and outlay. Do not read them as a sum paid to a farmer.",
+        "₹64,407 crore is central assistance since 2016–17. The 30 June 2026 note dates that figure to August 2025.",
+        "55 and 45 per cent are shares of the unit cost. They are not the full price of the equipment, and they are not cash without a check.",
+        "Do not pay an agent in the name of the scheme."
+      ]
     },
     "pm-kusum": {
       "title": "PM-KUSUM",
       "ministry": "Ministry of New and Renewable Energy",
-      "summary": "A solar scheme for farmers. It can cover a solar plant, a standalone solar pump, and solar energy on a grid-connected pump.",
+      "categoryLabel": "Energy",
+      "pill": "Central scheme",
+      "summary": "A central scheme approved on 8 March 2019. It has three parts: a solar plant on farmland, a standalone solar pump, and solarisation of a grid-connected farm pump. Pump assistance is a share of the eligible cost, not a uniform sum in every farmer’s account. A new application needs an open target in the state.",
       "benefits": [
-        "Solar capacity in place of diesel or grid electricity.",
-        "The central, state and farmer shares are in the state notification.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Component A is a grid-connected plant of 500 kilowatts to 2 megawatts on land. Power may be sold to the distribution company. There is no central subsidy for the farmer on this component.",
+        "Component B is a standalone solar pump where the farm grid is not available. A pump above 7.5 horsepower may be allowed, but central assistance is counted only up to a 7.5 horsepower pump.",
+        "Component C solarises a pump that is already on the grid, or puts solar power on an agriculture feeder."
       ],
       "eligibility": [
-        "An eligible farmer with a pump or land, according to the state list.",
-        "Where a bank loan is part of the arrangement, the bank makes its own check."
+        "There is no single form open for the whole country. The state agency must have a target for that component.",
+        "Component B covers a farmer, a water-users’ association, an FPO, a PACS or a community irrigation system. A new pump is not allowed in a dark zone notified by the Central Ground Water Board.",
+        "Component A covers a farmer, a group, a cooperative, a panchayat, an FPO or a water-users’ association. On cropped land the panels must be on stilts so that farming can continue."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "The list changes with the state and the component. Identity, the land record and a bank account are usually asked for.",
+        "Component C needs the existing agriculture electricity connection. The agency also checks Aadhaar."
       ],
       "steps": [
-        "Open https://pmkusum.mnre.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "On https://pmkusum.mnre.gov.in/ see your state’s agency, the vendor list and the dashboard.",
+        "The application goes to the state agency or its portal. Do not buy a pump before sanction, and do not pay a private site.",
+        "The toll-free number 1800-180-3333 is printed in the scheme FAQ and in the ministry advisory of 27 May 2022."
       ],
-      "officialName": "PM-KUSUM"
+      "officialName": "PM-KUSUM",
+      "overview": [
+        {
+          "label": "Approval",
+          "value": "8 March 2019. Guidelines on 22 July 2019. In August 2022 implementation was extended till March 2026."
+        },
+        {
+          "label": "Target",
+          "value": "The guidelines name about 34,800 megawatts of solar capacity by March 2026 and ₹34,422 crore of central financial support. That is not one farmer’s cash."
+        },
+        {
+          "label": "Component A",
+          "value": "A grid-connected plant, generally 500 kilowatts to 2 megawatts. No central subsidy. A power-sale agreement can run 25 years. The state commission sets the rate."
+        },
+        {
+          "label": "Components B and C",
+          "value": "Assistance is the benchmark cost or the tender cost, whichever is lower. 30 per cent from the Centre in a general state. 50 per cent in the North East, Sikkim, Jammu and Kashmir, Himachal Pradesh, Uttarakhand and the island territories."
+        },
+        {
+          "label": "Time",
+          "value": "The memorandum of 28 September 2026 is for projects that were already eligible. It is not a last date for every new farmer application."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The three components do different work",
+          "paragraphs": [
+            "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan is a scheme of the Ministry of New and Renewable Energy. A state agency carries it out. The three components are not one application."
+          ],
+          "items": [
+            "Component A: a plant on barren, uncultivable, pasture or marshy land. Cropped land is allowed only when the panels stand on stilts and farming can continue between the rows. A plant smaller than 500 kilowatts needs a technical and commercial check. A farmer may lease the land to a developer or to the distribution company. There is no central subsidy on the plant. The farmer, the developer or the company puts up the capital.",
+            "Component B: a standalone solar pump where the agriculture grid is not available, or a solar pump in place of a diesel pump. Small and marginal farmers, and micro-irrigation, get priority. A pump above 7.5 horsepower may be installed, but central assistance stops at the assistance for a 7.5 horsepower pump. In the North East, Jammu and Kashmir, Ladakh, Uttarakhand, Himachal Pradesh and the islands, assistance can go to 15 horsepower, limited to 10 per cent of all installations. One pump on one piece of land. No new pump in a dark zone notified by the Central Ground Water Board.",
+            "Component C: solar panels on a pump that is already on the grid, or solar power for a whole agriculture feeder. For an individual pump above 7.5 horsepower, assistance is again counted only up to 7.5 horsepower. Daytime power on a feeder, and an incentive for using less than the benchmark, depend on the state’s arrangement. The Centre does not assist the replacement of the old pump with an efficient pump. A state may add that."
+          ]
+        },
+        {
+          "heading": "What share the assistance is",
+          "paragraphs": [
+            "On a Component B pump the assistance is a percentage of the benchmark cost or the tender cost, whichever is lower. It is not a promise of the shop price. When the state pays at least 30 per cent, the farmer’s share is up to 40 per cent in a general state and up to 20 per cent in a special area. With bank finance the farmer may have to pay 10 per cent of the cost at the start. The rest can be a loan.",
+            "A worked example, not a price: if the eligible cost is ₹2 lakh and a general state pays 30 per cent, the Centre pays ₹60,000, the state at least ₹60,000, and the farmer’s balance is ₹80,000. The real cost changes with the pump, the capacity and the tender."
+          ],
+          "table": [
+            {
+              "label": "General state, with a state share",
+              "value": "Centre 30 per cent. State at least 30 per cent. Farmer the balance, which can be up to 40 per cent."
+            },
+            {
+              "label": "Special area, with a state share",
+              "value": "Centre 50 per cent. State at least 30 per cent. Farmer the balance, which can be up to 20 per cent. The areas are the North Eastern states, Sikkim, Jammu and Kashmir, Himachal Pradesh, Uttarakhand, Lakshadweep, and Andaman and Nicobar."
+            },
+            {
+              "label": "General state, no state share",
+              "value": "The Centre’s 30 per cent stays. The farmer pays the remaining 70 per cent, in cash or by a loan."
+            },
+            {
+              "label": "Special area, no state share",
+              "value": "Centre 50 per cent. The farmer pays 50 per cent. Do not read this as the 70 per cent that applies in a general state."
+            },
+            {
+              "label": "Component A",
+              "value": "No central subsidy on the plant."
+            },
+            {
+              "label": "Component C, individual",
+              "value": "Up to the same 30 or 50 per cent of the eligible solarisation cost. Panels, structure, controller, installation, five years of maintenance and insurance are in that cost."
+            }
+          ]
+        },
+        {
+          "heading": "How to apply, and how to avoid a fraud",
+          "paragraphs": [
+            "The application goes to the state implementing agency or its portal. The window is not open in every state all the time. Filing a form does not sanction a pump or the assistance. Selection depends on the target, the budget and the check. The pump is installed only by a vendor on the ministry’s list. Buying one in the open market and claiming the assistance later is not in the guidelines. Do not pay before sanction.",
+            "In Uttar Pradesh, look for Component B on the agriculture department site https://upagriculture.com/. Ask the district agriculture office whether a target and a window are open.",
+            "On 27 May 2022 the ministry warned against fake websites, WhatsApp and SMS. Give money or personal details only on https://pmkusum.mnre.gov.in/ or to the state’s authorised agency. The toll-free number 1800-180-3333 is printed in the official FAQ."
+          ]
+        },
+        {
+          "heading": "The 2026 deadlines",
+          "paragraphs": [
+            "Implementation had been extended till March 2026. The portal carries an office memorandum of 28 September 2026. It set financial closure at 30 November 2026 for eligible Component A and Component C projects. Projects whose power-purchase agreement was signed, or whose notice to proceed was issued, by 31 December 2025 were given until 31 March 2027 to finish. That time is for projects already eligible. It is not a last date for every farmer to file a new application.",
+            "The portal also lists a later clarification on the financial-closure timeline. Open that file before treating 30 November as the last word. A farmer should apply only when that component’s target and application are open in the state."
+          ]
+        },
+        {
+          "heading": "Progress on the portal up to 31 October 2026",
+          "paragraphs": [
+            "These figures were on the national portal’s dashboard as of 31 October 2026. The dashboard changes. Check your district on the portal again."
+          ],
+          "table": [
+            {
+              "label": "Component A",
+              "value": "10,000 megawatts sanctioned. 2,596.72 megawatts installed."
+            },
+            {
+              "label": "Component B",
+              "value": "13,07,190 pumps sanctioned. 11,97,145 pumps installed."
+            },
+            {
+              "label": "Component C, individual",
+              "value": "55,392 pumps sanctioned. 16,610 pumps solarised."
+            },
+            {
+              "label": "Component C, feeder",
+              "value": "35,36,602 pumps sanctioned. 17,44,106 pumps solarised."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does every farmer receive the subsidy in the account?",
+          "a": "No. Component A has no central subsidy on the plant. On Component B and individual solarisation the assistance is up to 30 or 50 per cent of the eligible cost, and the state needs a target. ₹34,422 crore is the central financial support for the whole programme."
+        },
+        {
+          "q": "Can a pump above 7.5 horsepower be installed?",
+          "a": "Under Component B a larger pump may be installed, but central assistance is limited to the assistance for a 7.5 horsepower pump. In the special hill areas and islands there is a separate ceiling up to 15 horsepower, limited to 10 per cent of all installations."
+        },
+        {
+          "q": "What if the state does not pay 30 per cent?",
+          "a": "In a general state the Centre’s 30 per cent stays and the farmer pays 70 per cent. In the North East, Sikkim, Jammu and Kashmir, Himachal Pradesh, Uttarakhand and the islands the Centre’s 50 per cent stays and the farmer pays 50 per cent."
+        },
+        {
+          "q": "Can I buy a pump in the market and then claim the assistance?",
+          "a": "No. Installation is by a vendor on the ministry’s list. Do not pay before the department’s sanction."
+        },
+        {
+          "q": "Is a new application open across the country now?",
+          "a": "No. The period till March 2026, and the later project time, is not a new window for every farmer. Ask your state agency about the target."
+        }
+      ],
+      "cautions": [
+        "₹34,422 crore and 34,800 megawatts are the programme’s target. Do not read them as one farmer’s amount.",
+        "30 and 50 per cent are shares of the benchmark or tender cost, whichever is lower. They are not a promise of the shop price.",
+        "30 November 2026 and 31 March 2027 are dates for projects that were already eligible. They are not a universal last date for a new application.",
+        "Do not pay a registration fee on a fake site or app. The official portal is https://pmkusum.mnre.gov.in/."
+      ]
     },
     "rkvy": {
-      "title": "Rashtriya Krishi Vikas Yojana",
+      "title": "Pradhan Mantri Rashtriya Krishi Vikas Yojana",
       "ministry": "Ministry of Agriculture and Farmers Welfare",
-      "summary": "Central support for state projects in agriculture and allied sectors. It is not a uniform cash instalment. A project is chosen in the state plan.",
+      "categoryLabel": "Agriculture",
+      "pill": "Centrally sponsored scheme",
+      "summary": "A scheme running since 2007–08. On 3 October 2024 the Cabinet placed it under the name Pradhan Mantri Rashtriya Krishi Vikas Yojana. ₹8,550 crore is the 2026–27 budget allocation, not an instalment in a farmer’s account. A machine, drip irrigation or organic farming is available only when the state opens that component.",
       "benefits": [
-        "State projects for farm infrastructure, value addition and allied sectors."
+        "The state chooses projects for farms, machines, micro-irrigation, soil, organic farming, crop diversification and storage.",
+        "Drip and sprinkler assistance comes from Per Drop More Crop. Small and marginal farmers can receive 55 per cent of the eligible unit cost, other farmers 45 per cent.",
+        "Agri-startup assistance goes through a separate incubation process. It is not a farmer’s cash instalment."
       ],
       "eligibility": [
-        "The beneficiary differs by project. A farmer does not claim an instalment from one national form."
+        "The money goes first to a state project. There is no personal form for the whole country.",
+        "A farmer, an FPO or a group receives assistance only when that component’s target and application are open in the state.",
+        "A startup follows a separate process through a recognised incubator."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "There is no single document list for the country. The component and the state decide.",
+        "Farmer assistance usually asks for identity, the land record and a bank account."
       ],
       "steps": [
-        "Read the description at https://www.rkvy.nic.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Check the state agriculture department’s site and the district agriculture office for the component that is open.",
+        "For drip or sprinkler, follow the state’s Per Drop More Crop process. Do not buy equipment before sanction.",
+        "Do not pay an agent or a private site in the name of the scheme."
       ],
-      "officialName": "RKVY"
+      "officialName": "PM-RKVY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "2007–08. It became a centrally sponsored scheme in 2014–15. From 2015–16 the share is 60:40 in general states and 90:10 in the North Eastern and Himalayan states. In Union Territories the Centre meets the whole expense."
+        },
+        {
+          "label": "Restructuring",
+          "value": "On 3 October 2024 the Cabinet placed the ministry’s centrally sponsored schemes under two umbrellas: this scheme, and Krishonnati Yojana."
+        },
+        {
+          "label": "2026–27 budget",
+          "value": "Budget estimate ₹8,550 crore. The 2025–26 budget estimate was ₹8,500 crore and the revised estimate was ₹7,000 crore. ₹8,550 crore is about 22 per cent above the revised estimate, not above the previous budget estimate."
+        },
+        {
+          "label": "Cash to a farmer",
+          "value": "This allocation is for state projects. A uniform instalment does not go into every farmer’s account."
+        },
+        {
+          "label": "What the share means",
+          "value": "60:40 and 90:10 split the expense between the Centre and the state. Do not read them as a farmer’s subsidy percentage."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The name the scheme uses now",
+          "paragraphs": [
+            "Rashtriya Krishi Vikas Yojana lets states choose projects for agriculture and allied needs. After the Cabinet decision of 3 October 2024 its name is Pradhan Mantri Rashtriya Krishi Vikas Yojana. The other umbrella is Krishonnati Yojana, for food security and self-sufficiency. The proposed expenditure for both was given as ₹1,01,321.61 crore, of which ₹57,074.72 crore is this scheme and ₹44,246.89 crore is Krishonnati. That is a proposed expenditure over the period, not the 2026–27 annual budget, and not one farmer’s amount.",
+            "A state may move funds from one component to another for its own need. The annual plan can be approved together. The work is carried out by state governments."
+          ]
+        },
+        {
+          "heading": "The components the Cabinet listed",
+          "paragraphs": [
+            "The list of 3 October 2024 has nine names. A farmer does not receive all nine at once. Only the component the state opens, and for which there is a budget and eligibility, is available."
+          ],
+          "items": [
+            "Soil health management.",
+            "Rainfed area development.",
+            "Agroforestry.",
+            "Paramparagat Krishi Vikas Yojana, which is organic farming.",
+            "Agricultural mechanisation, including crop residue management. Do not read residue management as a separate national cash programme.",
+            "Per Drop More Crop. Drip and sprinkler assistance has been in this scheme since 2022–23. Small and marginal farmers can receive 55 per cent of the eligible unit cost, other farmers 45 per cent, up to 5 hectares for one beneficiary. This is one component inside the ₹8,550 crore, not a sum sent to an account.",
+            "Crop diversification programme.",
+            "The detailed project report component. The state places a report for infrastructure, value addition, a supply chain or a local innovation before the sanctioning committee.",
+            "An accelerator fund for agri-startups. This is not the ordinary farmer application."
+          ]
+        },
+        {
+          "heading": "The startup route is separate",
+          "paragraphs": [
+            "The accelerator fund is for a new farm business or a new technique. The application goes through a recognised knowledge partner or an RKVY agribusiness incubator. Selection, training and the amount of assistance depend on the current notification. This page does not give a fixed startup sum, because one published amount does not apply to every applicant.",
+            "Incubator information can be seen at https://www.manage.gov.in/. Do not pay a private site in the name of the scheme."
+          ]
+        },
+        {
+          "heading": "Where an application is made",
+          "paragraphs": [
+            "There is no national form for a farmer. Open the state agriculture department’s site and see which component is open in the district. Then apply on that portal or at the district agriculture office. Keep the receipt. Do not pay a site only because it uses the scheme’s name.",
+            "In Uttar Pradesh, ask the district agriculture officer or the deputy director of agriculture, and the district horticulture officer when the assistance is for horticulture. The block office is the first place to ask. The state site is https://upagriculture.com/. Each component can have its own window.",
+            "The department’s site is https://agriwelfare.gov.in/. The scheme portal is https://www.rkvy.nic.in/. Some notices on the older portal can be out of date. Read the state’s current order before applying."
+          ]
+        },
+        {
+          "heading": "The 2026–27 budget",
+          "paragraphs": [
+            "These figures are from the Government of India’s Budget at a Glance. All three amounts are provisions for the programme. They are not an instalment in a farmer’s account."
+          ],
+          "table": [
+            {
+              "label": "2026–27 budget estimate",
+              "value": "₹8,550 crore"
+            },
+            {
+              "label": "2025–26 budget estimate",
+              "value": "₹8,500 crore"
+            },
+            {
+              "label": "2025–26 revised estimate",
+              "value": "₹7,000 crore"
+            },
+            {
+              "label": "Increase",
+              "value": "₹8,550 crore is about 22 per cent above the revised estimate of ₹7,000 crore. Against the 2025–26 budget estimate of ₹8,500 crore the difference is small."
+            },
+            {
+              "label": "2024–25 actual expenditure",
+              "value": "₹7,228 crore"
+            },
+            {
+              "label": "Centre and state",
+              "value": "General states 60:40. North Eastern and Himalayan states 90:10. Union Territories 100 per cent Centre. This is the governments’ share, not a farmer’s subsidy."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will ₹8,550 crore be divided into farmers’ accounts?",
+          "a": "No. It is the scheme’s budget allocation for 2026–27. The money is spent on projects and components the states get approved."
+        },
+        {
+          "q": "Is 60 per cent my subsidy?",
+          "a": "No. 60:40 splits the expense between the Centre and a general state. In the North Eastern and Himalayan states it is 90:10. A farmer’s assistance is set by the rules of the component."
+        },
+        {
+          "q": "Is the drip subsidy inside this scheme?",
+          "a": "Yes. Per Drop More Crop has been in this scheme since 2022–23. The assistance is 55 or 45 per cent of the eligible unit cost, with a ceiling of 5 hectares. It is not a uniform cash instalment."
+        },
+        {
+          "q": "Will one form bring a machine, organic farming and a startup grant?",
+          "a": "No. Each component has its own eligibility, target and application. A startup goes through an incubator, not the district farmer form."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "First the block agriculture office, then a written complaint to the district agriculture officer. Keep the receipt. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "₹8,550 crore, ₹7,000 crore and ₹1,01,321.61 crore are figures for the programme. Do not read them as a farmer’s amount.",
+        "The increase of about 22 per cent is against the 2025–26 revised estimate. That year’s budget estimate was ₹8,500 crore.",
+        "60:40 is not a farmer’s subsidy. On drip irrigation, 55 and 45 per cent are shares of the unit cost.",
+        "Do not pay an agent in the name of the scheme. Ask the district agriculture office whether the component is available before you apply."
+      ]
     },
     "pm-aasha": {
       "title": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan",
       "ministry": "Ministry of Agriculture and Farmers Welfare",
-      "summary": "An arrangement to protect farmers of pulses and oilseeds around the minimum support price. Purchase, price support and a price-deficiency payment sit in separate components.",
+      "categoryLabel": "Agriculture",
+      "pill": "Central scheme",
+      "summary": "Since September 2018, a price arrangement for pulses, oilseeds and copra when the market falls. ₹7,200 crore is the 2026–27 budget, not an instalment for every farmer. A purchase happens when the state asks, the farmer is registered, and the crop meets the centre’s quality.",
       "benefits": [
-        "Purchase at the support price, or the notified price protection.",
-        "A purchase happens only when the state and the agency open a centre for that crop."
+        "Under price support, NAFED or NCCF can buy notified pulses, oilseeds and copra at the minimum support price.",
+        "Under price-deficiency payment the crop is not bought. On a notified oilseed the gap can be paid, up to 15 per cent of the MSP value.",
+        "For tomato, onion and potato, market intervention starts when the price is at least 10 per cent below the previous normal season."
       ],
       "eligibility": [
-        "A farmer of the notified crop and district.",
-        "The agency can ask for a sale receipt and proof of land or sowing."
+        "There is no form for the whole country. The state has to request the purchase and the Centre has to approve it.",
+        "Price support needs a registered farmer and a valid land record. Aadhaar authentication can be used.",
+        "A larger purchase of arhar, urad and masoor depends on registration and the state’s participation. Not every bag is bought on its own."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "The state and the agency decide the list. Aadhaar, the land record and a bank account are usually asked for.",
+        "Keep the purchase receipt and the weighment slip. Check the payment on the same portal where you registered."
       ],
       "steps": [
-        "Read the description at https://www.agriculture.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Ask the district agriculture office, the mandi, or the NAFED and NCCF centre about the purchase notice for your district.",
+        "Register only on the portal the state names. e-Samriddhi is NAFED’s and e-Samyukti is NCCF’s.",
+        "Do not pay an agent in the name of the scheme. Registration is not a guarantee of purchase."
       ],
-      "officialName": "PM-AASHA"
+      "officialName": "PM-AASHA",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "September 2018. A central sector scheme. The aim is to reduce a distress sale at harvest."
+        },
+        {
+          "label": "2026–27 budget",
+          "value": "Budget estimate ₹7,200 crore. For 2025–26 both the budget estimate and the revised estimate were ₹6,941 crore. Actual expenditure in 2024–25 was ₹5,438 crore. This is the scheme’s budget, not a farmer’s instalment."
+        },
+        {
+          "label": "Purchase ceiling",
+          "value": "From the 2024–25 procurement year, pulses, oilseeds and copra start at 25 per cent of state production. Beyond that, the Committee of Secretaries, up to 25 per cent of national production."
+        },
+        {
+          "label": "Arhar, urad, masoor",
+          "value": "For these three, purchase can go up to 100 per cent of state production. That is a ceiling, not a promise that every farmer’s whole crop will be bought."
+        },
+        {
+          "label": "Agencies",
+          "value": "NAFED and NCCF, at a state’s request. The portals are e-Samriddhi and e-Samyukti."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The four components are not the same",
+          "paragraphs": [
+            "The government note of 21 August 2026 names four components. Which one runs depends on the crop, the state’s request and the approval. All four do not open in every district at once."
+          ],
+          "items": [
+            "Price Support Scheme: purchase of pulses, oilseeds and copra when the market price is below the support price. NAFED and NCCF buy at the state’s request. A registered farmer with a valid land record. Payment to the bank account by the set process.",
+            "Price Deficiency Payment Scheme: the government does not buy the crop. The farmer sells in a notified market. The gap between the support price and that market’s price can be paid into the account, and it is capped at 15 per cent of the MSP value. A smaller gap means a smaller payment. This is mainly for oilseeds.",
+            "Market Intervention Scheme: horticulture crops that have no support price. The note names tomato, onion and potato. It starts when the price is at least 10 per cent below the previous normal season. The Centre and the state share the expense. NAFED or NCCF can buy.",
+            "Price Stabilisation Fund: a buffer of pulses, onion and potato. Buy at harvest and release when supply is short. This is for the consumer’s price. The fund is now linked to this scheme, but the Department of Consumer Affairs runs it. A farmer does not file a separate form for it."
+          ]
+        },
+        {
+          "heading": "How much of the crop can be bought",
+          "paragraphs": [
+            "These are ceilings on purchase. Reaching the ceiling is not a promise for every season. The state must ask, the Centre must approve, and the crop must meet the purchase centre’s quality.",
+            "Arhar, urad and masoor have a separate rule. The government note of April 2025 says purchase of these three can be up to 100 per cent of state production, through 2028–29, by NAFED and NCCF. On 1 October 2025 the Cabinet approved a pulses mission from 2025–26 to 2030–31. Its outlay is ₹11,440 crore and the production target is 350 lakh tonnes by 2030–31. Purchase of arhar, urad and masoor is in the states that take part, and from farmers who register and sign an agreement with the agency. If the market price is above the support price, the farmer can sell in the open market."
+          ],
+          "table": [
+            {
+              "label": "Pulses, oilseeds, copra",
+              "value": "At first, 25 per cent of the state or Union Territory’s production. A further increase needs the Committee of Secretaries, up to 25 per cent of national production."
+            },
+            {
+              "label": "Arhar, urad, masoor",
+              "value": "Up to 100 per cent of state production. Registered and willing farmers. The state has to request it and take part."
+            },
+            {
+              "label": "Price gap, oilseeds",
+              "value": "No purchase. The payment of the gap is up to 15 per cent of the MSP value."
+            },
+            {
+              "label": "Tomato, onion, potato",
+              "value": "No support price. Intervention when the price is at least 10 per cent below the previous normal season."
+            },
+            {
+              "label": "The mission’s money",
+              "value": "₹11,440 crore is the pulses mission’s outlay. Seed, demonstrations, storage and the purchase arrangement. Not a cash instalment for every farmer."
+            }
+          ]
+        },
+        {
+          "heading": "Registration and payment",
+          "paragraphs": [
+            "There is no application for the whole country. Read your state’s purchase notice. NAFED’s portal is e-Samriddhi and NCCF’s is e-Samyukti. The note of 4 February 2026 reported 13,90,862 farmers registered on e-Samriddhi and 42,87,484 on e-Samyukti. That is a count of registrations, not of people who were paid.",
+            "Aadhaar authentication can be used. The agency can ask for the land record and a bank account. The produce has to meet the purchase centre’s quality. Keep the receipt and the weighment slip. If the payment does not arrive, write to that agency and to the district agriculture or marketing officer.",
+            "In Uttar Pradesh, ask the district agriculture officer, the district marketing officer, the mandi committee, and the NAFED or NCCF purchase centre. The state site is https://upagriculture.com/. Find out there whether purchase has started in the district.",
+            "The agencies’ sites are https://www.nafed-india.com/ and https://www.nccf-india.com/. The department’s site is https://agriwelfare.gov.in/. Do not pay a private link."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will ₹7,200 crore be divided among farmers?",
+          "a": "No. It is the scheme’s budget allocation for 2026–27. A farmer is paid when the notified crop is purchased, or when the price-gap condition is met."
+        },
+        {
+          "q": "Is every pulse bought at MSP in every district?",
+          "a": "No. The state has to request the purchase. The usual ceiling is 25 per cent of state production. For arhar, urad and masoor the ceiling is up to 100 per cent, and registration, an agreement, quality and the state’s participation are still required."
+        },
+        {
+          "q": "Is 15 per cent guaranteed under the price-gap payment?",
+          "a": "No. 15 per cent of the MSP value is the ceiling. The payment is only the real gap between the support price and the notified market’s price, and it is mainly for oilseeds. The crop is not purchased."
+        },
+        {
+          "q": "Are tomato and onion also sold at MSP?",
+          "a": "They do not have a minimum support price under this scheme. Market intervention applies when the price is at least 10 per cent below the previous normal season, and the state and the Centre approve it."
+        },
+        {
+          "q": "Does registration guarantee a purchase?",
+          "a": "No. The crop has to be notified, and the period, the quality and the approved quantity also have to be met. Do not pay an agent in the name of the scheme."
+        }
+      ],
+      "cautions": [
+        "₹7,200 crore and ₹11,440 crore are figures for the programmes. Do not read them as a farmer’s amount.",
+        "25 per cent and 100 per cent are ceilings on purchase. They are not a promise of every farmer’s whole crop.",
+        "The price gap is up to 15 per cent of the MSP value. It is not an extra bonus.",
+        "The Price Stabilisation Fund is a stock for the consumer’s price. It has no separate farmer form."
+      ]
     },
     "pm-matsya": {
       "title": "Pradhan Mantri Matsya Sampada Yojana",
       "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
-      "summary": "A central scheme for fish farming, boats, hatcheries, processing and the livelihood of fishers. Assistance depends on the project and the beneficiary’s category.",
+      "categoryLabel": "Agriculture",
+      "pill": "Centrally sponsored scheme",
+      "summary": "Since 2020–21, a scheme for fish farming, boats, hatcheries, storage and processing. On a beneficiary activity the assistance is up to 40 per cent of the eligible cost for a general applicant and up to 60 per cent for Scheduled Caste, Scheduled Tribe and women applicants. The period to 30 September 2026 has passed. Ask the district fisheries officer before spending.",
       "benefits": [
-        "Components for production, infrastructure and welfare.",
-        "The central and state shares differ with the nature of the project.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Ponds, hatcheries, seed, biofloc, RAS, boats, nets, cold storage, ice, transport and processing.",
+        "The assistance is a share of the notified unit cost. The beneficiary arranges the rest.",
+        "A Kisan Credit Card is a separate bank facility. It is not this capital assistance."
       ],
       "eligibility": [
-        "A fisher, a fish farmer, a self-help group, a cooperative, or an enterprise the state recognises."
+        "A fisher, a fish farmer, a vendor, a self-help group, a cooperative, a fish farmer producer organisation, or an enterprise the state’s plan accepts.",
+        "Eligibility depends on the activity. There is no single form open for the whole country.",
+        "On 4 August 2026 the Lok Sabha was told that new annual plans are not being sought from states for 2026–27."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "The activity decides the list. Identity, a bank account, and where it applies a land paper or lease, a caste certificate, a boat licence.",
+        "For a pond, a hatchery or processing, the department can ask for a project report. Take the format from the district office."
       ],
       "steps": [
-        "Open https://pmmsy.dof.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
+        "See https://pmmsy.dof.gov.in/ and the district fisheries office. Ask there whether a new project is being taken.",
+        "Start the work only after sanction, a budget and the check. Filing a form is not a sanction.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "PMMSY"
+      "officialName": "PMMSY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "Financial year 2020–21. The first five years ran to 2024–25. The Department of Fisheries runs it. Both marine and inland."
+        },
+        {
+          "label": "Period",
+          "value": "Extended for 2025–26 up to 31 March 2026, then to 30 September 2026. Today is 2 December 2026. That date has passed."
+        },
+        {
+          "label": "2026–27 budget",
+          "value": "Central budget estimate ₹2,500 crore. For 2025–26 the budget estimate was ₹2,465 crore and the revised estimate ₹1,500 crore. Actual expenditure in 2024–25 was ₹879 crore."
+        },
+        {
+          "label": "Assistance",
+          "value": "On a beneficiary activity, up to 40 per cent of the eligible cost for the general category. Up to 60 per cent for Scheduled Caste, Scheduled Tribe and women. The beneficiary arranges the rest."
+        },
+        {
+          "label": "Centre and state",
+          "value": "The government share is split 60:40 in general states, 90:10 in the North Eastern and Himalayan states, and the Centre meets it in full in Union Territories. That split is not the beneficiary’s subsidy."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Which work the assistance covers",
+          "paragraphs": [
+            "The scheme is an umbrella for production, infrastructure and livelihood. Each activity has its own unit cost and eligibility. This page does not give one fixed price for a pond or a boat. Take the current unit cost from the district fisheries officer."
+          ],
+          "items": [
+            "Production: a new pond, improvement of an old pond, a freshwater hatchery, seed, biofloc, a recirculatory aquaculture system, brackish and marine culture, ornamental fish.",
+            "Fishing: a traditional boat, replacement of a boat on the stated conditions, nets, and safety or communication gear at sea. The papers for a marine fisher and an inland fisher can differ.",
+            "The market: cold storage, an ice plant, a refrigerated or insulated vehicle, processing, a wholesale market, a retail shop and a kiosk.",
+            "Welfare: there is a livelihood component for an active traditional fisher family during a fishing ban or a lean catch. The amount, the age and any poverty condition are in the state notice. This page states no fixed sum."
+          ]
+        },
+        {
+          "heading": "What 40 and 60 per cent mean",
+          "paragraphs": [
+            "In the Lok Sabha the ministry stated 40 per cent for the general category and 60 per cent for Scheduled Caste, Scheduled Tribe and women on a deep-sea boat, and said that rate continues under this scheme. The same pattern is published for other beneficiary activities. The assistance is counted on the notified unit cost or the actual cost, whichever is lower.",
+            "A worked example, not a unit cost: if the eligible cost is ₹10 lakh, government assistance is up to ₹4 lakh for the general category and the beneficiary’s share is ₹6 lakh. For a Scheduled Caste, Scheduled Tribe or woman beneficiary, government assistance is up to ₹6 lakh and the beneficiary’s share is ₹4 lakh. The real cost depends on the notified unit for that activity.",
+            "60:40 and 90:10 split that government assistance between the Centre and the state. Do not read them as the beneficiary’s rate. Some activities are entirely central sector and follow a different rule."
+          ],
+          "table": [
+            {
+              "label": "General category",
+              "value": "Up to 40 per cent of the eligible unit cost. The beneficiary arranges the rest from own funds or a bank."
+            },
+            {
+              "label": "Scheduled Caste, Scheduled Tribe, women",
+              "value": "Up to 60 per cent of the eligible unit cost. The beneficiary arranges the rest."
+            },
+            {
+              "label": "General states",
+              "value": "Of the government share, the Centre 60 per cent and the state 40 per cent."
+            },
+            {
+              "label": "North Eastern and Himalayan states",
+              "value": "Of the government share, the Centre 90 per cent and the state 10 per cent."
+            },
+            {
+              "label": "Union Territories",
+              "value": "The Centre meets the whole government share."
+            }
+          ]
+        },
+        {
+          "heading": "Whether an application is open now",
+          "paragraphs": [
+            "On 28 July 2026 the ministry told the Lok Sabha that, after a NITI Aayog evaluation, the scheme continues in its existing form until September 2026, and the 2026–27 central budget is ₹2,500 crore. The reply of 11 August 2026 writes the date as 30 September 2026. The reply of 4 August 2026 says the scheme was extended for 2025–26 up to 31 March 2026, then temporarily until September 2026, and that new annual action plans are not being sought from states for 2026–27.",
+            "Today is 2 December 2026. The September date has passed. Whether a new project is being sanctioned, or only work that was already sanctioned is being finished, is a question for the district fisheries officer. Do not spend on a pond, a boat or a machine before that sanction."
+          ]
+        },
+        {
+          "heading": "Production and sanctioned projects",
+          "paragraphs": [
+            "These are the country’s fish-production figures. The 2013–14 figure is from before this scheme. During the scheme years production rose from 141.64 lakh tonnes to 197.75 lakh tonnes, which is the ministry’s statement. Do not read it as every fisher’s income.",
+            "Over the last six years the ministry reported sanctioned projects of states and agencies with a total outlay of ₹21,461 crore, a central share of ₹9,571 crore, and ₹6,206 crore released. From 2021–22 to 2025–26, projects of ₹544.86 crore were sanctioned for 2,195 fish farmer producer organisations. Those are sanctions of projects, not a sum in every member’s account."
+          ],
+          "table": [
+            {
+              "label": "2013–14",
+              "value": "95.79 lakh tonnes. Before the scheme."
+            },
+            {
+              "label": "2019–20",
+              "value": "141.64 lakh tonnes."
+            },
+            {
+              "label": "2020–21",
+              "value": "147.25 lakh tonnes."
+            },
+            {
+              "label": "2024–25",
+              "value": "197.75 lakh tonnes. The ministry called this the highest production so far."
+            },
+            {
+              "label": "Livelihoods",
+              "value": "The ministry reported 58 lakh direct and indirect livelihood opportunities during the scheme years. That is not a count of people who received the assistance."
+            }
+          ]
+        },
+        {
+          "heading": "The application, and the Kisan Credit Card",
+          "paragraphs": [
+            "The application goes to the state fisheries department and the district fisheries officer. Take the unit cost, the target and the format there. A project report states the place, the capacity, the cost, the water, the species, the market and the applicant’s own capital. The assistance process starts after the check and the sanction.",
+            "In Uttar Pradesh, ask the district fisheries officer or the assistant director of fisheries. The state site is https://fisheries.up.gov.in/. The national portal is https://pmmsy.dof.gov.in/. The department is https://dof.gov.in/ and the board is https://nfdb.gov.in/.",
+            "For fish seed, feed and the daily cost of a pond, a Kisan Credit Card is a separate bank facility. The bank sets the eligibility and the limit. It is not the 40 or 60 per cent capital assistance of this scheme."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will ₹2,500 crore be divided among fishers?",
+          "a": "No. It is the scheme’s central budget estimate for 2026–27. A beneficiary receives assistance only when the activity is sanctioned and it becomes a share of the unit cost."
+        },
+        {
+          "q": "Is 40 per cent a guaranteed subsidy?",
+          "a": "On a beneficiary activity it is up to 40 per cent of the eligible unit cost for the general category, and up to 60 per cent for Scheduled Caste, Scheduled Tribe and women. The beneficiary arranges the rest. 60:40 is the split between the Centre and the state, not the beneficiary’s rate."
+        },
+        {
+          "q": "Will a new pond be sanctioned today?",
+          "a": "The period to 30 September 2026 has passed. In August 2026 the ministry said new annual plans for 2026–27 were not being sought from the states. Do not spend before you ask the district fisheries officer."
+        },
+        {
+          "q": "Is a Kisan Credit Card part of this subsidy?",
+          "a": "No. It is a separate bank facility for seed, feed and daily costs. The limit depends on the bank’s sanction."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "The district fisheries officer. Keep the receipt and the sanction letter. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "₹2,500 crore, ₹21,461 crore and ₹544.86 crore are figures for the programme and its projects. Do not read them as one person’s amount.",
+        "40 and 60 per cent are shares of the unit cost. They are not a promise of the shop price of a pond or a boat.",
+        "30 September 2026 has passed. Do not build or buy before a sanction.",
+        "Do not pay an agent in the name of the scheme."
+      ]
     },
     "pashu-bima": {
       "title": "Livestock Insurance Scheme",
       "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
-      "summary": "Insurance against the death of cattle and other notified animals. The government pays a share of the premium. The keeper pays the rest.",
+      "categoryLabel": "Agriculture",
+      "pill": "Centrally sponsored scheme",
+      "summary": "Insurance against the death of an animal, under the National Livestock Mission. The keeper pays 15 per cent of the premium and the Centre and the state pay 85 per cent. The 4.5 per cent is a ceiling on a one-year premium, not the price of the animal. The portal opened on 28 September 2026.",
       "benefits": [
-        "The policy sum if an insured animal dies.",
-        "The subsidised premium and the number of animals are in the state notification.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "The sum insured is the animal’s assessed market price. On death, that sum follows the policy.",
+        "The subsidy covers a stated number of cattle units for one beneficiary and one household. Animals beyond that are at the full premium.",
+        "A claim is not considered before 21 days from the date the policy is issued."
       ],
       "eligibility": [
-        "The owner of a notified animal in a district covered by the scheme.",
-        "The insurer’s health check and tagging can apply."
+        "Indigenous and crossbred milch animals, horses, ponies, donkeys, mules, camels, male cattle and buffaloes, goats, sheep, pigs, rabbits, yaks and mithun.",
+        "The owner of the animal. A practitioner registered with the Veterinary Council of India does the examination.",
+        "The scheme is written for every district. The company and the rate come from the state’s tender."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Identity, a mobile number, a bank account and an address. The portal can ask for the mobile registered on NDLM and the ear-tag number.",
+        "Two photographs: one with the owner, and one with the ear tag.",
+        "On a claim, four papers: the intimation, the policy, the claim form and the post-mortem report."
       ],
       "steps": [
-        "Open https://dahd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Open https://rashtriyapashubima.dahd.gov.in/. Ask the district animal-husbandry office whether a company is available in the district.",
+        "The policy should follow the examination, the valuation, the tag and payment of the keeper’s 15 per cent.",
+        "If the animal dies, tell the company at once. Keep the tag and do not move the carcass before you are told to."
       ],
-      "officialName": "Livestock Insurance"
+      "officialName": "Livestock Insurance",
+      "overview": [
+        {
+          "label": "Scheme",
+          "value": "The insurance activity of the National Livestock Mission. Department of Animal Husbandry and Dairying. Guidelines of January 2025. Written for every district."
+        },
+        {
+          "label": "Premium",
+          "value": "The keeper pays 15 per cent of the total premium. The Centre and the state pay the remaining 85 per cent. That is not 15 per cent of the animal’s price."
+        },
+        {
+          "label": "Centre and state",
+          "value": "Of that 85 per cent, the split is 60:40 in general states, 90:10 in the North Eastern and Himalayan states, and the Centre meets it in full in Union Territories."
+        },
+        {
+          "label": "Ceiling",
+          "value": "One year: 4.5 per cent in a normal area, 5.5 per cent in the North East and the Himalayan states. Two years, 8 and 9. Three years, 11 and 11.5. These are maximum premium rates on the assessed value."
+        },
+        {
+          "label": "Portal",
+          "value": "Opened on 28 September 2026 at https://rashtriyapashubima.dahd.gov.in/. The aim is to bring the policy, the premium and the claim onto one platform."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the 15 per cent is a share of",
+          "paragraphs": [
+            "In the guidelines the beneficiary’s share is 15 per cent of the total premium. The other 85 per cent belongs to the Centre and the state. The 85 per cent on the poster is that share of the premium, not a share of the animal’s price.",
+            "4.5, 8 and 11 per cent are ceilings on the premium. The insurer can quote a lower rate in the state’s tender. The guidelines say the rate must not go above these ceilings. A worked example, not a fixed premium: if the accepted premium is ₹1,000, the keeper pays ₹150 and the governments pay ₹850. The real premium depends on the assessed value and the term."
+          ],
+          "table": [
+            {
+              "label": "Keeper",
+              "value": "15 per cent of the total premium."
+            },
+            {
+              "label": "Centre and state",
+              "value": "85 per cent of the total premium. General states 60:40. North Eastern and Himalayan states 90:10. The Centre meets it in full in a Union Territory."
+            },
+            {
+              "label": "One year",
+              "value": "The premium is not more than 4.5 per cent of the assessed value. In the North Eastern and Himalayan states, 5.5 per cent."
+            },
+            {
+              "label": "Two years",
+              "value": "8 per cent in a normal area. 9 per cent in the North Eastern and Himalayan states."
+            },
+            {
+              "label": "Three years",
+              "value": "11 per cent in a normal area. 11.5 per cent in the North Eastern and Himalayan states. The guidelines prefer a three-year policy. A one-year policy is not barred."
+            }
+          ]
+        },
+        {
+          "heading": "How many animals the subsidy covers",
+          "paragraphs": [
+            "The subsidy is for one beneficiary and one household. The household is counted as under the rural employment law. An animal beyond the limit can be insured by paying the full premium. That extra animal does not get the subsidy.",
+            "In the guidelines one cattle unit of small animals is ten sheep, goats, pigs or rabbits. For sheep and goats the subsidy runs to ten cattle units. For pigs and rabbits it runs to five cattle units. The sentence on large animals writes the subsidy up to ten animals. Confirm the count on the portal."
+          ],
+          "table": [
+            {
+              "label": "Cattle, buffalo and large animals",
+              "value": "Subsidy up to ten animals, for one household."
+            },
+            {
+              "label": "Sheep and goats",
+              "value": "Ten small animals are one cattle unit. Subsidy up to ten units."
+            },
+            {
+              "label": "Pigs and rabbits",
+              "value": "Subsidy up to five cattle units. The unit is counted as ten small animals."
+            },
+            {
+              "label": "Beyond the limit",
+              "value": "Insurance is possible at the full premium. That part does not get the 85 per cent support."
+            }
+          ]
+        },
+        {
+          "heading": "The value, the tag and the policy",
+          "paragraphs": [
+            "The animal is insured at its current market price. The keeper and the insurer assess it in the presence of a veterinary officer. For a cow the minimum assessment is ₹3,000 per litre of daily milk, or the local market price declared by the government. For a buffalo it is ₹4,000 per litre of daily milk, or the declared local price. The price of a goat, a sheep, a horse, a camel and the other animals is settled by the owner and the company in the presence of a veterinary doctor. A dispute goes to the gram panchayat or the block development officer.",
+            "A practitioner registered with the Veterinary Council of India does the examination. The ear tag is a twelve-digit unique number generated by NDDB. An animal that is already tagged keeps that number. One photograph is with the owner and one shows the tag. If the animal is sold, the remaining term has to be transferred to the new owner.",
+            "The policy should start after identification, the examination, the valuation, the tag and payment of the owner’s share of the premium. The department opened the portal on 28 September 2026. The secretary said that more than 30 lakh animals had been insured during the year. That is a count of insured animals, not a payment of every claim."
+          ]
+        },
+        {
+          "heading": "A claim after death",
+          "paragraphs": [
+            "The guidelines say a claim should not be considered before 21 days from the date the policy is issued. Report the death promptly. The company asks for four papers: the intimation, the policy, the claim form and the post-mortem report. If the policy is lost, ask for a duplicate. The guidelines write full payment of the sum insured on death. Keep the ear tag. Do not move the carcass before an officer tells you to.",
+            "The same guidelines state the payment period in two sentences, 15 days and 21 to 25 days. They mention compound interest of 12 per cent a year for a delay. The procedure written in the state’s agreement with the company is the one that applies. If a claim is rejected, the company has to give the reason to the district monitoring committee and the state agency.",
+            "In Uttar Pradesh, ask the chief veterinary officer of the district, the block veterinary officer or a government veterinary hospital. The department’s site is https://dahd.gov.in/. Do not pay an agent in the name of the insurance. The veterinarian’s honorarium is paid from the department’s side. Do not pay a separate cash fee."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will the government pay 85 per cent of the animal’s price?",
+          "a": "No. The 85 per cent is the governments’ share of the total premium. The keeper pays 15 per cent of the premium. The payment on death is the sum insured written in the policy."
+        },
+        {
+          "q": "Is 4.5 per cent a fixed premium on every cow?",
+          "a": "No. It is the ceiling on a one-year premium in a normal area. A company can quote less. In the North Eastern and Himalayan states the ceiling is 5.5 per cent."
+        },
+        {
+          "q": "How many cows get the subsidy?",
+          "a": "Up to ten large animals for one beneficiary and one household. For sheep and goats, up to ten cattle units, and one unit is ten small animals. For pigs and rabbits, up to five cattle units. Beyond that, the full premium."
+        },
+        {
+          "q": "If the animal dies the day after the policy, is there a claim?",
+          "a": "The guidelines say a claim is not considered before 21 days from the date the policy is issued. If the animal dies, tell the company and the veterinarian at once and keep the tag."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "The insurance company, the district animal-husbandry office and the district monitoring committee. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "15 and 85 per cent are shares of the premium. They are not percentages of the animal’s price.",
+        "4.5, 8 and 11 per cent are ceilings on the premium. They are not a fixed instalment for every animal.",
+        "₹3,000 and ₹4,000 per litre are a minimum basis for assessing the value. They are not a guaranteed claim amount.",
+        "A claim before 21 days of the policy is not considered in the guidelines. Do not pay an agent."
+      ]
     },
     "gramin-bhandaran": {
       "title": "Gramin Bhandaran Yojana",
