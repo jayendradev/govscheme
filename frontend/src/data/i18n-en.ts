@@ -4873,91 +4873,588 @@ const en: LocalePack = {
     "gramin-bhandaran": {
       "title": "Gramin Bhandaran Yojana",
       "ministry": "Ministry of Agriculture and Farmers Welfare",
-      "summary": "A capital subsidy for building a godown in a village. The subsidy is applied to a project that is tied to credit. It is not handed out as cash.",
+      "categoryLabel": "Agriculture",
+      "pill": "Central scheme",
+      "summary": "The old village-godown scheme now sits inside the Agricultural Marketing Infrastructure sub-scheme. New sanctions have been on hold since 10 June 2025, until a further budget order. The 25 and 33.33 per cent are shares of admissible cost, not an open subsidy for every farmer. Cooperative godowns are a separate plan.",
       "benefits": [
-        "A subsidy on a godown that adds storage.",
-        "The rate and the capacity ceiling are in the agriculture ministry’s notification.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "The old assistance was a credit-linked capital subsidy. It was not cash in hand.",
+        "For a PACS, on a loan sanctioned on or after 10 November 2024, the rate moved from 25 to 33.33 per cent. The margin moved from 20 to 10 per cent.",
+        "The Agriculture Infrastructure Fund is interest support. It is not a grant of the godown’s cost."
       ],
       "eligibility": [
-        "A farmer, a group, a company or a cooperative that builds a godown of the notified capacity."
+        "The old list included a farmer, a group, a farmer producer organisation, a cooperative, a self-help group, a company and a state agency.",
+        "A new individual sanction has been on hold since 10 June 2025. The old list is not an open form today.",
+        "The decentralised grain-storage plan is for a PACS and other eligible cooperatives."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "The institution’s registration, a PAN, a bank account, and ownership of the land or a valid lease.",
+        "An estimate of capacity, design and cost. The bank’s loan letter.",
+        "The bank and the scheme decide the list. Take a written sanction before spending."
       ],
       "steps": [
-        "Open https://www.agriculture.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "A PACS or a cooperative should ask the district cooperative department and the cooperative bank.",
+        "For a private godown, ask the bank, NABARD or https://dmi.gov.in/ whether a new sanction is open.",
+        "Do not start construction before a written sanction. Do not pay an agent."
       ],
-      "officialName": "Gramin Bhandaran"
+      "officialName": "DMI",
+      "overview": [
+        {
+          "label": "Scheme",
+          "value": "The old rural godown is now the Agricultural Marketing Infrastructure sub-scheme of the Integrated Scheme for Agricultural Marketing. The Directorate of Marketing and Inspection, and NABARD."
+        },
+        {
+          "label": "New sanctions",
+          "value": "An order of 10 June 2025 stopped new sanctions and new claims until a further order, because the allocated budget was used. NABARD circular 149 is of the same day."
+        },
+        {
+          "label": "Old rate",
+          "value": "25 per cent of admissible capital cost for the general category. Up to 33.33 per cent for a specified category and a specified area. These are not an open application today."
+        },
+        {
+          "label": "PACS",
+          "value": "On a loan sanctioned on or after 10 November 2024, the subsidy is 33.33 per cent and the margin is 10 per cent. Extra help for ancillary works, up to one third of the admissible godown subsidy."
+        },
+        {
+          "label": "Interest support",
+          "value": "Under the Agriculture Infrastructure Fund, 3 per cent a year, on a loan up to ₹2 crore, for at most 7 years. The interest-rate cap is 9 per cent. This is not a grant."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The two routes are not the same",
+          "paragraphs": [
+            "The 25 to 33.33 per cent on the poster, and the list of farmers, organisations, PACS and companies, are the old Agricultural Marketing Infrastructure arrangement. On 10 June 2025 the agriculture ministry wrote that the allocated budget of this sub-scheme had been fully used, so no new sanction should be issued until a fresh budget is communicated. NABARD told the banks that the portal for new claims had been stopped and that pending claims should also wait for a further order.",
+            "Today is 2 December 2026. An individual farmer or a private entrepreneur should not spend on a godown as if this subsidy were open. Take a written confirmation from the bank, NABARD or the Directorate of Marketing and Inspection.",
+            "The second route is the decentralised grain-storage plan in the cooperative sector. The Cabinet approved it on 31 May 2023. At a PACS and other cooperatives it builds a godown, processing, a custom hiring centre and a fair-price shop by joining existing schemes. A farmer’s private godown does not enter it on its own."
+          ]
+        },
+        {
+          "heading": "What 25 and 33.33 per cent mean",
+          "paragraphs": [
+            "These percentages are of the admissible capital cost. The cost is counted on the per-tonne ceiling or the actual cost, whichever is lower. A worked example, not a current sanction: if the admissible cost is ₹10 lakh and the general rate is 25 per cent, the subsidy comes to ₹2.5 lakh. The rest comes from the loan and the promoter’s own funds. After 10 June 2025 this sum is not a promise of a new sanction.",
+            "The orders of 4 November and 2 December 2024 are for a PACS, on projects whose term loan was sanctioned on or after 10 November 2024. The subsidy moved from 25 to 33.33 per cent. Margin money moved from 20 to 10 per cent. The cost ceiling became ₹8,000 a tonne in the North East. In other areas it became ₹7,000 a tonne up to 1,000 tonnes, and ₹6,000 a tonne above that. These are ceilings for calculating the subsidy, not cash paid on every tonne.",
+            "A PACS can receive an extra subsidy for ancillary works such as a boundary wall, an internal road, drainage, weighing, grading and fire fighting. It is capped at one third of the admissible godown subsidy, or the actual cost of the ancillary work, whichever is lower. That extra help is written only for a PACS.",
+            "The capacity is written as 50 to 5,000 tonnes for a general promoter, and 50 to 10,000 tonnes for a state agency and a cooperative project routed through NCDC. The December 2024 revision wrote a ceiling of ₹266.64 lakh, counting subsidy already taken in the same district over the previous ten years, and that sentence runs to 2025–26. New sanctions have been stopped since June 2025, so do not read it as a sum payable today."
+          ],
+          "table": [
+            {
+              "label": "General category",
+              "value": "25 per cent of admissible capital cost. New sanctions have been on hold since 10 June 2025."
+            },
+            {
+              "label": "Specified category and area",
+              "value": "Up to 33.33 per cent. This too is a rate of the sub-scheme that is on hold."
+            },
+            {
+              "label": "PACS",
+              "value": "33.33 per cent on a loan sanctioned on or after 10 November 2024. Margin 10 per cent."
+            },
+            {
+              "label": "Cost ceiling",
+              "value": "North East ₹8,000 a tonne. Elsewhere ₹7,000 up to 1,000 tonnes, and ₹6,000 a tonne above that."
+            },
+            {
+              "label": "Ancillary works",
+              "value": "Only a PACS. One third of the admissible godown subsidy, or the actual cost, whichever is lower."
+            }
+          ]
+        },
+        {
+          "heading": "A cooperative godown, and the interest support",
+          "paragraphs": [
+            "On 11 August 2026 the ministry told the Lok Sabha that a godown of 1,500 tonnes had been built at Kotwa Pandey PACS in Mirzapur. That example was also in the February 2025 pilot list. The same reply says project reports had been prepared for 12 identified cooperatives in Uttar Pradesh, together 0.52 lakh tonnes, and that their construction had not started. The plan runs on demand. No district target is written. A sanctioned godown is to be completed in 18 months. A further 6 months can be allowed if the reason for the delay is fully justified.",
+            "The Agriculture Infrastructure Fund is a separate facility. The reply of 21 July 2026 writes interest support of 3 per cent a year, for up to 7 years, and a credit guarantee on a loan up to ₹2 crore. The interest-rate cap is 9 per cent. The support is deducted from the bank’s rate. It is not 25 or 33.33 per cent of the godown’s cost. The portal is https://agriinfra.dac.gov.in/.",
+            "For a PACS godown, the loan-repayment period and the credit-guarantee period were extended from 2 plus 5 years to 2 plus 8 years. The cooperation minister said that, when NABARD’s special refinance is combined with this 3 per cent, the effective interest for a participating PACS can come down to 1 per cent. That is not the rate on every farmer’s private loan. The bank’s sanction is still required."
+          ]
+        },
+        {
+            "heading": "Where to ask",
+          "paragraphs": [
+            "A PACS should ask the district assistant registrar, the district cooperative bank and its own society. For a private project, ask the district agriculture officer, the district marketing officer, the bank and NABARD. The department is https://agriwelfare.gov.in/. The directorate is https://dmi.gov.in/. NABARD is https://www.nabard.org/ and the cooperation ministry is https://cooperation.gov.in/.",
+            "Do not lay a foundation before written eligibility and a loan sanction. Do not pay an agent in the name of the scheme."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will a private godown get 25 or 33.33 per cent today?",
+          "a": "New sanctions have been on hold since 10 June 2025, until a further budget order. These percentages are the old shares of admissible cost. Take a written confirmation before spending."
+        },
+        {
+          "q": "Does a PACS receive 33.33 per cent automatically?",
+          "a": "It is the rate for a specified project whose term loan was sanctioned on or after 10 November 2024. The margin is 10 per cent. A new sanction after June 2025 needs a separate order. A farmer’s private godown does not take the PACS rate."
+        },
+        {
+          "q": "Is the Agriculture Infrastructure Fund a godown grant?",
+          "a": "No. It is interest support of 3 per cent a year, up to ₹2 crore and up to 7 years, with an interest-rate cap of 9 per cent. The bank sanctions the loan."
+        },
+        {
+          "q": "Is the Mirzapur godown the pattern for every district?",
+          "a": "On 11 August 2026 the completed 1,500-tonne godown at Kotwa Pandey PACS was reported. The same reply said construction had not started at the 12 identified societies."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "The lending bank, the district cooperative department and the Directorate of Marketing and Inspection. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "25 and 33.33 per cent are shares of admissible cost. They are not an open personal subsidy in December 2026.",
+        "₹7,000 and ₹8,000 a tonne are ceilings for calculating the subsidy. They are not cash paid on every tonne.",
+        "₹266.64 lakh is the ceiling written in that revision. It is not a sum payable today.",
+        "The 1 per cent interest was stated for a participating PACS, when refinance and the interest support are combined. It is not the rate on every loan."
+      ]
     },
     "matsyapalak-kalyan": {
       "title": "National Scheme of Welfare of Fishermen",
       "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
-      "summary": "Older welfare parts for fishers, such as housing, group accident insurance and relief in the closed season. Many benefits now run through the Pradhan Mantri Matsya Sampada Yojana.",
+      "categoryLabel": "Agriculture",
+      "pill": "Centrally sponsored scheme",
+      "summary": "The old welfare programme is no longer one form. Accident insurance and lean-season support now sit inside the Pradhan Mantri Matsya Sampada Yojana. Death or total disability is covered for ₹5 lakh. The government’s livelihood support is ₹3,000 a year, and the enrolled fisher also saves ₹1,500. Ask the district office whether a new name can be added today.",
       "benefits": [
-        "Accident insurance, housing help or closed-season relief, where the state still runs it.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "₹5 lakh for death or permanent total disability in an accident. Up to ₹2.50 lakh for partial disability. Up to ₹25,000 for hospital treatment.",
+        "The fisher does not pay the premium. The governments pay about ₹72.44 a year.",
+        "The lean-season pool is ₹4,500. The government’s share is ₹3,000 and the fisher’s saving is ₹1,500."
       ],
       "eligibility": [
-        "An active fisher, according to the state fisher list or the cooperative’s record."
+        "Insurance: a person aged 18 to 70 who fishes or does work directly tied to fishing.",
+        "The lean season: a full-time active fisher, below the poverty line, aged 18 to 60, and a member of a working cooperative or another registered body.",
+        "A Kisan Credit Card is a separate bank loan. It is not a grant."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Identity, a mobile number, a bank account, residence, and a fisher identity or membership of a cooperative.",
+        "A boat licence, where the work is at sea.",
+        "For a claim, the papers of the accident, the treatment or the death. The department decides the list."
       ],
       "steps": [
-        "Open https://dof.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
+        "Ask the district fisheries officer whether this year’s insurance list and the lean-season roll are open.",
+        "For the Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana, register at https://nfdp.dof.gov.in/nfdp/. Registration is not a payment.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "Fishermen welfare"
+      "officialName": "Department of Fisheries",
+      "overview": [
+        {
+          "label": "Where it sits",
+          "value": "The old four parts were under the Blue Revolution. Accident insurance and lean-season support are now in the Pradhan Mantri Matsya Sampada Yojana. One form does not bring every benefit."
+        },
+        {
+          "label": "Accident cover",
+          "value": "Death or permanent total disability ₹5 lakh. Permanent partial disability up to ₹2.50 lakh. Hospital admission caused by an accident, up to ₹25,000. Age 18 to 70."
+        },
+        {
+          "label": "Premium",
+          "value": "The fisher pays no premium. The Centre and the state pay it. General states 60:40, the North East and the Himalayan states 90:10, and the Centre meets it in full in a Union Territory. About ₹72.44 a year."
+        },
+        {
+          "label": "Lean season",
+          "value": "Government support of ₹3,000 a year for an enrolled fisher. The fisher saves ₹1,500 over nine months. The total of ₹4,500 is paid as ₹1,500 a month for three months of the ban."
+        },
+        {
+          "label": "Digital register",
+          "value": "The Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana is a central-sector sub-scheme, from 2023–24 to 2026–27. The outlay is ₹6,000 crore. The platform opened on 11 September 2024."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "When the ₹5 lakh applies",
+          "paragraphs": [
+            "The group accident insurance is a part of the Pradhan Mantri Matsya Sampada Yojana. The National Fisheries Development Board is the nodal agency. The cover is for a fisher, a fish worker and a person directly engaged in work tied to fishing, aged 18 to 70. On 17 March 2026 the ministry repeated these amounts in the Lok Sabha.",
+            "Death or permanent total disability is ₹5 lakh. Permanent partial disability is up to ₹2.50 lakh. Hospital admission caused by an accident is up to ₹25,000. Treatment of an ordinary illness is not included.",
+            "In the board’s note the premium is ₹72.44 a year, the sum of two policies. The part that includes goods and services tax is written separately. This is the governments’ premium. No share is taken from the fisher. The split is 60:40 in general states, 90:10 in the North Eastern and Himalayan states, and the Centre meets it in full in Union Territories. The note names Oriental Insurance as the company. A claim goes to the district fisheries department and the company."
+          ],
+          "table": [
+            {
+              "label": "Death or total disability",
+              "value": "₹5 lakh. For an accident."
+            },
+            {
+              "label": "Partial disability",
+              "value": "Up to ₹2.50 lakh. Permanent partial disability."
+            },
+            {
+              "label": "Hospital",
+              "value": "Up to ₹25,000. Only admission caused by an accident."
+            },
+            {
+              "label": "Premium",
+              "value": "Not from the fisher. The governments pay about ₹72.44 a year."
+            },
+            {
+              "label": "Centre and state",
+              "value": "General states 60:40. North East and Himalayan states 90:10. The Centre meets it in full in a Union Territory."
+            }
+          ]
+        },
+        {
+          "heading": "₹3,000 is not the whole sum",
+          "paragraphs": [
+            "The ₹3,000 on the poster is the government’s support for a year. In the guidelines the enrolled fisher also deposits ₹1,500 of their own saving over the nine months of the fishing season. The total is ₹4,500. The state pays it during the ban as ₹1,500 a month for three months. A lump sum of ₹3,000 does not arrive in every fisher’s account.",
+            "The split of the government’s ₹3,000 is not the 60:40 used for the insurance. In general states the Centre pays ₹1,500 and the state ₹1,500. In the North Eastern and Himalayan states the Centre pays ₹2,400 and the state ₹600. In a Union Territory the Centre’s share is ₹3,000. The fisher’s ₹1,500 is separate in all three.",
+            "Eligibility: a full-time active fisher, below the poverty line, aged 18 to 60, and a member of a working local fishers’ cooperative, a federation or another registered body. The state selects the beneficiary and certifies that the selection is genuine. A state may add ration or fuel. This is not a right of every fisher."
+          ],
+          "table": [
+            {
+              "label": "Government",
+              "value": "₹3,000 a year. That is the sum on the poster."
+            },
+            {
+              "label": "Fisher",
+              "value": "A saving of ₹1,500 over nine months. The instruction is not to deposit it in one or two months."
+            },
+            {
+              "label": "Total and payment",
+              "value": "₹4,500. Three months of the ban, ₹1,500 a month."
+            },
+            {
+              "label": "General states",
+              "value": "Centre ₹1,500 and state ₹1,500. This is not 60:40."
+            },
+            {
+              "label": "North East and Himalayan",
+              "value": "Centre ₹2,400 and state ₹600."
+            }
+          ]
+        },
+        {
+          "heading": "Boats, housing and a loan",
+          "paragraphs": [
+            "A boat, a net and safety gear are a share of the unit cost under the Pradhan Mantri Matsya Sampada Yojana. New project sanctions were stated up to 30 September 2026, and in August 2026 new annual plans were not being sought from the states. Today is 2 December 2026. Do not spend before you ask the district fisheries officer. The scheme page is https://pmmsy.dof.gov.in/.",
+            "Housing, drinking water and a community hall were parts of the old welfare programme. Do not treat them as an open personal application in every state in December 2026.",
+            "A Kisan Credit Card is a bank loan for seed, feed and daily costs. The bank sets the limit. It is not the ₹3,000 support."
+          ]
+        },
+        {
+          "heading": "The digital register",
+          "paragraphs": [
+            "The Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana is a central-sector sub-scheme approved in February 2024. The period is 2023–24 to 2026–27. The outlay is ₹6,000 crore. That is not one fisher’s amount. The aim is a work-based digital identity, institutional credit, insurance for aquaculture, small enterprises and support to cooperatives.",
+            "The National Fisheries Digital Platform opened on 11 September 2024. By August 2025 more than 26 lakh people and institutions were reported as registered. That is registration, not payment. Registration is written as necessary for the benefits of this sub-scheme. The portal is https://nfdp.dof.gov.in/nfdp/.",
+            "For an existing fisheries cooperative, assistance of ₹2 lakh an institution is written for a business plan and mentoring, and the brochure speaks of 5,500 institutions. That is help to the institution, not a sum in every member’s account."
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "Ask the district fisheries officer or the assistant director of fisheries whether the insurance list and the lean-season enrolment are open this year. The department is https://dof.gov.in/. The board is https://nfdb.gov.in/. The Uttar Pradesh site is https://fisheries.up.gov.in/.",
+            "Keep the claim receipt. Do not pay an agent in the name of a premium or an enrolment. This page does not give a national helpline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does every fisher receive ₹5 lakh?",
+          "a": "No. ₹5 lakh is the cover for death or permanent total disability in an accident. Partial disability is up to ₹2.50 lakh, and hospital treatment caused by an accident is up to ₹25,000. The age is 18 to 70."
+        },
+        {
+          "q": "Will ₹3,000 in cash reach every family?",
+          "a": "No. ₹3,000 is the government’s support for a year. The enrolled fisher saves ₹1,500. The total is ₹4,500, paid as ₹1,500 a month for three months. The poverty line, age 18 to 60, active fishing and membership of a cooperative are required."
+        },
+        {
+          "q": "Does the fisher pay the premium?",
+          "a": "Not the accident-insurance premium. The governments pay about ₹72.44 a year. The lean-season saving of ₹1,500 is separate. It is not a premium."
+        },
+        {
+          "q": "Can a new name be added today?",
+          "a": "The Matsya Sampada Yojana was stated to run until 30 September 2026. Ask the district fisheries officer today. The digital register is for the sub-scheme through 2026–27, and registration is not money by itself."
+        },
+        {
+          "q": "Where is a complaint made?",
+          "a": "The district fisheries officer, and the company for an insurance claim. Keep the receipt. This page does not give a national helpline."
+        }
+      ],
+      "cautions": [
+        "₹5 lakh, ₹2.50 lakh and ₹25,000 are the accident-cover amounts. They are not every fisher’s yearly income.",
+        "₹3,000 is the government’s share. It is not the whole support by itself. The total is ₹4,500.",
+        "₹6,000 crore is the sub-scheme’s outlay. The 26 lakh are registrations, not a count of payments.",
+        "₹2 lakh is for a cooperative’s business plan. It is not every member’s amount."
+      ]
     },
     "pmgsy": {
       "title": "Pradhan Mantri Gram Sadak Yojana",
       "ministry": "Ministry of Rural Development",
-      "summary": "A scheme to connect notified habitations with an all-weather road. A road is chosen by population and connectivity norms, not by a personal application.",
+      "categoryLabel": "Housing",
+      "pill": "Centrally sponsored scheme",
+      "summary": "A road for an eligible habitation that has no all-weather road. The unit is the habitation, not a person and not the whole revenue village. The fourth phase runs from 2024–25 to 2028–29. ₹70,125 crore is the scheme’s outlay, not a sum in an account. A habitation already connected is not taken again, even if the road is now in poor condition.",
       "benefits": [
-        "A paved link to an eligible habitation that is unmetalled or unconnected."
+        "One all-weather road, and the bridges that alignment needs. Access toward a school, a hospital and a market, where the route reaches them.",
+        "On the 2011 census, 500 or more in the plains. 250 in the hills, the North East, a scheduled tribe area, a desert and an aspirational area. 100 in a notified extremism-affected district.",
+        "The state bears maintenance. The first five years sit in the same contract, then another five."
       ],
       "eligibility": [
-        "A rural habitation that meets the norm. A person does not use this scheme to demand a separate road to one house."
+        "The habitation is at least 500 metres from an all-weather road. In the hills the path distance is 1.5 kilometres.",
+        "The population of nearby habitations is added within a radius of 500 metres. In the hills, 1.5 kilometres.",
+        "A person does not claim a separate application or cash for a road in front of the house."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "This is not a household form. The state prepares the survey, the population certificate and the project report.",
+        "In a complaint, keep the road’s name, the place and a photograph."
       ],
       "steps": [
-        "Read the description at https://pmgsy.nic.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Tell the pradhan, the panchayat or the block development officer. Selection follows the core network and the survey.",
+        "See a built road at https://pmgsy.dord.gov.in/ by choosing the state and the district.",
+        "Do not pay an agent in the name of getting a road built."
       ],
-      "officialName": "PMGSY"
+      "officialName": "PMGSY",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "25 December 2000. The Ministry of Rural Development runs it. The National Rural Infrastructure Development Agency and the state’s rural-road agency."
+        },
+        {
+          "label": "Fourth phase",
+          "value": "Cabinet approval on 11 September 2024. Period 2024–25 to 2028–29. About 25,000 unconnected habitations. 62,500 kilometres."
+        },
+        {
+          "label": "Outlay",
+          "value": "₹70,125 crore. Of that, the Centre’s share is ₹49,087.50 crore and the states’ share ₹21,037.50 crore. That is the total, not every state’s rate."
+        },
+        {
+          "label": "Construction share",
+          "value": "In a general state the Centre 60 per cent and the state 40. In the North East, the Himalayan states and Jammu and Kashmir, 90 and 10. In a Union Territory without a legislature, the Centre meets the whole construction cost."
+        },
+        {
+          "label": "Population",
+          "value": "Census 2011. Plains 500. Hills, the North East, Schedule V, a desert and an aspirational district or block 250. A district notified by the Home Ministry for extremism, 100."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The four phases are not the same",
+          "paragraphs": [
+            "The first phase was to give unconnected habitations one all-weather road. The reply of 24 July 2026 reported 1,62,876 habitations connected. That phase closed for new sanctions on 31 March 2025. Balance work and payments have time until 31 March 2027.",
+            "The second phase was the upgradation of 50,000 kilometres of existing roads. New sanctions have been closed since 31 March 2026. The third phase is 1,25,000 kilometres of through routes that link habitations to an agricultural market, a higher-secondary school and a hospital. The fourth phase, since September 2024, is new connectivity, through 2029."
+          ]
+        },
+        {
+          "heading": "Which habitation receives a road",
+          "paragraphs": [
+            "The unit is not a revenue village or a panchayat. It is a habitation. A tola and a majra are habitations too. An all-weather road is one that can be used in the season. The guideline’s measure at a bridge is that water should not stop traffic for more than 24 hours at a time, or more than six times a year.",
+            "A habitation already connected by an all-weather road is not taken again, even if that road is now in poor condition. The scheme gives one road, not a second. An earthen track without enough drainage can still be taken in the fourth phase.",
+            "An unconnected habitation has the required population and lies at least 500 metres from an all-weather road or a connected habitation. In the hills that path distance is 1.5 kilometres. Population inside a radius of 500 metres is added together. The base is the 2011 census, certified by a state officer."
+          ],
+          "table": [
+            {
+              "label": "Plains",
+              "value": "500 or more. Census 2011."
+            },
+            {
+              "label": "Hills, North East, desert",
+              "value": "250 or more. A Schedule V tribal area and an aspirational district or block are also 250."
+            },
+            {
+              "label": "Extremism-affected district",
+              "value": "100 or more. On a Home Ministry notification. The guidelines speak of nine states."
+            },
+            {
+              "label": "Distance",
+              "value": "At least 500 metres from an all-weather road. In the hills, 1.5 kilometres."
+            },
+            {
+              "label": "Already connected",
+              "value": "Not again. A road in poor condition does not open a new work."
+            }
+          ]
+        },
+        {
+          "heading": "The money is for the road, not a person",
+          "paragraphs": [
+            "₹70,125 crore is the total outlay of the fourth phase. The Centre ₹49,087.50 crore and the states ₹21,037.50 crore. That is not every state’s rate. In a general state the Centre pays 60 per cent of the construction cost and the state 40 per cent. Uttar Pradesh is in that category. In the North East, the Himalayan states and Jammu and Kashmir the split is 90 and 10. In a Union Territory without a legislature the Centre meets the whole construction cost.",
+            "A higher tender price, a higher specification and a cost overrun are borne by the state. The central share is not used for royalty on local material. Administrative expenses are a separate sanction of 2 per cent of the Centre’s share of construction.",
+            "Maintenance is entirely the state’s. Routine repair for the first five years is in the same construction contract. The next five years, renewal and emergency repair are also from the state budget. The design life is written as ten years. A new road of the fourth phase goes only to a state that has shown, on eMARG, the repair after the first five years."
+          ]
+        },
+        {
+          "heading": "How a road is chosen, and where to see it",
+          "paragraphs": [
+            "The state surveys unconnected habitations with the Gram Sadak Survey app. The alignment is checked on PM Gati Shakti and Geo-Sadak. The project report also covers safety and access for persons with disabilities. The green technologies named are cold mix, waste plastic, panelled cement concrete, cell-filled concrete, fly ash and steel slag. Which one is used depends on the place and the sanction.",
+            "After the work order, the period is generally 12 working months. In an extremism-affected area, the North East, the hills and an aspirational district or block it may be 18 working months. No cost escalation is added to the central share.",
+            "The reply of 24 July 2026 adds up every vertical still running in 2025–26, not the fourth phase alone: 2,905 roads, 15,647.78 kilometres, 1,042 bridges, and 93 habitations. By the reply of 31 July 2026, 7,96,940.94 kilometres had been built since the start. The 2026–27 target is 26,474 kilometres, 1,375 bridges and 2,400 habitations. That includes the leftover first phase, the third phase, the extremism roads, PM-JANMAN and the fourth phase. The second phase is not in that target, because it has closed. These are targets, not completed work."
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The pradhan, the panchayat, the block development officer and the district rural development agency. In Uttar Pradesh the rural-road agency’s site is https://uprrda.org/. The national portal is https://pmgsy.nic.in/. The status of a road is at https://pmgsy.dord.gov.in/. The ministry is https://rural.gov.in/.",
+            "Complain about a pothole or a broken drain to the panchayat and the district agency. Keep the road’s name and a photograph. Do not pay an agent. This page does not give a national helpline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will ₹70,125 crore be divided among villages?",
+          "a": "No. It is the total outlay of the fourth phase. The benefit is a road, not a sum in a person’s account."
+        },
+        {
+          "q": "Does a population of 500 by itself bring a road?",
+          "a": "No. The habitation must lack an all-weather road, qualify on the 2011 count, and be chosen in the state’s survey and core network. A habitation already connected is not taken."
+        },
+        {
+          "q": "How much does the Centre pay in Uttar Pradesh?",
+          "a": "60 per cent of the construction cost, and the state 40 per cent. The totals on the poster are not every state’s rate. Maintenance is entirely the state’s."
+        },
+        {
+          "q": "Where is the form for a road in front of a house?",
+          "a": "There is no personal form. Speak to the pradhan and the block development officer. See a built road on OMMAS."
+        },
+        {
+          "q": "Are the 93 habitations of 2025–26 the whole fourth phase?",
+          "a": "No. Those 93 are the year’s total across every vertical still running. The fourth phase aims at about 25,000 habitations, through 2029."
+        }
+      ],
+      "cautions": [
+        "₹70,125 crore, ₹49,087.50 crore and ₹21,037.50 crore are the scheme’s figures. They are not one person’s amount.",
+        "60:40 is the construction rate in a general state. 70:30 is the average of the total outlay, not Uttar Pradesh’s rate.",
+        "7,96,940.94 kilometres is work built since the start. It is not one year.",
+        "26,474 kilometres is the target for 2026–27. It is not completed work."
+      ]
     },
     "svamitva": {
-      "title": "Svamitva Yojana",
+      "title": "SVAMITVA Scheme",
       "ministry": "Ministry of Panchayati Raj",
-      "summary": "A scheme to map inhabited rural land with drones and issue a property card. The card is a record of ownership, not cash assistance.",
+      "categoryLabel": "Housing",
+      "pill": "Central scheme",
+      "summary": "A government record of a house and a plot in the inhabited part of a village. A drone makes the map, and the state’s revenue department issues the card. It is not cash. It is not a card for every farm field. By 20 November 2026, 3.47 crore cards had been prepared. Prepared is not the same as handed to the owner.",
       "benefits": [
-        "A property card for a residential plot, where the state and the village are in the survey."
+        "A record of rights for property in the inhabited area, once the state finishes the inquiry and the objections.",
+        "Some banks lend against this card. By 20 November 2026, 16,614 loans in seven states, ₹1,769.56 crore. The bank decides.",
+        "The map can be used for a panchayat road, a drain and the village plan."
       ],
       "eligibility": [
-        "An owner in a village that has been surveyed. A card is issued only after the state finishes that village."
+        "The property lies in the inhabited area of a notified village. A settled strip next to that area, and a hamlet, can also fall in the survey.",
+        "The drone survey, the check on the ground and the claims are finished under the state’s rules.",
+        "An open farm field is not the subject of this card."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "The state may ask for identity and any old papers. If there are no papers, the revenue officer’s inquiry still decides.",
+        "There is no household form on the national portal. The departments run the survey."
       ],
       "steps": [
-        "Read the description at https://svamitva.nic.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Ask the pradhan, the lekhpal or the patwari which stage the village has reached.",
+        "If the name, the boundary or the area is wrong, file an objection at the tehsil. Keep the receipt.",
+        "Do not pay an agent to get a card made."
       ],
-      "officialName": "SVAMITVA"
+      "officialName": "SVAMITVA",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "24 April 2020, National Panchayati Raj Day. Ministry of Panchayati Raj. A central scheme. The Survey of India makes the map. The state’s revenue department issues the card."
+        },
+        {
+          "label": "Full name",
+          "value": "In the guidelines, Survey of Villages and Mapping with Improvised Technology in Village Areas. The work is the inhabited part of the village."
+        },
+        {
+          "label": "20 November 2026",
+          "value": "Target 3.33 lakh villages. Drone survey 3.28 lakh. Maps given to states 3.17 lakh. Checked on the ground 2.69 lakh. Maps opened for objections 2.46 lakh. Cards prepared 3.47 crore, for 2.20 lakh villages."
+        },
+        {
+          "label": "Saturation target",
+          "value": "31 March 2027. States were asked for a dated plan. That is not a promise that every house will hold a card that day."
+        },
+        {
+          "label": "Bank loans",
+          "value": "16,614 loans, ₹1,769.56 crore. Madhya Pradesh, Rajasthan, Maharashtra, Gujarat, Mizoram, Jammu and Kashmir, and Ladakh. These are bank loans."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Which land the card covers",
+          "paragraphs": [
+            "The scheme records the inhabited part of a village. In the guidelines that means the settled area, the settled strip next to it, and the hamlets. The Survey of India makes the map from a drone. The state’s revenue department and the panchayat check it on the ground. The card is printed after the inquiry and the objections.",
+            "This is not a new record for every farm field. Shared works such as a road, a pond, a school and open land also go on the map, so the panchayat can plan. That shared map is not one family’s property card.",
+            "The name and the layout of the card change with the state. In Uttar Pradesh it is called a gharauni. The owner, the place, the boundary and the area follow the state’s record. An unresolved dispute goes to the district magistrate, the collector, or the officer the state names."
+          ]
+        },
+        {
+          "heading": "How far the work had reached on 20 November 2026",
+          "paragraphs": [
+            "The Ministry of Panchayati Raj held a review on 20 November 2026. The drone survey was finished in 3.28 lakh villages, against a target of 3.33 lakh. Maps for 3.17 lakh villages had been given to the states. States had checked 2.69 lakh villages on the ground. Maps had been opened for objections and claims in 2.46 lakh villages. Property cards prepared stood at 3.47 crore, and that figure is for 2.20 lakh villages.",
+            "A card prepared and a card handed to the owner are not the same. This review did not print a fresh national count of cards handed over. In the Lok Sabha reply of 11 August 2026, about 2.72 crore of the 3.24 crore cards then prepared had been distributed. Do not subtract that older pair from 3.47 crore. The two dates are different.",
+            "31 March 2027 is the saturation target. The minister asked the states to finish the remaining survey, the making of cards and the handing over, in mission mode. Hitting the target is not proof that every family is holding a card."
+          ],
+          "table": [
+            {
+              "label": "Target",
+              "value": "3.33 lakh villages."
+            },
+            {
+              "label": "Drone survey",
+              "value": "3.28 lakh villages."
+            },
+            {
+              "label": "Maps to states",
+              "value": "3.17 lakh villages."
+            },
+            {
+              "label": "Checked on the ground",
+              "value": "2.69 lakh villages."
+            },
+            {
+              "label": "Maps for objections",
+              "value": "2.46 lakh villages."
+            },
+            {
+              "label": "Cards prepared",
+              "value": "3.47 crore. 2.20 lakh villages. Handing them over is separate."
+            }
+          ]
+        },
+        {
+          "heading": "How a card is made",
+          "paragraphs": [
+            "A resident does not get a card by filling a form on the national portal. The state notifies the village. The state marks the inhabited boundary and the plots. The Survey of India flies the drone and makes the map. The revenue department and the gram panchayat then inquire into the owner. After a notice, objections are heard. An objection can be about a name, a boundary or a joint holding.",
+            "More than one name can be written when the inquiry records a joint holding. There is no national rule that a woman’s name is added to every card on its own. Clear records have been linked with the economic position of women. That is not the same as making every woman a co-owner.",
+            "If there is a mistake, tell the pradhan, the lekhpal, the patwari or the revenue inspector. Keep identity papers and any old document. File the objection at the tehsil and keep the receipt. A state may link the card to DigiLocker. That link does not exist in every state."
+          ]
+        },
+        {
+          "heading": "A bank loan is a separate matter",
+          "paragraphs": [
+            "The card is a record of the property. Some banks accept it as security for a loan. The review of 20 November 2026 reported 16,614 loans, amounting to ₹1,769.56 crore. They are from Madhya Pradesh, Rajasthan, Maharashtra, Gujarat, Mizoram, Jammu and Kashmir, and Ladakh. The banks gave these loans. They are not cash assistance from the ministry.",
+            "Whether a loan is given depends on the bank’s check, the condition of the property and the bank’s terms. A state outside these seven is absent from this figure. The figure does not say the card is useless there."
+          ]
+        },
+        {
+          "heading": "The gharauni in Uttar Pradesh",
+          "paragraphs": [
+            "In Uttar Pradesh the property card is called a gharauni. The state site is https://svamitva.up.gov.in/. It shows the stage of a village and the department’s count of gharaunis handed out. Collect your own card from the lekhpal or the tehsil. The number printed on the site is 7080100588, Monday to Friday, 9:30 in the morning to 6 in the evening. The email is bhulekh-up@gov.in. This is the state’s revenue number. It is not one national helpline.",
+            "The review of 20 November 2026 did not print a separate total for Uttar Pradesh. This page therefore does not give the state its own current card count. Ask the tehsil and the state site about the village."
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The gram panchayat, the lekhpal or the patwari, and the tehsil. The national portal is https://svamitva.nic.in/. A report of cards prepared opens there by state and district. The portal’s table changes when the department updates it. The latest published national total is the review of 20 November 2026.",
+            "If the name or the boundary is wrong, use the revenue objection. Keep the receipt. Do not pay an agent in the name of a card or a loan."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Have 3.47 crore cards reached people?",
+          "a": "No. That is cards prepared by 20 November 2026, for 2.20 lakh villages. The review did not say how many of them had reached the owner."
+        },
+        {
+          "q": "Does the same card cover farmland?",
+          "a": "No. The card is for property in the inhabited part of the village. An open field is not the subject of this scheme."
+        },
+        {
+          "q": "Can I apply on svamitva.nic.in?",
+          "a": "There is no personal application. The survey and the card are the work of the state’s revenue department. Ask the pradhan and the tehsil about the village."
+        },
+        {
+          "q": "Does a card bring a share of ₹1,769.56 crore?",
+          "a": "No. That is the total of 16,614 loans already taken in seven states. A new loan depends on the bank’s check."
+        },
+        {
+          "q": "What is the card called in Uttar Pradesh?",
+          "a": "Gharauni. The site is svamitva.up.gov.in. The number 7080100588 is printed on the state site, Monday to Friday."
+        }
+      ],
+      "cautions": [
+        "3.47 crore is cards prepared. It is not cash, and it is not a new count of cards in hand.",
+        "₹1,769.56 crore is the total of bank loans. It is not assistance from the scheme.",
+        "31 March 2027 is the saturation target. It is not the date every family receives a card.",
+        "The card is for the inhabited area. It is not for every farm field."
+      ]
     },
     "atal-bhujal": {
       "title": "Atal Bhujal Yojana",
