@@ -4,9 +4,10 @@ import SchemeCard from "@/components/SchemeCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import {
   centralSchemes,
-  featuredScheme,
   findScheme,
+  homeHeroScheme,
   loadCatalog,
+  schemeFromYojanaHref,
   orderedStates,
   stateSchemes,
 } from "@/lib/catalog";
@@ -53,13 +54,10 @@ export default async function HomePage() {
   const events = (headlines ?? t.currentEvents.items.map((item) => ({ ...item, slot: "side" as const }))).filter(
     (item) => item.slot !== "hero1" && item.slot !== "hero2",
   );
-  const schemeFromHref = (path: string) => {
-    const slug = path.match(/^\/yojana\/([^/]+)\/?$/)?.[1];
-    return slug ? findScheme(catalog, slug) : undefined;
-  };
-  const lead = schemeFromHref(headlines?.find((item) => item.slot === "hero1")?.href || "") || featuredScheme(catalog);
+  const lead = homeHeroScheme(catalog, headlines?.find((item) => item.slot === "hero1")?.href || "");
   const follow =
-    schemeFromHref(headlines?.find((item) => item.slot === "hero2")?.href || "") || findScheme(catalog, "ayushman-bharat");
+    schemeFromYojanaHref(catalog, headlines?.find((item) => item.slot === "hero2")?.href || "") ||
+    findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
 
   return (

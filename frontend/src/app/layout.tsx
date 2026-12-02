@@ -8,7 +8,10 @@ import type { ReactNode } from "react";
 import InstallNotice from "@/components/InstallNotice";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
-import { htmlLang } from "@/lib/locale";
+import { coverPath } from "@/components/TopicArt";
+import { homeHeroScheme, loadCatalog } from "@/lib/catalog";
+import { loadHeadlines } from "@/lib/headlines";
+import { htmlLang, stripLocale } from "@/lib/locale";
 import { getLocale, getRequestPath } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { pageMetadata } from "@/lib/seo";
@@ -19,11 +22,18 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const path = await getRequestPath();
   const t = messages(locale);
+  const home = stripLocale(path) === "/";
+  const lead = home
+    ? homeHeroScheme(await loadCatalog(), (await loadHeadlines(locale))?.find((item) => item.slot === "hero1")?.href || "")
+    : undefined;
   const meta = pageMetadata({
     locale,
     path,
     title: t.metaTitle,
     description: t.metaDescription,
+    image: lead ? lead.image || coverPath(lead.category, lead.slug) : undefined,
+    ogTitle: lead?.title,
+    ogDescription: lead?.summary,
     ogLocale: t.ogLocale,
   });
   return {

@@ -289,6 +289,15 @@ export function featuredScheme(catalog: Catalog): Scheme {
   return catalog.schemes.find((item) => item.featured) || catalog.schemes[0];
 }
 
+export function schemeFromYojanaHref(catalog: Catalog, href: string): Scheme | undefined {
+  const slug = href.match(/^\/yojana\/([^/]+)\/?$/)?.[1];
+  return slug ? findScheme(catalog, slug) : undefined;
+}
+
+export function homeHeroScheme(catalog: Catalog, href: string): Scheme {
+  return schemeFromYojanaHref(catalog, href) || featuredScheme(catalog);
+}
+
 export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[] } {
   const q = query.trim().toLowerCase();
   if (!q) return { schemes: catalog.schemes };
