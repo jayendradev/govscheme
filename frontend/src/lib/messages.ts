@@ -17,7 +17,6 @@ export type Copy = {
   installAction: string;
   installLater: string;
   homeTitle: string;
-  homeLead: (date: string) => string;
   selectedLabel: string;
   currentEvents: {
     heading: string;
@@ -116,7 +115,7 @@ export type Copy = {
 
 const hi: Copy = {
   tagline: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
-  metaTitle: "सरकारी योजनाएँ 2026: पात्रता, लाभ और आवेदन प्रक्रिया | AlertBrief",
+  metaTitle: "सरकारी योजनाएँ – पात्रता, लाभ और आवेदन कैसे करें",
   metaDescription:
     "केंद्र और राज्य सरकार की योजनाओं की जानकारी हिंदी में पढ़ें। जानें पात्रता, लाभ, जरूरी दस्तावेज, आवेदन प्रक्रिया और आधिकारिक पोर्टल।",
   ogLocale: "hi_IN",
@@ -131,8 +130,6 @@ const hi: Copy = {
   installAction: "इंस्टॉल",
   installLater: "बाद में",
   homeTitle: "सरकारी योजनाएँ – पात्रता, लाभ और आवेदन कैसे करें",
-  homeLead: (date) =>
-    `किसके लिए योजना है, लाभ क्या है, और वह कैसे लें। राशि और शर्त आधिकारिक पोर्टल पर जाँचें। समीक्षा ${date}।`,
   selectedLabel: "चयनित योजना और अभी के काम",
   currentEvents: {
     heading: "सुर्खियों में",
@@ -395,8 +392,6 @@ const en: Copy = {
   installAction: "Install",
   installLater: "Not now",
   homeTitle: "Government schemes – eligibility, benefits and how to apply",
-  homeLead: (date) =>
-    `Who a scheme is for, what the benefit is, and how to get it. Check the amount and the conditions on the official portal. Reviewed ${date}.`,
   selectedLabel: "Selected scheme and what is on now",
   currentEvents: {
     heading: "On now",
@@ -659,8 +654,6 @@ const mr: Copy = {
   installAction: "इंस्टॉल",
   installLater: "नंतर",
   homeTitle: "सरकारी योजना – पात्रता, लाभ आणि अर्ज कसा करावा",
-  homeLead: (date) =>
-    `योजना कोणासाठी आहे, लाभ काय आहे, आणि तो कसा घ्यावा. रक्कम आणि अटी अधिकृत पोर्टलवर तपासा. तपासणी ${date}.`,
   selectedLabel: "निवडक योजना आणि सध्या सुरू असलेले काम",
   currentEvents: {
     heading: "सध्या सुरू आहे",

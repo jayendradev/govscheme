@@ -149,7 +149,7 @@ a:hover {
 .yb-brand small {
   display: block;
   color: var(--yb-muted);
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   line-height: 1.35;
 }
 
@@ -1001,7 +1001,9 @@ a:hover {
   }
 
   .yb-brand small {
-    display: none;
+    display: block;
+    font-size: 0.88rem;
+    line-height: 1.3;
   }
 
   .yb-header .yb-nav,
