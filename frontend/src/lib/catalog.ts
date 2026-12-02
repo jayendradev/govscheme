@@ -175,24 +175,35 @@ function normalizeScheme(raw: Scheme): Scheme {
   };
 }
 
+const hiddenSlugs = new Set(["garib-kalyan-rojgar"]);
+
+function visibleSchemes(schemes: Scheme[]): Scheme[] {
+  return schemes.filter((item) => !hiddenSlugs.has(item.slug));
+}
+
 export async function loadBaseCatalog(): Promise<Catalog> {
   const api = process.env.YOJANA_API_URL?.replace(/\/$/, "");
-  if (!api) return local;
+  if (!api) return { ...local, schemes: visibleSchemes(local.schemes) };
 
   try {
     const schemesRes = await fetch(`${api}/api/schemes/`, { next: { revalidate: 60 } });
-    if (!schemesRes.ok) return local;
+    if (!schemesRes.ok) return { ...local, schemes: visibleSchemes(local.schemes) };
     const schemes = (await schemesRes.json()) as Scheme[];
-    if (!Array.isArray(schemes) || schemes.length === 0) return local;
+    if (!Array.isArray(schemes) || schemes.length === 0) {
+      return { ...local, schemes: visibleSchemes(local.schemes) };
+    }
     const slugs = new Set(schemes.map((item) => item.slug));
     const onlyLocal = local.schemes.filter((item) => !slugs.has(item.slug));
     return {
       ...local,
-      schemes: [...schemes.map((item) => withLocalGuide(normalizeScheme(item))), ...onlyLocal],
+      schemes: visibleSchemes([
+        ...schemes.map((item) => withLocalGuide(normalizeScheme(item))),
+        ...onlyLocal,
+      ]),
       exams: [],
     };
   } catch {
-    return local;
+    return { ...local, schemes: visibleSchemes(local.schemes) };
   }
 }
 
