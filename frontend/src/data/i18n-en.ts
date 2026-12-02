@@ -5459,67 +5459,315 @@ const en: LocalePack = {
     "atal-bhujal": {
       "title": "Atal Bhujal Yojana",
       "ministry": "Ministry of Jal Shakti",
-      "summary": "A groundwater scheme for water-stressed areas in selected states. Work runs through the gram panchayat’s water plan and community participation.",
+      "categoryLabel": "Agriculture",
+      "pill": "Central scheme",
+      "summary": "This scheme closed on 15 October 2025. It was a community groundwater plan in 8,203 selected gram panchayats of seven states. ₹6,000 crore was the outlay, not a sum in an account. There is no new application in December 2026.",
       "benefits": [
-        "Measurement, recharge and a village plan for water use."
+        "Every included panchayat made a water budget and a water security plan, and updated it each year.",
+        "About 9.7 lakh hectares under drip, sprinkler, mulching or a change of crop. That is an area, not cash.",
+        "In the 2023 to 2025 assessment, the water level improved in 180 of 229 blocks. That is the result of that assessment."
       ],
       "eligibility": [
-        "A state and a gram panchayat included in the scheme. It is not a personal cash scheme."
+        "Only seven states: Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh.",
+        "Only the 80 districts, 229 blocks and 8,203 gram panchayats that were selected.",
+        "There was no personal form. The unit was the gram panchayat."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "There is no new registration. Ask the pradhan or the block office for a copy of the old water security plan.",
+        "Help for drip or a sprinkler no longer comes under this name. The district agriculture office can say which scheme is open."
       ],
       "steps": [
-        "Read the description at https://ataljal.mowr.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
+        "See the old record at https://ataljal.mowr.gov.in/. Do not treat it as an application portal.",
+        "Ask the pradhan and the groundwater office about your village’s old plan.",
         "Do not pay an agent in the name of the scheme."
       ],
-      "officialName": "Atal Jal"
+      "officialName": "Atal Jal",
+      "overview": [
+        {
+          "label": "Start",
+          "value": "Launched on 25 December 2019. Work from 1 April 2020. Ministry of Jal Shakti. A central scheme. The other name is Atal Jal."
+        },
+        {
+          "label": "End",
+          "value": "15 October 2025. The 2026 parliamentary replies say the pilot is over. A second phase did not open."
+        },
+        {
+          "label": "Where",
+          "value": "Seven states. 80 districts, 229 blocks, 8,203 gram panchayats. Not the whole country. It did not run in Chhattisgarh."
+        },
+        {
+          "label": "Outlay",
+          "value": "₹6,000 crore. Of that, ₹1,400 crore for institutions and ₹4,600 crore as an incentive. Grants to states, not cash to a farmer."
+        },
+        {
+          "label": "World Bank",
+          "value": "Half the approved sum was a loan, repaid by the Centre. Half was the central budget. Both went to the states as grants."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme did",
+          "paragraphs": [
+            "The aim was sustainable groundwater management in selected water-stressed areas. The weight was on cutting demand, more than on digging a new source. The gram panchayat made a water account: rain, the groundwater available, the need of farming, household use, and the room to save and to recharge. The water security plan came from that account.",
+            "The reply of 30 July 2026 said that all 8,203 panchayats made a water budget and a water security plan and updated them every year. Trainings at panchayat level were more than 1.28 lakh. The rule was that women hold at least 33 per cent of the active decisions. The Quality Council of India study reported a rise in awareness, in the role of women and in community participation.",
+            "Piezometers, digital water-level recorders and rain gauges were installed in almost every panchayat. About 70,000 wells were monitored and the figures were made public. More than 99,000 existing water structures were mapped."
+          ]
+        },
+        {
+          "heading": "The seven states",
+          "paragraphs": [
+            "Inclusion rested on the groundwater position, the state’s readiness and its consent. The counts below are from the government table of 11 December 2025."
+          ],
+          "table": [
+            {
+              "label": "Gujarat",
+              "value": "6 districts, 36 blocks, 1,873 gram panchayats."
+            },
+            {
+              "label": "Haryana",
+              "value": "14 districts, 36 blocks, 1,647 gram panchayats."
+            },
+            {
+              "label": "Karnataka",
+              "value": "14 districts, 41 blocks, 1,199 gram panchayats."
+            },
+            {
+              "label": "Madhya Pradesh",
+              "value": "6 districts, 9 blocks, 670 gram panchayats."
+            },
+            {
+              "label": "Maharashtra",
+              "value": "13 districts, 43 blocks, 1,133 gram panchayats."
+            },
+            {
+              "label": "Rajasthan",
+              "value": "17 districts, 38 blocks, 1,132 gram panchayats."
+            },
+            {
+              "label": "Uttar Pradesh",
+              "value": "10 districts, 26 blocks, 549 gram panchayats."
+            }
+          ]
+        },
+        {
+          "heading": "The money was for the state’s work",
+          "paragraphs": [
+            "₹6,000 crore is the approved outlay. The launch note split it in half: a World Bank loan, which the Centre repays, and the regular central budget. Both sums went to the states as grants. ₹1,400 crore was for institutions and training. ₹4,600 crore was the incentive, paid on a state’s performance. Money could move from a state that lagged to one that did better.",
+            "This sum did not go into a farmer’s account. Drip, sprinkler, mulching and a change of crop happened by joining other schemes. The reply of 30 July 2026 put the area under such practices at about 9.7 lakh hectares. The reply of 2 April 2026 said more than 83,800 check dams, ponds and recharge shafts or pits were built or repaired across the seven states. Those are counts of works, not a promise to every village.",
+            "In the assessment from 2023 to 2025, the groundwater level improved in 180 of 229 blocks. An older reply of August 2025 had put that number at 83. The later published assessment is 180. An improvement is not a permanent guarantee."
+          ]
+        },
+        {
+          "heading": "The scheme is closed",
+          "paragraphs": [
+            "The ministry’s 2026 replies put the period from 1 April 2020 to 15 October 2025. On 12 February 2026 it said the duration and the outlay were fixed, the scheme has ended, and another state may take up the model with its own money. On 2 April 2026 it said again that states may take the model with their own budget. Talk of adding Andhra Pradesh, Bihar, Punjab, Tamil Nadu and Telangana did not become a second phase.",
+            "There is no new personal registration in December 2026. There is no new beneficiary form for a panchayat. The old papers are on the portal and with the state’s groundwater office. A World Bank paper spoke of closing the loan account by 31 March 2026. That was not a new round of village plans, and that date has also passed."
+          ]
+        },
+        {
+          "heading": "What remains in Uttar Pradesh",
+          "paragraphs": [
+            "Uttar Pradesh had 10 districts, 26 blocks and 549 gram panchayats. The work was the water budget, the water security plan, monitoring of the level and conservation. After the closure, a fresh sanction does not open under this name.",
+            "Ask the pradhan, the block development office and the district groundwater office for the old plan. For help with drip or rainwater, ask the district agriculture or water-resources office which scheme is open now."
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The old portal is https://ataljal.mowr.gov.in/. The ministry is https://jalshakti.gov.in/ and the department is https://jalshakti-dowr.gov.in/. The portal is for the old record. A new application is not filed there.",
+            "Do not pay an agent. This page does not give a national helpline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is an application open in December 2026?",
+          "a": "No. The scheme closed on 15 October 2025. There is no new personal registration or a new subsidy under this name."
+        },
+        {
+          "q": "Will ₹6,000 crore be divided among villages?",
+          "a": "No. That was the approved outlay. The money went to states as grants, on performance. It was not a sum in a farmer’s account."
+        },
+        {
+          "q": "Did the water rise in every block?",
+          "a": "In the 2023 to 2025 assessment, the level improved in 180 of 229 blocks. That is the result of that study, not a promise for every well."
+        },
+        {
+          "q": "How many villages in Uttar Pradesh were included?",
+          "a": "549 gram panchayats, 26 blocks and 10 districts. Not the whole state."
+        },
+        {
+          "q": "Where do I ask for a drip subsidy now?",
+          "a": "Not from Atal Jal. Ask the district agriculture office which micro-irrigation scheme is open now."
+        }
+      ],
+      "cautions": [
+        "₹6,000 crore, ₹1,400 crore and ₹4,600 crore are parts of the outlay. They are not one person’s amount.",
+        "9.7 lakh hectares and 83,800 structures are counts of work. They are not cash assistance.",
+        "180 blocks belong to that assessment. It is not a promise that the water will keep rising.",
+        "There is no new application after 15 October 2025."
+      ]
     },
     "rashtriya-gram-swaraj": {
       "title": "Rashtriya Gram Swaraj Abhiyan",
       "ministry": "Ministry of Panchayati Raj",
-      "summary": "A central campaign for the capacity, training and digital working of panchayats. The unit of benefit is the panchayat, not a family.",
+      "categoryLabel": "Employment",
+      "pill": "Centrally sponsored scheme",
+      "summary": "A scheme for the training and working of panchayats. Not a sum in a person’s account. The revamped phase ended on 31 March 2026. On 28 October 2026 the next scheme, Pradhan Mantri Viksit Gram Swaraj Yojana, was approved. Its ₹7,395.55 crore is also an outlay.",
       "benefits": [
-        "Training for elected representatives and panchayat staff.",
-        "A panchayat building and digital arrangements, according to the state plan."
+        "Capacity for elected representatives, panchayat staff and the gram sabha. Not a cash instalment.",
+        "In 2025–26, training for more than 45 lakh participants, 632 learning centres and 1,087 panchayat buildings.",
+        "The new scheme supports a yearly village plan and an online audit. Those are targets, not money handed out."
       ],
       "eligibility": [
-        "A gram panchayat and its elected body."
+        "The unit is the panchayat, a traditional rural body, the elected representative and the staff.",
+        "A resident does not apply in their own name for a fixed cash sum. They can place a need in the gram sabha.",
+        "The new scheme is approved for every state and Union Territory. The work follows the state’s annual plan."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "There is no household form. Training and a building depended on the state’s approved action plan.",
+        "The old record is at https://rgsa.nic.in/. Ask the district panchayati raj officer about the new scheme."
       ],
       "steps": [
-        "Read the description at https://panchayat.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Place the village’s need in the gram sabha. The development plan is made at https://egramswaraj.gov.in/.",
+        "The check of accounts is at https://auditonline.gov.in/. That is not a citizen’s cash portal.",
+        "Do not pay an agent in the name of training or a building."
       ],
-      "officialName": "RGSA"
-    },
-    "garib-kalyan-rojgar": {
-      "title": "Garib Kalyan Rojgar Abhiyaan",
-      "ministry": "Ministry of Rural Development",
-      "summary": "This was a time-bound campaign in 2020. Returned migrant workers in selected districts were given work through schemes that already existed. A new application does not open under this name now.",
-      "benefits": [
-        "The campaign period is over.",
-        "The current path for rural wage work is MGNREGA and the state’s live schemes."
+      "officialName": "RGSA",
+      "overview": [
+        {
+          "label": "First phase",
+          "value": "2018–19 to 2021–22. Ministry of Panchayati Raj."
+        },
+        {
+          "label": "Revamped phase",
+          "value": "Approved on 13 April 2022. Work from 1 April 2022 to 31 March 2026. Alongside the Fifteenth Finance Commission."
+        },
+        {
+          "label": "Old outlay",
+          "value": "₹5,911 crore. The Centre’s share ₹3,700 crore, the states’ share ₹2,211 crore. That is the total."
+        },
+        {
+          "label": "The rate",
+          "value": "On the state component, a general state 60 and 40. The hill states of the North East and Jammu and Kashmir 90 and 10. In other Union Territories, the whole of that component is the Centre’s. A central component is entirely the Centre’s."
+        },
+        {
+          "label": "New scheme",
+          "value": "Pradhan Mantri Viksit Gram Swaraj Yojana. Cabinet approval on 28 October 2026. Period 2026–27 to 2030–31. Outlay ₹7,395.55 crore."
+        }
       ],
-      "eligibility": [
-        "This page is a record. A new applicant cannot enrol in this campaign."
+      "sections": [
+        {
+          "heading": "What the campaign was for",
+          "paragraphs": [
+            "The aim was to make a panchayat able to work as a local government. The training covered administration, the budget, the gram panchayat development plan, joining government schemes, the gram sabha and openness. The digital work covered e-governance, records and online services. There was also a stress on handing responsibility in the spirit of the Constitution and the PESA Act.",
+            "This was not an employment guarantee or a scheme for a household account. A resident does not claim a fixed sum such as ₹1,000 or ₹5,000 under this name. The resident’s route is the gram sabha.",
+            "The note of 24 April 2026 reported more than 2.5 lakh panchayats in the country and 24.04 lakh elected representatives. About 49.75 per cent of them are women. That is the size of the system, not the money of this campaign."
+          ]
+        },
+        {
+          "heading": "Whose money the ₹5,911 crore was",
+          "paragraphs": [
+            "The outlay of the revamped campaign was ₹5,911 crore. The Centre ₹3,700 crore and the states ₹2,211 crore. That is the total of four years, not one year’s spending, and not one person’s amount.",
+            "The poster says a central scheme. The budget document calls it a centrally sponsored scheme. On the state component, a general state, and Uttar Pradesh is one, pays 40 per cent and the Centre 60. In the hill states of the North East and in Jammu and Kashmir the split is 90 and 10. In other Union Territories the state component is also entirely the Centre’s. A component that is central is paid entirely by the Centre. ₹3,700 crore and ₹2,211 crore are the sum of these rates, not the rate of every state.",
+            "The panchayat is a state subject. The primary duty for a building and the internet lies with the state. The campaign gave limited support, with a particular stress on the North East. In the reply of 17 March 2026, states reported that 4,559 gram panchayats with a population of 3,000 or more had no building of their own. In 2024–25, buildings for 3,301 such panchayats were approved. An approval is not a finished building."
+          ]
+        },
+        {
+          "heading": "What was counted in 2025–26",
+          "paragraphs": [
+            "The release of 24 April 2026 wrote the achievements of 2025–26 this way: training for more than 45 lakh participants, including elected representatives and staff. Study visits for 33,142 participants. 632 panchayat learning centres. 1,087 gram panchayat buildings. Computers were also bought. That note does not give the number of computers.",
+            "45 lakh is a count of participants. It does not mean 45 lakh people received cash. In the reply of 3 December 2025, the amount released for 2025–26 stood at ₹697 crore up to 25 November 2025. A release is not the spending of the whole outlay."
+          ],
+          "table": [
+            {
+              "label": "Training",
+              "value": "More than 45 lakh participants. 2025–26."
+            },
+            {
+              "label": "Study visits",
+              "value": "33,142 participants."
+            },
+            {
+              "label": "Learning centres",
+              "value": "632."
+            },
+            {
+              "label": "Panchayat buildings",
+              "value": "1,087. Not a building for every village."
+            },
+            {
+              "label": "Computers",
+              "value": "Bought. The note does not give the number."
+            }
+          ]
+        },
+        {
+          "heading": "The new scheme of 28 October 2026",
+          "paragraphs": [
+            "The Cabinet approved the Pradhan Mantri Viksit Gram Swaraj Yojana as a centrally sponsored scheme. The period is 2026–27 to 2030–31, alongside the Sixteenth Finance Commission. The outlay is ₹7,395.55 crore. Of that, the Centre is ₹4,869.48 crore and the states ₹2,526.07 crore. These are shares of the total outlay. That note does not write a separate rate for every state.",
+            "The reach is more than 2.55 lakh panchayats and the traditional rural bodies where a panchayat does not exist. About 32 lakh elected representatives, staff and others are inside the reach of training and digital support. That is not a list of cash beneficiaries. The target is to reach at least one crore citizens in each awareness exercise. That is not a count of people already reached.",
+            "Each year, 2.55 lakh combined village development plans on eGramSwaraj, and at least 2.55 lakh online audit plans on AuditOnline. That is a target of support. No permanent government post will be created. Contract staff may be engaged, where needed, at the state, the district and the block. The state sends an annual action plan. A central committee examines it. In December 2026 there is no personal application form."
+          ],
+          "table": [
+            {
+              "label": "Old name",
+              "value": "Rashtriya Gram Swaraj Abhiyan. 2022–23 to 2025–26. ₹5,911 crore."
+            },
+            {
+              "label": "New name",
+              "value": "Pradhan Mantri Viksit Gram Swaraj Yojana. 2026–27 to 2030–31. ₹7,395.55 crore."
+            },
+            {
+              "label": "Old stress",
+              "value": "Training, the gram sabha, digital work and a limited number of buildings."
+            },
+            {
+              "label": "New stress",
+              "value": "The development plan, the online audit, digital joining and the panchayat’s own revenue."
+            },
+            {
+              "label": "Unit",
+              "value": "In both, the panchayat and the local body. Not a person’s account."
+            }
+          ]
+        },
+        {
+          "heading": "Where to ask",
+          "paragraphs": [
+            "The pradhan, the block development officer and the district panchayati raj officer. Uttar Pradesh was also in the campaign. The same office can say where the state’s action plan for the new scheme stands. The ministry is https://panchayat.gov.in/. The campaign’s portal is https://rgsa.nic.in/. The development plan is at https://egramswaraj.gov.in/ and the audit check at https://auditonline.gov.in/.",
+            "Do not pay an agent. This page does not give a national helpline."
+          ]
+        }
       ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+      "faqs": [
+        {
+          "q": "Is a new application open under RGSA?",
+          "a": "No. The revamped phase ended on 31 March 2026. It was never a cash scheme in a resident’s name."
+        },
+        {
+          "q": "Was ₹5,911 crore divided among representatives?",
+          "a": "No. That was the outlay of four years. The money was for training and the institution’s work in the state’s action plan."
+        },
+        {
+          "q": "How much did the Centre pay in Uttar Pradesh?",
+          "a": "On the state component, 60 per cent from the Centre and 40 per cent from the state. ₹3,700 crore is the Centre’s share of the whole outlay, not Uttar Pradesh’s rate."
+        },
+        {
+          "q": "Will the new scheme pay a household?",
+          "a": "No. ₹7,395.55 crore is the new scheme’s outlay. The 32 lakh people are inside training and digital support, not on a cash list."
+        },
+        {
+          "q": "Does 45 lakh trainings mean 45 lakh payments?",
+          "a": "No. The release of 24 April 2026 counts participants in 2025–26."
+        }
       ],
-      "steps": [
-        "Read the description at https://rural.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "GKRA"
+      "cautions": [
+        "₹5,911 crore, ₹3,700 crore and ₹2,211 crore are parts of the outlay. They are not one person’s amount.",
+        "60:40 is the rate of the state component in a general state. 3,700 and 2,211 are the sum of the whole outlay.",
+        "₹7,395.55 crore is the outlay of the new scheme. It is not a cash list of 32 lakh people.",
+        "One crore citizens is the target of each awareness exercise. It is not a count of people already reached."
+      ]
     },
     "sansad-adarsh-gram": {
       "title": "Sansad Adarsh Gram Yojana",

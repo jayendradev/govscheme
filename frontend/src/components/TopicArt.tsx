@@ -30,6 +30,8 @@ const schemes: Record<string, string> = {
   "matsyapalak-kalyan": "/covers/scheme-matsyapalak-kalyan.jpg",
   "pmgsy": "/covers/scheme-pmgsy.jpg",
   "svamitva": "/covers/scheme-svamitva.jpg",
+  "atal-bhujal": "/covers/scheme-atal-bhujal.jpg",
+  "rashtriya-gram-swaraj": "/covers/scheme-rashtriya-gram-swaraj.jpg",
   "ayushman-bharat": "/covers/scheme-ayushman-bharat.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",

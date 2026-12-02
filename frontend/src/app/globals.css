@@ -729,6 +729,8 @@ a:hover {
 .yb-art:has(img[src*="scheme-matsyapalak-kalyan"]),
 .yb-art:has(img[src*="scheme-pmgsy"]),
 .yb-art:has(img[src*="scheme-svamitva"]),
+.yb-art:has(img[src*="scheme-atal-bhujal"]),
+.yb-art:has(img[src*="scheme-rashtriya-gram-swaraj"]),
 .yb-art:has(img[src*="scheme-jan-dhan"]),
 .yb-art:has(img[src*="scheme-ladli-behna"]),
 .yb-art:has(img[src*="scheme-delimitation-women-reservation"]) {
@@ -787,6 +789,8 @@ a:hover {
 .yb-art img[src*="scheme-matsyapalak-kalyan"],
 .yb-art img[src*="scheme-pmgsy"],
 .yb-art img[src*="scheme-svamitva"],
+.yb-art img[src*="scheme-atal-bhujal"],
+.yb-art img[src*="scheme-rashtriya-gram-swaraj"],
 .yb-art img[src*="scheme-jan-dhan"],
 .yb-art img[src*="scheme-ladli-behna"],
 .yb-art img[src*="scheme-delimitation-women-reservation"],
