@@ -243,23 +243,15 @@ const hi: Copy = {
     "यह केवल हिसाब का उदाहरण है। असली अनुदान बैंक द्वारा दी गई ऋण राशि, पात्रता, संपत्ति की जाँच और जिले के आदेश पर निर्भर करता है।",
   homeAboutTitle: "इस साइट पर क्या है",
   homeAbout:
-    "हर योजना का लेख लाभ, पात्रता, दस्तावेज़ और आवेदन का रास्ता बताता है, और आधिकारिक पोर्टल से जुड़ा रहता है। आवेदन, शुल्क या दस्तावेज़ केवल उसी आधिकारिक पते पर जमा करें। राशि, आयु और तारीख विभाग बदल सकता है।",
+    "मुख्य उद्देश्य यह है कि भारत सरकार और राज्य सरकारों की योजनाओं की जानकारी सब तक पहुँचे, और पात्र व्यक्ति उसका लाभ ले सके। लेख लाभ, पात्रता, दस्तावेज़ और आवेदन का रास्ता बताता है। आवेदन केवल आधिकारिक पोर्टल पर करें। राशि और तारीख विभाग बदल सकता है।",
   homeFaq: [
     {
-      q: "क्या यह किसी मंत्रालय की वेबसाइट है?",
-      a: "नहीं। यह एक निजी सूचना साइट है। योजना की अंतिम शर्त संबंधित विभाग के पोर्टल या कार्यालय पर पढ़ें।",
-    },
-    {
-      q: "राशि और तारीख कहाँ पक्की करें?",
-      a: "उसी योजना के पृष्ठ पर दिए आधिकारिक लिंक पर। यहाँ लिखी राशि प्रकाशित नियम का संक्षेप है।",
+      q: "क्या आवेदन इसी साइट पर होता है?",
+      a: "नहीं। फॉर्म, शुल्क और दस्तावेज़ विभाग के पोर्टल या बताए गए कार्यालय में जाते हैं। किसी एजेंट को अनुदान दिलाने के नाम पर पैसे न दें।",
     },
     {
       q: "हिंदी लेख अंग्रेज़ी और मराठी में कैसे खुलता है?",
       a: "हिंदी पता बिना उपसर्ग के है। अंग्रेज़ी के लिए पते के आगे /en/ और मराठी के लिए /mr/ लगता है। तीनों पते खोज इंजन के लिए अलग हैं।",
-    },
-    {
-      q: "क्या आवेदन इसी साइट पर होता है?",
-      a: "नहीं। फॉर्म, शुल्क और दस्तावेज़ विभाग के पोर्टल या बताए गए कार्यालय में जाते हैं। किसी एजेंट को अनुदान दिलाने के नाम पर पैसे न दें।",
     },
   ],
   officialPortal: (name) => `आधिकारिक पोर्टल: ${name}`,
@@ -282,8 +274,8 @@ const hi: Copy = {
   searchCount: (query, schemes) => `“${query}” के लिए ${schemes} योजनाएँ।`,
   searchEmpty: "कोई परिणाम नहीं मिला। दूसरे शब्द आज़माएँ, या आधिकारिक पोर्टल देखें।",
   aboutTitle: "हमारे बारे में",
-  aboutDescription: `${SITE_NAME} केंद्र और राज्य की योजनाओं की पात्रता और लाभ कैसे लें, यह संक्षेप में बताती है।`,
-  aboutLead: `${SITE_NAME} बताती है कि योजना किसके लिए है, लाभ क्या है, और वह कैसे लें। आधिकारिक पोर्टल का लिंक हर पृष्ठ पर है।`,
+  aboutDescription: `${SITE_NAME} का मुख्य उद्देश्य केंद्र और राज्य सरकारों की योजनाओं की जानकारी सब तक पहुँचाना है, ताकि पात्र व्यक्ति लाभ ले सके।`,
+  aboutLead: `मुख्य उद्देश्य यह है कि भारत सरकार और राज्य सरकारों की योजनाओं की जानकारी सब तक पहुँचे, और पात्र व्यक्ति उसका लाभ ले सके। हर पृष्ठ आधिकारिक पोर्टल से जुड़ा है।`,
   aboutSections: [
     {
       heading: "हम क्या लिखते हैं",
@@ -515,23 +507,15 @@ const en: Copy = {
     "This is only a worked example. The real grant depends on the loan the bank disburses, eligibility, a check that the asset exists, and the district order.",
   homeAboutTitle: "What this site carries",
   homeAbout:
-    "Each scheme page sets out the benefit, eligibility, documents and the way to apply, and links to the official portal. Submit an application, a fee or documents only at that official address. A department can change an amount, an age limit or a date.",
+    "The aim is that information on central and state government schemes reaches everyone, and an eligible person can take the benefit. A page sets out the benefit, eligibility, documents and how to apply. Apply only on the official portal. A department can change an amount or a date.",
   homeFaq: [
     {
-      q: "Is this a ministry website?",
-      a: "No. This is a private information site. Read the final condition on the department’s portal or at its office.",
-    },
-    {
-      q: "Where should an amount or a date be confirmed?",
-      a: "On the official link given on that scheme’s page. An amount written here is a summary of a published rule.",
+      q: "Can I apply on this site?",
+      a: "No. The form, the fee and the documents go to the department’s portal or to the office named on the page. Do not pay an agent who offers to arrange a grant.",
     },
     {
       q: "How does a Hindi article open in English or Marathi?",
       a: "The Hindi address has no prefix. English adds /en/ and Marathi adds /mr/. The three addresses are separate for search engines.",
-    },
-    {
-      q: "Can I apply on this site?",
-      a: "No. The form, the fee and the documents go to the department’s portal or to the office named on the page. Do not pay an agent who offers to arrange a grant.",
     },
   ],
   officialPortal: (name) => `Official portal: ${name}`,
@@ -554,8 +538,8 @@ const en: Copy = {
   searchCount: (query, schemes) => `${schemes} schemes for “${query}”.`,
   searchEmpty: "Nothing matched. Try other words, or check the official portal.",
   aboutTitle: "About",
-  aboutDescription: `${SITE_NAME} explains, in short, the eligibility of central and state schemes and how to get the benefit.`,
-  aboutLead: `${SITE_NAME} says who a scheme is for, what the benefit is, and how to get it. Every page links to the official portal.`,
+  aboutDescription: `The aim of ${SITE_NAME} is that information on central and state government schemes reaches everyone, so an eligible person can take the benefit.`,
+  aboutLead: `The aim is that information on central and state government schemes reaches everyone, and an eligible person can take the benefit. Every page links to the official portal.`,
   aboutSections: [
     {
       heading: "What we write",
@@ -787,23 +771,15 @@ const mr: Copy = {
     "ही केवळ हिशोबाची उदाहरणे आहे. खरे अनुदान बँकेने दिलेल्या कर्जावर, पात्रतेवर, मालमत्तेच्या तपासणीवर आणि जिल्ह्याच्या आदेशावर अवलंबून असते.",
   homeAboutTitle: "या साइटवर काय आहे",
   homeAbout:
-    "प्रत्येक योजनेचा लेख लाभ, पात्रता, कागदपत्रे आणि अर्जाचा मार्ग सांगतो आणि अधिकृत पोर्टलशी जोडलेला असतो. अर्ज, शुल्क किंवा कागदपत्रे फक्त त्या अधिकृत पत्त्यावर द्या. रक्कम, वय आणि तारीख विभाग बदलू शकतो.",
+    "मुख्य उद्देश असा आहे की भारत सरकार आणि राज्य सरकारांच्या योजनांची माहिती सर्वांपर्यंत पोहोचावी, आणि पात्र व्यक्ती त्याचा लाभ घेऊ शकेल. लेख लाभ, पात्रता, कागदपत्रे आणि अर्जाचा मार्ग सांगतो. अर्ज फक्त अधिकृत पोर्टलवर करा. रक्कम आणि तारीख विभाग बदलू शकतो.",
   homeFaq: [
     {
-      q: "ही एखाद्या मंत्रालयाची वेबसाइट आहे का?",
-      a: "नाही. ही खाजगी माहिती साइट आहे. योजनेची अंतिम अट संबंधित विभागाच्या पोर्टलवर किंवा कार्यालयात वाचा.",
-    },
-    {
-      q: "रक्कम आणि तारीख कुठे पक्की करावी?",
-      a: "त्या योजनेच्या पानावर दिलेल्या अधिकृत दुव्यावर. येथे लिहिलेली रक्कम प्रसिद्ध नियमाचा संक्षेप आहे.",
+      q: "अर्ज या साइटवर होतो का?",
+      a: "नाही. फॉर्म, शुल्क आणि कागदपत्रे विभागाच्या पोर्टलवर किंवा सांगितलेल्या कार्यालयात जातात. अनुदान मिळवून देण्याच्या नावाखाली दलालाला पैसे देऊ नका.",
     },
     {
       q: "हिंदी लेख इंग्रजी आणि मराठीत कसा उघडतो?",
       a: "हिंदी पत्त्यावर उपसर्ग नसतो. इंग्रजीसाठी पत्त्यापुढे /en/ आणि मराठीसाठी /mr/ लागतो. तीनही पत्ते शोध इंजिनसाठी वेगळे आहेत.",
-    },
-    {
-      q: "अर्ज या साइटवर होतो का?",
-      a: "नाही. फॉर्म, शुल्क आणि कागदपत्रे विभागाच्या पोर्टलवर किंवा सांगितलेल्या कार्यालयात जातात. अनुदान मिळवून देण्याच्या नावाखाली दलालाला पैसे देऊ नका.",
     },
   ],
   officialPortal: (name) => `अधिकृत पोर्टल: ${name}`,
@@ -826,8 +802,8 @@ const mr: Copy = {
   searchCount: (query, schemes) => `“${query}” साठी ${schemes} योजना.`,
   searchEmpty: "काही सापडले नाही. दुसरे शब्द वापरा, किंवा अधिकृत पोर्टल पाहा.",
   aboutTitle: "आमच्याबद्दल",
-  aboutDescription: `${SITE_NAME} केंद्र आणि राज्य योजनांची पात्रता आणि लाभ कसा घ्यावा, हे थोडक्यात सांगते.`,
-  aboutLead: `${SITE_NAME} सांगते की योजना कोणासाठी आहे, लाभ काय आहे, आणि तो कसा घ्यावा. अधिकृत पोर्टलचा दुवा प्रत्येक पानावर आहे.`,
+  aboutDescription: `${SITE_NAME}चा मुख्य उद्देश केंद्र आणि राज्य सरकारांच्या योजनांची माहिती सर्वांपर्यंत पोहोचवणे आहे, म्हणजे पात्र व्यक्ती लाभ घेऊ शकेल.`,
+  aboutLead: `मुख्य उद्देश असा आहे की भारत सरकार आणि राज्य सरकारांच्या योजनांची माहिती सर्वांपर्यंत पोहोचावी, आणि पात्र व्यक्ती त्याचा लाभ घेऊ शकेल. प्रत्येक पान अधिकृत पोर्टलशी जोडलेले आहे.`,
   aboutSections: [
     {
       heading: "आम्ही काय लिहितो",

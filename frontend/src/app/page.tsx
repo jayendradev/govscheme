@@ -166,20 +166,13 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="yb-section" aria-labelledby="about-heading">
-        <div className="yb-section-head">
-          <h2 id="about-heading">{t.homeAboutTitle}</h2>
-          <Link href={href("/about/")}>{t.about}</Link>
-        </div>
-        <p className="yb-lead">{t.homeAbout}</p>
-        <div className="yb-home-faq">
-          {t.homeFaq.map((item) => (
-            <article key={item.q}>
-              <h3>{item.q}</h3>
-              <p className="mb-0">{item.a}</p>
-            </article>
-          ))}
-        </div>
+      <section className="yb-section yb-home-faq">
+        {t.homeFaq.map((item) => (
+          <article key={item.q}>
+            <h2>{item.q}</h2>
+            <p className="mb-0">{item.a}</p>
+          </article>
+        ))}
       </section>
     </div>
   );
