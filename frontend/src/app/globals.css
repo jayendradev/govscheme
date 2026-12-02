@@ -1028,25 +1028,54 @@ a:hover {
 }
 
 @media (max-width: 1040px) {
+  .yb-header .yb-shell {
+    width: min(var(--yb-shell), calc(100% - 0.4rem));
+  }
+
   .yb-header-row {
     flex-wrap: nowrap;
     align-items: center;
-    gap: 0.65rem;
+    gap: 0.3rem;
+    min-height: 0;
+    padding-block: 0.35rem;
   }
 
   .yb-brand {
     align-items: center;
+    gap: 0.35rem;
+  }
+
+  .yb-mark {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    border-radius: 9px;
+    font-size: 0.75rem;
+  }
+
+  .yb-title-block {
+    flex: 1 1 auto;
   }
 
   .yb-brand-name {
     white-space: normal;
-    font-size: 1rem;
+    font-size: 0.76rem;
+    line-height: 1.2;
   }
 
   .yb-brand small {
     display: block;
-    font-size: 0.88rem;
-    line-height: 1.3;
+    font-size: 0.64rem;
+    line-height: 1.25;
+  }
+
+  .yb-lang summary {
+    padding: 0.24rem 0.42rem;
+    font-size: 0.7rem;
+  }
+
+  .yb-menu-btn {
+    padding: 0.34rem 0.48rem;
   }
 
   .yb-header .yb-nav,
