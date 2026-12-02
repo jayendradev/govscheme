@@ -195,6 +195,7 @@ const sideCovers: Record<string, string> = {
   "https://www.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
   "https://ecms.meity.gov.in/": "/covers/scheme-it-hardware-pli.jpg",
   "https://nrega.nic.in/": "/covers/scheme-mgnrega.jpg",
+  "https://scholarships.gov.in/": "/covers/scheme-national-scholarship.jpg",
 };
 
 function sideImage(path: string) {

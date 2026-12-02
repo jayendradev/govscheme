@@ -1818,33 +1818,173 @@ const en: LocalePack = {
       ],
     },
     "national-scholarship": {
-      title: "National Scholarship Portal",
-      ministry: "Ministry of Education and other departments",
-      summary:
-        "Scholarships of the Centre and of many states come onto one portal. Which scheme is open depends on that academic year’s notification.",
-      benefits: [
-        "A scholarship paid into an eligible student’s account.",
-        "Several schemes, including pre-matric and post-matric.",
-        "Application, verification and payment status show in the same account.",
+      "title": "National Scholarship Portal",
+      "ministry": "Ministry of Education and other departments",
+      "categoryLabel": "Education",
+      "pill": "Central scheme",
+      "summary": "The National Scholarship Portal is not itself a scholarship. The 2026–27 portal opened on 1 June 2026. A 14-digit OTR is required before an application. The amount, income limit and last date belong to each scheme.",
+      "benefits": [
+        "An approved scholarship can be paid into the eligible student’s bank account. The scheme sets the amount.",
+        "Pre-matric, post-matric and higher-education schemes can be applied for on one portal.",
+        "The application, the institution’s verification and the payment status can be seen in the same account."
       ],
-      eligibility: [
-        "Each scholarship has its own income limit, class, category and institution conditions.",
-        "Which schemes can be taken together in the same year depends on the scheme rule.",
-        "Verification by the institution is compulsory.",
+      "eligibility": [
+        "The student must meet that scheme’s class, course, income and category conditions, and the institution must be eligible.",
+        "In 2026–27 a student may apply for one merit scheme and one or more welfare schemes, within each scheme’s own rules.",
+        "Submitting an application is not an approval. Verification by the institution and the department still remains."
       ],
-      documents: [
-        "Aadhaar",
-        "Income certificate",
-        "Marksheet of the previous class",
-        "A bank account in the student’s name",
-        "A caste or disability certificate, if the scheme asks for it",
+      "documents": [
+        "Aadhaar, or an enrolment slip if there is no Aadhaar. A minor’s OTR can use a parent’s or guardian’s Aadhaar.",
+        "A mobile number linked to Aadhaar, the previous class marksheet and an income certificate.",
+        "A bank account in the student’s name. A caste, domicile or UDID certificate only where the scheme asks for it."
       ],
-      steps: [
-        "Register once on scholarships.gov.in.",
-        "Fill the application in an open scheme and upload the documents.",
-        "Keep watching the status until the institution and the district verify it. The last date is the portal’s notification.",
+      "steps": [
+        "Create the OTR on scholarships.gov.in. The 14-digit number arrives on the phone after face authentication.",
+        "Log in with the OTR and password, choose an open scheme, attach the documents and submit.",
+        "Keep the receipt. Watch the institution’s verification and the payment status on the portal."
       ],
-      officialName: "National Scholarship Portal",
+      "officialName": "National Scholarship Portal",
+      "overview": [
+        {
+          "label": "Portal",
+          "value": "A shared application portal for central scholarships and for participating states. It is not itself a scholarship or a fixed amount."
+        },
+        {
+          "label": "Academic year",
+          "value": "2026–27. The portal opened on 1 June 2026."
+        },
+        {
+          "label": "OTR",
+          "value": "14 digits. Required for applications from 2024–25. Issued once for the student’s studies."
+        },
+        {
+          "label": "Applying together",
+          "value": "One merit scheme and one or more welfare schemes, subject to each scheme’s eligibility."
+        },
+        {
+          "label": "CSC fee",
+          "value": "₹30 for the whole activity, including taxes. An OTR done on the portal itself is free."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the portal does",
+          "paragraphs": [
+            "The National Scholarship Portal brings applications for scholarships of different ministries, departments and participating state governments onto one site. Pre-matric, post-matric, college and university schemes can appear on it.",
+            "A student searches for a scheme, fills the application and later checks verification and payment. A name on the portal does not mean every student receives the same amount. The income limit, class, category, marks and last date are in that scheme’s notification."
+          ]
+        },
+        {
+          "heading": "What is open in 2026–27",
+          "paragraphs": [
+            "The portal’s notice says applications for academic year 2026–27 began on 1 June 2026. This year a student may apply for one merit-based scheme and one or more welfare-based schemes, if eligible. Filling one form does not approve another scheme.",
+            "For fresh applications to the PM-USP college and university scholarship, CSSS, the portal prints 30 November 2026 as the student’s last date. For renewal of CSSS and of the special scholarship for Jammu and Kashmir and Ladakh, the student application closed on 31 October 2026, institution verification on 15 November 2026 and L2 verification on 30 November 2026.",
+            "On 2 December 2026 those printed dates have passed. An older line of the notice can still be visible. Do not treat the application as open because of that line. Open the scheme’s own page and read the current window.",
+            "The PM-YASASVI top-class education scheme for schools, for OBC, EBC and DNT students, is announced as open for fresh applications. Students from Rajasthan, Kerala and Karnataka are asked to wait. The amount and the income limit are in that scheme’s guideline, not in the general notice."
+          ],
+          "table": [
+            {
+              "label": "CSSS, fresh application",
+              "value": "The printed student last date is 30 November 2026."
+            },
+            {
+              "label": "CSSS and J&K–Ladakh renewal",
+              "value": "Student application 31 October 2026. Institution verification 15 November 2026. L2 verification 30 November 2026."
+            },
+            {
+              "label": "YASASVI, school top class",
+              "value": "Fresh applications are announced as open. Students from Rajasthan, Kerala and Karnataka should wait."
+            }
+          ]
+        },
+        {
+          "heading": "The kinds of schemes",
+          "paragraphs": [
+            "It is not necessary that every category is open in a given year. The list below describes types. The open list and the last date are on the scheme’s page at scholarships.gov.in."
+          ],
+          "items": [
+            "Pre-matric: eligible students in the school classes the scheme names. The scheme sets the class, income and category.",
+            "Post-matric: study after class 10, which can include class 11, college and other recognised courses.",
+            "Higher education: college and university students under a merit or welfare scheme, on that scheme’s marks and income rules.",
+            "Students with disabilities: before applying, log in to the UDID portal and consent to share the UDID details. Without that consent the NSP application cannot be submitted."
+          ]
+        },
+        {
+          "heading": "Who can apply",
+          "paragraphs": [
+            "There is no single eligibility rule for every scheme. Usually the student is an eligible Indian citizen, is in the stated class or course, studies in an institution the scheme accepts, and the family’s annual income is within the limit. Where a scheme asks for caste, community or disability, that certificate is required.",
+            "Renewal has separate conditions about the previous scholarship and the next class. Apply for more than one scheme only when both rules allow it. The 2026–27 rule is one merit scheme together with one or more welfare schemes, if each eligibility is met."
+          ]
+        },
+        {
+          "heading": "Documents",
+          "paragraphs": [
+            "Not every student has to give every paper. The list depends on the scheme. The OTR needs an active mobile number linked to Aadhaar. An enrolment slip can be used if there is no Aadhaar. A minor can use a parent’s or legal guardian’s Aadhaar.",
+            "The application commonly asks for the previous marksheet, an income certificate, a bank account in the student’s name and the institution’s details. A caste certificate, a domicile certificate, a photograph and UDID are attached only where the scheme or the form asks. For direct benefit transfer it helps if Aadhaar seeding and the NPCI mapping of the account are in order. The portal profile has a seeding check."
+          ]
+        },
+        {
+          "heading": "How the OTR is created",
+          "paragraphs": [
+            "One Time Registration is a 14-digit number. It is created from Aadhaar or from an Aadhaar enrolment number and one number covers the student’s studies. From 2024–25 it is required to apply for a scholarship on NSP. Do not create a new OTR every year.",
+            "After registration on the portal, a reference number arrives on the mobile. The OTR is created only when face authentication is completed. That uses the Aadhaar Face RD app and the NSP OTR app from Google Play. In the NSP OTR app choose eKYC with FaceAuth. The number arrives on the phone. Registration on the portal is free.",
+            "If face authentication shows error 904, update UIDAI’s Aadhaar Face RD app. If biometrics are locked in Aadhaar, unlock them before trying. An OTR made from an enrolment number has to be linked to Aadhaar within a month, or processing can stop. When the student turns 18, the student’s own Aadhaar has to be updated on the OTR and face eKYC done again."
+          ]
+        },
+        {
+          "heading": "How to fill the application",
+          "paragraphs": [
+            "The student login opens with the OTR and the password. Fresh and renewal applications from 2024–25 onward are filled and checked in that login. Choose an open scheme that matches the class, income, category and institution. Fill the personal, academic and bank details, attach the papers the form asks for, and read the form before submitting.",
+            "Keep the application number and the receipt. The institution’s nodal officer and the department then verify it. The student’s last date and the institution’s verification date can be different. Filing on time is not enough if the institution’s window has closed."
+          ]
+        },
+        {
+          "heading": "Status, corrections and payment",
+          "paragraphs": [
+            "The status of every application linked to the OTR shows in the same login. Read an objection or a correction message. If a correction option is open, use it within the stated time. The student cannot personally fix every mistake in the name, the bank or the institution. Some corrections go through the institution.",
+            "If the OTR number is forgotten, the student corner has Forgot OTR. For the password, use Forgot Password. Both ask for the Aadhaar used in eKYC.",
+            "Submitting the form, and even an approved status, is not a promise that the money has arrived. Payment status can be seen on NSP and on PFMS at pfms.nic.in. The account should be in the student’s name."
+          ]
+        },
+        {
+          "heading": "₹30 at a CSC",
+          "paragraphs": [
+            "A student who cannot apply online can go to a Common Service Centre. The nearest centre is on locator.csccloud.in. The student, a parent or a legal guardian has to be present for biometric authentication.",
+            "The published charge for the whole activity is ₹30, including applicable taxes. That covers the reference number, biometric authentication, the OTR and filling the complete application. The fee is to be taken after the application is successfully submitted, and a receipt should be given. Do not pay more to have a scholarship approved or the money hurried."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "Portal: https://scholarships.gov.in/",
+            "Student login: https://scholarships.gov.in/Students",
+            "OTR questions: https://scholarships.gov.in/public/FAQ/OTR%20FAQ%20v1.4.pdf",
+            "PFMS: https://pfms.nic.in/",
+            "CSC locator: https://locator.csccloud.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is NSP itself a scholarship?",
+          "a": "No. It is the application portal for many scholarships. The amount, the income limit and the last date belong to each scheme."
+        },
+        {
+          "q": "Is a new OTR created every year?",
+          "a": "No. The 14-digit OTR is created once and lasts through the student’s studies. From 2024–25 that number is required to apply on NSP."
+        },
+        {
+          "q": "Is the CSSS renewal open on 2 December 2026?",
+          "a": "The portal notice set the student application for that renewal at 31 October 2026. That date has passed. If an old notice is still visible, open the scheme’s page and read the current window."
+        }
+      ],
+      "cautions": [
+        "The portal is not a scheme with one fixed amount. Submitting an application is not an approval and not a promise of money in the bank.",
+        "The OTR on the portal is free. The CSC charge for the whole activity is ₹30, after the application is submitted, with a receipt. Do not pay an agent anything extra.",
+        "The printed student date for a fresh CSSS application is 30 November 2026. The student application for CSSS and Jammu and Kashmir–Ladakh renewal closed on 31 October 2026. On 2 December 2026 do not treat these as open.",
+        "A student with a disability should give consent on the UDID portal before applying on NSP. Link an enrolment-number OTR to Aadhaar within a month. At 18, update the student’s own Aadhaar.",
+        "Do not give the OTR, the password or an OTP to a stranger. Before face authentication, the Aadhaar biometric lock should be open."
+      ]
     },
     mudra: {
       title: "Pradhan Mantri MUDRA Yojana",

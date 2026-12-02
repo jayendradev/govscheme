@@ -717,6 +717,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-tdip"]),
 .yb-art:has(img[src*="scheme-it-hardware-pli"]),
 .yb-art:has(img[src*="scheme-mgnrega"]),
+.yb-art:has(img[src*="scheme-national-scholarship"]),
 .yb-art:has(img[src*="scheme-jan-dhan"]),
 .yb-art:has(img[src*="scheme-ladli-behna"]),
 .yb-art:has(img[src*="scheme-delimitation-women-reservation"]) {
@@ -763,6 +764,7 @@ a:hover {
 .yb-art img[src*="scheme-tdip"],
 .yb-art img[src*="scheme-it-hardware-pli"],
 .yb-art img[src*="scheme-mgnrega"],
+.yb-art img[src*="scheme-national-scholarship"],
 .yb-art img[src*="scheme-jan-dhan"],
 .yb-art img[src*="scheme-ladli-behna"],
 .yb-art img[src*="scheme-delimitation-women-reservation"],
