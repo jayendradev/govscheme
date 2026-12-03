@@ -6930,29 +6930,165 @@ const en: LocalePack = {
       ],
     },
     "stand-up-india": {
-      "title": "Stand-Up India",
-      "ministry": "Department of Financial Services, Ministry of Finance",
-      "summary": "A bank loan for a new enterprise by a Scheduled Caste, Scheduled Tribe or woman entrepreneur. The published loan band is ₹10 lakh to ₹1 crore.",
-      "benefits": [
-        "A loan from ₹10 lakh to ₹1 crore for a greenfield enterprise.",
-        "This is a loan, not a grant. Repayment follows the bank’s terms.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "Stand-Up India",
+      ministry: "Department of Financial Services, Ministry of Finance",
+      categoryLabel: "Finance",
+      pill: "Central scheme",
+      summary:
+        "Stand-Up India began on 5 April 2016. Eligible women and SC/ST entrepreneurs can seek a bank loan of more than ₹10 lakh and up to ₹1 crore to start a new greenfield enterprise. On 11 November 2026 the Cabinet approved continuation until 31 March 2031. It is a bank loan, not a grant, and must be repaid with interest.",
+      benefits: [
+        "A bank loan of more than ₹10 lakh up to ₹1 crore for a new greenfield enterprise.",
+        "A term loan, working capital or composite loan, of up to 85% of project cost, subject to the bank’s approval.",
+        "Credit-guarantee cover of up to 85% on an eligible loan; standard guarantee fee 0.50%.",
       ],
-      "eligibility": [
-        "A Scheduled Caste, Scheduled Tribe or woman applicant.",
-        "A non-farm enterprise, according to the bank and the scheme."
+      eligibility: [
+        "A woman, Scheduled Caste or Scheduled Tribe entrepreneur aged above 18.",
+        "A new greenfield enterprise in manufacturing, services, trading or eligible agri-allied activity.",
+        "Not a wilful defaulter of a bank or financial institution. In a non-individual entity, at least 51% shareholding and control must be with the eligible entrepreneur.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "Aadhaar or other identity, PAN, address proof, photo and bank details.",
+        "Caste certificate for SC/ST, where it applies.",
+        "A project report, cost estimates and other papers the bank asks for.",
       ],
-      "steps": [
-        "Open https://www.standupmitra.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Register at https://www.standupmitra.in/ or contact a nearby scheduled commercial bank branch.",
+        "Submit the business plan, costs and documents. The bank checks the project and repayment capacity.",
+        "JanSamarth at https://www.jansamarth.in/ may also show available facilities. Do not pay an agent.",
       ],
-      "officialName": "Stand-Up India"
+      officialName: "Stand-Up India",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Stand-Up India is a central loan scheme. It began on 5 April 2016. The Department of Financial Services, Ministry of Finance, runs it. The aim is bank finance for women and SC/ST entrepreneurs to start a new business.",
+            "A greenfield enterprise means a new business the entrepreneur is starting for the first time. It is not generally for only expanding an existing business. It is not a grant; the bank loan must be repaid with interest.",
+          ],
+          table: [
+            { label: "Loan range", value: "More than ₹10 lakh up to ₹1 crore" },
+            { label: "Project cost", value: "Loan may be up to 85% of project cost" },
+            { label: "Credit guarantee", value: "Up to 85% on an eligible loan" },
+            { label: "Guarantee fee", value: "Standard rate 0.50%" },
+            { label: "Extension", value: "Until 31 March 2031" },
+            { label: "Approval", value: "11 November 2026" },
+          ],
+        },
+        {
+          heading: "Loan and finance",
+          paragraphs: [
+            "The bank may give a term loan, working capital or a composite loan of both. Not every applicant gets 85% or ₹1 crore automatically. The bank fixes the amount on the project, finances and the rules.",
+          ],
+          items: [
+            "Term loan — machinery, equipment, shop, workplace and the like.",
+            "Working capital — raw material and day-to-day costs.",
+            "Composite loan — a mix of both.",
+          ],
+        },
+        {
+          heading: "The 2026 approval",
+          paragraphs: [
+            "On 11 November 2026 the Cabinet approved continuation until 31 March 2031. The target is support for at least 2.5 lakh more women, SC and ST entrepreneurs over five years. A credit-guarantee corpus of ₹4,111 crore was approved.",
+            "The credit guarantee protects the bank under set rules. It does not mean the borrower need not repay.",
+          ],
+        },
+        {
+          heading: "Which businesses",
+          items: [
+            "Manufacturing — small factory, processing, production.",
+            "Services — service-based enterprises.",
+            "Trading — shop, wholesale or retail trade.",
+            "Agriculture allied — dairy, fisheries, poultry, beekeeping, animal husbandry and other eligible allied activities.",
+          ],
+          paragraphs: [
+            "An ordinary crop loan alone is not the aim of this scheme.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "Meeting eligibility does not guarantee loan approval. The bank also checks the business plan, cost, likely income and repayment capacity.",
+          ],
+          items: [
+            "A woman, SC or ST entrepreneur.",
+            "Age above 18 years.",
+            "A new greenfield enterprise.",
+            "Not a wilful loan defaulter.",
+            "Business in an eligible sector.",
+            "In a company/partnership, at least 51% shareholding and control with the eligible entrepreneur.",
+          ],
+        },
+        {
+          heading: "Margin and repayment",
+          paragraphs: [
+            "The entrepreneur must put in at least 10% of project cost. Margin money of up to 15% may be arranged with eligible government schemes. The real loan and own share are clear only after bank approval.",
+            "Repayment can be up to 7 years, which may include a moratorium of up to 18 months. Interest, EMI and other terms follow the bank agreement.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "The list can grow with the business and the loan amount.",
+          ],
+          items: [
+            "Aadhaar or other identity, PAN, address, photo, bank details.",
+            "SC/ST caste certificate, where it applies.",
+            "Project report and cost estimates.",
+            "Papers for the business premises, where they apply.",
+            "Company/partnership registration and shareholding papers.",
+            "Other financial papers the bank asks for.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Register at https://www.standupmitra.in/ and follow the steps to contact the bank or support agency.",
+            "At a nearby scheduled commercial bank branch, submit the plan, costs and project report.",
+            "Available loan facilities may also be checked at https://www.jansamarth.in/.",
+            "After approval, the amount is released under the loan terms.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Stand-Up Mitra: https://www.standupmitra.in/",
+            "Department of Financial Services: https://www.financialservices.gov.in/stand-india-scheme-supi",
+            "JanSamarth: https://www.jansamarth.in/",
+            "PIB approval: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How much loan is available under Stand-Up India?",
+          a: "An eligible entrepreneur may get a bank loan of more than ₹10 lakh and up to ₹1 crore for a new business. Not every applicant gets the maximum.",
+        },
+        {
+          q: "Can women apply?",
+          a: "Yes. Age above 18 and starting a new business are required.",
+        },
+        {
+          q: "Can a general-category man apply?",
+          a: "As an individual applicant, eligibility is for women, SC or ST. Being a general-category man alone does not create eligibility.",
+        },
+        {
+          q: "Is a loan available for an existing business?",
+          a: "The aim is a new greenfield enterprise. It is not generally for expanding an existing business.",
+        },
+        {
+          q: "Must the money be repaid?",
+          a: "Yes. It is a bank loan, not a grant. It must be repaid with interest under the bank’s terms.",
+        },
+        {
+          q: "Until when does the scheme run?",
+          a: "Until 31 March 2031, as approved on 11 November 2026.",
+        },
+      ],
+      cautions: [
+        "This is a bank loan, not a grant. It must be repaid with interest.",
+        "₹1 crore is the ceiling. Not every applicant gets that amount. Approval depends on the bank’s checks.",
+        "Only a new greenfield enterprise. Not for ordinary expansion of an existing business.",
+        "Credit guarantee protects the bank; the loan is not waived. Do not pay an agent to get the loan approved.",
+      ],
     },
     "mahila-samman": {
       "title": "Mahila Samman Savings Certificate",
