@@ -7189,25 +7189,168 @@ const en: LocalePack = {
       ],
     },
     "dbt": {
-      "title": "Direct Benefit Transfer",
-      "ministry": "Ministry of Finance",
-      "summary": "The arrangement that sends a scheme’s money straight to a bank account. It has no benefit amount of its own. Which scheme is linked depends on that scheme’s rules.",
-      "benefits": [
-        "A payment linked to Aadhaar and a bank account."
+      title: "Direct Benefit Transfer",
+      ministry: "Ministry of Finance",
+      categoryLabel: "Finance",
+      pill: "Government system",
+      summary:
+        "Direct Benefit Transfer (DBT) is the government’s payment arrangement in place since 1 January 2013. Eligible scheme support can be sent straight to a bank or post-office account. DBT is not a cash scheme by itself. Money arrives only when the linked scheme’s eligibility is met and the name is on the beneficiary list.",
+      benefits: [
+        "An arrangement to send an eligible scheme amount straight to a bank or post-office account.",
+        "Help with digital records and transparency of payments.",
+        "Help in spotting duplicate or wrong beneficiaries.",
       ],
-      "eligibility": [
-        "A person who is already eligible and listed in a scheme."
+      eligibility: [
+        "DBT has no separate age or income limit of its own.",
+        "Eligibility follows the rules of the government scheme under which the benefit is claimed.",
+        "Being linked to DBT does not by itself create a benefit.",
       ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+      documents: [
+        "This is not a separate personal cash application.",
+        "Identity, bank account and eligibility papers may be needed under the linked scheme.",
+        "For Aadhaar-based payments, check Aadhaar seeding and the NPCI Mapper status.",
       ],
-      "steps": [
-        "Read the description at https://dbtbharat.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "First check eligibility and the application process for the scheme whose benefit you want.",
+        "Keep account details correct. For Aadhaar-based payments, check seeding and the NPCI Mapper at the bank.",
+        "Check payment status on the scheme’s portal. Information is at https://dbtbharat.gov.in/.",
       ],
-      "officialName": "DBT"
+      officialName: "DBT",
+      sections: [
+        {
+          heading: "What DBT is",
+          paragraphs: [
+            "DBT stands for Direct Benefit Transfer. It is the payment arrangement of the Centre and the states through which a scheme’s benefit can reach a person, a family or an eligible institution directly.",
+            "It began on 1 January 2013. The aim was more transparent payment, fewer wrong or duplicate records, and less delay. DBT is not a scheme that pays a fixed cash sum just for applying.",
+          ],
+          table: [
+            { label: "Start", value: "1 January 2013" },
+            { label: "Type", value: "Payment arrangement, not a separate cash scheme" },
+            { label: "Ministry", value: "Ministry of Finance" },
+            { label: "Official portal", value: "https://dbtbharat.gov.in/" },
+          ],
+        },
+        {
+          heading: "How it works",
+          paragraphs: [
+            "Example: an eligible farmer is registered under PM-KISAN and the department has verified the details. When an instalment is released, the department prepares a payment list. The amount is sent through the government payment system to the account. An SMS or statement may show the credit.",
+          ],
+          items: [
+            "Registration in the scheme or a place on the eligible list.",
+            "Verification of identity, eligibility and bank details.",
+            "A payment list of eligible beneficiaries.",
+            "Sending the payment to the bank or post-office account.",
+            "Credit in the account and a bank notice.",
+          ],
+        },
+        {
+          heading: "Kinds of benefit",
+          paragraphs: [
+            "DBT is not limited to a cash transfer.",
+          ],
+          items: [
+            "Cash support straight to the account — such as a PM-KISAN instalment, a scholarship or a social-security pension.",
+            "Goods or a facility — such as PDS rations or essential goods under some schemes.",
+            "Pay to service providers — such as honorarium or incentive to ASHA or Anganwadi workers under some programmes, where it applies.",
+          ],
+        },
+        {
+          heading: "Some linked schemes",
+          paragraphs: [
+            "Many central, centrally sponsored and state schemes can run under the DBT framework. Eligibility and conditions stay with each scheme.",
+          ],
+          table: [
+            { label: "PM-KISAN", value: "Instalment to eligible farmers" },
+            { label: "Scholarship schemes", value: "Financial help to eligible students" },
+            { label: "Social-security pension", value: "Pension to eligible elderly, widows and persons with disability" },
+            { label: "LPG PAHAL", value: "Subsidy to eligible LPG consumers" },
+            { label: "MGNREGA", value: "Wages to eligible workers" },
+            { label: "Other state schemes", value: "Support under that scheme’s rules" },
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "DBT has no age or income limit of its own. First find which government scheme you are eligible for. Payment follows that scheme’s rules.",
+          ],
+        },
+        {
+          heading: "Which account receives the money",
+          paragraphs: [
+            "Under Aadhaar-based DBT the amount often goes to the active bank account in the NPCI Aadhaar Mapper. That can be the account chosen for Aadhaar seeding and DBT.",
+            "Not every payment has to go through Aadhaar. Some schemes pay by account number and IFSC. With several accounts, ask the bank which account is active in the Mapper with Aadhaar.",
+          ],
+        },
+        {
+          heading: "Aadhaar and bank link",
+          paragraphs: [
+            "Aadhaar linking cannot be called compulsory for every DBT case. Some schemes may need Aadhaar-based payment and NPCI Mapper seeding; others may pay on bank details. See the scheme’s notification.",
+          ],
+          items: [
+            "Check Bank Seeding Status at https://myaadhaar.uidai.gov.in/.",
+            "NPCI: https://base.npci.org.in/catalog/seedingRequestDetails",
+            "If the status looks wrong, ask the bank to check Aadhaar seeding and the Mapper.",
+          ],
+        },
+        {
+          heading: "If the money does not arrive",
+          items: [
+            "The application may still be under verification, or the name may not be on the eligible list.",
+            "Bank details may be wrong, or the account closed or inactive.",
+            "For Aadhaar-based payment there may be a seeding or Mapper problem.",
+            "The instalment may not yet be released, or the payment may have failed.",
+            "First check status on the scheme portal. If it shows success but the account has no credit, contact the bank. If it is pending or failed, complain to the department or helpline and keep the number.",
+          ],
+        },
+        {
+          heading: "Advantages",
+          items: [
+            "Eligible support can reach the account directly.",
+            "The role of unnecessary middlemen is reduced.",
+            "Digital records make monitoring easier.",
+            "Help in reducing duplicate or fake records.",
+            "Fewer visits to government offices may be needed.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "DBT Bharat: https://dbtbharat.gov.in/",
+            "UIDAI — DBT information: https://uidai.gov.in/en/direct-benefit-transfer",
+            "My Aadhaar — bank seeding: https://myaadhaar.uidai.gov.in/",
+            "NPCI — bank seeding: https://base.npci.org.in/catalog/seedingRequestDetails",
+            "PFMS: https://pfms.nic.in/",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is DBT a separate government scheme?",
+          a: "No. It is the arrangement that delivers scheme benefits. It does not create a new cash grant by itself.",
+        },
+        {
+          q: "Is a separate DBT application needed?",
+          a: "Usually no. Apply under the scheme whose benefit you want. Whether a separate DBT registration is needed depends on that scheme’s rules.",
+        },
+        {
+          q: "Can DBT money never arrive without an Aadhaar link?",
+          a: "Not in every case. Some schemes need Aadhaar-based payment; others pay on bank details.",
+        },
+        {
+          q: "Is any fee payable in the name of DBT?",
+          a: "No. Do not pay a stranger or agent. Be careful of anyone who asks for money for an application or papers.",
+        },
+        {
+          q: "Does every scheme’s money arrive in the same account?",
+          a: "Aadhaar-based payments may use the active Mapper account. Other payments may use the account recorded for that scheme.",
+        },
+      ],
+      cautions: [
+        "DBT is not a cash scheme by itself. Applying does not guarantee a fixed sum.",
+        "Eligibility and payment follow the linked scheme’s rules. Being under DBT alone does not create a benefit.",
+        "Aadhaar linking cannot be called compulsory for every payment. Check the scheme notice and bank/Mapper status.",
+        "Do not pay an agent in the name of DBT or a faster payment. Check status on the official portal and with the bank.",
+      ],
     },
     "digital-payments": {
       "title": "Digital payment infrastructure",

@@ -767,6 +767,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-pmjjby"]),
 .yb-art:has(img[src*="scheme-pmsby"]),
 .yb-art:has(img[src*="scheme-sahara-refund"]),
+.yb-art:has(img[src*="scheme-dbt"]),
 .yb-art:has(img[src*="scheme-mera-ration"]),
 .yb-art:has(img[src*="scheme-pm-vidyalaxmi"]),
 .yb-art:has(img[src*="scheme-pm-matru-vandana"]) {
@@ -839,6 +840,7 @@ a:hover {
 .yb-art img[src*="scheme-pmjjby"],
 .yb-art img[src*="scheme-pmsby"],
 .yb-art img[src*="scheme-sahara-refund"],
+.yb-art img[src*="scheme-dbt"],
 .yb-art img[src*="scheme-mera-ration"],
 .yb-art img[src*="scheme-pm-vidyalaxmi"],
 .yb-art img[src*="scheme-pm-matru-vandana"] {

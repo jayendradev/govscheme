@@ -46,6 +46,7 @@ const schemes: Record<string, string> = {
   "pm-vidyalaxmi": "/covers/scheme-pm-vidyalaxmi.jpg",
   "mera-ration": "/covers/scheme-mera-ration.jpg",
   "sahara-refund": "/covers/scheme-sahara-refund.jpg",
+  "dbt": "/covers/scheme-dbt.jpg",
   "pmjjby": "/covers/scheme-pmjjby.jpg",
   "pmsby": "/covers/scheme-pmsby.jpg",
   "atal-pension": "/covers/scheme-atal-pension.jpg",
