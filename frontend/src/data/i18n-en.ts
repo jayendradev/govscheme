@@ -1493,7 +1493,7 @@ const en: LocalePack = {
       categoryLabel: "Housing",
       pill: "Central scheme",
       summary:
-        "The Jal Jeevan Mission began in August 2019 with the aim of water in every home. It is the Ministry of Jal Shakti’s programme to bring safe drinking water by tap to rural homes. The guidelines generally set at least 55 litres per person per day and the drinking-water standard BIS 10500. On 10 March 2026 the Cabinet approved Jal Jeevan Mission 2.0 until December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. The money is not paid into a bank account.",
+        "The Jal Jeevan Mission began in August 2019 with the aim of water in every home. It is the Ministry of Jal Shakti’s programme to bring safe drinking water by tap to rural homes. The guidelines generally set at least 55 litres per person per day and the drinking-water standard BIS 10500. As reported by States/UTs as on 18 July 2026, about 15.89 crore (82.09%) rural households had tap water supply. On 10 March 2026 the Cabinet approved Jal Jeevan Mission 2.0 until December 2028. The total outlay is ₹8.69 lakh crore and central assistance is ₹3.59 lakh crore. The target is tap connections for about 19.36 crore rural households. The money is not paid into a bank account.",
       benefits: [
         "A working household tap connection for an eligible rural home, with a regular supply and checks on water quality.",
         "Pipelines, a water source, a tank and treatment. A tap near the home reduces the time and effort of fetching water from far away.",
@@ -1525,6 +1525,18 @@ const en: LocalePack = {
           table: [
             { label: "Quantity", value: "Generally at least 55 litres per person per day" },
             { label: "Quality", value: "Drinking-water standard BIS 10500" },
+          ],
+        },
+        {
+          heading: "Progress so far",
+          paragraphs: [
+            "The figures are based on reports from States and Union Territories. Check the official dashboard for the real status of your village.",
+          ],
+          table: [
+            { label: "August 2019 baseline", value: "About 3.23 crore rural homes (16.71%)" },
+            { label: "18 July 2026", value: "About 15.89 crore rural homes (82.09%)" },
+            { label: "Total rural homes", value: "About 19.36 crore" },
+            { label: "Target", value: "Tap connections in all rural homes by December 2028" },
           ],
         },
         {
@@ -1631,6 +1643,7 @@ const en: LocalePack = {
       cautions: [
         "A connection follows the village’s approved plan and the state’s rules. One common online form does not produce a connection at once. The documents asked for do not have to be the same in every village.",
         "This is a rural household drinking-water system. The money is not paid into a bank account. Urban drinking-water schemes are separate.",
+        "National progress figures are based on state reports. Check your village’s status on the official dashboard.",
         "Do not pay a stranger or a fake app in the name of a connection. If a fee is asked, confirm it with the gram panchayat or the department. A complaint about supply and quality can still be made locally after the connection is fitted.",
       ],
     },
@@ -1965,6 +1978,234 @@ const en: LocalePack = {
         "Government registration is free. A CSC or an SSK should not charge more than the set fee. Do not give an OTP, a bank password or confidential details to a stranger.",
         "Once issued, the UAN stays valid for life. The card does not have to be renewed. Do not register again; use the existing UAN. Keep the mobile number, address, occupation and skills up to date. There is no fixed last date. The portal is open 24 hours.",
         "The card does not by itself start monthly cash assistance, the ₹3,000 pension or accident insurance. The ₹3,000 pension is under PM-SYM, with its own enrolment, age, income, contribution and the condition of reaching 60.",
+      ],
+    },
+    "pm-vidyalaxmi": {
+      title: "Pradhan Mantri Vidyalaxmi Yojana (PM Vidyalaxmi)",
+      ministry: "Ministry of Education, Department of Higher Education",
+      pill: "Central scheme",
+      summary:
+        "A student admitted on merit to a listed quality higher-education institute can apply for an education loan without collateral and without a guarantor. The 3% interest subvention, for a family income up to ₹8 lakh a year, is calculated on disbursed principal of at most ₹10 lakh. ₹10 lakh is not the maximum loan.",
+      benefits: [
+        "An education loan without collateral and without a third-party guarantor, for merit admission to a listed institute. The bank still checks and sanctions the loan.",
+        "If income is up to ₹8 lakh, 3% interest subvention on disbursed principal of at most ₹10 lakh, during the course and one year of moratorium after it.",
+        "A credit guarantee of up to 75% on a sanctioned loan of up to ₹7.5 lakh is for the bank. That amount does not reach the student’s account.",
+      ],
+      eligibility: [
+        "The student is admitted on merit, or through an open competitive exam, to an undergraduate, postgraduate or diploma course at a listed quality Indian higher-education institute.",
+        "Management quota and similar quotas, and foreign institutes and foreign campuses, are outside the scheme.",
+        "There is no income ceiling for the education loan. For the 3% subvention, annual family income must be up to ₹8 lakh, and another government scholarship, fee reimbursement or interest subsidy must not be running at the same time.",
+      ],
+      documents: [
+        "Aadhaar and PAN",
+        "Proof of address",
+        "The marksheet of the previous examination and, where it applies, the entrance result",
+        "The admission letter and the institute’s fee structure",
+        "A family-income certificate from an authorised officer of the state government",
+      ],
+      steps: [
+        "Register on pmvidyalaxmi.co.in and fill the Common Education Loan Application Form.",
+        "Enter the course, college, fees and expenses and choose a bank. The bank sanctions and disburses the loan. The amount generally goes straight to the institute.",
+        "The 3% interest subvention does not start by itself. After the loan is disbursed, a separate claim is made from Student Login.",
+      ],
+      officialName: "PM Vidyalaxmi",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "The Union Cabinet approved Pradhan Mantri Vidyalaxmi on 6 November 2024. The aim is that a capable student’s higher education should not stop for lack of money.",
+            "A student admitted on merit to a selected quality higher-education institute can apply for an education loan. Property does not have to be mortgaged, and a third person does not have to stand as guarantor.",
+            "Students of every income group can apply for the loan. The 3% interest subvention needs a family income of up to ₹8 lakh a year, and the other conditions. The application is on one portal.",
+          ],
+        },
+        {
+          heading: "How much loan",
+          paragraphs: [
+            "There is no fixed maximum for the education loan. The amount depends on the course fee, the institute’s charges and the approved expenses of study. The bank checks the application, the admission and its own process before sanction. Not every application is approved.",
+            "The loan can cover tuition, hostel and mess, other necessary institute fees, a reasonable laptop for study, and necessary living and study expenses during the course.",
+            "Example: if fees and approved expenses come to ₹15 lakh, an application for a loan of up to ₹15 lakh can be made, subject to need and the bank’s sanction.",
+          ],
+        },
+        {
+          heading: "What ₹10 lakh means",
+          paragraphs: [
+            "₹10 lakh is not the maximum education loan. It is only the ceiling for calculating the 3% interest subvention.",
+            "If an eligible student’s loan is ₹15 lakh, the subvention is calculated on disbursed principal of at most ₹10 lakh. Interest on the rest is paid by the student under the bank’s terms.",
+            "3% does not mean the government pays the whole interest. Within the set ceiling it bears 3 percentage points. The student pays the rest.",
+          ],
+        },
+        {
+          heading: "Without collateral",
+          paragraphs: [
+            "A student admitted on merit to a listed institute can apply for an education loan without collateral and without a third-party guarantor. Land, a house or other property does not have to be mortgaged.",
+            "The facility is for eligible students of every income group. The bank still checks the admission, the fees and its own process.",
+          ],
+        },
+        {
+          heading: "The 3% interest subvention",
+          paragraphs: [
+            "The 3% subvention is for students whose annual family income is up to ₹8 lakh and who were admitted on merit to an institute on the scheme list.",
+            "It applies during the course and for one year of moratorium after it. The provision is for at most 1 lakh new students a year. A student already receiving another government scholarship, fee reimbursement or interest subsidy is generally not eligible.",
+          ],
+          items: [
+            "Annual family income is up to ₹8 lakh.",
+            "The institute is on the PM Vidyalaxmi list.",
+            "The calculation is on eligible disbursed principal of at most ₹10 lakh.",
+            "Applying for the education loan alone does not start this subvention.",
+          ],
+        },
+        {
+          heading: "Income up to ₹4.5 lakh",
+          paragraphs: [
+            "For an annual family income up to ₹4.5 lakh, a technical or professional course can fall under a separate scheme: the PM-USP Central Sector Interest Subsidy (CSIS). At an eligible recognised institute, 100% interest subsidy during the moratorium can apply on an education loan of up to ₹10 lakh.",
+            "That is separate from PM Vidyalaxmi’s 3% subvention. The student should check the course and the institute to see which scheme applies. Both benefits are subject to the set loan ceiling and the moratorium conditions.",
+          ],
+          table: [
+            { label: "Income up to ₹4.5 lakh, technical or professional", value: "PM-USP CSIS, 100% interest subsidy during the moratorium" },
+            { label: "Income up to ₹4.5 lakh, other courses", value: "PM Vidyalaxmi, 3% interest subvention" },
+            { label: "Income from ₹4.5 lakh to ₹8 lakh", value: "PM Vidyalaxmi, 3% interest subvention" },
+          ],
+        },
+        {
+          heading: "The 75% credit guarantee",
+          paragraphs: [
+            "On a sanctioned education loan of up to ₹7.5 lakh, the government provides a credit guarantee of up to 75%. It reduces the bank’s risk.",
+            "Under the set rules, if the loan defaults, the guarantee covers up to 75% of the outstanding default for the bank. That money does not reach the student’s account.",
+          ],
+        },
+        {
+          heading: "Which institutes",
+          paragraphs: [
+            "Not every college is included. The Ministry of Education prepares the list of quality higher-education institutes.",
+            "According to the ministry’s information of 29 July 2026, 1,425 institutes were included at that time. The list can change. Check the current list on the portal before applying.",
+          ],
+          items: [
+            "The top 100 in the latest NIRF, overall, by category or by subject.",
+            "The top 200 under a state or Union-territory government in the latest NIRF.",
+            "The remaining eligible higher-education institutes under the Government of India.",
+          ],
+        },
+        {
+          heading: "Which courses",
+          paragraphs: [
+            "Undergraduate, postgraduate and diploma courses at listed institutes are included. Admission must be on merit or through an open competitive exam.",
+            "Admission through a management quota, or a similar quota, does not get this special benefit. Study must be at an eligible institute in India. Foreign institutes and foreign campuses are not on the list.",
+            "The interest subvention and the credit guarantee are given only once, at one level: undergraduate, postgraduate or an integrated course.",
+          ],
+        },
+        {
+          heading: "Eligibility",
+          items: [
+            "The student is admitted to an institute on the scheme list in India.",
+            "Admission is on merit or through an open competitive exam.",
+            "The course is a degree or a diploma.",
+            "It is not a management quota or a similar quota.",
+            "For the 3% subvention, annual family income is up to ₹8 lakh.",
+            "Another government scholarship, fee reimbursement or interest subsidy is not running at the same time.",
+            "The student continues the course and keeps the required academic performance.",
+          ],
+        },
+        {
+          heading: "The cap of one lakh students",
+          paragraphs: [
+            "The provision is for at most 1 lakh new students a year for the 3% subvention. If there are more applicants, selection follows the set priority and the state-wise allocation. Eligibility alone is not a guarantee.",
+          ],
+          items: [
+            "The population-based share fixed among the states.",
+            "Admission to a government higher-education institute.",
+            "A technical or professional course.",
+            "Class 12 from a government school.",
+            "Class 10 from a government school.",
+            "Class 12 from a rural school.",
+            "Girl students.",
+          ],
+        },
+        {
+          heading: "Interest and repayment",
+          paragraphs: [
+            "The interest rate is capped at 0.5% above the bank’s Externally Benchmarked Lending Rate (EBLR). The bank can charge less under its own policy.",
+            "Repayment can run for up to 15 years. The moratorium is not included in that period. The moratorium is the course period plus 1 year.",
+            "During that time, simple interest is charged on the outstanding principal of the disbursed loan. If the student is eligible, the government pays 3% and the student pays the rest. After the moratorium, principal and the remaining interest are repaid under the loan agreement.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Open pmvidyalaxmi.co.in.",
+            "Choose Student Login or Registration.",
+            "Register with the name, mobile number, email and the other particulars asked for.",
+            "Fill the Common Education Loan Application Form.",
+            "Enter the course, college, fees and necessary expenses.",
+            "Choose a bank, submit the application and follow the status on the dashboard.",
+          ],
+          paragraphs: [
+            "The application goes to the bank for checking. After sanction and disbursement, the status appears on the portal. The bank generally sends the amount straight to the institute.",
+          ],
+        },
+        {
+          heading: "Papers and family income",
+          paragraphs: [
+            "The bank or the portal can ask for more papers. A verification certificate for documents already given to the institute at admission can reduce the need to submit them again.",
+            "Family income includes the student, the father, the mother and, where it applies, the spouse. Eligibility is not decided from the father’s income alone.",
+            "For the interest subvention, the income certificate should be from an authorised public officer of the state government. If the institute already checked income at admission, a certificate from its competent officer can be used.",
+          ],
+          items: [
+            "Aadhaar and PAN.",
+            "Proof of address.",
+            "The marksheet of the previous class.",
+            "The entrance result, where it applies.",
+            "The admission letter and the fee structure.",
+            "A family-income certificate from an authorised officer.",
+          ],
+        },
+        {
+          heading: "A separate claim for the subvention",
+          paragraphs: [
+            "Applying for the loan alone does not start the 3% subvention. After the loan is sanctioned and disbursed, the portal can notify the student to claim it if income and the other conditions are met.",
+            "The claim is made from Student Login. The income certificate and the papers are checked. After eligibility and selection, the amount goes to a digital-rupee wallet. The student has to choose to use it in the education-loan account.",
+            "If another government scholarship, fee reimbursement or interest subsidy is already being received, this subvention is generally not paid. Aadhaar and other records can be checked. If another benefit is found at the first check, the set process can give the student a chance to choose one scheme. Do not hide that information.",
+          ],
+        },
+        {
+          heading: "If studies stop",
+          paragraphs: [
+            "If the student leaves the course without a valid medical reason, or is removed for academic or disciplinary reasons, the interest subvention and the credit guarantee can stop.",
+            "If the reason is medical and the proof satisfies the head of the institute, continuation can be considered under the rules. From the second year, satisfactory academic performance is also required.",
+          ],
+        },
+        {
+          heading: "The digital wallet and the claim window",
+          paragraphs: [
+            "Notice of approval can come by SMS, email or WhatsApp. The amount goes to the PM Vidyalaxmi Digital Rupee App or a CBDC wallet. The student chooses to use the wallet amount in the education-loan account, towards interest.",
+            "According to the notice on the PM Vidyalaxmi portal, claims for 2025-26 under PM-USP CSIS and PM Vidyalaxmi interest subvention run from 1 September 2026 to 31 December 2026. A student whose claim falls in that window should ask the lending bank or branch to file the claim within the time. Also check the interest-subvention option on the portal.",
+          ],
+        },
+        {
+          heading: "Contact and official pages",
+          items: [
+            "Portal: https://pmvidyalaxmi.co.in/",
+            "About the scheme: https://pmvidyalaxmi.co.in/AboutScheme.aspx",
+            "Questions: https://pmvidyalaxmi.co.in/PublicFaq.aspx",
+            "Department of Higher Education: https://www.education.gov.in/",
+            "Toll-free helpline: 1800 1031",
+            "Email: support@pmvidyalaxmi.co.in",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "Is the loan limited to ₹10 lakh?", a: "No. There is no fixed maximum loan. ₹10 lakh is only the ceiling for calculating the 3% interest subvention." },
+        { q: "Can the loan be taken without a guarantor and without a mortgage?", a: "A student admitted on merit to a listed institute can apply without collateral and without a guarantor. Sanction still depends on the bank’s check." },
+        { q: "Can a student whose family income is above ₹8 lakh apply?", a: "Yes, for the education loan. The 3% subvention needs an annual family income of up to ₹8 lakh." },
+        { q: "Is a student of every college eligible?", a: "No. The institute has to be on the current PM Vidyalaxmi list." },
+        { q: "Is admission through a management quota eligible?", a: "No. A management quota, or a similar quota, does not get this special benefit." },
+        { q: "Does another government scholarship still allow the 3% subvention?", a: "Generally no. Another government scholarship, fee reimbursement or interest subsidy bars this subvention." },
+        { q: "Does the student receive the 75% credit guarantee as cash?", a: "No. It is a guarantee given to the bank, not an extra amount in the student’s account." },
+      ],
+      cautions: [
+        "₹10 lakh is not the maximum loan. It is the ceiling for calculating the 3% interest subvention. 3% is not the whole interest, and the bank does not approve every application.",
+        "The 75% credit guarantee is for the bank. ₹7.5 lakh does not arrive in the student’s account. The 100% interest subsidy for income up to ₹4.5 lakh is the separate PM-USP CSIS scheme.",
+        "There is a cap of 1 lakh new students a year. Eligibility is not a guarantee of the 3% subvention. Management quota and foreign campuses are outside the scheme.",
+        "Use only pmvidyalaxmi.co.in for the application and the institute list. For 2025-26 interest-subvention claims, the window is 1 September 2026 to 31 December 2026. The bank has to file the claim in time.",
       ],
     },
     "national-scholarship": {
@@ -6639,6 +6880,165 @@ const en: LocalePack = {
       ],
       "officialName": "NSAP"
     },
+    "sahara-refund": {
+      title: "Sahara Refund (CRCS-Sahara Refund Portal)",
+      ministry: "Ministry of Cooperation",
+      categoryLabel: "Finance",
+      pill: "Central refund process",
+      summary:
+        "Eligible depositors of four notified cooperative societies can file an online claim on the CRCS-Sahara Refund Portal. In September 2026 the portal was restored and pending checks restarted. For verified claims the payment ceiling stated is up to ₹50,000. That is not a fixed sum for every applicant.",
+      benefits: [
+        "An online claim for a valid deposit in the four notified cooperative societies.",
+        "Payment of a verified claim by DBT to an Aadhaar-linked bank account.",
+        "Announced payments up to 8 September 2026: ₹9,267 crore to 41,56,711 depositors. That is a cumulative total already paid.",
+      ],
+      eligibility: [
+        "Only a person with an eligible deposit in these four societies can claim: Sahara Credit Cooperative Society Ltd., Lucknow; Saharayn Universal Multipurpose Society Ltd., Bhopal; Humara India Credit Cooperative Society Ltd., Kolkata; Stars Multipurpose Cooperative Society Ltd., Hyderabad.",
+        "A membership or account number, a deposit certificate or receipt, an Aadhaar-linked mobile number and an Aadhaar-seeded bank account are required.",
+        "Having money only in another Sahara company or plan does not open this portal by itself.",
+      ],
+      documents: [
+        "Aadhaar and an Aadhaar-linked mobile number",
+        "Particulars of an Aadhaar-seeded bank account",
+        "The deposit certificate, passbook or receipt",
+        "Membership number and account number",
+        "PAN, if the portal asks for it",
+        "A passport-size photograph and a signature for the claim form",
+      ],
+      steps: [
+        "Register as a depositor on mocrefund.crcs.gov.in and verify with the Aadhaar OTP.",
+        "Enter the society, membership, account, receipt and deposit particulars. Upload the certificate.",
+        "Download the Claim Application Form, sign it and upload it. Keep the application number. If there is a defect, correct it on mocresubmit.crcs.gov.in.",
+      ],
+      officialName: "CRCS-Sahara Refund Portal",
+      sections: [
+        {
+          heading: "What the process is",
+          paragraphs: [
+            "The Sahara refund runs through the Ministry of Cooperation and the Central Registrar of Cooperative Societies (CRCS). The CRCS-Sahara Refund Portal opened on 18 July 2023.",
+            "It followed the Supreme Court order of 29 March 2023. Under that order, ₹5,000 crore from the Sahara-SEBI Refund Account was given to the CRCS so that valid claims of eligible depositors could be paid.",
+            "The portal is not for every Sahara company or every investment plan. Claims are only for eligible depositors of four notified cooperative societies.",
+          ],
+          items: [
+            "Sahara Credit Cooperative Society Ltd., Lucknow",
+            "Saharayn Universal Multipurpose Society Ltd., Bhopal",
+            "Humara India Credit Cooperative Society Ltd., Kolkata",
+            "Stars Multipurpose Cooperative Society Ltd., Hyderabad",
+          ],
+        },
+        {
+          heading: "The 2026 update and payments so far",
+          paragraphs: [
+            "In September 2026 the Ministry of Cooperation said the portal had been restored and that checks on pending applications and refunds had restarted.",
+            "According to the official information of 8 September 2026, ₹9,267 crore had by that date been paid to 41,56,711 depositors in Aadhaar-linked bank accounts. About 20 lakh applications were still under process.",
+            "Those are cumulative announced totals. Not every applicant is paid at once. Payment follows only after identity, the deposit and the records match.",
+          ],
+        },
+        {
+          heading: "How much refund",
+          paragraphs: [
+            "In the Ministry of Cooperation’s Lok Sabha reply of 17 March 2026, payment of up to ₹50,000 was being made on each verified claim of a genuine depositor at that time.",
+            "That is not a fixed ₹50,000 for every applicant. The amount depends on the valid deposit on the society’s record, the certificate, the match of membership and account number, and the document check.",
+            "Even if more than ₹1 lakh was deposited, do not assume the full sum will be paid now. Check the official portal and later ministry directions for the present ceiling and any further payment.",
+          ],
+          table: [
+            { label: "Stated payment ceiling on a verified claim", value: "Up to ₹50,000" },
+            { label: "Total paid by 8 September 2026", value: "₹9,267 crore" },
+            { label: "Beneficiaries by 8 September 2026", value: "41,56,711" },
+          ],
+        },
+        {
+          heading: "Who can apply",
+          items: [
+            "The name is on the society’s record.",
+            "There is a membership number or an account number.",
+            "There is a deposit certificate, passbook or receipt.",
+            "The Aadhaar-linked mobile number is active for the OTP.",
+            "A bank account in the applicant’s own name is Aadhaar-seeded.",
+            "The application matches the deposit record.",
+          ],
+        },
+        {
+          heading: "Papers",
+          items: [
+            "Aadhaar.",
+            "An Aadhaar-linked mobile number.",
+            "Particulars of an Aadhaar-seeded bank account.",
+            "The deposit certificate.",
+            "The passbook or deposit receipt.",
+            "Membership number and account number.",
+            "PAN, if the portal asks for it.",
+            "A passport-size photograph and a signature for the claim form.",
+          ],
+          paragraphs: [
+            "Whether PAN is needed can depend on the claim amount and the portal’s instructions. Give what the portal asks for.",
+          ],
+        },
+        {
+          heading: "How to apply online",
+          paragraphs: [
+            "The process is digital. There is no need to pay an agent or a middleman.",
+          ],
+          items: [
+            "Open mocrefund.crcs.gov.in. Start a new registration under the Depositor option.",
+            "Verify with the last four digits of Aadhaar, the Aadhaar-linked mobile number and the OTP. Do not share the OTP.",
+            "Complete the personal particulars and, where asked, e-KYC consent. Enter the email correctly.",
+            "Enter the society name, membership number, account number, receipt number, deposit date, deposit amount, any part payment and any loan, matching the receipt.",
+            "Upload a clear scan or photograph of the certificate or receipt.",
+            "Download the Claim Application Form, add the photograph and signature, and upload a scanned PDF.",
+            "After submission, keep the application number or acknowledgement.",
+          ],
+        },
+        {
+          heading: "Status and fixing a defect",
+          paragraphs: [
+            "If the money has not arrived, check the old application before filing a new claim. On mocrefund.crcs.gov.in use Depositor Login with the last four digits of Aadhaar, the mobile number and the OTP. Act on any defect shown.",
+            "If there is a defect in the membership number, certificate or bank particulars, use the Resubmission Portal: mocresubmit.crcs.gov.in. Upload the correct papers for the defect. Do not file a fresh claim without cause.",
+          ],
+        },
+        {
+          heading: "Bank account and the last date",
+          paragraphs: [
+            "A verified claim is paid straight into the depositor’s Aadhaar-seeded bank account. The account should be in the applicant’s name, seeding should be active, the name should be correct and the account should be open. Having an Aadhaar number on the account and active seeding are not always the same thing. Ask the bank if needed.",
+            "According to the Lok Sabha information of 17 March 2026, the Supreme Court had extended the time for paying eligible depositors to 31 December 2026. That is not a guarantee that every application will be paid. Verification and payment follow the records and the process that applies.",
+          ],
+        },
+        {
+          heading: "Avoiding fraud",
+          items: [
+            "Do not pay an agent in the name of a refund.",
+            "Do not give the OTP to a stranger.",
+            "Do not enter Aadhaar or bank particulars on an unknown WhatsApp link.",
+            "Do not share the Aadhaar number, bank password or ATM PIN.",
+            "Use only official portals on the crcs.gov.in domain.",
+            "Be wary of anyone who promises a quick or certain payment.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "New claim: https://mocrefund.crcs.gov.in",
+            "Resubmission: https://mocresubmit.crcs.gov.in",
+            "Ministry of Cooperation: https://www.cooperation.gov.in/",
+            "Government updates: https://www.pib.gov.in/",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "Will every Sahara depositor get money from this portal?", a: "No. Only eligible depositors of the four notified cooperative societies can claim. Another company or plan is not included by itself." },
+        { q: "Is a refund of up to ₹50,000 being paid now?", a: "The reply of 17 March 2026 spoke of payment of up to ₹50,000 on each verified claim of a genuine depositor. That is not a fixed sum for every applicant." },
+        { q: "Is there a fee to apply?", a: "There is no need to pay an agent to file a claim on the government portal. Be careful if someone asks for a fee." },
+        { q: "Is an Aadhaar-linked bank account required?", a: "Yes. A verified claim is paid into an Aadhaar-seeded bank account." },
+        { q: "How many days until the money arrives?", a: "There is no guaranteed number of days. Payment follows after identity, the certificate and the society record match, and the eligible claim is accepted." },
+        { q: "What if there is a mistake in the application?", a: "If the portal shows a defect, correct it on mocresubmit.crcs.gov.in. Do not file a fresh claim without need." },
+        { q: "Does money from every Sahara company come through this portal?", a: "No. For now it covers only valid deposit claims of the four notified societies. Check the society name on the receipt." },
+      ],
+      cautions: [
+        "₹50,000 is not a fixed sum for every applicant. It is the stated payment ceiling on verified claims. Filing an application and getting a refund approved are different things.",
+        "₹9,267 crore and more than 41.56 lakh beneficiaries are the announced cumulative totals up to 8 September 2026. 31 December 2026 is a process deadline, not a guarantee that every claim will be paid.",
+        "Only eligible depositors of the four societies can claim. Do not pay an agent. Use only the official portals such as mocrefund.crcs.gov.in and mocresubmit.crcs.gov.in.",
+      ],
+    },
     "dbt": {
       "title": "Direct Benefit Transfer",
       "ministry": "Ministry of Finance",
@@ -6701,6 +7101,150 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "Urea subsidy"
+    },
+    "mera-ration": {
+      title: "Mera Ration 2.0 App",
+      ministry: "Department of Food and Public Distribution",
+      categoryLabel: "Social security",
+      pill: "Central digital service",
+      summary:
+        "A ration-card holder can see the card particulars, the monthly grain entitlement, past distribution and a nearby fair-price shop on the phone. Under One Nation One Ration Card, an eligible beneficiary can also draw ration at a listed shop in another state. A new card or adding a member is not done through this app in every state.",
+      benefits: [
+        "Ration-card and family-member particulars on the phone.",
+        "The monthly grain entitlement and the past distribution record.",
+        "A search for a nearby fair-price shop (FPS).",
+        "Aadhaar-seeding status and a complaint option, where the app shows them.",
+        "One Nation One Ration Card: an eligible NFSA beneficiary can also draw ration at a listed shop in another state.",
+      ],
+      eligibility: [
+        "A beneficiary who holds a ration card under NFSA.",
+        "The app is mainly for information and ration services. For a new card or to add a member, follow the state food and civil-supplies process.",
+      ],
+      documents: [
+        "The ration-card number or the identity particulars the app asks for",
+        "The registered mobile number, for the OTP",
+        "Aadhaar-based biometric verification on the ePoS when drawing ration in another state",
+      ],
+      steps: [
+        "Install the Mera Ration App published by the National Informatics Centre from Google Play Store.",
+        "Choose Beneficiary login, enter the ration-card or Aadhaar particulars and the OTP.",
+        "See the card, entitlement, transactions and a nearby shop. For a change in the record, contact the state department.",
+      ],
+      officialName: "Mera Ration 2.0",
+      sections: [
+        {
+          heading: "What the app is",
+          paragraphs: [
+            "Mera Ration 2.0 is a mobile app linked to the Department of Food and Public Distribution and the National Informatics Centre (NIC). It was launched on 20 August 2024. Under One Nation One Ration Card it gives a ration-card holder information and digital services.",
+            "A beneficiary who works away from home can also draw grain, according to entitlement, at a listed government ration shop in another state with the same card.",
+            "The app can show the card particulars, the monthly entitlement, past transactions and a nearby fair-price shop (FPS). A complaint and its status may also be available where that option is shown.",
+          ],
+        },
+        {
+          heading: "What you can see",
+          items: [
+            "Ration-card particulars and the family members on the card.",
+            "The monthly grain entitlement and the type of grain.",
+            "Past distribution in Transaction History.",
+            "A nearby fair-price shop (FPS).",
+            "Aadhaar-seeding status, where it appears.",
+            "A complaint or suggestion, and its status, where the app has that option.",
+          ],
+          paragraphs: [
+            "The app is mainly for information and ration-distribution services. Making a new ration card or adding a name is not available through this app in every state. Use the state food and civil-supplies process for that.",
+          ],
+        },
+        {
+          heading: "Download",
+          paragraphs: [
+            "Other apps with a similar name can appear online. Install only the official app published by the National Informatics Centre (NIC) on Google Play Store.",
+          ],
+          items: [
+            "Open Google Play Store.",
+            "Search for Mera Ration App.",
+            "Check that the developer is National Informatics Centre.",
+            "Install it and complete the login.",
+            "Play Store: https://play.google.com/store/apps/details?id=com.nic.onenationonecard",
+          ],
+        },
+        {
+          heading: "Login",
+          items: [
+            "Open the app.",
+            "Choose Beneficiary login, if it appears.",
+            "Enter the ration-card number or the Aadhaar particulars asked for.",
+            "If an OTP is asked for, enter the OTP sent to the registered mobile number. Do not share the OTP.",
+            "Choose the language and settings and go to the home screen.",
+          ],
+          paragraphs: [
+            "The interface and the login options can change. Follow the instructions on the screen.",
+          ],
+        },
+        {
+          heading: "How to see the card and the entitlement",
+          paragraphs: [
+            "Open Ration Card Details on the home screen and check the card and the members. If something looks wrong, ask the state ration-card office or the official portal for the correction process.",
+            "The monthly grain depends on the card category and the state record. Not every family receives the same quantity.",
+            "Under NFSA, a Priority Household is entitled to 5 kg of foodgrain a month per member. Under Antyodaya Anna Yojana (AAY) the entitlement is 35 kg a month per family. Check Food Entitlement or the ration-entitlement option in the app and match it with your card.",
+          ],
+        },
+        {
+          heading: "Past distribution and another shop",
+          paragraphs: [
+            "Transaction History can show past distribution entries, the date and the quantity. If there is a mismatch, ask the dealer. If the problem continues, complain to the food and civil-supplies department.",
+            "The app may also help find an FPS in a new city.",
+          ],
+        },
+        {
+          heading: "One Nation One Ration Card",
+          paragraphs: [
+            "An eligible NFSA ration-card holder can draw ration at a listed fair-price shop in any state with the same card. Aadhaar-based biometric verification on the ePoS is usually required.",
+            "Example: a card from Uttar Pradesh, and work in Delhi, can still be used at a listed shop in Delhi according to entitlement and the remaining quota. The quantity follows entitlement and the balance available.",
+          ],
+        },
+        {
+          heading: "Adding or removing a name",
+          paragraphs: [
+            "The official FAQ lists card particulars, entitlement, transactions and a nearby shop. Adding a new member is not stated as a confirmed service available in every state. To add or remove a name, contact the state food and civil-supplies department or a nearby ration office.",
+            "Adding a name usually needs the ration card, the new member’s Aadhaar, a birth or marriage certificate where it applies, and the department form. The final list follows the state rule.",
+            "Updating a mobile number also differs by state. If the app shows an option, first check whether it changes the state card record or only the app setting.",
+          ],
+        },
+        {
+          heading: "A complaint",
+          items: [
+            "The Grievance option in the app, where it is available.",
+            "The complaint portal of the state food and civil-supplies department.",
+            "The nearby district supply office.",
+            "The PDS helpline arrangement: 1967 or the state’s toll-free number.",
+          ],
+          paragraphs: [
+            "In a complaint, give the ration-card number, the shop name, the distribution date and a clear note of the problem.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Play Store app: https://play.google.com/store/apps/details?id=com.nic.onenationonecard",
+            "App FAQ: https://nfsa.gov.in/doc/FAQ_for_Mera_Ration_2.pdf",
+            "National Food Security portal: https://nfsa.gov.in/",
+            "Department of Food and Public Distribution: https://dfpd.gov.in/",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "Who is the app for?", a: "Beneficiaries who hold a ration card under NFSA. Card particulars, entitlement, past transactions and a nearby shop can be seen." },
+        { q: "Does it create a new ration card?", a: "No. A new card comes from the state food and civil-supplies department. Do not treat this app as a national application portal." },
+        { q: "Can a new family member be added in the app?", a: "The official FAQ does not confirm member addition as a fixed feature. Contact the state portal or the ration office." },
+        { q: "Can ration be drawn in another state?", a: "Yes. Under One Nation One Ration Card an eligible beneficiary can draw grain at a listed shop with the same card." },
+        { q: "Can last month’s record be seen?", a: "Yes. Available past distribution can be seen in Transaction History." },
+        { q: "Is the app free?", a: "Yes. The official NIC app on Google Play Store is free to download." },
+      ],
+      cautions: [
+        "The app is for information and ration services. A new card, or adding or removing a name, is not done through the app in every state. Follow the state food and civil-supplies process.",
+        "Install only the official NIC app from Play Store. Do not share the OTP.",
+        "5 kg per member and 35 kg per AAY family are NFSA entitlements. Not every family receives the same quantity. Match the app with your card.",
+      ],
     },
     "food-subsidy": {
       "title": "Food subsidy",
@@ -7732,28 +8276,167 @@ const en: LocalePack = {
       "officialName": "Sukanya Samriddhi"
     },
     "pm-matru-vandana": {
-      "title": "Pradhan Mantri Matru Vandana Yojana",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "A maternity benefit in instalments for a pregnant and lactating woman. The published arrangement focuses on the first living child. Check the amount and the instalment condition on the portal.",
-      "benefits": [
-        "Instalments during pregnancy and after delivery, if the conditions are met.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      ministry: "Ministry of Women and Child Development",
+      categoryLabel: "Women and children",
+      pill: "Central scheme",
+      summary:
+        "An eligible woman can receive ₹5,000 in two instalments for the first living child. If the second child is a girl, ₹6,000 can be paid in one instalment. ₹11,000 is the sum of those two separate benefits, not one payment.",
+      benefits: [
+        "Whether the first child is a boy or a girl, an eligible woman can receive ₹5,000 in two instalments: ₹3,000 and ₹2,000.",
+        "If the second child is a girl and the conditions are met, ₹6,000 in one instalment.",
+        "The amount goes by DBT to an Aadhaar-linked bank or post-office account.",
       ],
-      "eligibility": [
-        "An eligible pregnant woman who meets the scheme’s condition on the order of the child.",
-        "A government employee and some other categories can be excluded. Read the portal."
+      eligibility: [
+        "At least one of the listed conditions has to be met. Being pregnant, or holding a ration card, is not enough by itself.",
+        "At the child’s birth the woman should be at least 18 years and 7 months old and under 55. This follows the information available from the ministry.",
+        "A regular employee of the Centre, a state or a public-sector undertaking, or a woman already receiving a similar maternity benefit under another applicable law, can be excluded.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "The woman’s Aadhaar",
+        "An Aadhaar-linked bank or post-office savings account",
+        "Mobile number",
+        "Proof of the eligibility category that applies",
+        "The MCP or RCHI card, pregnancy registration and the date of the last menstrual period",
+        "The antenatal check, and where required the birth certificate and the immunisation record",
       ],
-      "steps": [
-        "Open https://pmmvy.wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Apply through Citizen Login on pmmvy.wcd.gov.in. Enter the pregnancy, MCP card, bank account and check-up particulars.",
+        "If you cannot fill it yourself, an anganwadi worker or an ASHA worker can enter the particulars.",
+        "An application can be made within 270 days of the birth. For the benefit when the second child is a girl, registration during the pregnancy is required.",
       ],
-      "officialName": "PMMVY"
+      officialName: "PMMVY",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "Pradhan Mantri Matru Vandana Yojana started on 1 January 2017. The Ministry of Women and Child Development runs it. The aim is a cash benefit for an eligible pregnant and lactating woman, so she can look after her health during pregnancy and after the birth.",
+            "The benefit can also make up some of the income lost when she stops work during pregnancy. Regular check-ups and the child’s immunisation are part of the scheme.",
+            "Since 1 April 2022 the scheme has run as PMMVY 2.0. Besides the first child, there is also a benefit when the second child is a girl.",
+          ],
+        },
+        {
+          heading: "How much help",
+          paragraphs: [
+            "The amount depends on whether this is the first living child or a second child who is a girl. For the first child, boy or girl, an eligible woman can receive ₹5,000. If the second child is a girl, ₹6,000 can be paid under separate conditions.",
+            "₹11,000 is the sum of those two amounts. It is not paid together in one pregnancy, and it is not paid to every woman.",
+          ],
+          table: [
+            { label: "First living child, first instalment", value: "₹3,000" },
+            { label: "First living child, second instalment", value: "₹2,000" },
+            { label: "Total for the first child", value: "₹5,000" },
+            { label: "Second child a girl, one instalment", value: "₹6,000" },
+          ],
+        },
+        {
+          heading: "The two instalments for the first child",
+          paragraphs: [
+            "The ₹5,000 is complete only when the conditions of both instalments are met. Registering the pregnancy alone does not release the full amount.",
+            "First instalment, ₹3,000: registration of the pregnancy and at least one antenatal check within the set time. The registration and the check should be at an anganwadi or a health centre recognised by the state.",
+            "Second instalment, ₹2,000: registration of the birth, and the required immunisation by the age of 14 weeks.",
+          ],
+        },
+        {
+          heading: "When the second child is a girl",
+          paragraphs: [
+            "If the second child is a girl and the other conditions are met, ₹6,000 can be paid in one instalment. The pregnancy must be registered, the set antenatal checks done, the girl’s birth registered, and the required immunisation completed by 14 weeks.",
+            "Registration during the pregnancy is required for this benefit. Do not wait to apply for the first time after the birth.",
+            "If the second child is a boy, the ₹6,000 is not paid. For the first living child, a boy or a girl does not change the ₹5,000 condition.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "The scheme is mainly for pregnant and lactating women who are economically or socially vulnerable. At least one of the categories below has to be met. Eligibility and the papers are checked when the application is made.",
+            "At the child’s birth the woman should be at least 18 years and 7 months old and under 55. This follows the information available from the ministry.",
+          ],
+          items: [
+            "A woman from a Scheduled Caste or a Scheduled Tribe.",
+            "A woman with a disability of 40 percent or more.",
+            "A BPL ration card.",
+            "A beneficiary of Ayushman Bharat Pradhan Mantri Jan Arogya Yojana.",
+            "An e-Shram card.",
+            "A woman farmer who is a beneficiary of PM-KISAN.",
+            "An MGNREGA job card.",
+            "A family whose annual net income is under ₹8 lakh.",
+            "A ration card under the National Food Security Act.",
+            "A pregnant or lactating anganwadi worker, helper or ASHA worker.",
+            "Another eligible category notified by the central government.",
+          ],
+        },
+        {
+          heading: "Who can be left out",
+          paragraphs: [
+            "A woman in regular employment with the Centre, a state or a public-sector undertaking, or a woman already receiving a similar maternity benefit under another applicable law, can be excluded.",
+            "If another government maternity scheme is already being received, ask the anganwadi worker or the officer concerned before applying.",
+          ],
+        },
+        {
+          heading: "Papers",
+          paragraphs: [
+            "Not every woman needs every paper. The proof depends on the eligibility category and the stage of the application. The husband’s Aadhaar is not compulsory. The woman’s Aadhaar and an Aadhaar-linked bank or post-office account are required.",
+          ],
+          items: [
+            "The woman’s Aadhaar.",
+            "An Aadhaar-linked bank or post-office savings account, and a mobile number.",
+            "Proof of eligibility, such as a caste certificate, ration card, e-Shram card, MGNREGA job card or income certificate, whichever applies.",
+            "The MCP or RCHI card.",
+            "Pregnancy registration and the date of the last menstrual period.",
+            "Particulars of the antenatal check.",
+            "Where required, the birth certificate and the immunisation record.",
+          ],
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Open pmmvy.wcd.gov.in.",
+            "Choose Citizen Login and sign in with the particulars asked for.",
+            "Enter the mobile number and the other details required.",
+            "Choose the eligibility category and give the papers that are asked for.",
+            "Enter the pregnancy, MCP card, bank account and health-check particulars correctly.",
+            "After submission, follow the status on the portal.",
+          ],
+          paragraphs: [
+            "If you cannot fill the form, an anganwadi worker or an ASHA worker can help enter the particulars online.",
+          ],
+        },
+        {
+          heading: "Time limit and a miscarriage",
+          paragraphs: [
+            "An eligible woman can apply within 270 days of the date of birth. For the benefit when the second child is a girl, registration during the pregnancy is compulsory, so do not wait until after the birth in that case.",
+            "If there is a miscarriage or a stillbirth, a later pregnancy can treat the woman as a new beneficiary if the other conditions are met. That earlier loss does not keep her out of the scheme permanently.",
+          ],
+        },
+        {
+          heading: "When the money arrives",
+          paragraphs: [
+            "The amount goes by DBT to the Aadhaar-linked bank or post-office account. The time depends on the application, the document check, the health conditions and the department’s approval. Submission does not fix a date.",
+            "For the first child, the first instalment follows registration and the set check. The second follows birth registration and the required immunisation. The ₹6,000 for a second child who is a girl also follows once the conditions are met.",
+            "If the application is pending or the payment has not come, check the status on the portal first. Then ask the anganwadi or ASHA worker to look at the particulars and the papers.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "PMMVY portal: https://pmmvy.wcd.gov.in/",
+            "Ministry of Women and Child Development: https://www.wcd.gov.in/",
+            "Scheme information and questions: https://spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna/faqs",
+          ],
+        },
+      ],
+      faqs: [
+        { q: "Can ₹5,000 be paid if the first child is a boy?", a: "Yes. Whether the first child is a boy or a girl, an eligible woman can receive ₹5,000 if the conditions are met." },
+        { q: "Is ₹6,000 paid if the second child is a boy?", a: "No. The ₹6,000 is paid only when the second child is a girl and the other conditions are met." },
+        { q: "Is ₹11,000 paid at one time?", a: "No. ₹5,000 is for the first child and ₹6,000 is for a second child who is a girl. They are benefits of different pregnancies and conditions." },
+        { q: "Can the woman apply online herself?", a: "Yes. Citizen Login is on pmmvy.wcd.gov.in. An anganwadi or ASHA worker can help if needed." },
+        { q: "Is the husband’s Aadhaar required?", a: "No. The husband’s Aadhaar is not compulsory. The woman’s Aadhaar and an Aadhaar-linked bank or post-office account are required." },
+        { q: "After a miscarriage, can a later pregnancy qualify?", a: "If the other conditions are met, a later pregnancy can treat the woman as a new beneficiary." },
+      ],
+      cautions: [
+        "₹5,000 and ₹6,000 are not cash for every pregnant woman. Each has its own conditions. ₹11,000 is their sum, not one payment.",
+        "The ₹6,000 for a second child who is a girl needs registration during the pregnancy. Do not wait for the outer limit of 270 days.",
+        "Being pregnant or holding a ration card does not guarantee eligibility. Do not pay an agent in the name of the scheme.",
+      ],
     },
     "sabla": {
       "title": "Scheme for Adolescent Girls — Sabla",
