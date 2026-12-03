@@ -7489,25 +7489,137 @@ const en: LocalePack = {
       ],
     },
     "digital-payments": {
-      "title": "Digital payment infrastructure",
-      "ministry": "Ministry of Electronics and Information Technology",
-      "summary": "The public arrangement behind UPI, Aadhaar-enabled payment and related rails. It is not a scheme that pays a person a monthly amount.",
-      "benefits": [
-        "An instant digital payment from a bank account."
+      title: "Digital payment infrastructure",
+      ministry: "Department of Financial Services, Ministry of Finance",
+      categoryLabel: "Finance",
+      pill: "Government system",
+      summary:
+        "Digital payment infrastructure is the combined framework of systems such as UPI, RuPay, AePS, IMPS, NEFT, RTGS, BBPS and FASTag. It is not a cash-benefit scheme. Digital payment transactions rose from 2,071 crore in FY 2017–18 to 22,831 crore in FY 2024–25.",
+      benefits: [
+        "Instant payment by mobile and card — UPI, RuPay, IMPS.",
+        "Bill pay (BBPS), toll (FASTag) and Aadhaar-enabled banking (AePS).",
+        "A record of transactions in the bank statement and the app.",
       ],
-      "eligibility": [
-        "A payment service for any bank account holder. There is no separate eligibility list."
+      eligibility: [
+        "There is no separate personal eligibility list or income limit.",
+        "An active bank account and, for the service used, an app, card or Aadhaar biometric facility.",
+        "Availability depends on the bank and the local network.",
       ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+      documents: [
+        "This is not a cash application.",
+        "For UPI: a mobile linked to the bank and a UPI PIN.",
+        "For RuPay: an active card; for AePS: an Aadhaar-linked account and biometrics.",
       ],
-      "steps": [
-        "Read the description at https://www.npci.org.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Install a bank or supported UPI app; add the account with the registered mobile and set a UPI PIN.",
+        "Check the name and amount before paying. Do not share PIN or OTP.",
+        "See information at https://www.npci.org.in/ and https://www.rbi.org.in/.",
       ],
-      "officialName": "Digital payments"
+      officialName: "Digital Payment Infrastructure",
+      sections: [
+        {
+          heading: "What it is",
+          paragraphs: [
+            "Digital payment infrastructure is the arrangement that lets money move electronically to or from a bank account. Mobile apps, banks, payment networks and security systems work together.",
+            "It is not a government cash scheme and does not pay a monthly amount. RBI, NPCI, banks and other financial institutions play a role. Promotion of digital payments has been under the Department of Financial Services since 2023.",
+          ],
+          table: [
+            { label: "NPCI set up", value: "December 2008" },
+            { label: "IMPS", value: "2010" },
+            { label: "RuPay", value: "2012" },
+            { label: "UPI", value: "2016" },
+            { label: "BBPS / FASTag expansion", value: "2017" },
+            { label: "Transactions 2017–18", value: "2,071 crore" },
+            { label: "Transactions 2024–25", value: "22,831 crore" },
+          ],
+        },
+        {
+          heading: "Main facilities",
+          items: [
+            "UPI — Unified Payments Interface; instant mobile payment by UPI ID / QR / mobile number.",
+            "BHIM — Bharat Interface for Money; a government app on UPI. UPI is the network; BHIM is an app.",
+            "RuPay — domestic card network; ATM, POS and supported online payments.",
+            "AePS — eligible banking with Aadhaar number and biometrics; showing a card alone does not withdraw cash.",
+            "IMPS — 24×7 immediate bank transfer.",
+            "NEFT — electronic bank-to-bank transfer.",
+            "RTGS — real-time settlement for large value; minimum ₹2 lakh.",
+            "BBPS — a shared network for electricity, water, gas and other bills.",
+            "FASTag — electronic toll payment at toll plazas.",
+          ],
+        },
+        {
+          heading: "Benefits and growth",
+          paragraphs: [
+            "Saves time, easier transfers, AePS/Bank Mitra in many rural areas, online bills, digital records and QR for trade.",
+            "As per government figures, digital payment transactions rose from 2,071 crore in FY 2017–18 to 22,831 crore in FY 2024–25 (about 41% CAGR). Value rose from ₹1,962 lakh crore to ₹3,509 lakh crore in the same period.",
+          ],
+        },
+        {
+          heading: "Who can use it",
+          paragraphs: [
+            "There is no separate eligibility list. Usually an active bank account is needed. For UPI: linked mobile and PIN; for RuPay: an active card; for AePS: an Aadhaar-linked account and biometrics. Availability depends on the bank.",
+          ],
+        },
+        {
+          heading: "How to start UPI",
+          items: [
+            "Install a bank or supported UPI app.",
+            "Use the mobile number registered with the bank.",
+            "Choose the bank account in the app and complete verification.",
+            "Set a UPI PIN with a debit card or another available option.",
+            "Pay by UPI ID or QR; check the name and amount first.",
+          ],
+        },
+        {
+          heading: "Cautions",
+          items: [
+            "Do not share UPI PIN, ATM PIN or OTP.",
+            "Receiving money generally does not need a PIN.",
+            "Avoid unknown QR codes, remote-access apps and fake links.",
+            "If a payment fails, check the statement before repeating it.",
+            "If money is debited but not received, complain to the bank/app. For financial cyber fraud use 1930 or https://cybercrime.gov.in/.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "NPCI: https://www.npci.org.in/",
+            "RBI: https://www.rbi.org.in/",
+            "BHIM UPI: https://www.bhimupi.org.in/",
+            "Digital India: https://www.digitalindia.gov.in/",
+            "DigiDhan Dashboard: https://digipay.gov.in/dashboard/About.aspx",
+            "Cybercrime portal: https://cybercrime.gov.in/",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is digital payment infrastructure a government scheme?",
+          a: "No. It is the combined framework of UPI, RuPay, IMPS, AePS and the like. It does not pay a separate cash benefit.",
+        },
+        {
+          q: "Is a bank account needed for UPI?",
+          a: "For ordinary bank-account UPI, a bank account and linked mobile are needed. Some special UPI facilities can have different rules.",
+        },
+        {
+          q: "Are BHIM and UPI the same?",
+          a: "No. UPI is the payment network; BHIM is an app that uses that network.",
+        },
+        {
+          q: "Can digital payments work in villages too?",
+          a: "Yes. Besides UPI, AePS and Bank Mitra are available in many areas. Availability depends on the local network.",
+        },
+        {
+          q: "Where to complain?",
+          a: "First with the bank or payment app. Then NPCI and RBI channels if needed. For financial cyber fraud use 1930 or cybercrime.gov.in.",
+        },
+      ],
+      cautions: [
+        "This is not a cash-benefit scheme. Applying does not create a monthly payment.",
+        "Be careful with PIN, OTP and unknown QR/links. Always check the payee name and amount.",
+        "RTGS has a minimum of ₹2 lakh. Not every bank offers every facility the same way.",
+        "On fraud, complain to the bank at once; for financial cybercrime use 1930 or the official cyber portal.",
+      ],
     },
     "urea-subsidy": {
       "title": "Urea subsidy",
