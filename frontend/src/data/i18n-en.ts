@@ -7090,55 +7090,157 @@ const en: LocalePack = {
         "Credit guarantee protects the bank; the loan is not waived. Do not pay an agent to get the loan approved.",
       ],
     },
-    "mahila-samman": {
-      "title": "Mahila Samman Savings Certificate",
-      "ministry": "Ministry of Finance",
-      "summary": "A two-year small saving for women. The deposit window was published as 1 April 2023 to 31 March 2025. Open a new account only if a post office or a bank is still accepting it.",
-      "benefits": [
-        "A two-year term and the notified interest.",
-        "The published ceiling for a deposit in one woman’s name is in the scheme guide.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A woman depositor.",
-        "Read the guide for an account in a minor girl’s name. New deposits may be closed."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://www.indiapost.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Mahila Samman"
-    },
     "nps": {
-      "title": "National Pension System",
-      "ministry": "Ministry of Finance",
-      "summary": "A pension arrangement based on voluntary contributions. The pension depends on the amount saved and the investment chosen. It is not a fixed monthly government grant.",
-      "benefits": [
-        "Rules for an annuity and a lump-sum withdrawal at retirement.",
-        "The government-employee section and the voluntary section are different products.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "National Pension System (NPS)",
+      ministry: "Ministry of Finance · PFRDA",
+      categoryLabel: "Social security",
+      pill: "Central pension system",
+      summary:
+        "The National Pension System (NPS) is a contribution-based pension arrangement regulated by PFRDA. Under the All Citizen Model the entry age is 18 to 85. The benefit depends on contributions, investment performance and the annuity chosen. It is not a fixed monthly government grant; market-linked risk remains.",
+      benefits: [
+        "A long-term way to build a retirement fund.",
+        "Investment choices across equity, corporate bonds and government securities; Active or Auto Choice.",
+        "Portability of the account and online management. Possible tax benefits on eligible Tier-I contributions under income-tax law.",
       ],
-      "eligibility": [
-        "An Indian citizen of the published age can open a voluntary account.",
-        "Exit and contribution rules are in the PFRDA notification."
+      eligibility: [
+        "An Indian citizen (resident or non-resident) or an OCI cardholder, under the set conditions.",
+        "Age 18 to 85; KYC must be completed.",
+        "HUF and PIO cardholders are not eligible under the All Citizen Model. Rules for government employees can differ under their service rules.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "PAN card.",
+        "Address proof and a recent passport-size photo.",
+        "KYC and bank details; passport, OCI card and other papers for NRI/OCI applicants.",
       ],
-      "steps": [
-        "Open https://enps.nsdl.com/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Open a new account at https://www.npstrust.org.in/ or the PFRDA All Citizen portal.",
+        "Fill personal details, upload documents, complete KYC, choose fund and investment option, and pay the initial contribution.",
+        "Keep the PRAN safe. If online is hard, open the account through a registered Point of Presence (PoP).",
       ],
-      "officialName": "NPS"
+      officialName: "National Pension System",
+      sections: [
+        {
+          heading: "What NPS is",
+          paragraphs: [
+            "NPS is a contribution-based pension system regulated by the Pension Fund Regulatory and Development Authority (PFRDA). Contributions can be invested in equity, corporate bonds and government securities through the chosen pension fund.",
+            "It is not limited to government employees. Eligible citizens, salaried and self-employed people can join under the All Citizen Model. There is no fixed bank-FD-style interest; the value can rise or fall with markets.",
+          ],
+          table: [
+            { label: "Entry age (All Citizen)", value: "18 to 85 years" },
+            { label: "Regulator", value: "PFRDA" },
+            { label: "Main account", value: "Tier-I" },
+            { label: "Optional account", value: "Tier-II" },
+            { label: "Return", value: "Market-linked; no fixed guarantee" },
+          ],
+        },
+        {
+          heading: "Tier-I and Tier-II",
+          paragraphs: [
+            "Tier-I is the main pension account. Withdrawals follow set rules. Eligible contributions may get tax benefits under income-tax law. At exit, part may be taken as lump sum and the rest used to buy an annuity.",
+            "Tier-II is optional for eligible members with an active Tier-I. Withdrawals are generally more flexible. Ordinary Tier-II does not get Tier-I-like tax benefits. Retirement pension centres on Tier-I.",
+          ],
+        },
+        {
+          heading: "How money is invested",
+          paragraphs: [
+            "Under the All Citizen Model there is no set upper limit on contributions; minimum conditions of the account or service may apply.",
+          ],
+          items: [
+            "Equity (E) — equity markets; return with risk.",
+            "Corporate Bonds (C) — company bonds.",
+            "Government Securities (G) — government securities.",
+            "Active Choice — you set the asset mix; equity may be capped at 75% in common schemes.",
+            "Auto Choice — the mix changes with age automatically.",
+          ],
+        },
+        {
+          heading: "Normal exit (All Citizen)",
+          paragraphs: [
+            "Under PFRDA rules as amended up to July 2026, normal exit is generally available at age 60 or after 15 years of membership, whichever is earlier. Government and corporate models can differ.",
+          ],
+          table: [
+            { label: "General rule", value: "Up to 80% lump sum; at least 20% annuity" },
+            { label: "Corpus ≤ ₹8 lakh", value: "Full corpus as lump sum or approved periodic options" },
+            { label: "Above ₹8 lakh up to ₹12 lakh", value: "Up to ₹6 lakh lump sum; balance as SUR (min. 6 years) or annuity etc." },
+            { label: "Premature exit", value: "Up to 20% lump sum; at least 80% annuity" },
+            { label: "Premature, corpus ≤ ₹5 lakh", value: "Full withdrawal under the set option" },
+          ],
+        },
+        {
+          heading: "Partial withdrawal",
+          paragraphs: [
+            "Partial withdrawal from Tier-I may be allowed in set cases — such as children’s education or marriage, buying/building a home, treatment of specified serious illness, some disability situations, skill development or starting one’s own enterprise. Limits, frequency and conditions follow the rules. The first partial withdrawal is generally eligible after three years.",
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          items: [
+            "Indian citizen — resident or non-resident.",
+            "OCI cardholder, under set conditions.",
+            "Age 18 to 85 years.",
+            "Prescribed KYC must be completed.",
+            "HUF and PIO are not eligible under the All Citizen Model.",
+          ],
+        },
+        {
+          heading: "How to open an account",
+          items: [
+            "Open https://www.npstrust.org.in/ or the PFRDA All Citizen portal.",
+            "Fill personal details; upload PAN, address proof and photo.",
+            "Complete KYC and identity verification.",
+            "Choose the pension fund and Active/Auto Choice.",
+            "Pay the initial contribution; keep the PRAN safe.",
+            "If needed, open offline through a registered PoP.",
+          ],
+        },
+        {
+          heading: "Tax",
+          paragraphs: [
+            "Eligible Tier-I contributions may get benefits under set sections of income-tax law. The real limit depends on income, the tax regime chosen and the law in force. Ordinary Tier-II does not get Tier-I-like benefits.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "PFRDA — All Citizen Model: https://pfrda.org.in/schemes/national-pension-system/nps-for-all-citizen-models",
+            "NPS Trust: https://www.npstrust.org.in/",
+            "Department of Financial Services: https://www.financialservices.gov.in/national-pension-system-all-citizen-model",
+            "PFRDA home: https://pfrda.org.in/",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is NPS open now?",
+          a: "Yes. NPS is open as of December 2026. Eligible persons can open a new account under the All Citizen Model.",
+        },
+        {
+          q: "Can an ordinary citizen open an NPS account?",
+          a: "Yes. Eligible Indian citizens (resident/non-resident) and OCI cardholders can join under the set rules.",
+        },
+        {
+          q: "What is the entry age?",
+          a: "Under the All Citizen Model, entry age is 18 to 85. KYC conditions must be met.",
+        },
+        {
+          q: "Is a fixed pension guaranteed?",
+          a: "No. The pension depends on the corpus, investment performance and the annuity chosen. It is not a fixed monthly government grant.",
+        },
+        {
+          q: "Can money be withdrawn before 60?",
+          a: "Partial withdrawal and premature exit are possible in set cases. Conditions follow PFRDA rules.",
+        },
+        {
+          q: "Are NPS and Atal Pension Yojana the same?",
+          a: "No. NPS is market-linked. Atal Pension Yojana provides a set pension under its own eligibility and contribution rules.",
+        },
+      ],
+      cautions: [
+        "NPS is not a fixed monthly government pension. Returns are market-linked; there is no guarantee.",
+        "Tier-I and Tier-II are different. Retirement centres on Tier-I.",
+        "Exit and withdrawal rules differ by model. Check the latest PFRDA notification.",
+        "Do not share PRAN, login or OTP. Use only authorised portals or a registered PoP. Do not trust agents promising fixed high returns.",
+      ],
     },
     "nsap": {
       "title": "National Social Assistance Programme",
