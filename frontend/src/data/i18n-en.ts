@@ -5847,158 +5847,6 @@ const en: LocalePack = {
         "The card is for the inhabited area. It is not for every farm field."
       ]
     },
-    "atal-bhujal": {
-      "title": "Atal Bhujal Yojana",
-      "ministry": "Ministry of Jal Shakti",
-      "categoryLabel": "Agriculture",
-      "pill": "Central scheme",
-      "summary": "This scheme closed on 15 October 2025. It was a community groundwater plan in 8,203 selected gram panchayats of seven states. ₹6,000 crore was the outlay, not a sum in an account. There is no new application in December 2026.",
-      "benefits": [
-        "Every included panchayat made a water budget and a water security plan, and updated it each year.",
-        "About 9.7 lakh hectares under drip, sprinkler, mulching or a change of crop. That is an area, not cash.",
-        "In the 2023 to 2025 assessment, the water level improved in 180 of 229 blocks. That is the result of that assessment."
-      ],
-      "eligibility": [
-        "Only seven states: Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh.",
-        "Only the 80 districts, 229 blocks and 8,203 gram panchayats that were selected.",
-        "There was no personal form. The unit was the gram panchayat."
-      ],
-      "documents": [
-        "There is no new registration. Ask the pradhan or the block office for a copy of the old water security plan.",
-        "Help for drip or a sprinkler no longer comes under this name. The district agriculture office can say which scheme is open."
-      ],
-      "steps": [
-        "See the old record at https://ataljal.mowr.gov.in/. Do not treat it as an application portal.",
-        "Ask the pradhan and the groundwater office about your village’s old plan.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Atal Jal",
-      "overview": [
-        {
-          "label": "Start",
-          "value": "Launched on 25 December 2019. Work from 1 April 2020. Ministry of Jal Shakti. A central scheme. The other name is Atal Jal."
-        },
-        {
-          "label": "End",
-          "value": "15 October 2025. The 2026 parliamentary replies say the pilot is over. A second phase did not open."
-        },
-        {
-          "label": "Where",
-          "value": "Seven states. 80 districts, 229 blocks, 8,203 gram panchayats. Not the whole country. It did not run in Chhattisgarh."
-        },
-        {
-          "label": "Outlay",
-          "value": "₹6,000 crore. Of that, ₹1,400 crore for institutions and ₹4,600 crore as an incentive. Grants to states, not cash to a farmer."
-        },
-        {
-          "label": "World Bank",
-          "value": "Half the approved sum was a loan, repaid by the Centre. Half was the central budget. Both went to the states as grants."
-        }
-      ],
-      "sections": [
-        {
-          "heading": "What the scheme did",
-          "paragraphs": [
-            "The aim was sustainable groundwater management in selected water-stressed areas. The weight was on cutting demand, more than on digging a new source. The gram panchayat made a water account: rain, the groundwater available, the need of farming, household use, and the room to save and to recharge. The water security plan came from that account.",
-            "The reply of 30 July 2026 said that all 8,203 panchayats made a water budget and a water security plan and updated them every year. Trainings at panchayat level were more than 1.28 lakh. The rule was that women hold at least 33 per cent of the active decisions. The Quality Council of India study reported a rise in awareness, in the role of women and in community participation.",
-            "Piezometers, digital water-level recorders and rain gauges were installed in almost every panchayat. About 70,000 wells were monitored and the figures were made public. More than 99,000 existing water structures were mapped."
-          ]
-        },
-        {
-          "heading": "The seven states",
-          "paragraphs": [
-            "Inclusion rested on the groundwater position, the state’s readiness and its consent. The counts below are from the government table of 11 December 2025."
-          ],
-          "table": [
-            {
-              "label": "Gujarat",
-              "value": "6 districts, 36 blocks, 1,873 gram panchayats."
-            },
-            {
-              "label": "Haryana",
-              "value": "14 districts, 36 blocks, 1,647 gram panchayats."
-            },
-            {
-              "label": "Karnataka",
-              "value": "14 districts, 41 blocks, 1,199 gram panchayats."
-            },
-            {
-              "label": "Madhya Pradesh",
-              "value": "6 districts, 9 blocks, 670 gram panchayats."
-            },
-            {
-              "label": "Maharashtra",
-              "value": "13 districts, 43 blocks, 1,133 gram panchayats."
-            },
-            {
-              "label": "Rajasthan",
-              "value": "17 districts, 38 blocks, 1,132 gram panchayats."
-            },
-            {
-              "label": "Uttar Pradesh",
-              "value": "10 districts, 26 blocks, 549 gram panchayats."
-            }
-          ]
-        },
-        {
-          "heading": "The money was for the state’s work",
-          "paragraphs": [
-            "₹6,000 crore is the approved outlay. The launch note split it in half: a World Bank loan, which the Centre repays, and the regular central budget. Both sums went to the states as grants. ₹1,400 crore was for institutions and training. ₹4,600 crore was the incentive, paid on a state’s performance. Money could move from a state that lagged to one that did better.",
-            "This sum did not go into a farmer’s account. Drip, sprinkler, mulching and a change of crop happened by joining other schemes. The reply of 30 July 2026 put the area under such practices at about 9.7 lakh hectares. The reply of 2 April 2026 said more than 83,800 check dams, ponds and recharge shafts or pits were built or repaired across the seven states. Those are counts of works, not a promise to every village.",
-            "In the assessment from 2023 to 2025, the groundwater level improved in 180 of 229 blocks. An older reply of August 2025 had put that number at 83. The later published assessment is 180. An improvement is not a permanent guarantee."
-          ]
-        },
-        {
-          "heading": "The scheme is closed",
-          "paragraphs": [
-            "The ministry’s 2026 replies put the period from 1 April 2020 to 15 October 2025. On 12 February 2026 it said the duration and the outlay were fixed, the scheme has ended, and another state may take up the model with its own money. On 2 April 2026 it said again that states may take the model with their own budget. Talk of adding Andhra Pradesh, Bihar, Punjab, Tamil Nadu and Telangana did not become a second phase.",
-            "There is no new personal registration in December 2026. There is no new beneficiary form for a panchayat. The old papers are on the portal and with the state’s groundwater office. A World Bank paper spoke of closing the loan account by 31 March 2026. That was not a new round of village plans, and that date has also passed."
-          ]
-        },
-        {
-          "heading": "What remains in Uttar Pradesh",
-          "paragraphs": [
-            "Uttar Pradesh had 10 districts, 26 blocks and 549 gram panchayats. The work was the water budget, the water security plan, monitoring of the level and conservation. After the closure, a fresh sanction does not open under this name.",
-            "Ask the pradhan, the block development office and the district groundwater office for the old plan. For help with drip or rainwater, ask the district agriculture or water-resources office which scheme is open now."
-          ]
-        },
-        {
-          "heading": "Where to ask",
-          "paragraphs": [
-            "The old portal is https://ataljal.mowr.gov.in/. The ministry is https://jalshakti.gov.in/ and the department is https://jalshakti-dowr.gov.in/. The portal is for the old record. A new application is not filed there.",
-            "Do not pay an agent. This page does not give a national helpline."
-          ]
-        }
-      ],
-      "faqs": [
-        {
-          "q": "Is an application open in December 2026?",
-          "a": "No. The scheme closed on 15 October 2025. There is no new personal registration or a new subsidy under this name."
-        },
-        {
-          "q": "Will ₹6,000 crore be divided among villages?",
-          "a": "No. That was the approved outlay. The money went to states as grants, on performance. It was not a sum in a farmer’s account."
-        },
-        {
-          "q": "Did the water rise in every block?",
-          "a": "In the 2023 to 2025 assessment, the level improved in 180 of 229 blocks. That is the result of that study, not a promise for every well."
-        },
-        {
-          "q": "How many villages in Uttar Pradesh were included?",
-          "a": "549 gram panchayats, 26 blocks and 10 districts. Not the whole state."
-        },
-        {
-          "q": "Where do I ask for a drip subsidy now?",
-          "a": "Not from Atal Jal. Ask the district agriculture office which micro-irrigation scheme is open now."
-        }
-      ],
-      "cautions": [
-        "₹6,000 crore, ₹1,400 crore and ₹4,600 crore are parts of the outlay. They are not one person’s amount.",
-        "9.7 lakh hectares and 83,800 structures are counts of work. They are not cash assistance.",
-        "180 blocks belong to that assessment. It is not a promise that the water will keep rising.",
-        "There is no new application after 15 October 2025."
-      ]
-    },
     "rashtriya-gram-swaraj": {
       "title": "Rashtriya Gram Swaraj Abhiyan",
       "ministry": "Ministry of Panchayati Raj",
@@ -6731,54 +6579,355 @@ const en: LocalePack = {
       ]
     },
     "pmjjby": {
-      "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
-      "ministry": "Department of Financial Services, Ministry of Finance",
-      "summary": "One-year renewable life insurance for bank account holders. The published cover is ₹2 lakh on death from any cause. See the portal for the premium and the age limit.",
-      "benefits": [
-        "A life cover of ₹2 lakh on death.",
-        "The premium is debited from the account. The insurance continues only if it is renewed.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      ministry: "Department of Financial Services, Ministry of Finance",
+      categoryLabel: "Social security",
+      pill: "Central scheme",
+      summary:
+        "The Pradhan Mantri Jeevan Jyoti Bima Yojana began on 9 May 2015. An eligible bank or post-office savings account holder gets a ₹2 lakh life cover for an annual premium of ₹436. The cover runs from 1 June to 31 May and renews each year. It is term life insurance; the premium is not returned on maturity. A 30-day waiting period applies to first enrolment for death other than by accident.",
+      benefits: [
+        "A life cover of ₹2 lakh on death from any cause, paid to the nominee under the rules.",
+        "Current annual premium ₹436, auto-debited from the account.",
+        "First enrolment mid-year may use a pro-rata premium of ₹342 / ₹228 / ₹114 by month.",
       ],
-      "eligibility": [
-        "A person in the published age band with an eligible bank or post-office account.",
-        "One person can hold only one cover, even with several accounts."
+      eligibility: [
+        "Age 18 to 50 at entry. With regular renewal the cover may continue up to 55.",
+        "A savings account with a participating bank or post office, and consent to auto-debit.",
+        "One person may join through one account only. The maximum cover is ₹2 lakh.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "Details of the bank or post-office savings account.",
+        "Aadhaar or the KYC the bank asks for.",
+        "Name and details of the nominee.",
+        "The enrolment form with auto-debit consent.",
       ],
-      "steps": [
-        "Open https://www.jansuraksha.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Fill the PMJJBY form at a bank branch or participating post office, or enrol through net/mobile banking where available.",
+        "Give the nominee’s details and consent to auto-debit the premium.",
+        "Keep the acknowledgement. See terms and forms at https://www.jansuraksha.gov.in/.",
       ],
-      "officialName": "PMJJBY"
+      officialName: "PMJJBY",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "PMJJBY is a central social-security life insurance scheme. It began on 9 May 2015. It is run through the Department of Financial Services, Ministry of Finance.",
+            "LIC and other eligible life insurers run it with participating banks and post offices. It is a one-year renewable term life policy. It is not a savings product; the premium is not returned when the term ends.",
+          ],
+          table: [
+            { label: "Annual premium", value: "₹436" },
+            { label: "Life cover", value: "₹2 lakh" },
+            { label: "Cover period", value: "1 June to 31 May" },
+            { label: "Entry age", value: "18 to 50 years" },
+            { label: "Renewal", value: "Every year; up to 55 under the rules" },
+            { label: "Payment", value: "Auto-debit from bank/post-office account" },
+          ],
+        },
+        {
+          heading: "Cover and premium",
+          paragraphs: [
+            "₹2 lakh is payable on death from any cause. The current official annual premium is ₹436, about ₹1.20 a day on average. The premium is auto-debited in one instalment.",
+            "A pro-rata premium applies on first enrolment mid-year. Full ₹436 is due at the next renewal.",
+          ],
+          table: [
+            { label: "June, July, August", value: "₹436" },
+            { label: "September, October, November", value: "₹342" },
+            { label: "December, January, February", value: "₹228" },
+            { label: "March, April, May", value: "₹114" },
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "Individual savings account holders of participating banks or post offices are eligible. Even with several accounts, one person may join through one account only. The maximum cover stays ₹2 lakh.",
+          ],
+          items: [
+            "Age 18 to 50 at entry.",
+            "A savings account with a participating bank or post office.",
+            "Consent to auto-debit the premium.",
+            "One person, one account, one cover.",
+            "Members who joined before 50 may keep cover to 55 with regular renewal.",
+          ],
+        },
+        {
+          heading: "When the cover runs",
+          paragraphs: [
+            "The cover runs each year from 1 June to 31 May. On first enrolment, risk usually starts from the date the premium is auto-debited.",
+            "Enough balance must be in the account at renewal. If the premium is not debited, the cover may not continue.",
+          ],
+        },
+        {
+          heading: "30-day waiting period",
+          paragraphs: [
+            "On a new enrolment, a claim for death other than by accident in the first 30 days is not accepted. Accidental death in that period is not barred by this rule.",
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "A passport photo or email is not stated as compulsory for every applicant in the general rules. The bank or post office may ask for more under its KYC.",
+          ],
+          items: [
+            "Details of the bank or post-office savings account.",
+            "Aadhaar or the KYC asked for.",
+            "An Aadhaar-linked mobile where an OTP is used.",
+            "Name and details of the nominee.",
+            "The enrolment form with consent and auto-debit.",
+          ],
+        },
+        {
+          heading: "How to enrol",
+          paragraphs: [
+            "Enrolment can be at a branch, a post office or through digital banking where available. Online options are not the same at every bank.",
+          ],
+          items: [
+            "Fill the PMJJBY form at the bank branch, name the nominee, consent to auto-debit and keep the receipt.",
+            "Ask at a participating post-office savings account for enrolment there.",
+            "Where available, choose PMJJBY under Insurance / Social Security Schemes in the bank app or internet banking.",
+            "Read the terms, finish enrolment and keep the confirmation.",
+          ],
+        },
+        {
+          heading: "How to claim",
+          paragraphs: [
+            "On death the nominee should contact the bank or post office. Take the document list from the bank or the insurer.",
+          ],
+          items: [
+            "Ask the bank or post office about a PMJJBY claim.",
+            "Submit the claim form and the documents asked for.",
+            "Give the death certificate, the nominee’s identity and bank account details.",
+            "The eligible amount is paid after checks are complete.",
+          ],
+        },
+        {
+          heading: "When cover may end",
+          items: [
+            "The insured person turning 55.",
+            "Closure of the bank or post-office account.",
+            "Premium not debited for want of balance.",
+            "Trying to join through more than one account; cover still capped at ₹2 lakh. Extra premium may be forfeited.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Jan Suraksha portal: https://www.jansuraksha.gov.in/",
+            "Department of Financial Services — PMJJBY: https://financialservices.gov.in/pmjjby",
+            "India Post — PMJJBY: https://www.indiapost.gov.in/insurance-services/pmjjby",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How much is deducted each year under PMJJBY?",
+          a: "The current official annual premium is ₹436 per person. It is auto-debited from the bank or post-office account.",
+        },
+        {
+          q: "How much insurance does the scheme give?",
+          a: "On the insured person’s death, the eligible nominee gets a life cover of ₹2 lakh.",
+        },
+        {
+          q: "Can someone above 50 make a fresh enrolment?",
+          a: "No. Fresh enrolment needs age 18 to 50. Existing members may renew up to 55 under the rules.",
+        },
+        {
+          q: "Can one person take two covers through two bank accounts?",
+          a: "No. One person may join through one bank or post-office account only. The maximum cover is ₹2 lakh.",
+        },
+        {
+          q: "Is natural death also covered?",
+          a: "Yes. Death from any cause is covered. A waiting period applies to non-accidental death in the first 30 days after a new enrolment.",
+        },
+        {
+          q: "Must one apply again every year?",
+          a: "With auto-debit consent and enough balance, a fresh form is usually not needed. Still check renewal status with the bank.",
+        },
+        {
+          q: "Is the money returned on maturity?",
+          a: "No. It is term life insurance. The premium is not returned when the term ends. The sum is paid on an eligible death claim.",
+        },
+      ],
+      cautions: [
+        "This is not a savings scheme. The premium is not returned on maturity. The ₹2 lakh cover is only on an eligible death claim.",
+        "In the 30-day waiting period after a new enrolment, a claim for non-accidental death is not accepted. Accidental death is not barred by that rule.",
+        "One person may join through one account only. Even if premium is debited from several accounts, the cover stays at most ₹2 lakh.",
+        "Keep enough balance at renewal. Do not pay an agent a separate fee; read the terms on the official portal.",
+      ],
     },
     "pmsby": {
-      "title": "Pradhan Mantri Suraksha Bima Yojana",
-      "ministry": "Department of Financial Services, Ministry of Finance",
-      "summary": "Accident insurance. The published cover is ₹2 lakh for death or total disability from an accident, and ₹1 lakh for partial disability. See the portal for the premium.",
-      "benefits": [
-        "₹2 lakh for accidental death or total disability.",
-        "₹1 lakh for partial disability.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+      title: "Pradhan Mantri Suraksha Bima Yojana",
+      ministry: "Department of Financial Services, Ministry of Finance",
+      categoryLabel: "Social security",
+      pill: "Central scheme",
+      summary:
+        "The Pradhan Mantri Suraksha Bima Yojana began on 9 May 2015. An eligible bank or post-office savings account holder gets accident insurance for an annual premium of ₹20. Accidental death or specified total permanent disability pays ₹2 lakh; specified partial permanent disability pays ₹1 lakh. The cover runs from 1 June to 31 May. It is not ordinary life insurance; natural death or illness is not covered.",
+      benefits: [
+        "₹2 lakh for accidental death or specified total permanent disability.",
+        "₹1 lakh for specified partial permanent disability.",
+        "Annual premium ₹20, auto-debited from the account.",
       ],
-      "eligibility": [
-        "An account holder in the published age band.",
-        "An ordinary death is not covered. Only an accident is."
+      eligibility: [
+        "Age 18 to 70 years.",
+        "A savings account with a participating bank or post office, and consent to auto-debit.",
+        "One person may join through one account only. Each holder of a joint account may take a separate cover.",
       ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+      documents: [
+        "Details of the bank or post-office savings account.",
+        "Aadhaar or the KYC the bank asks for.",
+        "Mobile number.",
+        "Name and details of the nominee.",
+        "The enrolment form with auto-debit consent.",
       ],
-      "steps": [
-        "Open https://www.jansuraksha.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+      steps: [
+        "Fill the PMSBY form at a bank branch or participating post office, or enrol through net/mobile banking where available.",
+        "Give the nominee’s details and consent to auto-debit the premium.",
+        "Keep the acknowledgement. See terms at https://www.jansuraksha.gov.in/.",
       ],
-      "officialName": "PMSBY"
+      officialName: "PMSBY",
+      sections: [
+        {
+          heading: "What the scheme is",
+          paragraphs: [
+            "PMSBY is a central one-year renewable personal accident insurance scheme. It began on 9 May 2015. It is run through the Department of Financial Services, Ministry of Finance.",
+            "Public-sector general insurers and other eligible insurers run it with participating banks and post offices. It is not ordinary life insurance.",
+          ],
+          table: [
+            { label: "Annual premium", value: "₹20" },
+            { label: "Accidental death / total permanent disability", value: "₹2 lakh" },
+            { label: "Specified partial permanent disability", value: "₹1 lakh" },
+            { label: "Cover period", value: "1 June to 31 May" },
+            { label: "Entry age", value: "18 to 70 years" },
+            { label: "Payment", value: "Auto-debit from bank/post-office account" },
+          ],
+        },
+        {
+          heading: "Sum insured",
+          paragraphs: [
+            "Not every injury pays a sum. The loss must fall in a specified permanent-disability category. The insurer decides on documents and the rules.",
+          ],
+          table: [
+            { label: "Death in an accident", value: "₹2 lakh" },
+            { label: "Total permanent loss of sight in both eyes", value: "₹2 lakh" },
+            { label: "Total permanent loss of use of both hands or both feet", value: "₹2 lakh" },
+            { label: "Permanent loss of sight in one eye and use of one hand or foot", value: "₹2 lakh" },
+            { label: "Total permanent loss of sight in one eye", value: "₹1 lakh" },
+            { label: "Total permanent loss of use of one hand or one foot", value: "₹1 lakh" },
+          ],
+        },
+        {
+          heading: "Who is eligible",
+          paragraphs: [
+            "Individual savings account holders of participating banks or post offices are eligible. Even with several accounts, one person may join through one account only. Each holder of a joint account may take a separate cover; ₹20 applies to each.",
+          ],
+          items: [
+            "Age 18 to 70 years.",
+            "A savings account with a participating bank or post office.",
+            "Consent to auto-debit the premium.",
+            "One person, one account, one cover.",
+          ],
+        },
+        {
+          heading: "When the cover runs",
+          paragraphs: [
+            "The cover runs each year from 1 June to 31 May. After auto-debit consent, the premium is debited each year. Keep enough balance in the account.",
+            "Cover may end if the account is closed, the balance is short, or the person turns 70.",
+          ],
+        },
+        {
+          heading: "What is covered, what is not",
+          paragraphs: [
+            "An accident means a sudden, unforeseen and involuntary event caused by external, violent and visible means. Accidental death or specified disability from a natural calamity such as flood or earthquake may be covered under the rules. Murder may be covered; suicide is not.",
+            "Death from ordinary illness or natural causes is not covered under PMSBY. PMJJBY is life insurance; PMSBY is accident insurance. They need separate enrolment.",
+          ],
+        },
+        {
+          heading: "PMSBY and PMJJBY",
+          table: [
+            { label: "Type", value: "PMSBY: accident insurance · PMJJBY: life insurance" },
+            { label: "Annual premium", value: "PMSBY ₹20 · PMJJBY ₹436" },
+            { label: "Death cover", value: "PMSBY: accidental death ₹2 lakh · PMJJBY: death from any cause ₹2 lakh" },
+            { label: "Disability", value: "PMSBY: ₹1 lakh or ₹2 lakh in specified cases · PMJJBY: none" },
+            { label: "Entry age", value: "PMSBY 18–70 · PMJJBY 18–50" },
+          ],
+        },
+        {
+          heading: "Documents",
+          paragraphs: [
+            "A passport photo or separate address proof is not stated as compulsory for every applicant in the general rules. The bank may ask for more under its KYC.",
+          ],
+          items: [
+            "Details of the savings bank or post-office account.",
+            "Aadhaar or the identity details asked for.",
+            "Mobile number.",
+            "Name and details of the nominee.",
+            "The enrolment form with auto-debit consent.",
+          ],
+        },
+        {
+          heading: "How to enrol",
+          paragraphs: [
+            "Enrolment can be at a branch, a post office or through digital banking where available. Online options are not the same at every bank.",
+          ],
+          items: [
+            "Fill the PMSBY form at the bank or post office, name the nominee, consent to auto-debit and keep the receipt.",
+            "Where available, choose PMSBY under Insurance / Social Security Schemes in the bank app or internet banking.",
+            "Read the terms and finish enrolment. If the option is missing, contact the branch.",
+          ],
+        },
+        {
+          heading: "How to claim",
+          paragraphs: [
+            "On accidental death or specified permanent disability, the nominee or eligible claimant should contact the bank. Take the document list from the bank or the insurer.",
+          ],
+          items: [
+            "Ask for the PMSBY claim form at the bank or post office through which cover was taken.",
+            "Submit proof of the accident and the loss.",
+            "On death, give the death certificate and needed police or accident papers.",
+            "On disability, give a certificate from the hospital or competent medical authority.",
+            "The eligible amount is paid after checks are complete.",
+          ],
+        },
+        {
+          heading: "Official pages",
+          items: [
+            "Jan Suraksha portal: https://www.jansuraksha.gov.in/",
+            "Department of Financial Services — PMSBY: https://www.financialservices.gov.in/pmsby",
+            "India Post — PMSBY: https://www.indiapost.gov.in/insurance-services/pmsby",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How much is deducted each year under PMSBY?",
+          a: "The annual premium is ₹20. It is auto-debited from the bank or post-office savings account.",
+        },
+        {
+          q: "How much is paid on accidental death?",
+          a: "When the conditions are met, the nominee gets ₹2 lakh.",
+        },
+        {
+          q: "Is death from ordinary illness covered?",
+          a: "No. PMSBY covers only accidental death or specified permanent disability.",
+        },
+        {
+          q: "Can cover continue after age 70?",
+          a: "No. Cover ends on attaining 70 years of age.",
+        },
+        {
+          q: "Can cover be taken through more than one bank account?",
+          a: "No. One person may join through one bank or post-office account only.",
+        },
+        {
+          q: "Is death in a flood or earthquake covered?",
+          a: "Accidental death or specified disability from a natural calamity may be covered under the scheme’s conditions. Suicide is not covered.",
+        },
+      ],
+      cautions: [
+        "This is accident insurance, not ordinary life insurance. Illness or natural death is not covered.",
+        "Not every injury pays. Only the specified permanent-disability categories pay ₹1 lakh or ₹2 lakh.",
+        "One person may join through one account only. Even if premium is debited from several accounts, cover stays one; extra premium may be forfeited.",
+        "Keep enough balance at renewal. Do not pay an agent a separate fee; read the terms on the official portal.",
+      ],
     },
     "stand-up-india": {
       "title": "Stand-Up India",

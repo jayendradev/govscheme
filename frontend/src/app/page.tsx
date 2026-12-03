@@ -199,7 +199,6 @@ const sideCovers: Record<string, string> = {
   "https://uprrda.org/": "/covers/scheme-pmgsy.jpg",
   "https://svamitva.nic.in/": "/covers/scheme-svamitva.jpg",
   "https://svamitva.up.gov.in/": "/covers/scheme-svamitva.jpg",
-  "https://ataljal.mowr.gov.in/": "/covers/scheme-atal-bhujal.jpg",
   "https://rgsa.nic.in/": "/covers/scheme-rashtriya-gram-swaraj.jpg",
   "https://egramswaraj.gov.in/": "/covers/scheme-rashtriya-gram-swaraj.jpg",
   "https://auditonline.gov.in/": "/covers/scheme-rashtriya-gram-swaraj.jpg",
