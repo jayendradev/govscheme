@@ -3523,128 +3523,202 @@ const en: LocalePack = {
       ],
     },
     "mukhyamantri-samuhik-vivah-yojana-2026": {
-      title: "Mukhyamantri Samuhik Vivah Yojana",
-      ministry: "Department of Social Welfare, Government of Uttar Pradesh",
-      categoryLabel: "Women and children",
-      pill: "State scheme",
-      summary:
-        "The Mukhyamantri Samuhik Vivah Yojana is for the marriage of daughters in economically weak families in Uttar Pradesh. The wedding is held at a mass ceremony. The 2026-27 budget announced raising the assistance from ₹51,000 to ₹1.01 lakh per couple. How that amount is split will be set by a separate government order. Apply on cmsvy.upsdc.gov.in.",
-      benefits: [
-        "The 2026-27 budget announced ₹1.01 lakh per couple. Earlier the assistance was ₹51,000.",
-        "The fixed cash assistance goes to the eligible girl’s bank account. Household goods and gifts are a separate head.",
-        "The government bears the cost of the mass ceremony, food and the pandal.",
-        "General, Other Backward Class, Scheduled Caste, Scheduled Tribe and minority families can be included when they meet the conditions.",
-        "Under the rules, the remarriage of a destitute widow and of a legally divorced woman can also be included.",
+      "title": "Mukhyamantri Samuhik Vivah Yojana",
+      "ministry": "Social Welfare Department, Government of Uttar Pradesh",
+      "categoryLabel": "Women and child",
+      "pill": "State scheme",
+      "summary": "The Mukhyamantri Samuhik Vivah Yojana supports marriages of daughters from economically weak families in Uttar Pradesh at mass ceremonies. The 2026–27 budget proposes ₹1.01 lakh per couple and about ₹750 crore for the scheme. The full amount is not paid as cash into the account. Apply at cmsvy.upsdc.gov.in; selection depends on verification and the district event.",
+      "benefits": [
+        "The 2026–27 budget mentions ₹1.01 lakh per couple. Actual payout follows the departmental order in force.",
+        "An April 2025 notice split ₹1 lakh as: ₹60,000 DBT to the bride’s account; ₹25,000 gifts; ₹15,000 ceremony arrangement.",
+        "Mass ceremonies under district administration/social welfare. Eligible SC/ST/OBC/minority/general families may take part.",
+        "Remarriage of widows, destitute and legally divorced women is covered under stated rules."
       ],
-      eligibility: [
-        "The family is permanently resident in Uttar Pradesh. Annual income is not more than ₹3 lakh, and the family is economically weak.",
-        "At the time of marriage the girl is at least 18 and the boy is at least 21.",
-        "Assistance for the same marriage has not already been taken from another government marriage scheme. The application has particulars and papers for both the bride and the groom.",
+      "eligibility": [
+        "Permanent resident family of Uttar Pradesh; annual income not above ₹3 lakh.",
+        "On the wedding date the bride at least 18 and the groom at least 21.",
+        "Benefit for at most two daughters per family. Filing an application alone does not guarantee assistance."
       ],
-      documents: [
-        "Bride: Aadhaar, proof of residence in Uttar Pradesh, an income certificate, a bank passbook, proof of age, a photograph and a mobile number. A caste certificate where it applies.",
-        "Groom: Aadhaar or another valid identity, proof of age, residence particulars and a photograph.",
-        "For a widow, the former husband’s death certificate. For a divorced woman, the court’s divorce order. For an applicant with a disability, the prescribed disability certificate, where it applies.",
+      "documents": [
+        "Aadhaar of bride and groom; age proof; family income certificate; UP residence certificate.",
+        "Bride’s bank passbook; passport photos; caste certificate where applicable; mobile number.",
+        "Widow: death certificate of former husband. Divorced: court order. Ration card if asked."
       ],
-      steps: [
-        "On cmsvy.upsdc.gov.in choose new registration. Enter the names, dates of birth, address, mobile number and income of the bride and the groom, and the bride’s bank, branch and IFSC.",
-        "Upload the papers asked for, submit the application and keep the application number. Verification is by the gram panchayat, the urban local body or the district social-welfare department.",
-        "The advice is to finish the application at least 7 days before the ceremony date. Check the district deadline and the ceremony date separately. If the status is not online, ask the district social-welfare office.",
+      "steps": [
+        "Open https://cmsvy.upsdc.gov.in/, read instructions and start a new application.",
+        "Enter bride–groom details, family/income/bank data; finish e-KYC or OTP; upload papers; submit and keep the application number.",
+        "Check status on the portal. If missing, ask the district social-welfare office. Do not pay an agent."
       ],
-      officialName: "Samuhik Vivah portal",
-      sections: [
+      "sections": [
         {
-          heading: "What the scheme is",
-          paragraphs: [
-            "The Mukhyamantri Samuhik Vivah Yojana is a social-welfare scheme of the Government of Uttar Pradesh. The aim is that a shortage of money should not stand in the way of a daughter’s marriage in an economically weak family.",
-            "Marriages of eligible families are held at a mass ceremony. Scheduled Caste, Scheduled Tribe, Other Backward Class, general and minority families can be included when they meet the income and age conditions.",
-            "The Department of Social Welfare runs the scheme. The 2026-27 budget announced raising the assistance from ₹51,000 to ₹1.01 lakh per couple. That is an announcement. How much reaches the account, and how much is spent on goods and the ceremony, will be set by a separate government order.",
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Run by the Uttar Pradesh Social Welfare Department since October 2017. Eligible daughters from economically weak families marry at a fixed date and place in a mass ceremony.",
+            "Aims include easing cost pressure, discouraging debt for weddings and promoting social harmony. Eligible SC, ST, OBC, minority and general families may join. Remarriage of widows, destitute and divorced women is included under rules."
           ],
+          "table": [
+            {
+              "label": "Status (December 2026)",
+              "value": "Active; provision proposed in 2026–27 budget"
+            },
+            {
+              "label": "Budget provision (2026–27)",
+              "value": "₹750 crore proposed"
+            },
+            {
+              "label": "Assistance (budget mention)",
+              "value": "₹1.01 lakh per couple"
+            },
+            {
+              "label": "Family income limit",
+              "value": "Up to ₹3 lakh a year"
+            },
+            {
+              "label": "Minimum age",
+              "value": "Bride 18; groom 21"
+            },
+            {
+              "label": "Portal",
+              "value": "cmsvy.upsdc.gov.in"
+            }
+          ]
         },
         {
-          heading: "₹1.01 lakh and the earlier split",
-          paragraphs: [
-            "An April 2025 announcement described a split of ₹1 lakh per couple. Later reports described a revised split of ₹64,000, ₹21,000 and ₹15,000. The item-wise split of the 2026-27 announcement of ₹1.01 lakh will come in an order separate from both of those figures.",
-            "Before applying, check the amount in force and its split with the district social-welfare department or on cmsvy.upsdc.gov.in.",
+          "heading": "Assistance amount",
+          "paragraphs": [
+            "Earlier support was ₹35,000, then ₹51,000. From 2025–26 a ₹1 lakh per couple decision was taken; the 2026–27 budget mentions ₹1.01 lakh per couple.",
+            "A 24 April 2025 official notice described the ₹1 lakh split in the table below. The full sum is not paid as cash to the bride.",
+            "How the extra ₹1,000 in the 2026–27 ₹1.01 lakh figure is split is not fully itemised in available budget notes. Do not treat the old ₹60,000/₹25,000/₹15,000 split as the final ₹1.01 lakh breakdown without a fresh departmental order."
           ],
-          table: [
-            { label: "April 2025, into the girl’s account", value: "₹60,000" },
-            { label: "April 2025, gifts and household goods", value: "₹25,000" },
-            { label: "April 2025, ceremony", value: "₹15,000" },
-            { label: "April 2025, total", value: "₹1,00,000" },
-            { label: "Later reports, into the girl’s account", value: "₹64,000" },
-            { label: "Later reports, gift goods", value: "₹21,000" },
-            { label: "Later reports, ceremony", value: "₹15,000" },
-            { label: "Budget 2026-27, announced per couple", value: "₹1.01 lakh" },
-          ],
+          "table": [
+            {
+              "label": "DBT to bride (April 2025)",
+              "value": "₹60,000"
+            },
+            {
+              "label": "Couple gifts (April 2025)",
+              "value": "₹25,000"
+            },
+            {
+              "label": "Ceremony (April 2025)",
+              "value": "₹15,000"
+            },
+            {
+              "label": "Total (April 2025 notice)",
+              "value": "₹1,00,000"
+            },
+            {
+              "label": "Budget 2026–27 mention",
+              "value": "₹1.01 lakh per couple"
+            }
+          ]
         },
         {
-          heading: "Who is eligible",
-          paragraphs: [
-            "The remarriage of a destitute widow and of a legally divorced woman can also be included under the rules. Such an application can be asked for a death certificate or the court’s divorce order.",
-          ],
-          items: [
-            "The family is permanently resident in Uttar Pradesh.",
-            "The family’s annual income is not more than ₹3 lakh, and the family is economically weak.",
-            "At the time of marriage the girl is at least 18.",
-            "At the time of marriage the boy is at least 21.",
-            "Assistance for the same marriage has not already been taken from another government marriage-assistance scheme.",
-            "The application has particulars and papers for both the bride and the groom.",
-            "General, Other Backward Class, Scheduled Caste, Scheduled Tribe and minority families can apply when they meet the conditions.",
-          ],
+          "heading": "Eligibility",
+          "items": [
+            "Permanent resident family of Uttar Pradesh.",
+            "Family annual income not above ₹3 lakh (earlier limit was ₹2 lakh).",
+            "Bride at least 18 and groom at least 21 on the wedding date.",
+            "Benefit for at most two daughters per family.",
+            "Eligible economically weak families from SC, ST, OBC, minority and general categories.",
+            "Remarriage of widows, destitute and legally divorced women under stated rules and proofs."
+          ]
         },
         {
-          heading: "Documents",
-          paragraphs: ["The final list depends on the application portal and the district social-welfare office."],
-          items: [
-            "Bride: Aadhaar, a residence certificate of Uttar Pradesh, an income certificate, a bank passbook, proof of date of birth or age, a passport-size photograph and a mobile number.",
-            "A caste certificate where it applies.",
-            "Groom: Aadhaar or another valid identity, proof of age, residence particulars and a passport-size photograph.",
-            "A widow: the former husband’s death certificate.",
-            "A divorced woman: the court’s divorce order.",
-            "An applicant with a disability: the prescribed disability certificate, where it applies.",
+          "heading": "Documents",
+          "paragraphs": [
+            "The final list depends on the portal and district office."
           ],
+          "items": [
+            "Aadhaar of bride and groom.",
+            "Age certificates for both.",
+            "Family income certificate.",
+            "UP residence certificate.",
+            "Bride’s bank passbook.",
+            "Passport photos; caste certificate where applicable; mobile.",
+            "Widow: death certificate. Divorced: court order. Ration card if asked."
+          ]
         },
         {
-          heading: "Online application",
-          items: [
-            "Open cmsvy.upsdc.gov.in and choose new registration.",
-            "Enter the names, dates of birth, address, mobile number, family income and the other particulars asked for.",
-            "Enter the bride’s bank, branch and IFSC correctly.",
-            "Upload the papers asked for, including Aadhaar, the income certificate, proof of residence, proof of age and the bank passbook.",
-            "Check the form, submit it and keep the application number or the receipt.",
-            "The gram panchayat, the urban local body or the district social-welfare department verifies the application. If found eligible, the applicant can be included in the scheduled mass-marriage programme.",
-            "The advice is to finish the application at least 7 days before the scheduled ceremony date. Check the district deadline and the available date separately.",
-          ],
+          "heading": "How to apply online",
+          "items": [
+            "Open https://cmsvy.upsdc.gov.in/ and read the instructions.",
+            "Enter bride–groom name, date of birth, Aadhaar and mobile; finish e-KYC/OTP.",
+            "Fill address, income, category and the bride’s bank details carefully.",
+            "Upload clear scans of age, income, residence and other required papers.",
+            "Review, submit and keep the application number/receipt.",
+            "Submission is not selection — inclusion follows verification and the district mass-wedding programme."
+          ]
         },
         {
-          heading: "Status and offline help",
-          paragraphs: [
-            "For the status, open application status or login on cmsvy.upsdc.gov.in and enter the application number and the particulars asked for. If a paper is incomplete, correct it as the office directs. If the status is not online, contact the district social-welfare office.",
-          ],
-          items: [
-            "Rural area: the gram panchayat or the block development officer’s office.",
-            "Urban area: the municipal corporation, the municipality or the nagar panchayat.",
-            "The district social-welfare officer’s office.",
-            "These offices can be asked about the application, the papers and the date of an upcoming mass-marriage ceremony.",
-          ],
+          "heading": "How to check status",
+          "items": [
+            "Open application/status on cmsvy.upsdc.gov.in.",
+            "Enter application number and mobile; complete OTP/captcha.",
+            "If status is missing, contact district social welfare; keep the receipt."
+          ]
         },
         {
-          heading: "Official pages",
-          items: [
+          "heading": "How the ceremony works",
+          "paragraphs": [
+            "Events are held under district administration and social welfare. Date, venue and numbers are set locally. After verification, rites are held on the programme date. Food, seating and prescribed gifts follow the rules."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
             "Scheme portal: https://cmsvy.upsdc.gov.in/",
-            "Social Welfare Department, Uttar Pradesh: https://socialwelfare.up.gov.in/",
-            "Government of Uttar Pradesh: https://up.gov.in/",
-            "Information and Public Relations Department, Uttar Pradesh: https://information.up.gov.in/",
-          ],
+            "UP Social Welfare Department: https://samajkalyan.up.gov.in/",
+            "Information portal: https://information.up.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the scheme active in 2026?",
+          "a": "Yes. The 2026–27 budget proposes ₹750 crore. Eligible families may apply under the stated process."
         },
+        {
+          "q": "How much assistance is given?",
+          "a": "The 2026–27 budget mentions ₹1.01 lakh per couple. Actual payout follows the departmental order in force."
+        },
+        {
+          "q": "Does the full ₹1.01 lakh go to the bank account?",
+          "a": "No. Support includes DBT, gifts and ceremony costs. The full amount is not paid as cash into the account."
+        },
+        {
+          "q": "What is the family income limit?",
+          "a": "Annual family income should not exceed ₹3 lakh."
+        },
+        {
+          "q": "Can general-category families apply?",
+          "a": "Yes. Eligible general, SC, ST, OBC and minority families may apply."
+        },
+        {
+          "q": "What are the minimum ages?",
+          "a": "Bride at least 18 and groom at least 21 on the wedding date."
+        },
+        {
+          "q": "Can a widow or divorced woman benefit?",
+          "a": "Yes, for remarriage under stated rules with the relevant proofs."
+        },
+        {
+          "q": "Does applying automatically fix a wedding date?",
+          "a": "No. Inclusion follows verification and the district’s scheduled mass-wedding programme."
+        },
+        {
+          "q": "Do I need to pay an agent?",
+          "a": "No. Apply only through the official portal or an authorised office."
+        }
       ],
-      cautions: [
-        "₹1.01 lakh is the announcement in the 2026-27 budget. In April 2025 the split of ₹1 lakh was described as ₹60,000, ₹25,000 and ₹15,000. Later reports said ₹64,000, ₹21,000 and ₹15,000. Check the amount in force with the district or on the portal before applying.",
-        "At the time of marriage the girl is at least 18 and the boy is at least 21. The family’s annual income is not more than ₹3 lakh.",
-        "Apply only on cmsvy.upsdc.gov.in. Do not pay anyone in the name of the scheme. Assistance for the same marriage should not already have been taken from another government marriage scheme.",
-      ],
+      "cautions": [
+        "₹1.01 lakh is a budget mention; confirm the item-wise split from a fresh departmental order. The April 2025 ₹1 lakh split was ₹60,000 + ₹25,000 + ₹15,000.",
+        "Filing alone does not guarantee assistance. Selection depends on verification, budget and the district event.",
+        "At most two daughters per family. Confirm with the office that another government marriage grant was not already taken for the same wedding.",
+        "Apply only at cmsvy.upsdc.gov.in or an authorised office. Do not pay an agent."
+      ]
     },
+
     "up-nirashrit-mahila-pension-yojana-2026": {
       title: "Nirashrit Mahila Pension Yojana",
       ministry: "Department of Women Welfare, Government of Uttar Pradesh",
@@ -3778,6 +3852,173 @@ const en: LocalePack = {
       ],
       officialName: "Chiranjeevi portal",
     },
+    "up-free-scooty": {
+      "title": "Rani Lakshmi Bai Scooty Yojana",
+      "ministry": "Higher Education Department, Government of Uttar Pradesh",
+      "categoryLabel": "Education",
+      "pill": "State scheme",
+      "summary": "The Rani Lakshmi Bai Scooty Yojana is meant to help meritorious girl students in Uttar Pradesh with commuting. Cabinet approved the guidelines in July 2026. Selection is based on the top 5% in an eligible institution; scoring 85% alone is not a guarantee. Reports point to petrol scooties. It is not described as a normal individual online-application scholarship. The 2026–27 provision is ₹400 crore.",
+      "benefits": [
+        "A scooty for meritorious students of eligible universities/colleges under the stated selection process.",
+        "Aimed at easing travel so higher education can continue.",
+        "Reports say petrol scooties; make, model and colour follow allotment and distribution."
+      ],
+      "eligibility": [
+        "Resident of Uttar Pradesh; linked to an eligible university or affiliated college.",
+        "Current selection is linked to students who completed undergraduate studies in academic session 2025–26.",
+        "Top 5% among eligible students of the institution. An 85% mark cut-off is not a universal rule."
+      ],
+      "documents": [
+        "Aadhaar; UP residence certificate; final undergraduate marksheet or academic record.",
+        "University/college details; photo; mobile number.",
+        "Disability, martyr-family or other special-category proofs where applicable — only what the institution/district asks is final."
+      ],
+      "steps": [
+        "Ask your university/college nodal officer about the merit list and whether your data was sent.",
+        "Submit residence and other papers on time; cooperate with district verification.",
+        "Do not fill forms on unknown sites or share fee/OTP/Aadhaar. Confirm the official process with the department or institution."
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "An initiative under the Uttar Pradesh Higher Education Department. After the budget announcement, funds were provided and the cabinet approved guidelines in July 2026.",
+            "It is not framed as a normal online scholarship application. Selection is described as based on academic performance and an institutional process."
+          ],
+          "table": [
+            {
+              "label": "Status (3 December 2026)",
+              "value": "Cabinet approved; verification and distribution prep reported"
+            },
+            {
+              "label": "Selection basis",
+              "value": "Top 5% in an eligible institution"
+            },
+            {
+              "label": "Scooty type (reports)",
+              "value": "Petrol"
+            },
+            {
+              "label": "Budget 2026–27",
+              "value": "₹400 crore provision"
+            },
+            {
+              "label": "Session (current selection)",
+              "value": "2025–26 undergraduate completers"
+            },
+            {
+              "label": "Department",
+              "value": "Higher Education, Uttar Pradesh"
+            }
+          ]
+        },
+        {
+          "heading": "Is 85% required",
+          "paragraphs": [
+            "Available guidelines do not state 85% as a mandatory universal cut-off. Under the July 2026 cabinet-approved rules the basis is the top 5% of meritorious students in each eligible university/college.",
+            "Lists will follow each institution’s results. Scoring 85% alone does not guarantee a scooty."
+          ]
+        },
+        {
+          "heading": "Who may be eligible",
+          "items": [
+            "Resident of Uttar Pradesh.",
+            "Student linked to an eligible state university or affiliated college.",
+            "Current selection tied to those who finished undergraduate studies in 2025–26.",
+            "Top 5% among the institution’s eligible students.",
+            "Verification of residence and other proofs; special-category papers may be checked where applicable.",
+            "Final eligibility follows government guidelines and the departmental beneficiary list."
+          ]
+        },
+        {
+          "heading": "Petrol or electric",
+          "paragraphs": [
+            "June–July 2026 reports said the department/government decision was for petrol scooties. Do not treat this as an electric-only scheme. Make, model and colour will be clear at allotment/distribution."
+          ]
+        },
+        {
+          "heading": "Budget and numbers",
+          "paragraphs": [
+            "₹400 crore is provided in 2026–27. Early reports mentioned about 50,000 students; later reports spoke of institution-wise top 5% and changes in numbers. Do not treat 50,000 as the final selected count."
+          ]
+        },
+        {
+          "heading": "Do students apply online",
+          "paragraphs": [
+            "The process is not described as a normal individual online application. Universities/colleges prepare academic and beneficiary data; districts verify certificates.",
+            "Stay in touch with the nodal officer. Do not trust unknown websites asking for forms, fees, OTP or Aadhaar."
+          ]
+        },
+        {
+          "heading": "Selection steps",
+          "items": [
+            "Institution merit information from eligible students’ results.",
+            "Beneficiary data compilation; Aadhaar-based verification is reported as part of the process.",
+            "District checks of residence and other certificates.",
+            "Allotment and supply after verification.",
+            "Distribution records and receipt confirmation through institutions/officials."
+          ]
+        },
+        {
+          "heading": "Current status and what to do",
+          "paragraphs": [
+            "As of 3 December 2026 the scheme is past announcement — approval, procurement and document verification have moved ahead. November 2026 reports mentioned verification and a possible mid-December start to distribution; a possible date is not the same as receiving a scooty. Confirm the list and schedule with your institution or district."
+          ],
+          "items": [
+            "Is your name on the merit list?",
+            "Has your academic record been sent to the department?",
+            "Is residence verification done?",
+            "Are any documents still pending?",
+            "Has a district distribution date been fixed?"
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "UP Higher Education Department: https://highereducation.up.gov.in/",
+            "Information Department: https://information.up.gov.in/",
+            "Budget portal: https://budget.up.nic.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is UP Free Scooty Yojana 2026 active?",
+          "a": "Yes. Cabinet approval is in place. Through November 2026 there were reports of verification and distribution preparation."
+        },
+        {
+          "q": "Does every student with 85% get a scooty?",
+          "a": "No. The basis is the top 5% in an eligible institution. An 85% score is not a universal rule."
+        },
+        {
+          "q": "Will it be an electric scooty?",
+          "a": "Available reports say the decision was for petrol scooties."
+        },
+        {
+          "q": "Can I apply online myself?",
+          "a": "It is not described as a normal individual online application. Merit and data are prepared through institutions."
+        },
+        {
+          "q": "What is the budget?",
+          "a": "₹400 crore is provided in 2026–27."
+        },
+        {
+          "q": "Must family income be between ₹2.5 lakh and ₹12 lakh?",
+          "a": "That income band is not confirmed as an official condition for all students. Do not decide eligibility from unofficial websites."
+        },
+        {
+          "q": "When will scooties be given?",
+          "a": "November 2026 reports suggested distribution might start in December. Ask your university or district administration for a firm date."
+        }
+      ],
+      "cautions": [
+        "85% marks or an unofficial income limit do not guarantee a scooty. Selection depends on the top 5% and verification.",
+        "Do not treat 50,000 scooties as the final beneficiary count.",
+        "Do not submit forms, fees, OTP or Aadhaar on unknown links. Trust nodal officers and official departments.",
+        "A possible distribution date is not the same as receiving a scooty — confirm with your institution or district."
+      ]
+    },
+
     "magalir-urimai": {
       title: "Magalir Urimai Thogai",
       ministry: "Government of Tamil Nadu",
@@ -8540,6 +8781,213 @@ const en: LocalePack = {
       ],
       "officialName": "Skill India"
     },
+    "pm-internship": {
+      "title": "Prime Minister Internship Scheme",
+      "ministry": "Ministry of Corporate Affairs",
+      "categoryLabel": "Employment and skill development",
+      "pill": "Central scheme",
+      "summary": "The Prime Minister Internship Scheme (PMIS) offers youth placements to learn work in large companies. A selected intern may get ₹9,000 a month in total (government ₹8,100 + company ₹900) and a ₹6,000 one-time grant in two instalments. Age 18 to 25. New internships last 6 or 9 months. The pilot runs to December 2026. A job is not guaranteed.",
+      "benefits": [
+        "Selected interns may receive ₹9,000 a month during the internship — government ₹8,100 by DBT and company ₹900.",
+        "₹6,000 incidental grant in two parts: ₹3,000 within 15 days of joining and ₹3,000 within 15 days after three months.",
+        "Workplace experience, training cost borne by the company, insurance cover on par with PMJJBY/PMSBY, and a joint digital certificate on completion."
+      ],
+      "eligibility": [
+        "Indian citizen; age 18 to 25 on the date of application.",
+        "Not in a regular full-time job. Annual income of the family (self, parents, spouse) in the previous financial year must not exceed ₹12 lakh.",
+        "No regular or permanent employee in the family in central/state government, a PSU or a local body (contract staff alone are outside this definition)."
+      ],
+      "documents": [
+        "Aadhaar (e-KYC), mobile number, email.",
+        "Education marksheets/certificates, address and personal details, bank account details.",
+        "NOC from the institution for final-year students; photo if the portal asks."
+      ],
+      "steps": [
+        "Register at https://pminternship.mca.gov.in/ and complete e-KYC.",
+        "Fill the profile, education and documents. Search openings by state/district/sector and apply to eligible listings.",
+        "Accept a company offer on the portal and complete joining. Do not pay an agent."
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Announced in Union Budget 2024-25, the pilot started in October 2024. The Ministry of Corporate Affairs runs it. Youth can learn real work, skills and workplace norms in companies.",
+            "An internship is not a confirmed job. Experience may help later job search, but there is no promise of employment after completion."
+          ],
+          "table": [
+            {
+              "label": "Status (December 2026)",
+              "value": "Pilot ongoing; extended to December 2026"
+            },
+            {
+              "label": "Age",
+              "value": "18 to 25 on application date"
+            },
+            {
+              "label": "Monthly support",
+              "value": "₹9,000 total (govt ₹8,100 + company ₹900)"
+            },
+            {
+              "label": "One-time support",
+              "value": "₹6,000 in two instalments"
+            },
+            {
+              "label": "New internship duration",
+              "value": "6 or 9 months"
+            },
+            {
+              "label": "Portal",
+              "value": "pminternship.mca.gov.in"
+            }
+          ]
+        },
+        {
+          "heading": "Is it active now",
+          "paragraphs": [
+            "Yes. Under revised guidelines dated 12 March 2026 the pilot is extended to December 2026, with a target of about 1.10 lakh internship opportunities in that period.",
+            "It runs as a rolling cycle — each company or listing can have its own deadline. Check openings on the portal by state, district, education and sector."
+          ]
+        },
+        {
+          "heading": "How much money",
+          "paragraphs": [
+            "A selected intern may get ₹9,000 a month for the duration. The government share goes by DBT to an Aadhaar-linked bank account after the company pays its share. Attendance and company-payment conditions can affect the government share in proportion."
+          ],
+          "table": [
+            {
+              "label": "Government",
+              "value": "₹8,100 a month (DBT)"
+            },
+            {
+              "label": "Company",
+              "value": "₹900 a month"
+            },
+            {
+              "label": "Monthly total",
+              "value": "₹9,000"
+            },
+            {
+              "label": "Incidental grant",
+              "value": "₹6,000 (₹3,000 + ₹3,000)"
+            },
+            {
+              "label": "First instalment",
+              "value": "₹3,000 within 15 days of joining"
+            },
+            {
+              "label": "Second instalment",
+              "value": "₹3,000 within 15 days after three months"
+            }
+          ]
+        },
+        {
+          "heading": "Eligibility",
+          "items": [
+            "Indian citizen; age 18 to 25.",
+            "Not in a regular full-time job.",
+            "Family (self, parents, spouse) annual income in the previous financial year not above ₹12 lakh.",
+            "No regular/permanent government or PSU employee in the family (contract-only staff outside this definition).",
+            "Education: Class 10, Class 12, ITI, polytechnic diploma, listed graduate/postgraduate degrees (online/distance under stated rules).",
+            "Final-year undergraduate/postgraduate students may apply with an institutional NOC (April 2026 expansion)."
+          ]
+        },
+        {
+          "heading": "Who cannot apply",
+          "items": [
+            "Graduates/postgraduates from IIT, IIM, NLU, IISER, NID, IIIT, IISc.",
+            "CA, CMA, CS, MBBS, BDS, MD, MS, MBA or equivalent; M.Phil. and PhD.",
+            "Currently in a central/state skill, apprenticeship or internship programme.",
+            "Those who already completed apprenticeship/training under NATS or NAPS.",
+            "Those who fail the family-income or government-employee conditions."
+          ]
+        },
+        {
+          "heading": "Internship duration",
+          "paragraphs": [
+            "After the 12 March 2026 revised guidelines, a new internship may last 6 or 9 months depending on the company and role. At least half the period should be in a real workplace. Existing pilot interns may still have a 12-month term."
+          ]
+        },
+        {
+          "heading": "Other benefits",
+          "items": [
+            "Chance to learn real company work.",
+            "Training costs borne by the company/organisation.",
+            "Life and accident cover on par with PMJJBY and PMSBY.",
+            "Joint digital certificate from the ministry and company on successful completion.",
+            "An intern is not treated as a regular employee; permanent hiring is not promised."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "items": [
+            "Open https://pminternship.mca.gov.in/.",
+            "Register and complete Aadhaar e-KYC or available verification.",
+            "Fill profile, education and upload documents.",
+            "Search openings by state, district, sector and role; read duration and terms.",
+            "Apply to an eligible opening; accept an offer on the portal and complete joining."
+          ]
+        },
+        {
+          "heading": "How selection works",
+          "paragraphs": [
+            "Registration alone does not select you. After the profile is complete you must apply to openings. Shortlisting follows portal data and company needs; the company may issue an offer through its process. Choose role, location and duration carefully."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "PM Internship Scheme Portal: https://pminternship.mca.gov.in/",
+            "Ministry of Corporate Affairs: https://www.mca.gov.in/",
+            "MY Bharat: https://mybharat.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is PM Internship Scheme 2026 active?",
+          "a": "Yes. Under the revised guidelines the pilot is extended to December 2026. Each opening can have its own application window."
+        },
+        {
+          "q": "How much is paid each month?",
+          "a": "A selected intern may get ₹9,000 a month in total — company ₹900 and government ₹8,100."
+        },
+        {
+          "q": "Is the ₹6,000 separate?",
+          "a": "Yes. The ₹6,000 incidental grant comes in two instalments: ₹3,000 after joining and ₹3,000 after three months."
+        },
+        {
+          "q": "What age is required?",
+          "a": "18 to 25 on the application date."
+        },
+        {
+          "q": "Can Class 10 and Class 12 pass candidates apply?",
+          "a": "Yes, under the revised guidelines, if other eligibility conditions are also met."
+        },
+        {
+          "q": "Can final-year students apply?",
+          "a": "Yes. Final-year undergraduate/postgraduate students may apply with an institutional NOC."
+        },
+        {
+          "q": "Is a job guaranteed after the internship?",
+          "a": "No. The scheme does not guarantee a job. The aim is experience and training."
+        },
+        {
+          "q": "How long is the internship?",
+          "a": "A new internship may be 6 or 9 months. Existing pilot interns may still have 12 months."
+        },
+        {
+          "q": "Do I have to pay to apply?",
+          "a": "No. Registration on the official portal is free. Be wary of anyone who demands money for a guaranteed selection."
+        }
+      ],
+      "cautions": [
+        "An internship is not a job guarantee. It does not create regular-employee status.",
+        "₹9,000 and ₹6,000 are support amounts for selected interns; attendance and payment conditions apply.",
+        "Older notes that said age 21–24 or a fixed 12 months for every role may not apply to new applicants — check the latest guidelines and each listing.",
+        "Do not share OTP, passwords or bank details. Apply only at pminternship.mca.gov.in."
+      ]
+    },
+
     "startup-india": {
       "title": "Startup India",
       "ministry": "Department for Promotion of Industry and Internal Trade",

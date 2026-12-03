@@ -50,6 +50,8 @@ const schemes: Record<string, string> = {
   "stand-up-india": "/covers/scheme-stand-up-india.jpg",
   "digital-payments": "/covers/scheme-digital-payments.jpg",
   "nps": "/covers/scheme-nps.jpg",
+  "pm-internship": "/covers/scheme-pm-internship.jpg",
+  "up-free-scooty": "/covers/scheme-up-free-scooty.jpg",
   "pmjjby": "/covers/scheme-pmjjby.jpg",
   "pmsby": "/covers/scheme-pmsby.jpg",
   "atal-pension": "/covers/scheme-atal-pension.jpg",
