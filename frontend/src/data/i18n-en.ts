@@ -54,118 +54,262 @@ const en: LocalePack = {
   },
   schemes: {
     "pm-kisan": {
-      title: "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
-      ministry: "Ministry of Agriculture and Farmers Welfare",
-      summary:
-        "Eligible landholding farmer families receive ₹6,000 a year. The amount goes to the bank account in three instalments of ₹2,000. The scheme has run since 1 December 2018 and the central government pays the cost.",
-      benefits: [
-        "₹6,000 a year, in three instalments of ₹2,000.",
-        "The amount is sent by direct benefit transfer to an Aadhaar-linked bank account.",
-        "The central government pays the whole cost.",
-        "Instalment status can be seen on pmkisan.gov.in.",
+      "title": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "ministry": "Ministry of Agriculture and Farmers Welfare",
+      "summary": "Eligible landholding farmer families receive ₹6,000 a year. The amount goes to the bank account in three instalments of ₹2,000. The scheme has been in force since 1 December 2018. The 24th instalment was released on 30 October 2026.",
+      "benefits": [
+        "₹6,000 a year for an eligible farmer family, in three instalments of ₹2,000.",
+        "The amount is sent to the bank account by direct benefit transfer.",
+        "This is not a monthly pension. The benefit is for the family, not a separate payment to each member.",
+        "Instalment status can be seen on pmkisan.gov.in."
       ],
-      eligibility: [
+      "eligibility": [
         "Farmer families whose names are on cultivable land in the land records of the state or the Union territory, and who meet the other conditions.",
-        "A family means the husband, the wife and minor children. The state or the Union territory identifies and verifies them.",
+        "A family means the husband, the wife and minor children. The state or the Union territory verifies them.",
+        "Farming by itself is not enough. The land record has to meet the stated rule.",
         "Institutional landholders, holders of constitutional posts, ministers, members of Parliament and of state legislatures, mayors, chairpersons of district panchayats, regular government employees, retired people with a monthly pension of ₹10,000 or more, people who paid income tax in the previous assessment year, and registered doctors, engineers, lawyers, chartered accountants and architects in practice are generally out.",
-        "Multi-tasking staff, Class IV and Group D are exempt from the employee and pension exclusions.",
+        "Multi-tasking staff, Class IV and Group D are exempt from the employee and pension exclusions."
       ],
-      documents: [
+      "documents": [
         "Aadhaar",
         "A land record, such as the khatauni or the state’s record",
         "Bank account and IFSC",
         "Mobile number",
-        "The family particulars that are asked for",
-        "Aadhaar seeding and NPCI mapping must be in order for direct benefit transfer",
+        "The personal and family particulars that are asked for",
+        "Any further paper the state asks for",
+        "Aadhaar seeding and NPCI mapping must be in order for direct benefit transfer"
       ],
-      steps: [
-        "Open New Farmer Registration on pmkisan.gov.in. Choose rural or urban. Enter Aadhaar, mobile number, state and the other particulars asked for.",
-        "Enter land and bank details as they appear in the records and submit. The state or the Union territory verifies the application.",
-        "Use Know Your Status with the registration number to see registration and payment. If you cannot fill the form yourself, go to a nearby Common Service Centre.",
-        "e-KYC is required. Complete it by OTP on the portal, by biometrics at a Common Service Centre, or through the PM-KISAN app. An incomplete e-KYC can stop an instalment.",
+      "steps": [
+        "Open pmkisan.gov.in. In Farmers Corner, choose New Farmer Registration.",
+        "Choose rural or urban. Enter Aadhaar, mobile number, state and the other particulars asked for.",
+        "After Aadhaar verification, enter the personal and land particulars. Enter the bank account and IFSC as they stand in the records, then submit.",
+        "Keep the registration number. Officers of the state or the Union territory verify the application. Submitting the form does not start an instalment the same day.",
+        "See the position on Know Your Status. If you cannot fill the form yourself, go to a nearby Common Service Centre.",
+        "e-KYC is required for a registered beneficiary. Complete it by OTP on the portal, by biometrics at a Common Service Centre, or through the PM-KISAN app where it is available."
       ],
-      officialName: "PM-KISAN",
-      sections: [
+      "officialName": "PM-KISAN",
+      "overview": [
         {
-          heading: "What the scheme is",
-          paragraphs: [
-            "Eligible landholding farmer families receive ₹6,000 a year for cultivation and farm needs. The amount is sent to the bank account in three equal instalments of ₹2,000.",
-            "The scheme has been in force since 1 December 2018. The central government pays the whole cost.",
-          ],
+          "label": "Yearly assistance",
+          "value": "₹6,000, in three instalments of ₹2,000"
         },
         {
-          heading: "Eligibility",
-          paragraphs: [
-            "The benefit goes to farmer families whose names are entered on cultivable land in the land records of the state or the Union territory, and who meet the other conditions. A family means the husband, the wife and minor children. The state government or the Union territory administration identifies and verifies them.",
-            "Some cases in which ownership of the land was obtained after 1 February 2019 are checked separately. Inheritance and other special cases follow the government guidelines.",
-          ],
+          "label": "Who receives it",
+          "value": "An eligible landholding farmer family"
         },
         {
-          heading: "Who is left out",
-          items: [
-            "Institutional landholders.",
+          "label": "In force since",
+          "value": "1 December 2018"
+        },
+        {
+          "label": "24th instalment",
+          "value": "30 October 2026"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Pradhan Mantri Kisan Samman Nidhi is a central farmer-support scheme. It is treated as in force from 1 December 2018 and was started in February 2019. The Ministry of Agriculture and Farmers Welfare runs it.",
+            "An eligible landholding farmer family receives ₹6,000 a year. The amount goes to the bank account in three equal instalments of ₹2,000. There is no agent in between. This is not a monthly pension.",
+            "The benefit is not paid separately to each person. The husband, the wife and minor children count as one farmer family."
+          ]
+        },
+        {
+          "heading": "How much is paid",
+          "paragraphs": [
+            "The yearly assistance for an eligible family is ₹6,000. It is split across three periods of the year. An instalment is sent when registration, land verification and the bank particulars are in order.",
+            "The amount can be used for seed, fertiliser and other farm expenses. It is not a pension paid every month."
+          ],
+          "table": [
+            {
+              "label": "First instalment, April to July",
+              "value": "₹2,000"
+            },
+            {
+              "label": "Second instalment, August to November",
+              "value": "₹2,000"
+            },
+            {
+              "label": "Third instalment, December to March",
+              "value": "₹2,000"
+            },
+            {
+              "label": "Full year",
+              "value": "₹6,000"
+            }
+          ]
+        },
+        {
+          "heading": "The 24th instalment",
+          "paragraphs": [
+            "The 24th instalment was released on 30 October 2026. The Prime Minister released it from Banaskantha in Gujarat.",
+            "According to the government announcement, more than ₹18,690 crore was sent by direct benefit transfer to the accounts of more than 9.34 crore eligible farmers. That is the announced total of that release. The figure does not mean the money has already reached every reader.",
+            "If the money is not in the account, that does not by itself mean the name has been removed from the scheme. Check the payment and any pending verification on the portal first."
+          ],
+          "table": [
+            {
+              "label": "Date of release",
+              "value": "30 October 2026"
+            },
+            {
+              "label": "Announced beneficiaries",
+              "value": "More than 9.34 crore eligible farmers"
+            },
+            {
+              "label": "Announced total",
+              "value": "More than ₹18,690 crore"
+            },
+            {
+              "label": "Payment",
+              "value": "Direct benefit transfer"
+            }
+          ]
+        },
+        {
+          "heading": "Eligibility",
+          "paragraphs": [
+            "The benefit goes to farmer families whose names are entered on cultivable land in the land records of the state or the Union territory, and who meet the other conditions. Being a farmer, or cultivating land, is not enough by itself."
+          ],
+          "items": [
+            "Cultivable land is recorded in the name of the farmer family.",
+            "The particulars match the state’s land record.",
+            "The husband, the wife and minor children count as the family.",
+            "No member of the family falls in an excluded category.",
+            "Aadhaar, the bank account and the other particulars asked for are correct.",
+            "The state or the Union territory administration checks eligibility."
+          ]
+        },
+        {
+          "heading": "Who is left out",
+          "items": [
+            "Institutional landholders. Land recorded in the name of an institution or an organisation is not covered.",
             "Present or former holders of a constitutional post.",
-            "Present or former ministers, members of Parliament, members of a state legislature, mayors of municipal corporations and chairpersons of district panchayats.",
-            "Serving or retired officers and employees of central and state ministries, departments, offices, public undertakings and government autonomous bodies, and regular employees of local bodies. Multi-tasking staff, Class IV and Group D are not excluded by this category.",
+            "Present or former ministers, members of the Lok Sabha or the Rajya Sabha, members of a state legislative assembly or council, mayors of municipal corporations and chairpersons of district panchayats.",
+            "Serving or retired officers and employees of central and state ministries, departments, offices, public undertakings and government autonomous bodies, and regular employees of local bodies.",
+            "Multi-tasking staff, Class IV and Group D are exempt from this employee exclusion if the other conditions are met.",
             "Retired pensioners whose monthly pension is ₹10,000 or more. Multi-tasking staff, Class IV and Group D of that category are exempt.",
-            "People who paid income tax in the previous assessment year.",
-            "Registered doctors, engineers, lawyers, chartered accountants and architects who practise their profession.",
-          ],
+            "A farmer family in which any member paid income tax in the previous assessment year.",
+            "Registered doctors, engineers, lawyers, chartered accountants and architects who practise their profession."
+          ]
         },
         {
-          heading: "Papers",
-          items: [
+          "heading": "Papers",
+          "items": [
             "Aadhaar",
             "A land record, such as the khatauni or the state’s record",
             "Bank account and IFSC",
             "Mobile number",
             "The personal and family particulars that are asked for",
+            "Any further paper the state asks for"
           ],
-          paragraphs: [
-            "The bank account and the Aadhaar particulars have to be correct for the payment. Also check Aadhaar seeding of the account and NPCI mapping for direct benefit transfer.",
-          ],
+          "paragraphs": [
+            "The bank account has to be linked with Aadhaar for the payment. Also check Aadhaar seeding and NPCI mapping for direct benefit transfer.",
+            "An outdated land record, or a wrong name on the bank account, can hold up verification and the instalment."
+          ]
         },
         {
-          heading: "How to apply",
-          items: [
-            "Open New Farmer Registration on pmkisan.gov.in.",
-            "Choose rural or urban. Enter Aadhaar, mobile number, state and the other particulars asked for.",
-            "Enter land and bank details as they stand in the records, then submit. Officers of the state or the Union territory verify the application.",
-            "On Know Your Status, enter the registration number and the captcha to see the position. If the number is not known, use the option on the portal.",
-            "If you cannot fill the form online, go to a nearby Common Service Centre.",
+          "heading": "How to apply",
+          "paragraphs": [
+            "An eligible farmer can register as a new farmer on pmkisan.gov.in. Submitting the application does not start the instalment. Officers of the state or the Union territory check the land record and eligibility."
           ],
+          "items": [
+            "Open pmkisan.gov.in.",
+            "In Farmers Corner, choose New Farmer Registration.",
+            "Choose Rural Farmer Registration or Urban Farmer Registration.",
+            "Enter Aadhaar, mobile number, state and the other particulars asked for.",
+            "After Aadhaar verification, enter the personal and land particulars.",
+            "Enter the bank account and IFSC carefully, then submit.",
+            "Keep the registration number. Status is checked with that number.",
+            "If you cannot fill the form yourself, ask for help at a nearby Common Service Centre."
+          ]
         },
         {
-          heading: "e-KYC",
-          paragraphs: [
-            "e-KYC is required for a registered beneficiary. If it is not complete, an instalment can stop. Also check mistakes in the bank account, Aadhaar seeding, the land record and the other particulars.",
+          "heading": "e-KYC",
+          "paragraphs": [
+            "e-KYC is required for a registered beneficiary. An incomplete e-KYC can stop an instalment. e-KYC alone is not enough. The land record, the bank account and Aadhaar seeding also have to be correct."
           ],
-          items: [
-            "OTP on the portal, from the mobile number linked to Aadhaar.",
-            "Biometrics at a nearby Common Service Centre.",
-            "The PM-KISAN mobile app and an authorised user service, where they are available.",
-          ],
+          "items": [
+            "On the portal, open e-KYC in Farmers Corner, enter Aadhaar and confirm with the OTP sent to the mobile number linked to Aadhaar.",
+            "If OTP is not available, complete biometric e-KYC at a nearby Common Service Centre.",
+            "e-KYC can also be done through the PM-KISAN mobile app and an authorised service where it is available."
+          ]
         },
         {
-          heading: "The 24th instalment",
-          paragraphs: [
-            "According to the official PM-KISAN portal, the Prime Minister released the 24th instalment on 30 October 2026. It went to eligible farmers.",
-            "If the instalment has not reached the account, see the payment status and the reason on Know Your Status.",
+          "heading": "If the instalment has not arrived",
+          "paragraphs": [
+            "Common reasons are an incomplete e-KYC, a mistake in the bank account, Aadhaar seeding, and land verification that is still pending. Check the status on the portal first."
           ],
+          "items": [
+            "Open pmkisan.gov.in.",
+            "Go to Know Your Status.",
+            "Enter the registration number and the captcha.",
+            "Read the position of the payment, e-KYC, land seeding and eligibility.",
+            "If the registration number is not known, the portal has a way to retrieve it.",
+            "If a land or bank problem is shown, contact the patwari, the tehsil, the agriculture department or the bank branch."
+          ]
         },
         {
-          heading: "Official pages",
-          items: [
+          "heading": "Land obtained after 1 February 2019",
+          "paragraphs": [
+            "1 February 2019 is treated as the cut-off for eligibility. A family that received the land after that date by purchase, by gift or by another ordinary transfer is generally not eligible.",
+            "There is a separate case when cultivable land passes to a member of the family by legal succession after the owner’s death. Eligibility is then checked from the land record and the succession papers.",
+            "If the land came by inheritance, do not treat the mutation date alone as a refusal. Match it with the government guidelines and the state’s land record."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
             "Portal: https://pmkisan.gov.in/",
             "Questions: https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf",
             "Guidelines: https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
-          ],
+            "Helpline: 155261 and 011-24300606"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much does PM-KISAN pay in a year?",
+          "a": "An eligible farmer family receives ₹6,000 a year. The amount goes to the bank account in three instalments of ₹2,000."
         },
+        {
+          "q": "Can both husband and wife receive ₹6,000?",
+          "a": "No. The benefit goes to one eligible farmer family. The husband, the wife and minor children are one family. Several members of the same family do not each receive ₹6,000."
+        },
+        {
+          "q": "Does a farmer without land receive the benefit?",
+          "a": "Generally no. Cultivable land has to be recorded in the land records in the name of the eligible farmer family."
+        },
+        {
+          "q": "Can a farmer who cultivates on rent or as a sharecropper apply?",
+          "a": "If cultivable land is not recorded in that person’s name and the person only cultivates on rent or as a sharecropper, the person is not eligible under the ordinary rule."
+        },
+        {
+          "q": "When was the 24th instalment released?",
+          "a": "The 24th instalment was released on 30 October 2026. According to the government announcement, more than ₹18,690 crore was sent to the accounts of more than 9.34 crore eligible farmers."
+        },
+        {
+          "q": "Is e-KYC required?",
+          "a": "Yes. e-KYC is required for a registered beneficiary. It can be completed by OTP on the portal, by biometrics at a Common Service Centre, or through the PM-KISAN app where it is available."
+        },
+        {
+          "q": "Can a new farmer apply now?",
+          "a": "An eligible farmer can apply through New Farmer Registration on pmkisan.gov.in. The state then checks the land record and the other conditions."
+        },
+        {
+          "q": "When does the money arrive after an application?",
+          "a": "Officers verify the application after it is submitted. After eligibility is confirmed, the instalment follows the set cycle. Submitting the form does not guarantee that the money arrives at once."
+        },
+        {
+          "q": "Can a wrongful payment be recovered?",
+          "a": "If a check finds that an ineligible person received the benefit by giving wrong information, the amount paid can be recovered."
+        }
       ],
-      cautions: [
-        "Rules on the land record and the date of ownership also apply. Match a case in which the land was obtained after 1 February 2019 with the guidelines on the portal.",
+      "cautions": [
+        "Land received after 1 February 2019 by purchase, by gift or by an ordinary transfer is generally not eligible. Legal succession after a death is checked separately.",
         "Check registration and status only on pmkisan.gov.in or at a Common Service Centre. Do not pay an agent in the name of the scheme.",
-      ],
+        "If an ineligible person received the benefit by giving wrong information, the amount paid can be recovered."
+      ]
     },
     "ayushman-bharat": {
       title: "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
@@ -1099,31 +1243,31 @@ const en: LocalePack = {
       title: "Atal Pension Yojana",
       ministry: "Ministry of Finance",
       summary:
-        "An eligible Indian citizen joins between the ages of 18 and 40 and contributes until 60. After that the chosen minimum pension, from ₹1,000 to ₹5,000 a month, is paid for life.",
+        "The account is opened between the ages of 18 and 40, and contributions run until 60. After that the chosen minimum pension, from ₹1,000 to ₹5,000 a month, is paid for life. From 1 October 2022 an income-tax payer cannot open a new account.",
       benefits: [
-        "A minimum monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 after 60, for life.",
-        "The central government guarantees that minimum. If the investment falls short, the shortfall follows the scheme rule.",
-        "On the subscriber’s death the spouse receives the same pension for life. If both die, the nominee receives the corpus set by the rules.",
+        "After 60, the chosen minimum monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000, for life.",
+        "If the investment falls short of that pension, the central government makes up the gap under the scheme rule.",
+        "If the person drawing the pension dies, the spouse receives the same pension for life. If both die, the nominee receives the corpus set by the rules.",
       ],
       eligibility: [
-        "An Indian citizen. The scheme is not limited to the unorganised sector.",
+        "An Indian citizen. Unorganised workers are examples, and the scheme is not limited to them.",
         "Age 18 to 40 when the account is opened.",
         "A savings account in a bank or a post office.",
-        "From 1 October 2022 an income-tax payer cannot open a new account. A member who joined by 30 September 2022 can keep contributing.",
+        "From 1 October 2022 an income-tax payer cannot open a new account. A member who joined by 30 September 2022 can keep contributing to the old account.",
       ],
       documents: [
         "Details of the bank or post-office savings account",
-        "Aadhaar or another identity, where the branch asks",
+        "Aadhaar or another identity, where it is required",
         "Mobile number",
         "The nominee’s name and the particulars asked for",
         "The spouse’s particulars, where they apply",
         "The registration form and any declaration that is asked for",
       ],
       steps: [
-        "Collect the form at the bank or post office where the savings account is held. Some banks also enrol through internet or mobile banking. Ask your own bank.",
-        "Fill in personal particulars, date of birth, mobile number, the savings account and the nominee. Choose a pension from ₹1,000 to ₹5,000.",
-        "Authorise a monthly, quarterly or half-yearly auto-debit and submit the form.",
-        "Keep the Permanent Retirement Account Number (PRAN) issued after enrolment. The full table by age is on the PFRDA page.",
+        "Collect the form at the bank or post office where the savings account is held. Some banks also enrol through internet banking or a mobile app. Ask your own bank.",
+        "Fill in the name, date of birth, mobile number and the savings account. Choose a pension from ₹1,000 to ₹5,000.",
+        "Authorise a monthly, quarterly or half-yearly auto-debit. Add the nominee and, where it applies, the spouse, then submit the form.",
+        "Keep the Permanent Retirement Account Number (PRAN) issued when the account opens. Match the contribution for your age with the PFRDA table.",
       ],
       officialName: "PFRDA — Atal Pension Yojana",
       sections: [
@@ -1131,22 +1275,22 @@ const en: LocalePack = {
           heading: "What the scheme is",
           paragraphs: [
             "Atal Pension Yojana is a voluntary pension scheme of the Government of India. It started on 1 June 2015. The Pension Fund Regulatory and Development Authority (PFRDA) runs it.",
-            "Daily-wage workers, drivers, people who keep livestock, beedi workers, auto drivers, street vendors, mine workers, washermen, fishers, small shopkeepers, porters, road workers, farm labourers, hawkers, brick-kiln workers and domestic workers are common examples. The scheme is not limited to the unorganised sector. Any other Indian citizen who meets the conditions can join.",
-            "The account opens between the ages of 18 and 40. Contributions run until 60. After that the chosen minimum pension, from ₹1,000 to ₹5,000 a month, is paid for life.",
+            "The aim is support in old age for people whose job does not come with a regular pension. Daily-wage workers, drivers, auto drivers, street vendors, small shopkeepers, farm labourers, domestic workers and fishers are examples. The scheme is not limited to them. Any other Indian citizen who meets the conditions can join.",
+            "The account opens between the ages of 18 and 40. Contributions for the chosen pension run until 60. After that the minimum monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 is paid for life.",
           ],
         },
         {
           heading: "How much is paid each month",
           paragraphs: [
-            "The monthly amount depends on the age when the account is opened and on the pension wanted after 60. Joining younger means a smaller contribution. Opening the account later raises it.",
-            "The rows below are only the monthly contribution at age 18. Paying until 60 means 42 years. The full table for other ages is on the PFRDA page.",
+            "The monthly amount depends on the age at joining and on the pension chosen. Joining younger keeps the contribution smaller. Opening the account later means a larger amount each month.",
+            "The rows below are only the monthly contribution at age 18. Paying until 60 means 42 years. For any other age, use the official PFRDA contribution table.",
           ],
           table: [
-            { label: "Pension ₹1,000, for 42 years", value: "₹42 a month" },
-            { label: "Pension ₹2,000, for 42 years", value: "₹84 a month" },
-            { label: "Pension ₹3,000, for 42 years", value: "₹126 a month" },
-            { label: "Pension ₹4,000, for 42 years", value: "₹168 a month" },
-            { label: "Pension ₹5,000, for 42 years", value: "₹210 a month" },
+            { label: "Pension ₹1,000", value: "₹42 a month" },
+            { label: "Pension ₹2,000", value: "₹84 a month" },
+            { label: "Pension ₹3,000", value: "₹126 a month" },
+            { label: "Pension ₹4,000", value: "₹168 a month" },
+            { label: "Pension ₹5,000", value: "₹210 a month" },
           ],
         },
         {
@@ -1157,42 +1301,42 @@ const en: LocalePack = {
           ],
         },
         {
-          heading: "When the pension starts",
+          heading: "Pension after 60",
           paragraphs: [
-            "The chosen monthly pension starts after the age of 60 and continues for life. The slabs are ₹1,000, ₹2,000, ₹3,000, ₹4,000 and ₹5,000 a month.",
-            "This is a guaranteed minimum pension. If the investment falls short of that minimum, the central government makes up the gap under the scheme rule.",
+            "At 60 the monthly pension that was chosen when the account opened begins, and it is paid for life. The slabs are ₹1,000, ₹2,000, ₹3,000, ₹4,000 and ₹5,000.",
+            "The guarantee is the chosen minimum pension. If the investment falls short of that pension, the central government makes up the gap under the set rules.",
           ],
         },
         {
           heading: "If the subscriber dies",
           paragraphs: [
-            "If the person already drawing the pension dies, the spouse receives the same monthly pension for life. If both die, the nominee receives the corpus fixed by the rules up to the age of 60.",
-            "If death is before 60, the spouse has two choices: keep contributing for the remaining period and draw the pension for life once the original subscriber would have turned 60, or take the corpus. If an unmarried subscriber dies, the corpus is returned to the nominee.",
+            "If the person already drawing the pension dies, the spouse receives the same pension for life. If both die, the nominee receives the corpus set by the scheme rules.",
+            "If death is before 60, the spouse has two choices: keep contributing for the remaining period and draw the pension once the original subscriber would have turned 60, or take the corpus. If an unmarried subscriber dies, the corpus is returned to the nominee.",
           ],
         },
         {
           heading: "Who can open an account",
           items: [
-            "An Indian citizen.",
-            "At least 18 and at most 40 years old at the time of application.",
-            "A savings account in a bank or a post office.",
-            "From 1 October 2022 a person who is or has been an income-tax payer cannot open a new account.",
-            "A member who joined by 30 September 2022 can keep contributing to that account even if they pay income tax. The bar is on a new account.",
-            "The spouse of an income-tax payer can open an account in their own name if they are not an income-tax payer and meet the other conditions.",
+            "The applicant is an Indian citizen.",
+            "Age is at least 18 and at most 40.",
+            "There is a savings account in a bank or a post office.",
+            "From 1 October 2022 a person who is an income-tax payer, or has paid income tax before, cannot open a new account.",
+            "A member who joined by 30 September 2022 can keep contributing to the old account even if they pay income tax.",
+            "A spouse who is not an income-tax payer can open an account in their own name if the other conditions are met.",
           ],
         },
         {
-          heading: "Charge if an instalment is missed",
+          heading: "If an instalment is not debited",
           paragraphs: [
-            "The contribution is debited from the savings account. If the balance is short on the due date, overdue interest applies to each delayed monthly contribution. The PFRDA rule is ₹1 a month for every ₹100 or part of it. That amount is added to the pension corpus.",
-            "Example: a monthly contribution of ₹150 that is one month late draws ₹2 of overdue interest, because ₹150 contains two parts of ₹100.",
-            "Missing one instalment does not close the account at once. The account can be brought up to date by paying the arrears and the overdue interest. A long gap can lead to maintenance and other applicable charges.",
+            "The instalment is debited from the savings account. If the balance is short on the due date, the contribution can be delayed and overdue interest can apply. The PFRDA rule is ₹1 a month for every ₹100 or part of it.",
+            "Example: a monthly instalment of ₹150 that is one month late draws ₹2 of overdue interest.",
+            "Missing one instalment does not close the account at once. The arrears and the interest that applies can be paid to bring the account up to date. If payment stops for a long time, other charges can also apply under the rules.",
           ],
         },
         {
           heading: "Papers",
           paragraphs: [
-            "The bank or post office asks for the form. A passport photograph, PAN and an email address are not treated here as compulsory for every applicant. Give what the branch asks for.",
+            "The application is made at the bank or post office that holds the savings account. A passport photograph, PAN and an email address are not compulsory for every applicant. Give what the branch asks for.",
           ],
           items: [
             "Savings-account particulars",
@@ -1200,24 +1344,27 @@ const en: LocalePack = {
             "Mobile number",
             "The nominee’s name and the particulars asked for",
             "The spouse’s particulars, where they apply",
-            "The registration form and any declaration that is asked for",
+            "The completed registration form and any declaration that is required",
           ],
         },
         {
           heading: "How to open the account",
           items: [
-            "Go to the bank branch or post office that holds the savings account and ask for the form.",
-            "Fill in personal particulars, the account, date of birth, mobile number and the nominee. Choose a pension from ₹1,000 to ₹5,000.",
-            "Authorise a monthly, quarterly or half-yearly auto-debit and submit the form.",
-            "Keep the Permanent Retirement Account Number (PRAN) issued after enrolment.",
-            "Some banks also enrol through internet or mobile banking. Ask your own bank.",
+            "Collect the Atal Pension Yojana form at the bank branch or post office that holds the savings account.",
+            "Fill in the name, date of birth, mobile number and the savings-account particulars.",
+            "Choose a monthly pension from ₹1,000 to ₹5,000.",
+            "Choose a monthly, quarterly or half-yearly contribution.",
+            "Fill in the nominee and, where it applies, the spouse.",
+            "Authorise the auto-debit and submit the form.",
+            "Keep the Permanent Retirement Account Number (PRAN) issued when the account opens.",
+            "Some banks also enrol through internet banking or a mobile app. Ask your own bank.",
           ],
         },
         {
-          heading: "Tax",
+          heading: "Tax relief",
           paragraphs: [
-            "Contributions may qualify for a benefit under section 80CCD of the income-tax law. The real limit depends on the tax regime for that year. The old and the new regimes do not treat the deduction the same way.",
-            "It is not correct to say that every account holder definitely receives an extra deduction of ₹50,000. Check that year’s rule, or a tax adviser, before claiming it.",
+            "A contribution may qualify for a benefit under section 80CCD of the Income-tax Act. It depends on the tax regime chosen and on the rules for that year. The old and the new regimes do not treat the deduction the same way.",
+            "Do not assume that every account holder definitely receives an extra deduction of ₹50,000. Check that year’s income-tax rule before claiming it.",
           ],
         },
         {
@@ -1226,12 +1373,14 @@ const en: LocalePack = {
             "PFRDA scheme and contribution chart: https://pfrda.org.in/en/web/pfrda/schemes/atal-pension-yojana-apy",
             "PFRDA questions: https://pfrda.org.in/web/pfrda/w/faqs/atal-pension-yojana",
             "Department of Financial Services: https://financialservices.gov.in/atal-pension-yojana",
+            "Jan Suraksha portal: https://jansuraksha.gov.in/",
           ],
         },
       ],
       cautions: [
-        "The table above is only for age 18. Match the amount for your own age with the PFRDA table.",
-        "The account is opened at a bank or a post office. Do not pay an agent in the name of the scheme.",
+        "The table of ₹42 to ₹210 is only for age 18. Match the amount for your own age with the PFRDA table. Contributions run until 60.",
+        "The instalment is debited automatically. Keep enough money in the savings account.",
+        "The account is opened at a bank or a post office. Do not pay a stranger in the name of the scheme.",
       ],
     },
     "pm-surya-ghar": {

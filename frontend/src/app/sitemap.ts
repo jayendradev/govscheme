@@ -17,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/kendriya/",
     "/rajya/",
     "/about/",
+    "/sampadak/",
     "/niti/",
     "/asvikaran/",
     "/gopniyata/",

@@ -51,6 +51,18 @@ export type Copy = {
   aboutSeoTitle: string;
   policySeoTitle: string;
   contactSeoTitle: string;
+  bylineBefore: string;
+  bylineTeam: string;
+  compiledBefore: string;
+  compiledAfter: string;
+  teamNav: string;
+  teamTitle: string;
+  teamSeoTitle: string;
+  teamDescription: string;
+  teamLead: string[];
+  teamHeading: string;
+  teamMembers: string[];
+  teamClosing: string[];
   about: string;
   policy: string;
   contact: string;
@@ -366,6 +378,29 @@ const hi: Copy = {
         "हम आपकी गोपनीयता का सम्मान करने और वेबसाइट पर उपलब्ध जानकारी को जिम्मेदारी से संभालने का प्रयास करते हैं।",
       ],
     },
+  ],
+  bylineBefore: "लिखा और संपादित: ",
+  bylineTeam: "AlertBrief संपादकीय टीम",
+  compiledBefore: "यह लेख ",
+  compiledAfter: " ने लिखा और संकलित किया है।",
+  teamNav: "संपादकीय टीम",
+  teamTitle: "AlertBrief संपादकीय टीम के बारे में",
+  teamSeoTitle: "AlertBrief संपादकीय टीम के बारे में | AlertBrief",
+  teamDescription:
+    "AlertBrief संपादकीय टीम से मिलें। जानें लेख कैसे तैयार होते हैं और सरकारी योजनाओं की जानकारी कैसे स्पष्ट की जाती है।",
+  teamLead: [
+    "AlertBrief में हमारा लक्ष्य सरल है: महत्वपूर्ण सरकारी योजनाओं, जनकल्याणकारी कार्यक्रमों और आधिकारिक अपडेट को आसान भाषा में समझाना।",
+    "हमारी संपादकीय टीम लेखों की खोज, लेखन और संपादन करती है, ताकि पाठक जटिल सरकारी भाषा में उलझे बिना स्पष्ट, व्यावहारिक और उपयोगी जानकारी पा सकें।",
+  ],
+  teamHeading: "हमारी संपादकीय टीम से मिलें",
+  teamMembers: [
+    "जयेंद्र सिंह – संस्थापक और संपादक",
+    "बबीता सिंह – संपादकीय टीम सदस्य",
+    "अजय चौहान – संपादकीय टीम सदस्य",
+  ],
+  teamClosing: [
+    "हम सरकारी योजनाओं, पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया की भरोसेमंद जानकारी देने पर ध्यान देते हैं। लेख तैयार करते समय हम आधिकारिक सरकारी वेबसाइटों, अधिसूचनाओं और अन्य विश्वसनीय स्रोतों का संदर्भ लेते हैं।",
+    "हमारा मानना है कि हर व्यक्ति को स्पष्ट और भरोसेमंद जानकारी मिलनी चाहिए। AlertBrief के माध्यम से हम पाठकों को सूचित रखने और उन सरकारी योजनाओं व सेवाओं को समझने में मदद करने का प्रयास करते हैं, जिनसे उन्हें लाभ हो सकता है।",
   ],
   about: "हमारे बारे में",
   policy: "संपादकीय नीति",
@@ -965,6 +1000,29 @@ const en: Copy = {
       ],
     },
   ],
+  bylineBefore: "Written and Edited by: ",
+  bylineTeam: "AlertBrief Editorial Team",
+  compiledBefore: "This article was written and compiled by the ",
+  compiledAfter: ".",
+  teamNav: "About the AlertBrief Editorial Team",
+  teamTitle: "About the AlertBrief Editorial Team",
+  teamSeoTitle: "About the AlertBrief Editorial Team | AlertBrief",
+  teamDescription:
+    "Meet the AlertBrief editorial team. We research, write and edit articles so government schemes, eligibility, benefits and application steps are easy to understand.",
+  teamLead: [
+    "At AlertBrief, our goal is simple: to make important government schemes, public welfare programmes and official updates easy to understand.",
+    "Our editorial team researches, writes and edits articles to help readers find clear, practical and useful information without getting lost in complicated government language.",
+  ],
+  teamHeading: "Meet Our Editorial Team",
+  teamMembers: [
+    "Jayendra Singh – Founder & Editor",
+    "Babita Singh – Editorial Team Member",
+    "Ajay Chauhan – Editorial Team Member",
+  ],
+  teamClosing: [
+    "We focus on providing reliable information about government schemes, eligibility criteria, benefits, required documents and application procedures. While preparing our articles, we refer to official government websites, notifications and other reliable sources.",
+    "We believe everyone deserves access to clear and trustworthy information. Through AlertBrief, we aim to keep readers informed and help them understand the government schemes and services that may benefit them.",
+  ],
   about: "About",
   policy: "Editorial policy",
   contact: "Contact",
@@ -1559,6 +1617,29 @@ const mr: Copy = {
         "आम्ही तुमच्या गोपनीयतेचा आदर करण्याचा आणि वेबसाइटवरील माहिती जबाबदारीने हाताळण्याचा प्रयत्न करतो.",
       ],
     },
+  ],
+  bylineBefore: "लिहिले आणि संपादित: ",
+  bylineTeam: "AlertBrief संपादकीय टीम",
+  compiledBefore: "हा लेख ",
+  compiledAfter: "ने लिहिला आणि संकलित केला आहे.",
+  teamNav: "संपादकीय टीम",
+  teamTitle: "AlertBrief संपादकीय टीम",
+  teamSeoTitle: "AlertBrief संपादकीय टीम | AlertBrief",
+  teamDescription:
+    "AlertBrief संपादकीय टीमला भेटा. लेख कसे तयार होतात आणि सरकारी योजनांची माहिती कशी स्पष्ट केली जाते, ते जाणून घ्या.",
+  teamLead: [
+    "AlertBrief चा उद्देश सोपा आहे: महत्त्वाच्या सरकारी योजना, जनकल्याण कार्यक्रम आणि अधिकृत अद्यतने समजण्यास सोपी करणे.",
+    "आमची संपादकीय टीम लेख शोधते, लिहिते आणि संपादित करते, म्हणजे वाचक गुंतागुंतीच्या सरकारी भाषेत न अडकता स्पष्ट, व्यावहारिक आणि उपयुक्त माहिती मिळवू शकतील.",
+  ],
+  teamHeading: "आमची संपादकीय टीम",
+  teamMembers: [
+    "जयेंद्र सिंह – संस्थापक आणि संपादक",
+    "बबिता सिंह – संपादकीय टीम सदस्य",
+    "अजय चौहान – संपादकीय टीम सदस्य",
+  ],
+  teamClosing: [
+    "आम्ही सरकारी योजना, पात्रता, लाभ, आवश्यक कागदपत्रे आणि अर्ज प्रक्रिया यांची विश्वासार्ह माहिती देण्यावर भर देतो. लेख तयार करताना आम्ही अधिकृत सरकारी वेबसाइट, अधिसूचना आणि अन्य विश्वसनीय स्रोत पाहतो.",
+    "प्रत्येकाला स्पष्ट आणि विश्वासार्ह माहिती मिळायला हवी, असा आमचा विश्वास आहे. AlertBrief द्वारे आम्ही वाचकांना माहिती देण्याचा आणि त्यांना उपयुक्त ठरू शकणाऱ्या सरकारी योजना व सेवा समजून घेण्यात मदत करण्याचा प्रयत्न करतो.",
   ],
   about: "आमच्याबद्दल",
   policy: "संपादकीय धोरण",

@@ -13,6 +13,7 @@ export default async function SiteFooter() {
       <div className="yb-shell">
         <p>
           <Link href={href("/about/")}>{t.about}</Link>
+          <Link href={href("/sampadak/")}>{t.teamNav}</Link>
           <Link href={href("/niti/")}>{t.policy}</Link>
           <Link href={href("/asvikaran/")}>{t.disclaimerNav}</Link>
           <Link href={href("/gopniyata/")}>{t.privacyNav}</Link>

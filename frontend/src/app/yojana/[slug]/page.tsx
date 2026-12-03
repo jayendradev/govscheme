@@ -76,6 +76,11 @@ export default async function SchemePage({ params }: Props) {
     description: seo.description,
     inLanguage: htmlLang(locale),
     isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+    author: {
+      "@type": "Organization",
+      name: t.bylineTeam,
+      url: `${SITE_URL}${localizePath(locale, "/sampadak/")}`,
+    },
     about: {
       "@type": "GovernmentService",
       name: scheme.title,
@@ -122,6 +127,10 @@ export default async function SchemePage({ params }: Props) {
               {t.reviewed} {formatReviewed(scheme.reviewed, locale)}
             </>
           )}
+        </p>
+        <p className="yb-byline">
+          {t.bylineBefore}
+          <Link href={localizePath(locale, "/sampadak/")}>{t.bylineTeam}</Link>
         </p>
         <p className="lead">{scheme.summary}</p>
         {scheme.overview && scheme.overview.length > 0 && (
@@ -208,6 +217,11 @@ export default async function SchemePage({ params }: Props) {
             {t.officialPortal(scheme.officialName)}
           </a>
         </div>
+        <p className="yb-byline yb-byline-end">
+          {t.compiledBefore}
+          <Link href={localizePath(locale, "/sampadak/")}>{t.bylineTeam}</Link>
+          {t.compiledAfter}
+        </p>
       </article>
       {related.length > 0 && (
         <section className="yb-section">
