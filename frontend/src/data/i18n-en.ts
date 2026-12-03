@@ -7189,7 +7189,7 @@ const en: LocalePack = {
       ],
     },
     "dbt": {
-      title: "Direct Benefit Transfer",
+      title: "Direct Benefit Transfer (DBT)",
       ministry: "Ministry of Finance",
       categoryLabel: "Finance",
       pill: "Government system",

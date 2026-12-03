@@ -7094,7 +7094,7 @@ const mr: LocalePack = {
       ],
     },
     "dbt": {
-      title: "प्रत्यक्ष लाभ अंतरण",
+      title: "प्रत्यक्ष लाभ अंतरण (DBT)",
       ministry: "वित्त मंत्रालय",
       categoryLabel: "वित्त",
       pill: "शासकीय व्यवस्था",
