@@ -11371,257 +11371,214 @@ const en: LocalePack = {
       ]
     },
     "delimitation-women-reservation-amendment-bill-2026": {
-      title: "Delimitation and Women’s Reservation Bills, 2026",
-      ministry: "Ministry of Law and Justice",
-      categoryLabel: "Women’s empowerment",
-      pill: "Important bill",
-      summary: "On 1 December 2026 the Lok Sabha passed the Delimitation (Second) Bill, 2026 by 363 votes to 166. One member did not vote. It is not law yet. The proposal includes one-third of seats for women and a Lok Sabha ceiling of 850.",
-      benefits: [
-        "The proposal is about one-third of Lok Sabha and state-assembly seats for women, including within seats reserved for the Scheduled Castes and the Scheduled Tribes.",
-        "The proposed ceilings are 850 members for the Lok Sabha and 650 for a state assembly. Those numbers would not take effect at once.",
-        "The present relative share of Lok Sabha seats among the states would be protected until 2051.",
+      "title": "Delimitation and Women’s Reservation Bills, 2026",
+      "ministry": "Ministry of Law and Justice",
+      "categoryLabel": "Women’s empowerment",
+      "pill": "Important bills",
+      "summary": "All three bills on delimitation and women’s reservation have passed the Lok Sabha (1 December 2026) and the Rajya Sabha (3 December 2026). The Constitution Amendment cleared the Lok Sabha 363–166; the Rajya Sabha consideration motion was 177–65. This is not law yet. Approval by at least half the states, presidential assent and delimitation remain. The 850-seat cap and ~33% reservation are not in force immediately.",
+      "benefits": [
+        "A proposal to advance about one-third women’s reservation in the Lok Sabha and state assemblies.",
+        "Proposed Lok Sabha maximum 850 (states 815 + UTs 35); assembly maximum 650.",
+        "A proposal to protect states’ current relative Lok Sabha shares until 2051."
       ],
-      eligibility: [
-        "This is not an individual application or a cash scheme. If it comes into force, it will affect Lok Sabha and state-assembly seats.",
-        "The reservation can apply only after the related bills become law, a delimitation commission is formed, and the constituencies and reserved seats are settled.",
+      "eligibility": [
+        "Not an individual application scheme. It is a parliamentary/constitutional process.",
+        "New seats and women’s reservation can apply only after the constitutional process, notification and delimitation are complete.",
+        "Do not treat any particular seat as women-reserved yet."
       ],
-      documents: [
-        "There is no application paper for a citizen.",
-        "Check the status with the Lok Sabha, the Rajya Sabha and the Legislative Department.",
+      "documents": [
+        "No citizen application documents.",
+        "Bill text and proceedings: sansad.in, legislative.gov.in."
       ],
-      steps: [
-        "The Lok Sabha passed the Delimitation (Second) Bill, 2026 on 1 December 2026 by 363 votes to 166. That does not by itself make it law.",
-        "Check the Constitution amendment and the Union-territory bill separately on sansad.in. Do not treat all three as passed.",
-        "The Rajya Sabha, state approval where required, the President’s assent and the work of a delimitation commission are still ahead.",
+      "steps": [
+        "Constitution Amendment: ratification by at least half of the state legislatures.",
+        "Presidential assent and notification bringing provisions into force.",
+        "Delimitation Commission; fix constituencies and reserved seats; only then can the new arrangement apply to an election."
       ],
-      officialName: "Lok Sabha",
-      sections: [
+      "sections": [
         {
-          heading: "Where things stand",
-          paragraphs: [
-            "On 1 December 2026 the Lok Sabha passed the Delimitation (Second) Bill, 2026 by 363 votes in favour and 166 against. One member did not vote.",
-            "The aim is to move ahead with an increase of up to 50 percent in the membership of the Lok Sabha and the state assemblies, a fresh delimitation of constituencies, and the process for one-third reservation for women.",
-            "Passage by the Lok Sabha is not the same as becoming law. Women’s reservation and the new seats are not in force. The rest of the parliamentary process and the required constitutional approvals are still ahead.",
+          "heading": "Status on 3 December 2026",
+          "paragraphs": [
+            "Three related bills were introduced in the Lok Sabha on 30 November 2026. The Lok Sabha passed all three on 1 December; the Rajya Sabha passed all three on 3 December. Both Houses have given parliamentary approval, but becoming law and coming into force are separate steps.",
+            "In the Lok Sabha the Constitution (132nd Amendment) Bill passed 363 for and 166 against (one member did not vote) — a special majority. In the Rajya Sabha the consideration motion on the Constitution Amendment was 177 for and 65 against; treat that as the consideration vote, not necessarily the final bill division."
           ],
+          "table": [
+            {
+              "label": "Lok Sabha",
+              "value": "All three bills passed on 1 December 2026"
+            },
+            {
+              "label": "Rajya Sabha",
+              "value": "All three bills passed on 3 December 2026"
+            },
+            {
+              "label": "Constitution Amendment next",
+              "value": "Ratification by at least half the states + presidential assent"
+            },
+            {
+              "label": "Women’s reservation / new delimitation",
+              "value": "Not in force yet"
+            }
+          ]
         },
         {
-          heading: "The Lok Sabha vote",
-          paragraphs: [
-            "The House voted on 1 December 2026 after a debate of several hours. The bill received the required two-thirds support. In April 2026 a related constitutional-amendment proposal had failed to get the special majority in the Lok Sabha.",
-            "The 363–166 result is for the Delimitation (Second) Bill. Do not treat it as the result of the Constitution amendment or the Union-territory bill.",
-          ],
-          table: [
-            {
-              label: "In favour",
-              value: "363",
-            },
-            {
-              label: "Against",
-              value: "166",
-            },
-            {
-              label: "Did not vote",
-              value: "1",
-            },
-            {
-              label: "Recorded in all",
-              value: "530",
-            },
-          ],
+          "heading": "The three bills",
+          "items": [
+            "Constitution (132nd Amendment) Bill, 2026 — constitutional provisions on seat numbers, delimitation and women’s reservation; a framework for about 50% seat expansion.",
+            "Delimitation (Second) Bill, 2026 — constituency boundaries/seats and the Delimitation Commission process.",
+            "Union Territories Laws (Amendment) Second Bill, 2026 — needed changes for Delhi, Puducherry, Jammu and Kashmir and similar assembly laws."
+          ]
         },
         {
-          heading: "Which bills were introduced",
-          paragraphs: [
-            "Three connected bills were introduced in the Lok Sabha on 30 November 2026. Each bill has its own parliamentary status.",
-          ],
-          items: [
-            "The Constitution (132nd Amendment) Bill, 2026: a proposal to change constitutional provisions on women’s reservation, the number of seats and delimitation.",
-            "The Delimitation (Second) Bill, 2026: a proposal on redrawing constituencies and the delimitation commission. This is the bill that passed by 363 votes to 166.",
-            "The Union Territories Laws (Amendment) Second Bill, 2026: a proposal to change the laws on Union-territory assemblies.",
-          ],
+          "heading": "What delimitation is",
+          "paragraphs": [
+            "Delimitation redraws Lok Sabha and assembly constituency boundaries and seat numbers. A Delimitation Commission does the work. It can cover boundaries, seat allocation to states/UTs, population and geography, SC/ST reserved seats and women-reserved constituencies."
+          ]
         },
         {
-          heading: "What delimitation means",
-          paragraphs: [
-            "Delimitation means settling afresh the boundaries and the number of Lok Sabha and assembly constituencies. A delimitation commission does this work. It considers population, geography, administrative boundaries and related factors.",
+          "heading": "Lok Sabha seats (proposal)",
+          "paragraphs": [
+            "Current elected seats are 543. Proposed maximum 850 — up to 815 from states and 35 from Union Territories. 850 is a proposed constitutional ceiling; passage does not instantly create 850 members. Actual numbers follow the law and delimitation."
           ],
-          items: [
-            "How many Lok Sabha constituencies a state will have.",
-            "Where assembly constituencies will run.",
-            "How population and geography will be balanced.",
-            "Which seats will be reserved for the Scheduled Castes and the Scheduled Tribes.",
-            "How constituencies reserved for women will be settled.",
-          ],
+          "table": [
+            {
+              "label": "Current elected",
+              "value": "543"
+            },
+            {
+              "label": "Proposed maximum",
+              "value": "850"
+            },
+            {
+              "label": "Maximum from states",
+              "value": "815"
+            },
+            {
+              "label": "Maximum from UTs",
+              "value": "35"
+            }
+          ]
         },
         {
-          heading: "Lok Sabha seats",
-          paragraphs: [
-            "The proposal is a 50 percent increase in Lok Sabha membership after delimitation. The Lok Sabha now has 543 elected members. 850 is a proposed constitutional ceiling. It does not mean the House will have 850 members at once. The actual number will follow delimitation and the provisions that come into force.",
-          ],
-          table: [
-            {
-              label: "Proposed Lok Sabha ceiling",
-              value: "850",
-            },
-            {
-              label: "Members from the states",
-              value: "Up to 815",
-            },
-            {
-              label: "Members from the Union territories",
-              value: "Up to 35",
-            },
-            {
-              label: "Elected members now",
-              value: "543",
-            },
-          ],
+          "heading": "Assembly seats (proposal)",
+          "paragraphs": [
+            "A proposal to raise the maximum state assembly size from 500 to 650. That does not mean every state grows equally or at once; actual numbers follow delimitation and the rules in force."
+          ]
         },
         {
-          heading: "Assembly seats",
-          paragraphs: [
-            "The proposal raises the ceiling for a state assembly from 500 to 650 members. That would open the way to more constituencies in the states. The actual increase in each state will depend on that state’s delimitation and the law as brought into force.",
-          ],
+          "heading": "One-third for women",
+          "paragraphs": [
+            "The 2023 Constitution (106th Amendment) Act (Nari Shakti Vandan) created the one-third framework; commencement was tied to delimitation after the relevant census. The 2026 package seeks to advance that with new delimitation and proposed seat expansion. It includes reservation for women within SC/ST reserved seats.",
+            "Reservation does not guarantee a woman’s election; it widens opportunity. Reserved constituencies will be identified after delimitation."
+          ]
         },
         {
-          heading: "One-third for women",
-          paragraphs: [
-            "The proposal is meant to carry forward a process for reserving about one-third of Lok Sabha and state-assembly seats for women. That includes a share for women within seats reserved for the Scheduled Castes and the Scheduled Tribes.",
-            "The aim is greater political participation by women in elected bodies. A reservation does not guarantee that any candidate wins. The result depends on voters and the election.",
-          ],
+          "heading": "State shares until 2051",
+          "paragraphs": [
+            "A proposal to protect states’ current relative Lok Sabha shares until 2051. Uneven population growth means pure population-based reallocation could change relative weights. Real effects will be clear only after the law and delimitation."
+          ]
         },
         {
-          heading: "State shares until 2051",
-          paragraphs: [
-            "The proposal would protect, until 2051, the present relative share of Lok Sabha seats among the states. The aim is that differences in population growth do not suddenly change a state’s relative representation in Parliament.",
-            "The route to more seats is drawn with the present shares in view. The real effect will be clear only after the delimitation rules, the commission’s decisions and the law as enacted.",
-          ],
+          "heading": "Census and the Commission",
+          "paragraphs": [
+            "Delimitation is proposed to use the latest census published by the date the related constitutional amendment comes into force. Passing the bills alone does not lock in a particular census overnight.",
+            "The Commission may redraw LS/assembly seats, allocate seats, fix SC/ST and women-reserved seats and rotation — the exact shape follows the law in force."
+          ]
         },
         {
-          heading: "The census and the commission",
-          paragraphs: [
-            "Under the proposal, delimitation would use the latest census published by the date the related constitutional amendment comes into force. Which census is used depends on that date and the published figures then available.",
-            "The proposal includes constituting a delimitation commission to settle constituency boundaries.",
-          ],
-          items: [
-            "Settle the boundaries of Lok Sabha and assembly constituencies.",
-            "Draw constituencies to match the new number of seats.",
-            "Settle seats reserved for the Scheduled Castes and the Scheduled Tribes.",
-            "Allot and rotate constituencies reserved for women.",
-            "Complete the process in the states and Union territories concerned.",
-          ],
-        },
-        {
-          heading: "Rotation of reserved seats",
-          paragraphs: [
-            "Rotation of constituencies reserved for women is part of the proposal. Under the set process, the reserved constituencies can change from one election to another, so that women in different areas get a turn.",
-            "How the rotation works, and at what interval, will follow the law that is brought into force and the commission’s decisions.",
-          ],
-        },
-        {
-          heading: "The 2023 Act and the 2026 proposal",
-          paragraphs: [
-            "In September 2023 Parliament passed the Constitution (106th Amendment) Act, also called the Nari Shakti Vandan Adhiniyam. It provided one-third reservation for women in the Lok Sabha, the state assemblies and the Delhi assembly. Bringing it into force was tied to delimitation after the relevant census.",
-            "The 2026 proposal seeks to change that implementation path and prepare the way for women’s reservation after a new delimitation. Do not read it as a system that has already replaced the 2023 Act. The new proposal has not yet completed the process of becoming law.",
-          ],
-          table: [
+          "heading": "2023 versus 2026",
+          "table": [
             {
-              label: "Reservation for women",
-              value: "About one-third of seats in both the 2023 Act and the 2026 proposal",
+              "label": "Women’s reservation (2023)",
+              "value": "One-third provision; tied to post-census delimitation"
             },
             {
-              label: "How 2023 comes into force",
-              value: "Tied to delimitation after the relevant census",
+              "label": "Women’s reservation (2026)",
+              "value": "Proposal to advance the process with new delimitation/seat expansion"
             },
             {
-              label: "How the 2026 proposal would come into force",
-              value: "A path linked to a new delimitation after the proposed amendment",
+              "label": "Lok Sabha seats (2026)",
+              "value": "Proposed maximum 850"
             },
             {
-              label: "50% more Lok Sabha seats",
-              value: "Not in the 2023 Act. It is in the 2026 proposal",
+              "label": "Assembly seats (2026)",
+              "value": "Proposed maximum 650"
             },
             {
-              label: "50% more assembly seats",
-              value: "Not in the 2023 Act. It is in the 2026 proposal",
-            },
-            {
-              label: "Shares among states",
-              value: "The 2026 proposal would protect the present ratio until 2051",
-            },
+              "label": "2051 shares",
+              "value": "2026 package proposes protecting relative shares"
+            }
           ],
+          "paragraphs": [
+            "Do not treat the 2026 bills as the 2023 Act already replaced and in force — they propose changes to the related framework."
+          ]
         },
         {
-          heading: "What was said in the debate",
-          paragraphs: [
-            "Some southern states have worried that if Lok Sabha seats were allotted only by population, states with slower population growth could lose relative share. The 2026 proposal’s protection until 2051 and the 50 percent increase are tied to that debate. The real effect will be clear only after the rules, the commission and the enacted law.",
-            "In the Lok Sabha debate the opposition questioned joining delimitation with women’s reservation. Some leaders feared that changing constituency boundaries could be used for political advantage. The commission’s impartiality, the representation of states and the census base were also questioned.",
-            "For the government, Home Minister Amit Shah said the government would not influence the delimitation process and that it would be completed fairly. These are the arguments of the two sides. The outcome will follow the law that is brought into force and the commission’s decisions.",
-          ],
+          "heading": "2029 election",
+          "paragraphs": [
+            "The government has framed this as a step toward reservation before the 2029 Lok Sabha election. Passage by both Houses alone does not make 2029 certain. Still needed: ratification by half the states, presidential assent, commencement, Commission work, and fixing constituencies and reserved seats."
+          ]
         },
         {
-          heading: "The 2029 election",
-          paragraphs: [
-            "One aim of the proposal is to prepare a path for women’s reservation sooner. Whether it will apply to the 2029 Lok Sabha election is not certain yet.",
+          "heading": "What happens next",
+          "items": [
+            "Constitution (132nd Amendment): under Article 368, ratification by at least half the states, then presidential assent.",
+            "The other two bills: commencement under their own constitutional/legislative rules.",
+            "Only then can the Delimitation Commission and constituency fixing move ahead in substance."
           ],
-          items: [
-            "The related bills pass both Houses of Parliament.",
-            "The Constitution amendment bill gets a special majority.",
-            "Where the Constitution requires it, the necessary state assemblies ratify it.",
-            "The President assents and a notification brings it into force.",
-            "A delimitation commission is formed and the constituencies are settled.",
-            "Constituencies reserved for women are identified.",
-          ],
-        },
-        {
-          heading: "Status of the three bills",
-          paragraphs: [
-            "On the information available on 1 December 2026, only the Delimitation (Second) Bill is reported as passed by the Lok Sabha. It is not correct to treat all three as passed until each vote is confirmed separately. Passage of the delimitation bill does not by itself make the Constitution amendment law.",
-          ],
-          table: [
+          "table": [
             {
-              label: "Delimitation (Second) Bill, 2026",
-              value: "Passed by the Lok Sabha, 363–166. Not law yet",
+              "label": "Constitution (132nd Amendment) Bill, 2026",
+              "value": "LS+RS passed; half the states + President remain"
             },
             {
-              label: "Constitution (132nd Amendment) Bill, 2026",
-              value: "Introduced on 30 November 2026. Its own status still needs confirmation",
+              "label": "Delimitation (Second) Bill, 2026",
+              "value": "LS+RS passed; commencement and delimitation steps ahead"
             },
             {
-              label: "Union Territories Laws (Amendment) Second Bill, 2026",
-              value: "Introduced on 30 November 2026. Its own status still needs confirmation",
-            },
-          ],
+              "label": "UT Laws (Amendment) Second Bill, 2026",
+              "value": "LS+RS passed; presidential assent and commencement"
+            }
+          ]
         },
         {
-          heading: "What happens next",
-          items: [
-            "The bill concerned goes to the Rajya Sabha for consideration and a vote.",
-            "A Constitution amendment bill needs a special majority.",
-            "Where the provision applies, the necessary state assemblies will be asked to approve it.",
-            "The related law can come into force only after the President’s assent.",
-            "A delimitation commission would then settle the boundaries and the reserved seats.",
-          ],
-          paragraphs: [
-            "Passage in the Lok Sabha is one parliamentary stage. It does not immediately change constituencies or women’s reservation.",
-          ],
-        },
-        {
-          heading: "Official pages",
-          items: [
+          "heading": "Official pages",
+          "items": [
             "Lok Sabha: https://sansad.in/ls",
             "Rajya Sabha: https://sansad.in/rs",
             "Legislative Department: https://legislative.gov.in/",
-            "For bill texts and research summaries, PRS Legislative Research: https://prsindia.org/",
-          ],
+            "PRS Legislative Research: https://prsindia.org/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Have all three bills passed both Houses?",
+          "a": "Yes. Lok Sabha on 1 December 2026 and Rajya Sabha on 3 December 2026. They are still not in force as law."
         },
+        {
+          "q": "Will the Lok Sabha immediately have 850 seats?",
+          "a": "No. 850 is a proposed maximum. Actual numbers follow the law and delimitation."
+        },
+        {
+          "q": "Is women’s reservation in force now?",
+          "a": "No. State ratification, presidential assent, notification and delimitation remain."
+        },
+        {
+          "q": "Is reservation guaranteed for 2029?",
+          "a": "No. It is framed as a step in that direction, but not certain until all stages are complete."
+        },
+        {
+          "q": "Is this an individual application scheme?",
+          "a": "No. It is a parliamentary and constitutional process; there is no citizen application form."
+        }
       ],
-      cautions: [
-        "The Delimitation (Second) Bill passed the Lok Sabha by 363 votes to 166. One member did not vote. Passage by the Lok Sabha is not the same as becoming law.",
-        "850 and 650 are proposed ceilings. The Lok Sabha does not immediately have 850 members. One-third reservation for women is not in force.",
-        "The 363–166 result is only for the Delimitation (Second) Bill. Check the Constitution amendment and the Union-territory bill separately.",
-        "There is no guarantee that women’s reservation will apply to the 2029 election. This is not an individual application.",
-      ],
+      "cautions": [
+        "Passage by both Houses is parliamentary approval; becoming law and coming into force are different.",
+        "850 seats and ~33% women’s reservation are not immediate. Do not treat any seat as reserved yet.",
+        "The Rajya Sabha 177–65 figure is the consideration motion vote; do not treat it as the final bill division.",
+        "Application in 2029 is not guaranteed. Prefer official notifications and delimitation decisions."
+      ]
     },
   },
   exams: {},
