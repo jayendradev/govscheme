@@ -175,7 +175,13 @@ function normalizeScheme(raw: Scheme): Scheme {
   };
 }
 
-const hiddenSlugs = new Set(["garib-kalyan-rojgar"]);
+const hiddenSlugs = new Set([
+  "garib-kalyan-rojgar",
+  "rsby",
+  "janani-suraksha",
+  "pmssy",
+  "national-health-mission",
+]);
 
 function visibleSchemes(schemes: Scheme[]): Scheme[] {
   return schemes.filter((item) => !hiddenSlugs.has(item.slug));

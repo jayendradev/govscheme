@@ -8306,27 +8306,154 @@ const en: LocalePack = {
     "tb-elimination": {
       "title": "National TB Elimination Programme",
       "ministry": "Ministry of Health and Family Welfare",
-      "summary": "Testing and medicines for tuberculosis are available without a fee in the public system. Nutrition support during treatment has been published under Nikshay Poshan Yojana. Match the current amount on the portal.",
+      "categoryLabel": "Health",
+      "pill": "Central programme",
+      "summary": "NTEP — free TB testing and medicines in the public system. Nikshay Poshan: ₹1,000/month nutrition support via DBT for notified patients from 1 November 2024 (earlier ₹500). Symptoms alone are not enough — confirmation and Ni-kshay registration are required.",
       "benefits": [
-        "A government laboratory and medicines.",
-        "Nutrition support during treatment, at the notified rate.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Free TB testing at government centres/labs (sputum, X-ray, molecular etc. as advised).",
+        "Free medicines for registered patients under the set regimen; duration depends on disease and drug sensitivity.",
+        "Nikshay Poshan ₹1,000/month from 1 Nov 2024 — nutrition support, not treatment cost or a lump-sum prize; Nikshay Mitra community help is separate."
       ],
       "eligibility": [
-        "A person whose tuberculosis is recorded in the public or notified system."
+        "Confirmed TB plus Ni-kshay notification/record; on the set treatment.",
+        "Bank/payment details provided; government or private facility if notification conditions are met.",
+        "Symptoms alone are not enough."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Aadhaar or prescribed ID; mobile number.",
+        "Bank account/passbook details (for Poshan DBT).",
+        "Medical records of tests/treatment; residence details if asked — as per local process."
       ],
       "steps": [
-        "Open https://tbcindia.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Get tested at a nearby government hospital/PHC/CHC/TB unit.",
+        "On confirmation, ask health staff to notify on Ni-kshay; give ID and bank details.",
+        "Ask about Poshan eligibility/payment status; complete the drug course and follow-ups. A separate self online form is usually not required. Do not pay an agent."
       ],
-      "officialName": "NTEP"
+      "officialName": "National Tuberculosis Elimination Programme (NTEP)",
+      "sections": [
+        {
+          "heading": "What NTEP is",
+          "paragraphs": [
+            "The National Tuberculosis Elimination Programme (NTEP) is a MoHFW national programme. Aims: timely detection, free quality treatment, stopping spread, nutrition support, and contact screening/preventive treatment where applicable."
+          ],
+          "table": [
+            {
+              "label": "Ministry",
+              "value": "Health and Family Welfare"
+            },
+            {
+              "label": "Testing/drugs",
+              "value": "Free in the public system"
+            },
+            {
+              "label": "Nutrition support",
+              "value": "₹1,000/month (from 1 Nov 2024)"
+            },
+            {
+              "label": "Earlier rate",
+              "value": "₹500/month (from April 2018)"
+            },
+            {
+              "label": "Payment",
+              "value": "DBT to bank account"
+            },
+            {
+              "label": "Portal",
+              "value": "https://www.nikshay.in/"
+            }
+          ]
+        },
+        {
+          "heading": "Main benefits",
+          "items": [
+            "Free testing: sputum, X-ray, molecular tests etc. as the doctor advises.",
+            "Free medicines: complete the set course; stopping midway raises drug-resistance risk.",
+            "Nikshay Poshan ₹1,000/month for notified patients — for nutrition, not treatment cost/prize.",
+            "Nikshay Mitra: food basket/social support — separate from the government Poshan amount."
+          ]
+        },
+        {
+          "heading": "Nikshay Poshan eligibility",
+          "items": [
+            "Confirmed TB and Ni-kshay notification.",
+            "On set treatment; bank/required details available.",
+            "Private-facility patients may also qualify if notification conditions are met."
+          ]
+        },
+        {
+          "heading": "Ni-kshay portal",
+          "paragraphs": [
+            "Ni-kshay holds patient records, notification, treatment progress, Poshan DBT and Nikshay Mitra linking. Official: https://www.nikshay.in/"
+          ]
+        },
+        {
+          "heading": "If symptoms appear",
+          "items": [
+            "Cough for two weeks or more; sputum/blood.",
+            "Persistent fever; night sweats; unexplained weight loss; poor appetite/weakness.",
+            "Symptoms are not always TB — but do not delay testing."
+          ]
+        },
+        {
+          "heading": "Official links",
+          "items": [
+            "NTEP: https://tbcindia.mohfw.gov.in/",
+            "Ni-kshay: https://www.nikshay.in/",
+            "MoHFW: https://mohfw.gov.in/",
+            "DGHS: https://dghs.mohfw.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which ministry?",
+          "a": "Ministry of Health and Family Welfare."
+        },
+        {
+          "q": "Is TB testing free?",
+          "a": "Yes — set tests in the public system are free of charge."
+        },
+        {
+          "q": "Is treatment free?",
+          "a": "Yes — set medicines and treatment in the public system are free."
+        },
+        {
+          "q": "How much under Nikshay Poshan?",
+          "a": "₹1,000 per month for notified patients from 1 November 2024. Check actual payment status on the portal/with the department."
+        },
+        {
+          "q": "Private hospital patients?",
+          "a": "Yes — they may get the benefit if eligibility and Ni-kshay notification conditions are met."
+        },
+        {
+          "q": "Separate online application?",
+          "a": "Usually not — the health facility/staff handle notification and registration."
+        },
+        {
+          "q": "How is money paid?",
+          "a": "By DBT into the patient’s bank account under the set process."
+        },
+        {
+          "q": "Can treatment be stopped midway?",
+          "a": "Not without the doctor’s advice — incomplete treatment and drug resistance risk."
+        },
+        {
+          "q": "Nikshay Mitra help?",
+          "a": "Yes — consenting eligible patients may get food/community support; it is separate from the government ₹1,000."
+        },
+        {
+          "q": "Where to get information?",
+          "a": "Nearest health centre, TB unit, district TB officer or the official portal."
+        }
+      ],
+      "cautions": [
+        "₹1,000 is nutrition support — not treatment cost or a lump-sum prize. Check payment status on Ni-kshay/with the health department.",
+        "Symptoms alone are not enough; confirmation and portal notification are required.",
+        "Do not leave the drug course incomplete. Do not pay an agent.",
+        "Nikshay Mitra is community support separate from government Poshan DBT."
+      ]
     },
+
     "rsby": {
       "title": "Rashtriya Swasthya Bima Yojana",
       "ministry": "Ministry of Health and Family Welfare",
@@ -8351,27 +8478,210 @@ const en: LocalePack = {
     "icds": {
       "title": "Integrated Child Development Services",
       "ministry": "Ministry of Women and Child Development",
-      "summary": "Supplementary nutrition, immunisation support and pre-school for young children and for pregnant and lactating women, through an anganwadi.",
+      "categoryLabel": "Women & child",
+      "pill": "Central programme",
+      "summary": "ICDS (2 October 1975) — nutrition, health checks and pre-school through Anganwadis. Now under Mission Saksham Anganwadi and Poshan 2.0. Not cash; register at the nearest Anganwadi. March 2026: about 14.03 lakh centres, about 8.98 crore registered beneficiaries.",
       "benefits": [
-        "Supplementary nutrition and growth monitoring.",
-        "Pre-school for children aged three to six, where an anganwadi is running.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Supplementary nutrition (hot meal/THR etc. by age and category); provision for at least 300 days.",
+        "Ages 3–6: play-based pre-school; health check-ups, immunisation support, referral.",
+        "Pregnant/lactating: nutrition and counselling; adolescent (14–18) nutrition support in eligible areas."
       ],
       "eligibility": [
-        "A child, or a pregnant or lactating woman, of that anganwadi area."
+        "Children 0–6; pregnant women; lactating mothers — register at the nearest Anganwadi.",
+        "Girls 14–18: aspirational districts and all North-East districts — not uniform nationwide.",
+        "No general caste/religion/income bar; category and local registration rules apply."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Aadhaar or prescribed ID; child’s birth/age proof; pregnancy/maternity details where needed.",
+        "Mobile number; residence details; other papers if the state/centre asks.",
+        "A bank account is not mandatory for ordinary Anganwadi services."
       ],
       "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Find the nearest Anganwadi; ask the worker about registration for your category.",
+        "Give required ID/age/pregnancy details; ask about services and nutrition delivery.",
+        "On moving house, ask the nearest centre about migration/new registration. CSC is not mandatory. Do not pay an agent."
       ],
-      "officialName": "ICDS"
+      "officialName": "Integrated Child Development Services / Mission Saksham Anganwadi and Poshan 2.0",
+      "sections": [
+        {
+          "heading": "What ICDS is",
+          "paragraphs": [
+            "Integrated Child Development Services began on 2 October 1975. The idea was to deliver nutrition, health and early learning together through Anganwadi centres.",
+            "Today those services run under Mission Saksham Anganwadi and Poshan 2.0. It is not a lump-sum cash scheme — it is nutrition, health and development services."
+          ],
+          "table": [
+            {
+              "label": "Started",
+              "value": "2 October 1975"
+            },
+            {
+              "label": "Ministry",
+              "value": "Women and Child Development"
+            },
+            {
+              "label": "Current frame",
+              "value": "Saksham Anganwadi and Poshan 2.0"
+            },
+            {
+              "label": "Benefit form",
+              "value": "Services — not bank cash"
+            },
+            {
+              "label": "Registration",
+              "value": "Nearest Anganwadi"
+            }
+          ]
+        },
+        {
+          "heading": "ICDS and Poshan 2.0",
+          "paragraphs": [
+            "The old stand-alone ICDS name/frame is not applied in the same way; services continue under the new mission. Digital monitoring includes POSHAN Tracker; Saksham upgrades Anganwadis."
+          ],
+          "table": [
+            {
+              "label": "Earlier name",
+              "value": "ICDS"
+            },
+            {
+              "label": "Current",
+              "value": "Saksham Anganwadi and Poshan 2.0"
+            },
+            {
+              "label": "Channel",
+              "value": "Anganwadi centre"
+            },
+            {
+              "label": "Monitoring",
+              "value": "POSHAN Tracker and related tools"
+            }
+          ]
+        },
+        {
+          "heading": "Main aims",
+          "items": [
+            "Improve nutrition for children under six; spot undernutrition/low weight.",
+            "Supplementary nutrition and counselling for pregnant and lactating women.",
+            "Age-appropriate early education; support for immunisation and health checks.",
+            "Referral to health facilities when needed; upgrade Anganwadi facilities."
+          ]
+        },
+        {
+          "heading": "Six main services",
+          "items": [
+            "Supplementary nutrition: food/ration by age and category; THR for 6–23 months; hot cooked meal where applicable; ≥300-day provision.",
+            "Pre-school (3–6): play, stories, activities — not a substitute for formal school.",
+            "Nutrition and health education/counselling.",
+            "Immunisation support (actual vaccines via health department/NHM).",
+            "Health check-up: weight, length/height, growth monitoring.",
+            "Referral for serious nutrition or health problems."
+          ]
+        },
+        {
+          "heading": "Who is eligible",
+          "items": [
+            "Children from birth to six; supplementary nutrition norms from six months to six years; pre-school for 3–6.",
+            "Pregnant and lactating mothers — as per local rules and period.",
+            "Girls 14–18: aspirational districts and all North-East districts; confirm elsewhere at the Anganwadi."
+          ]
+        },
+        {
+          "heading": "Nutrition norms",
+          "paragraphs": [
+            "In January 2023, Schedule-II nutrition norms under NFSA 2013 were revised. Quality, diversity and micronutrients matter alongside calories and protein. Quantity and menu can differ by category and state — do not assume one fixed plate."
+          ]
+        },
+        {
+          "heading": "2026 status (Parliament, March 2026)",
+          "table": [
+            {
+              "label": "Anganwadis operating",
+              "value": "About 14.03 lakh"
+            },
+            {
+              "label": "Registered beneficiaries",
+              "value": "About 8.98 crore"
+            },
+            {
+              "label": "Saksham upgrades approved",
+              "value": "2 lakh centres"
+            }
+          ],
+          "paragraphs": [
+            "Saksham Anganwadi: better buildings, drinking water/filters, teaching aids, LED, Poshan Vatika, ECCE — phased; not all centres at once. Figures can change."
+          ]
+        },
+        {
+          "heading": "POSHAN Tracker",
+          "paragraphs": [
+            "WCD’s digital monitoring platform for centres, beneficiaries, growth data and nutrition delivery. Not a citizen cash-application portal. https://www.poshantracker.in/"
+          ]
+        },
+        {
+          "heading": "Complaints",
+          "paragraphs": [
+            "First the Anganwadi worker/supervisor; then CDPO, district programme officer or the state WCD department."
+          ]
+        },
+        {
+          "heading": "Official links",
+          "items": [
+            "WCD: https://www.wcd.gov.in/",
+            "Saksham Anganwadi and Poshan 2.0: https://spniwcd.wcd.gov.in/mission-saksham-anganwadi-and-poshan-2-0",
+            "POSHAN Tracker: https://www.poshantracker.in/",
+            "NHM: https://nhm.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is ICDS still running in 2026?",
+          "a": "The old stand-alone frame is not applied under that name; Anganwadi services continue under Mission Saksham Anganwadi and Poshan 2.0."
+        },
+        {
+          "q": "Which ministry?",
+          "a": "Ministry of Women and Child Development."
+        },
+        {
+          "q": "Which children get nutrition?",
+          "a": "Eligible children from six months to six years as per norms; pre-school also for ages 3–6."
+        },
+        {
+          "q": "Nutrition for pregnant women?",
+          "a": "Yes — eligible pregnant women get supplementary nutrition under set norms."
+        },
+        {
+          "q": "Benefits for lactating mothers?",
+          "a": "Yes — nutrition and related services for the set period and eligibility."
+        },
+        {
+          "q": "All adolescent girls?",
+          "a": "No. Ages 14–18 in aspirational districts and all North-East districts."
+        },
+        {
+          "q": "Is online application required?",
+          "a": "No. Usual registration is at the nearest Anganwadi; CSC is not mandatory."
+        },
+        {
+          "q": "Money in the bank?",
+          "a": "Ordinary services (nutrition, check-ups, pre-school) come through the centre — not as bank cash."
+        },
+        {
+          "q": "Is an income certificate needed?",
+          "a": "Available guidance does not apply a general caste/religion/income bar; local ID details may still be asked."
+        },
+        {
+          "q": "Where to complain?",
+          "a": "Worker/supervisor → CDPO / district officer / state WCD."
+        }
+      ],
+      "cautions": [
+        "This is not a cash-assistance scheme. Do not pay an agent or an unofficial site.",
+        "Adolescent nutrition is not in every district — aspirational/North-East; confirm locally.",
+        "Nutrition quantity varies by state menu and category; do not assume one fixed amount.",
+        "Confirm availability and documents with the local Anganwadi or state WCD."
+      ]
     },
+
     "swachh-bharat": {
       "title": "Swachh Bharat Mission",
       "ministry": "Ministry of Jal Shakti · Ministry of Housing and Urban Affairs",
