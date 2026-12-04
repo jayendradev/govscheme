@@ -8444,93 +8444,158 @@ const en: LocalePack = {
       ],
       "officialName": "Swadhar Greh"
     },
-    "sakhi-centre": {
-      "title": "One Stop Centre — Sakhi",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "Police support, medical care, legal aid and counselling in one place for a woman affected by violence. It is not a cash scheme.",
-      "benefits": [
-        "Immediate help and a path for the next step.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A woman affected by violence. In an emergency, use the local emergency number first."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Sakhi"
-    },
-    "smart-cities": {
-      "title": "Smart Cities Mission",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "A mission for area and pan-city projects in selected cities. A resident does not apply for a personal grant.",
-      "benefits": [
-        "City projects such as roads, a command centre, water and public spaces."
-      ],
-      "eligibility": [
-        "A city selected into the mission."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://smartcities.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Smart Cities Mission"
-    },
-    "amrut": {
-      "title": "AMRUT",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "A central scheme for water, sewerage and green space in selected cities. Work is done through the urban body’s project.",
-      "benefits": [
-        "A city project for household water and sewer connections, according to the list."
-      ],
-      "eligibility": [
-        "The area of an urban body included in AMRUT."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://amrut.mohua.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "AMRUT"
-    },
     "swachh-bharat": {
       "title": "Swachh Bharat Mission",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "A mission for toilets, solid waste and an end to open defecation. The rural and urban parts are separate. New assistance depends on the state’s current phase.",
+      "ministry": "Ministry of Jal Shakti · Ministry of Housing and Urban Affairs",
+      "categoryLabel": "Housing",
+      "pill": "Central mission",
+      "summary": "Swachh Bharat Mission began on 2 October 2014. Rural (SBM-G) and urban (SBM-U) components are separate. Eligible rural households may get up to ₹12,000 as an IHHL incentive — not cash for every citizen. Waste and drain works are local-body projects. SBM-U 2.0’s original term ran to 1 October 2026; check the municipality or ministry for what continues.",
       "benefits": [
-        "A household toilet or community sanitation, where the current phase still gives assistance.",
-        "Village and city arrangements for waste."
+        "Eligible rural families: up to ₹12,000 incentive for an individual household latrine (IHHL) — not full cost reimbursement.",
+        "Community toilets/sanitation complexes where space or public need exists.",
+        "Solid and liquid waste management, door-to-door collection (cities), wet–dry segregation and scientific disposal."
       ],
       "eligibility": [
-        "A family or a ward recorded in the local list as work that is still pending."
+        "Rural IHHL: BPL and listed APL categories (SC/ST, household with a person with disability, landless labourers with homestead, small/marginal farmers, woman-headed households, etc.) — local verification required.",
+        "Community facilities and waste projects: follow the panchayat/ULB plan; a separate citizen application is not always needed.",
+        "Urban individual benefits: depend on ULB rules and approved projects; SBM-U 2.0’s original term ended October 2026 — do not assume new aid continues automatically."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "Rural toilet aid: Aadhaar/ID, residence–family details, bank passbook, category proof where applicable, mobile; ration card if asked.",
+        "Final list from the gram panchayat/block. For a city complaint, location and problem details are usually enough."
       ],
       "steps": [
-        "Read the description at https://swachhbharatmission.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Village: ask the pradhan/panchayat secretary about toilets/eligibility; submit papers; let verification and approval finish — an online form alone is not enough.",
+        "City: use the municipal body for toilets, waste and cleanliness; complain via the ULB channel or Swachhata App where available.",
+        "Do not trust agent cash claims. Confirm current rules with the panchayat/ULB and official portals."
       ],
-      "officialName": "Swachh Bharat Mission"
+      "sections": [
+        {
+          "heading": "What the mission is",
+          "paragraphs": [
+            "Launched 2 October 2014. Phase one focused on toilets and ending open defecation; phase two on sustaining gains and managing waste/wastewater. Centre, states, panchayats and ULBs work together — it is not a simple cash application for every person."
+          ],
+          "table": [
+            {
+              "label": "SBM-G (rural)",
+              "value": "Jal Shakti · DDWS; toilets, ODF Plus, solid–liquid waste"
+            },
+            {
+              "label": "SBM-U (urban)",
+              "value": "MoHUA; toilets, door-to-door waste, scientific disposal"
+            },
+            {
+              "label": "Rural IHHL incentive",
+              "value": "Up to ₹12,000 for eligible new households"
+            },
+            {
+              "label": "SBM-U 2.0 original term",
+              "value": "1 October 2021 – 1 October 2026"
+            }
+          ]
+        },
+        {
+          "heading": "Main benefits",
+          "items": [
+            "Household toilets — incentive for eligible rural families.",
+            "Community toilets/complexes — where space or public need exists.",
+            "Waste collection, segregation and disposal.",
+            "Wastewater/liquid management (rural soak pits etc.; urban treatment projects).",
+            "Cleaner public spaces — role of local bodies."
+          ]
+        },
+        {
+          "heading": "Rural (SBM-G)",
+          "paragraphs": [
+            "Phase 2 from April 2020: sustain ODF and improve solid–liquid waste management. ODF Plus means toilets in use, open defecation not returning, and waste/water systems in place — not just toilets built.",
+            "Up to ₹12,000 IHHL incentive is for eligible new households (BPL and listed APL categories). It is not full cost reimbursement; actual cost may be higher. Selection follows priority and local verification."
+          ],
+          "items": [
+            "Contact the pradhan/panchayat secretary.",
+            "State eligibility and household category; ask about lists/new eligible households.",
+            "Provide documents and bank details; allow scrutiny and approval to finish."
+          ]
+        },
+        {
+          "heading": "Urban (SBM-U)",
+          "paragraphs": [
+            "SBM-U 2.0: garbage-free cities, scientific disposal, legacy dumpsite remediation, safer sanitation. Municipal corporations/councils are responsible.",
+            "The original five-year programme ran to 1 October 2026. After that, do not assume new individual aid continues — check fresh ULB and ministry notices."
+          ],
+          "items": [
+            "Individual/community/public toilets.",
+            "Door-to-door waste; wet–dry segregation; processing and recycling.",
+            "Legacy dumpsite remediation; faecal sludge management."
+          ]
+        },
+        {
+          "heading": "Does everyone get money",
+          "paragraphs": [
+            "No. Much of the work is through panchayat/ULB projects. Eligible rural households may get up to ₹12,000 for IHHL — not a fixed sum into every citizen’s account. Ignore cash-for-all claims."
+          ]
+        },
+        {
+          "heading": "Complaints and information",
+          "items": [
+            "Village: panchayat, secretary, village development officer, block.",
+            "City: municipal body; Swachhata App where available.",
+            "Keep location, photo/date and complaint number."
+          ]
+        },
+        {
+          "heading": "Achievements (government figures)",
+          "paragraphs": [
+            "July 2026 government information: by June 2026 more than 12.14 crore household toilets, 2.76 lakh community sanitation complexes, and over 5.69 lakh villages declared ODF Plus. Local upkeep can still vary."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "SBM–Gramin: https://swachhbharatmission.ddws.gov.in/",
+            "SBM–Gramin FAQ: https://swachhbharatmission.ddws.gov.in/faq",
+            "Ministry of Housing and Urban Affairs: https://mohua.gov.in/",
+            "PIB: https://pib.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When did it start?",
+          "a": "2 October 2014, to improve sanitation and move toward ending open defecation."
+        },
+        {
+          "q": "Is there a separate PM toilet scheme?",
+          "a": "Treating that as a separate national scheme is not correct. Rural household toilet support falls under SBM-G."
+        },
+        {
+          "q": "How much rural toilet aid?",
+          "a": "Under SBM-G phase 2, eligible new households may get up to ₹12,000 for an IHHL."
+        },
+        {
+          "q": "One portal for city and village?",
+          "a": "No. Rural: Jal Shakti/SBM-G; urban: MoHUA/ULBs."
+        },
+        {
+          "q": "Does every family get ₹12,000?",
+          "a": "No. Only listed eligible rural households after local verification."
+        },
+        {
+          "q": "Is waste collection included?",
+          "a": "Yes. Solid waste management is central to both components; cities stress door-to-door collection and segregation."
+        },
+        {
+          "q": "Is it active in 2026?",
+          "a": "Rural phase 2 is stated through 2026-27. SBM-U 2.0’s original term ran to 1 October 2026; check the ULB/ministry for what follows."
+        }
+      ],
+      "cautions": [
+        "Not a cash subsidy for every citizen. Up to ₹12,000 is only an eligible rural IHHL incentive; not a full-cost guarantee.",
+        "Rural and urban rules differ. Do not treat an online form alone as approval.",
+        "SBM-U 2.0’s original term ended October 2026 — do not assume new urban aid continues automatically.",
+        "Ignore agents promising fixed payments. Confirm with the panchayat/ULB and official portals."
+      ]
     },
+
     "amrit-bharat-station": {
       "title": "Amrit Bharat Station Scheme",
       "ministry": "Ministry of Railways",
@@ -8573,111 +8638,6 @@ const en: LocalePack = {
       ],
       "officialName": "PM-eBus Sewa"
     },
-    "udan": {
-      "title": "UDAN — Regional Connectivity Scheme",
-      "ministry": "Ministry of Civil Aviation",
-      "summary": "A scheme to connect underserved towns with a flight. The fare of some seats is capped in the route notification. Not every route operates all the time.",
-      "benefits": [
-        "Concessional seats on a notified regional route."
-      ],
-      "eligibility": [
-        "A passenger on that route, when an airline is operating the flight. A separate eligibility certificate is not required."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.civilaviation.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "UDAN"
-    },
-    "national-hydrology": {
-      "title": "National Hydrology Project",
-      "ministry": "Ministry of Jal Shakti",
-      "summary": "A project to strengthen water data, forecasts and the water-information systems of state agencies. It does not give a farmer an irrigation subsidy.",
-      "benefits": [
-        "Better information on floods and water availability."
-      ],
-      "eligibility": [
-        "Central and state water agencies. There is no personal application."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://nhp.mowr.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "National Hydrology Project"
-    },
-    "sardp-ne": {
-      "title": "Special Accelerated Road Development Programme",
-      "ministry": "Ministry of Road Transport and Highways",
-      "summary": "A programme to build national highways and strategic roads in the North-East. It is not a personal benefit scheme.",
-      "benefits": [
-        "Road connectivity in the north-eastern states."
-      ],
-      "eligibility": [
-        "A road corridor included in the programme."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://morth.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "SARDP-NE"
-    },
-    "hriday": {
-      "title": "Heritage City Development and Augmentation Yojana",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "A mission for the core areas of selected heritage cities. The mission’s own period is over. Later work can sit in other urban schemes.",
-      "benefits": [
-        "There is no new personal application."
-      ],
-      "eligibility": [
-        "This page is a record of the former mission."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://mohua.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "HRIDAY"
-    },
-    "pooled-finance": {
-      "title": "Pooled Finance Development Fund",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "An older arrangement to help urban bodies borrow together from the market. A family does not apply to this fund.",
-      "benefits": [
-        "Support for an urban body’s infrastructure borrowing."
-      ],
-      "eligibility": [
-        "An eligible urban body. There is no personal eligibility."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://mohua.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "PFDF"
-    },
     "judiciary-infrastructure": {
       "title": "Infrastructure facilities for the judiciary",
       "ministry": "Ministry of Law and Justice",
@@ -8698,27 +8658,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "Judicial infrastructure"
-    },
-    "river-linking": {
-      "title": "Interlinking of Rivers",
-      "ministry": "Ministry of Jal Shakti",
-      "summary": "Large projects to move water from a surplus basin to a deficit basin. A farmer does not apply on this page for an irrigation connection.",
-      "benefits": [
-        "A reservoir, a canal and a link canal, where a project is approved and under way."
-      ],
-      "eligibility": [
-        "The project list of the National Water Development Agency and the states concerned."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://nwda.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Interlinking of Rivers"
     },
     "ddugjy": {
       "title": "Deendayal Upadhyaya Gram Jyoti Yojana",
@@ -8741,29 +8680,6 @@ const en: LocalePack = {
       ],
       "officialName": "DDUGJY"
     },
-    "saubhagya": {
-      "title": "Saubhagya",
-      "ministry": "Ministry of Power",
-      "summary": "A campaign to give a connection to a household that had no electricity. The countrywide phase is largely complete. If a house is still unconnected, the application is made to the local electricity company.",
-      "benefits": [
-        "An electricity connection for an eligible unconnected house.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "An address that does not already have a working household connection, according to the company’s survey."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://saubhagya.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Saubhagya"
-    },
     "namami-gange": {
       "title": "Namami Gange",
       "ministry": "Ministry of Jal Shakti",
@@ -8784,27 +8700,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "Namami Gange"
-    },
-    "samagra-shiksha": {
-      "title": "Samagra Shiksha",
-      "ministry": "Ministry of Education",
-      "summary": "The central scheme for school education from pre-primary to class 12. School grants, teachers and inclusive education run through the state’s annual plan.",
-      "benefits": [
-        "Infrastructure, teachers and support for a child in a government school."
-      ],
-      "eligibility": [
-        "Government and aided schools in the state. A parent does not claim a school grant from a separate national form."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://samagra.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Samagra Shiksha"
     },
     "pmkvy": {
       "title": "Pradhan Mantri Kaushal Vikas Yojana",
@@ -8828,27 +8723,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "PMKVY"
-    },
-    "skill-india": {
-      "title": "Skill India Mission",
-      "ministry": "Ministry of Skill Development and Entrepreneurship",
-      "summary": "The umbrella mission for skill training. Separate schemes, including the Pradhan Mantri Kaushal Vikas Yojana, are reached from this portal.",
-      "benefits": [
-        "One official door for finding a training course."
-      ],
-      "eligibility": [
-        "The course’s own eligibility applies. The mission itself does not pay cash."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.skillindia.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Skill India"
     },
     "pm-internship": {
       "title": "Prime Minister Internship Scheme",
@@ -9081,53 +8955,6 @@ const en: LocalePack = {
       ],
       "officialName": "Startup India"
     },
-    "pmegp": {
-      "title": "Prime Minister’s Employment Generation Programme",
-      "ministry": "Ministry of Skill Development and Entrepreneurship",
-      "summary": "A margin-money subsidy on a bank loan for a new micro enterprise. The subsidy is not received as cash in hand. It is adjusted in the loan. The ceiling and the rate are in the portal’s notification.",
-      "benefits": [
-        "A subsidy tied to a loan for a manufacturing or service unit.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "An adult starting a new enterprise who meets the scheme’s education and income test.",
-        "A unit that is already running does not fall in this new-enterprise component."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://www.kviconline.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "PMEGP"
-    },
-    "national-career-service": {
-      "title": "National Career Service",
-      "ministry": "Ministry of Labour and Employment",
-      "summary": "The official portal to look for a job, career advice and a skill course. Registration does not itself give a job or money.",
-      "benefits": [
-        "One platform for an employer and a candidate.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "Anyone seeking work can open an account."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://www.ncs.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "NCS"
-    },
     "eklavya-school": {
       "title": "Eklavya Model Residential School",
       "ministry": "Ministry of Tribal Affairs",
@@ -9174,199 +9001,6 @@ const en: LocalePack = {
       ],
       "officialName": "KGBV"
     },
-    "one-nation-one-subscription": {
-      "title": "One Nation One Subscription",
-      "ministry": "Ministry of Education",
-      "summary": "A shared subscription to research journals for higher-education and research institutions. It is not a cash scholarship for a student. Access comes through the institution.",
-      "benefits": [
-        "Access to journals inside a participating institution."
-      ],
-      "eligibility": [
-        "A student or a researcher of an institution included in the scheme."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "ONOS"
-    },
-    "stars": {
-      "title": "Strengthening Teaching-Learning and Results for States",
-      "ministry": "Ministry of Education",
-      "summary": "A programme to improve school education in selected states. The money is used in the state’s education system. A parent does not claim a personal grant.",
-      "benefits": [
-        "A state project for teachers, assessment and school improvement."
-      ],
-      "eligibility": [
-        "A state included in the programme."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "STARS"
-    },
-    "rusa": {
-      "title": "Rashtriya Uchchatar Shiksha Abhiyan",
-      "ministry": "Ministry of Education",
-      "summary": "Central support to upgrade a state’s higher-education institutions. The grant goes to a college or a university, not to a student’s account.",
-      "benefits": [
-        "A project for an institution’s infrastructure and quality."
-      ],
-      "eligibility": [
-        "A public higher-education institution included in the state plan."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "RUSA"
-    },
-    "world-class-institutions": {
-      "title": "World Class Institutions Scheme",
-      "ministry": "Ministry of Education",
-      "summary": "Selected public and private institutions receive the status and support of an institution of eminence. A student is not the direct beneficiary. Admission is through the institution’s own exam.",
-      "benefits": [
-        "Status and financial support for a higher-education institution."
-      ],
-      "eligibility": [
-        "An institution that has been given this status."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "World Class Institutions"
-    },
-    "nss": {
-      "title": "National Service Scheme",
-      "ministry": "Ministry of Youth Affairs and Sports",
-      "summary": "A volunteer programme for college and higher-secondary students. A student gives hours to community work. It is not a wage or pension scheme.",
-      "benefits": [
-        "A certificate of volunteering and a unit in the institution.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A student of a college or a school that has an NSS unit."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://nss.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "NSS"
-    },
-    "kvpy": {
-      "title": "Kishore Vaigyanik Protsahan Yojana",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "This older fellowship for science students is closed for new admission. See INSPIRE for current support. An existing fellow remains under the original order.",
-      "benefits": [
-        "A new application is not accepted."
-      ],
-      "eligibility": [
-        "A new student is not eligible under this name."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://www.education.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "KVPY"
-    },
-    "inspire": {
-      "title": "Innovation in Science Pursuit for Inspired Research",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "Internships, scholarships and later fellowships for talent in science. Each component has its own class, marks and age. The amount is in the portal’s current guide.",
-      "benefits": [
-        "A science scholarship or a research fellowship for students at the top of the list.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A school, undergraduate or research student, according to the component."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://online-inspire.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "INSPIRE"
-    },
-    "purse": {
-      "title": "Promotion of University Research and Scientific Excellence",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "Scientific equipment and research support to universities on the basis of research performance. The university applies, not a student.",
-      "benefits": [
-        "A research grant to an institution."
-      ],
-      "eligibility": [
-        "A university that has come through the DST’s selection."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://dst.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "PURSE"
-    },
-    "nano-mission": {
-      "title": "National Mission on Nano Science and Technology",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "A mission for research projects, equipment and people in nano science. A scientist or an institution submits the proposal.",
-      "benefits": [
-        "Support for a research project."
-      ],
-      "eligibility": [
-        "An eligible research institution or scientist. It is not a scheme for an individual citizen."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://dst.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Nano Mission"
-    },
     "clean-energy-research": {
       "title": "Clean Energy Research Initiative",
       "ministry": "Ministry of Science and Technology",
@@ -9387,27 +9021,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "CERI"
-    },
-    "cognitive-science": {
-      "title": "Cognitive Science Research Initiative",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "An initiative for research projects in the mind, the brain and cognitive science. A scientist submits the proposal. It is not a scholarship or a pension.",
-      "benefits": [
-        "Support for a research project."
-      ],
-      "eligibility": [
-        "An eligible researcher or institution."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://dst.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "CSRI"
     },
     "sukanya-samriddhi": {
       "title": "Sukanya Samriddhi Yojana",
@@ -9597,96 +9210,6 @@ const en: LocalePack = {
         "Being pregnant or holding a ration card does not guarantee eligibility. Do not pay an agent in the name of the scheme.",
       ],
     },
-    "sabla": {
-      "title": "Scheme for Adolescent Girls — Sabla",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "An older component of nutrition and skills for out-of-school or notified girls aged 11 to 14. Many services now sit under the anganwadi and Mission Shakti. Ask the department about a current seat.",
-      "benefits": [
-        "Nutrition and a life skill, where the component is still running.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A girl of the notified age, according to the local anganwadi list."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "SAG"
-    },
-    "saksham": {
-      "title": "Rajiv Gandhi Scheme for Empowerment of Adolescent Boys — Saksham",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "An older component of nutrition and life skills for adolescent boys. Treat a new enrolment as open only if the state’s women and child department says it is still running.",
-      "benefits": [
-        "Nutrition or counselling, only in a project that is still open.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A boy of the notified age, if the local unit is active."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Saksham"
-    },
-    "ddrs": {
-      "title": "Deendayal Disabled Rehabilitation Scheme",
-      "ministry": "Ministry of Social Justice and Empowerment",
-      "summary": "A grant to organisations that run education, training and rehabilitation for persons with disabilities. A person does not claim this grant into a personal account. The service is at the organisation’s centre.",
-      "benefits": [
-        "Government support for the service of a rehabilitation centre."
-      ],
-      "eligibility": [
-        "A beneficiary of a centre that receives this grant."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://disabilityaffairs.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "DDRS"
-    },
-    "child-labour": {
-      "title": "National Child Labour Project",
-      "ministry": "Ministry of Labour and Employment",
-      "summary": "A project to move a child who is working into special training and mainstream school. A family does not apply in order to make child labour lawful.",
-      "benefits": [
-        "A special training centre and then an effort to enter school.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A child found at work, according to the labour law notification."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://labour.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "NCLP"
-    },
     "antyodaya-anna": {
       "title": "Antyodaya Anna Yojana",
       "ministry": "Department of Food and Public Distribution",
@@ -9730,96 +9253,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "Digital India"
-    },
-    "ujala": {
-      "title": "UJALA",
-      "ministry": "Ministry of Power",
-      "summary": "A programme to supply LED bulbs and efficient appliances at a concessional rate through EESL. See the price and the ceiling on the portal or at the distribution company.",
-      "benefits": [
-        "A concessional purchase of a low-electricity bulb.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A household consumer, according to the rule of the distribution company or the authorised counter."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://ujala.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "UJALA"
-    },
-    "fame-india": {
-      "title": "FAME India",
-      "ministry": "Ministry of Heavy Industries",
-      "summary": "A central incentive for demand for electric vehicles and for charging infrastructure. The subsidy for a vehicle and a phase is in the notification. Check the current phase before a purchase.",
-      "benefits": [
-        "A demand incentive on a notified electric vehicle, when the phase is open."
-      ],
-      "eligibility": [
-        "A buyer of a notified model, and an authorised dealer."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://heavyindustries.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "FAME India"
-    },
-    "napcc": {
-      "title": "National Action Plan on Climate Change",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "summary": "The policy frame for climate missions, including solar, water, the Himalaya, a green India and sustainable agriculture. A citizen does not apply on this frame for cash.",
-      "benefits": [
-        "The direction of the national missions. A separate benefit sits in a mission’s own scheme."
-      ],
-      "eligibility": [
-        "A policy document. There is no personal eligibility."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://moef.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "NAPCC"
-    },
-    "agnipath": {
-      "title": "Agnipath Scheme",
-      "ministry": "Ministry of Defence",
-      "summary": "Recruitment as an Agniveer in the Army, Navy and Air Force for four years. A Seva Nidhi corpus and a skill certificate at the end of service are part of the published scheme. Recruitment is only through the official recruitment portal.",
-      "benefits": [
-        "Four years of military service.",
-        "A Seva Nidhi corpus and a skill certificate, according to the recruitment notification.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A candidate who meets the age and education condition of the recruitment notice.",
-        "This is different from the older recruitment that carried a regular pension."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://joinindianarmy.nic.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Agnipath"
     },
     "jan-aushadhi": {
       title: "Pradhan Mantri Bhartiya Janaushadhi Kendra",
@@ -10024,27 +9457,6 @@ const en: LocalePack = {
         "Opening a new kendra needs an online application and PMBI’s approval. The pharmacist, the shop, the drug licence and the other statutory conditions have to be met. An initial approval does not start the shop at once.",
         "The special incentive and the general incentive do not arrive on their own. The set eligibility and documents are required. Do not pay an unknown agent. Apply only on the official portal.",
       ],
-    },
-    "pmjvk": {
-      "title": "Pradhan Mantri Jan Vikas Karyakram",
-      "ministry": "Ministry of Minority Affairs",
-      "summary": "A programme to build community assets for education, health and skills in areas with a substantial minority population. A family does not receive a separate cash instalment.",
-      "benefits": [
-        "A project such as a school building, a health centre or a skill centre."
-      ],
-      "eligibility": [
-        "A block or a town included in the programme."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://minorityaffairs.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "PMJVK"
     },
     "mplads": {
       "title": "Members of Parliament Local Area Development Scheme",
