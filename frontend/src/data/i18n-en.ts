@@ -7483,31 +7483,6 @@ const en: LocalePack = {
         "Do not share PRAN, login or OTP. Use only authorised portals or a registered PoP. Do not trust agents promising fixed high returns.",
       ],
     },
-    "nsap": {
-      "title": "National Social Assistance Programme",
-      "ministry": "Ministry of Rural Development",
-      "summary": "Central social assistance for older people, widows and persons with a disability. The central assistance is small and the state adds its own amount. See the monthly figure on the portal and in the state list.",
-      "benefits": [
-        "Components for old-age, widow and disability pensions.",
-        "A separate component is a lump-sum if the earning member of a family dies.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A person entered in the state list. Payment does not start only because a person has reached the age.",
-        "The below-poverty-line test, or the state’s current income test, can apply."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://nsap.nic.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "NSAP"
-    },
     "sahara-refund": {
       title: "Sahara Refund (CRCS-Sahara Refund Portal)",
       ministry: "Ministry of Cooperation",
@@ -8397,53 +8372,6 @@ const en: LocalePack = {
       ],
       "officialName": "ICDS"
     },
-    "national-creche": {
-      "title": "National Creche Scheme",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "Day care for young children of working mothers. A creche seat and any fee depend on the state and the organisation that runs it.",
-      "benefits": [
-        "Day care, supplementary nutrition and a pre-school activity.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A child of the notified age whose mother is working, subject to a seat at the centre."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "National Creche Scheme"
-    },
-    "swadhar-greh": {
-      "title": "Swadhar Greh",
-      "ministry": "Ministry of Women and Child Development",
-      "summary": "Shelter, food and rehabilitation for women in difficult circumstances. In many states this service now runs as Shakti Sadan. Ask the women’s department for the nearest home.",
-      "benefits": [
-        "Temporary shelter and counselling.",
-        "It is not a cash pension.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
-      ],
-      "eligibility": [
-        "A woman in distress from violence, a disaster or another serious difficulty, after the home’s check."
-      ],
-      "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
-      ],
-      "steps": [
-        "Open https://wcd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Swadhar Greh"
-    },
     "swachh-bharat": {
       "title": "Swachh Bharat Mission",
       "ministry": "Ministry of Jal Shakti · Ministry of Housing and Urban Affairs",
@@ -8637,27 +8565,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "PM-eBus Sewa"
-    },
-    "judiciary-infrastructure": {
-      "title": "Infrastructure facilities for the judiciary",
-      "ministry": "Ministry of Law and Justice",
-      "summary": "A central and state programme to build court halls, lawyers’ rooms and judicial housing. A case is not decided and compensation is not paid from this scheme.",
-      "benefits": [
-        "Physical capacity of the courts."
-      ],
-      "eligibility": [
-        "A project of the High Court and the state government. There is no personal application."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://doj.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "Judicial infrastructure"
     },
     "ddugjy": {
       "title": "Deendayal Upadhyaya Gram Jyoti Yojana",
@@ -9000,27 +8907,6 @@ const en: LocalePack = {
         "Do not pay an agent in the name of the scheme."
       ],
       "officialName": "KGBV"
-    },
-    "clean-energy-research": {
-      "title": "Clean Energy Research Initiative",
-      "ministry": "Ministry of Science and Technology",
-      "summary": "A science-ministry initiative for research projects on clean energy. The proposal comes from an institution. For a household solar subsidy, see PM Surya Ghar.",
-      "benefits": [
-        "A project grant for energy research."
-      ],
-      "eligibility": [
-        "A research institution. A home owner does not apply to this initiative."
-      ],
-      "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
-      ],
-      "steps": [
-        "Read the description at https://dst.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
-      ],
-      "officialName": "CERI"
     },
     "sukanya-samriddhi": {
       "title": "Sukanya Samriddhi Yojana",
