@@ -8527,110 +8527,872 @@ const en: LocalePack = {
     "amrit-bharat-station": {
       "title": "Amrit Bharat Station Scheme",
       "ministry": "Ministry of Railways",
-      "summary": "A scheme to redevelop selected railway stations. A passenger does not receive cash. A better station facility is the result of the project.",
+      "categoryLabel": "Housing",
+      "pill": "Central scheme",
+      "summary": "Amrit Bharat Station Scheme (December 2022) — phased redevelopment of selected railway stations. Target 1,340 stations; 261 completed by July 2026. No cash for passengers — facilities follow each station’s master plan. No personal application; use RailMadad for complaints/suggestions.",
       "benefits": [
-        "Passenger facilities and the station precinct at a selected station."
+        "Modern buildings/entrances, waiting halls, toilets and drinking water — as needed per station.",
+        "FOBs/air concourses, lifts-escalators-ramps, platform sheds, parking/multimodal links.",
+        "Digital information systems; One Station One Product kiosks where applicable."
       ],
       "eligibility": [
-        "The railway’s list of selected stations. There is no personal application."
+        "No personal passenger eligibility or cash application.",
+        "Only selected stations are in the scheme — not every station automatically.",
+        "Inclusion ≠ works finished. Other budgets can still fund upgrades elsewhere."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "No personal cash-application documents.",
+        "For RailMadad complaints, train/station details help.",
+        "Check station status from the latest railway zone/division notice."
       ],
       "steps": [
-        "Read the description at https://indianrailways.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Do not apply for cash/redevelopment money. To see if a station is included, check Railways/PIB/DRM or station admin.",
+        "Cleanliness, toilets, water, lifts etc.: https://railmadad.indianrailways.gov.in/",
+        "Inclusion does not mean all works are done — check the latest update."
       ],
-      "officialName": "Amrit Bharat Station Scheme"
+      "officialName": "Amrit Bharat Station Scheme",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Amrit Bharat Station Scheme, from December 2022, is the Ministry of Railways’ long-term station redevelopment programme. The aim is not just a fresh coat of paint — a master plan based on current condition, passenger volume, future needs and city links, then phased works.",
+            "Facilities differ by station. The scheme remains active in December 2026; the target is 1,340 stations."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "December 2022"
+            },
+            {
+              "label": "Ministry",
+              "value": "Ministry of Railways"
+            },
+            {
+              "label": "Target stations",
+              "value": "1,340"
+            },
+            {
+              "label": "Completed by July 2026",
+              "value": "261"
+            },
+            {
+              "label": "Benefit form",
+              "value": "Station facilities — not cash"
+            }
+          ]
+        },
+        {
+          "heading": "Main objectives",
+          "items": [
+            "Easier passenger movement; better buildings and entry–exit.",
+            "Improve waiting halls, toilets, seating and drinking water.",
+            "Platforms/FOBs; access via lifts, escalators and ramps.",
+            "Better links to both sides of the city; parking/transport integration.",
+            "OSOP kiosks; digital signage/information systems."
+          ]
+        },
+        {
+          "heading": "Facilities (per master plan)",
+          "items": [
+            "Modern building and entry–exit.",
+            "Waiting halls, seating, clean toilets, drinking water.",
+            "FOB/air concourse; lifts, escalators, ramps.",
+            "Platform surface/sheds; parking and multimodal integration.",
+            "Digital passenger information; One Station One Product kiosks where applicable."
+          ]
+        },
+        {
+          "heading": "Progress in 2026",
+          "paragraphs": [
+            "Ministry of Railways, July 2026: 1,340 stations envisaged for redevelopment; 261 completed; others at various stages. Inclusion, master plan, start of works and completion are different steps. Priority follows category, condition, footfall and budget."
+          ]
+        },
+        {
+          "heading": "Uttar Pradesh (examples)",
+          "paragraphs": [
+            "March 2026 ministry information listed some UP stations where development was reported complete, including: Ayodhya Dham Junction, Balrampur, Bareilly City, Bijnor, Gola Gokarannath, Gomti Nagar, Govindpuri, Hathras City, Izzatnagar, Mailani, Saharanpur Junction, Siddharth Nagar, Ujhani.",
+            "Not a full list — status can change. Gomti Nagar is among examples of improved facilities."
+          ]
+        },
+        {
+          "heading": "Every station / applications",
+          "paragraphs": [
+            "No — selected stations only. Other budgets/priorities can still fund upgrades. Passengers do not apply for cash; Railways selects stations. Use RailMadad for facility complaints/suggestions."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Indian Railways: https://indianrailways.gov.in/",
+            "Ministry of Railways: https://railway.gov.in/",
+            "RailMadad: https://railmadad.indianrailways.gov.in/",
+            "PIB: https://www.pib.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it running in 2026?",
+          "a": "Yes. Phased redevelopment of selected stations continues."
+        },
+        {
+          "q": "When did it start?",
+          "a": "December 2022, under the Ministry of Railways."
+        },
+        {
+          "q": "How many stations?",
+          "a": "Target 1,340. By July 2026, 261 were reported completed."
+        },
+        {
+          "q": "Do passengers get money?",
+          "a": "No. Benefits come as better buildings, waiting halls, toilets, water, lifts and similar facilities."
+        },
+        {
+          "q": "Same facilities at every included station?",
+          "a": "Not necessarily. The master plan follows need, footfall and resources."
+        },
+        {
+          "q": "Are UP stations included?",
+          "a": "Yes. Many are; examples include Ayodhya Dham, Gomti Nagar, Bareilly City, Saharanpur and others."
+        },
+        {
+          "q": "What is One Station One Product?",
+          "a": "Kiosks for local products — a market channel for artisans/producers. Not identical at every station."
+        },
+        {
+          "q": "Where to complain?",
+          "a": "RailMadad or official railway grievance channels — cleanliness, water, toilets, etc."
+        }
+      ],
+      "cautions": [
+        "Not passenger cash aid or a redevelopment-money application. Do not trust agent cash claims.",
+        "Included in the scheme ≠ all construction finished. Facilities differ by station.",
+        "Target 1,340; 261 completed by July 2026 — others are phased. UP list is examples only.",
+        "Facility complaints via RailMadad/railway channels; confirm latest status with the zone/division."
+      ]
     },
+
     "pm-ebus": {
       "title": "PM-eBus Sewa",
-      "ministry": "Ministry of Housing and Urban Affairs",
-      "summary": "Central support for electric bus services in cities. The benefit is the bus service, not a payment to a person’s bank account.",
+      "ministry": "Ministry of Housing and Urban Affairs (MoHUA)",
+      "categoryLabel": "Energy",
+      "pill": "Central scheme",
+      "summary": "PM-eBus Sewa (Cabinet, August 2023) — 10,000 electric buses in selected cities on PPP/GCC. Estimated cost ₹57,613 crore; central support about ₹20,000 crore. Citizens cannot apply personally for cash. Portal as of 13 October 2026: 115 cities, 26 states/UTs, 1,050+ buses deployed, operations in 28 cities.",
       "benefits": [
-        "Electric bus operations in selected cities."
+        "Electric bus service in selected cities — stronger public transport and cleaner urban mobility.",
+        "Operating support: 12 m ₹24/km, 9 m ₹22/km, 7 m ₹20/km — not passenger cash or free rides.",
+        "Depot civil works: 60% for general states, 90% for hill/NE/legislature UT capitals, 100% for UTs without legislature; BTM power infra 100%."
       ],
       "eligibility": [
-        "A city whose urban body is in the scheme."
+        "No individual citizen application — cities/states/transport authorities participate.",
+        "Generally cities with 3–40 lakh population (Census 2011); special provisions for some capitals.",
+        "Bus allotment (FAQ): 3–5 lakh → 50; 5–20 lakh → 100; 20–40 lakh → 150. Depot and power arrangements required."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "No citizen cash/bus application document list.",
+        "City/state project process via MoHUA portal and local authorities.",
+        "Passenger fares are set by the local transport authority."
       ],
       "steps": [
-        "Read the description at https://mohua.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Do not apply personally. Check city status with the municipality, city bus/transport authority or state transport department.",
+        "Official portal: https://pm-ebus-sewa.mohua.gov.in/ — city list, dashboard, FAQ.",
+        "No national free-travel rule; fares/local concessions follow city policy."
       ],
-      "officialName": "PM-eBus Sewa"
+      "officialName": "PM-eBus Sewa",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "PM-eBus Sewa was approved by the Union Cabinet in August 2023. Target: 10,000 electric buses in selected cities. Estimated total cost ₹57,613 crore; central assistance about ₹20,000 crore. Operations mainly via GCC/PPP.",
+            "Not only bus purchase — depots, power/charging and public-transport facilities. Citizens benefit through service, not bank cash or a personal bus-subsidy application."
+          ],
+          "table": [
+            {
+              "label": "Approval",
+              "value": "August 2023"
+            },
+            {
+              "label": "Ministry",
+              "value": "MoHUA"
+            },
+            {
+              "label": "Bus target",
+              "value": "10,000"
+            },
+            {
+              "label": "Est. cost / central support",
+              "value": "₹57,613 crore / ≈₹20,000 crore"
+            }
+          ]
+        },
+        {
+          "heading": "City bands and bus numbers",
+          "table": [
+            {
+              "label": "3–5 lakh population (2011)",
+              "value": "50 buses"
+            },
+            {
+              "label": "5–20 lakh",
+              "value": "100 buses"
+            },
+            {
+              "label": "20–40 lakh",
+              "value": "150 buses"
+            }
+          ],
+          "paragraphs": [
+            "Some state/UT capitals under 3 lakh (including hill/NE) may qualify under special rules. Actual deployment depends on need, state participation, depot/charging and the approved project."
+          ]
+        },
+        {
+          "heading": "Central assistance",
+          "table": [
+            {
+              "label": "Operating ₹/km (12 / 9 / 7 m)",
+              "value": "₹24 / ₹22 / ₹20"
+            },
+            {
+              "label": "Depot civil",
+              "value": "General 60% · hill/NE/legislature UT capital 90% · UT without legislature 100%"
+            },
+            {
+              "label": "BTM power infra",
+              "value": "100% central"
+            }
+          ],
+          "paragraphs": [
+            "Operating support follows authority–operator terms — not passenger cash or free travel."
+          ]
+        },
+        {
+          "heading": "2026 status (portal 13 October 2026)",
+          "table": [
+            {
+              "label": "Sanctioned buses / cities / states-UTs",
+              "value": "10,000 / 115 / 26"
+            },
+            {
+              "label": "Deployed buses / cities with operations",
+              "value": "1,050+ / 28"
+            },
+            {
+              "label": "Power infra / cities",
+              "value": "400 MVA+ / 97"
+            },
+            {
+              "label": "Depot civil / cities",
+              "value": "350 acres+ / 100"
+            }
+          ],
+          "paragraphs": [
+            "Portal also notes LoCQ for 9,832 buses and LoA for 5,958 buses in 86 cities. Sanctioned/tender/allotment differ from buses on the road — 10,000 sanctioned does not mean all are running by December 2026."
+          ]
+        },
+        {
+          "heading": "Timeline",
+          "paragraphs": [
+            "FAQ: full deployment by 31 March 2027. Depots and power must be ready. Operating support for 10 years; FAQ says support may run to March 2037 — to get the 10-year support, buses must be in operation by March 2027."
+          ]
+        },
+        {
+          "heading": "Benefits for passengers",
+          "items": [
+            "Better bus availability where deployed.",
+            "May help cut local air pollution/noise (overall impact also depends on electricity and batteries).",
+            "Better stops, digital ticketing, ITMS where applied.",
+            "Jobs possible in operations/maintenance/depot/charging — numbers depend on local hiring.",
+            "No national free travel; fares set by the city/authority."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Portal: https://pm-ebus-sewa.mohua.gov.in/",
+            "MoHUA: https://mohua.gov.in/",
+            "FAQ: https://pm-ebus-sewa.mohua.gov.in/faq/",
+            "Dashboard: https://pm-ebus-sewa.mohua.gov.in/dashboard/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it running in 2026?",
+          "a": "Yes. Deployment and operations are underway in selected cities."
+        },
+        {
+          "q": "Which ministry?",
+          "a": "Ministry of Housing and Urban Affairs (MoHUA)."
+        },
+        {
+          "q": "How many buses?",
+          "a": "Target of 10,000 electric buses in selected cities."
+        },
+        {
+          "q": "Are smaller cities included?",
+          "a": "Yes — eligible cities with 3–40 lakh population; special provisions for some capitals."
+        },
+        {
+          "q": "Is travel free?",
+          "a": "No. There is no general national free-travel provision. Fares are set by the city/authority."
+        },
+        {
+          "q": "Can individuals apply online?",
+          "a": "No. It is not a personal-benefit scheme. Cities and states join through the set process."
+        },
+        {
+          "q": "How much operating support?",
+          "a": "FAQ: 12 m ₹24/km, 9 m ₹22/km, 7 m ₹20/km."
+        },
+        {
+          "q": "By when full deployment?",
+          "a": "FAQ: 31 March 2027. Actual start depends on depot and power infrastructure."
+        }
+      ],
+      "cautions": [
+        "Not personal cash, free travel or a bus-subsidy application. Do not trust agents promising individual benefits.",
+        "10,000 sanctioned ≠ all buses already on the road. Deployed and operating figures differ.",
+        "₹/km support is for the authority–operator arrangement — not into passenger accounts.",
+        "Fares and local concessions follow city policy. Check the official portal for the latest status."
+      ]
     },
+
     "ddugjy": {
-      "title": "Deendayal Upadhyaya Gram Jyoti Yojana",
-      "ministry": "Ministry of Power",
-      "summary": "A scheme for village electricity lines, separating feeders and substations. The large phase of household connections ran under Saubhagya. A local discom looks at a remaining gap.",
+      "title": "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+      "ministry": "Ministry of Power · REC (nodal agency)",
+      "categoryLabel": "Energy",
+      "pill": "Closed scheme",
+      "summary": "DDUGJY, from December 2014, strengthened rural power networks, feeder separation, substations and village electrification. Closed on 31 March 2022 — not an open application scheme in December 2026. 18,374 villages electrified; 49,25,124 BPL households. Network upgrades now mainly under RDSS; new domestic connections go through the state DISCOM’s normal process.",
       "benefits": [
-        "A stronger rural electricity network."
+        "At the time: rural distribution expansion, agri/non-agri feeder separation, new/upgraded substations.",
+        "Electrification of inhabited unelectrified villages (government figure: 18,374).",
+        "House-to-house connections mainly under Saubhagya; DDUGJY is closed — no new applications under this name."
       ],
       "eligibility": [
-        "The unit of the project is a village and a feeder."
+        "No new DDUGJY eligibility/application — the scheme is closed.",
+        "New domestic connection: state DISCOM rules. Left-out homes may fall under RDSS-sanctioned works — ask the DISCOM.",
+        "Village electrified ≠ every house connected. Do not pay agents in DDUGJY’s name."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "DDUGJY application papers no longer apply.",
+        "Normal domestic connection: ID, address, mobile, ownership/use proof where needed, form, connection/security charges.",
+        "Confirm the final list and fees with the DISCOM."
       ],
       "steps": [
-        "Read the description at https://www.ddugjy.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Do not apply via a DDUGJY portal/agent — closed 31 March 2022.",
+        "For connection/line/transformer: subdivision office or DISCOM; keep receipt/complaint number.",
+        "UP: https://www.uppcl.org/ · https://www.upenergy.in/ — pay only through official channels."
       ],
-      "officialName": "DDUGJY"
+      "officialName": "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+      "sections": [
+        {
+          "heading": "What the scheme was (now closed)",
+          "paragraphs": [
+            "DDUGJY was the Ministry of Power’s December 2014 scheme for rural electrification and distribution strengthening. REC was nodal; states/DISCOMs implemented. RGGVY was folded into it.",
+            "Closed on 31 March 2022. Not an open new-application scheme in December 2026. Network work is mainly under RDSS; new connections follow the DISCOM process."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "December 2014"
+            },
+            {
+              "label": "Closed",
+              "value": "31 March 2022"
+            },
+            {
+              "label": "Ministry / nodal",
+              "value": "Ministry of Power / REC"
+            },
+            {
+              "label": "Villages electrified",
+              "value": "18,374"
+            },
+            {
+              "label": "BPL households electrified",
+              "value": "49,25,124"
+            }
+          ]
+        },
+        {
+          "heading": "Aims and works at the time",
+          "items": [
+            "Expand the distribution network; separate agri and non-agri feeders.",
+            "New substations; raise capacity of older substations/transformers; metering.",
+            "Line/transformer expansion; electrify inhabited unelectrified villages.",
+            "Declaring a village electrified did not mean every house had a connection — house connections were under Saubhagya."
+          ]
+        },
+        {
+          "heading": "DDUGJY · Saubhagya · RDSS",
+          "table": [
+            {
+              "label": "DDUGJY",
+              "value": "Village electrification + rural distribution network (closed 31 March 2022)"
+            },
+            {
+              "label": "Saubhagya",
+              "value": "Household connections for willing unelectrified homes (Oct 2017; target by 31 March 2019; closed 31 March 2022)"
+            },
+            {
+              "label": "RDSS",
+              "value": "From 2021: distribution modernisation, loss reduction, reliable supply; sanctioned left-out household works"
+            }
+          ],
+          "paragraphs": [
+            "Government figure for Saubhagya-period connections: about 2.86 crore homes. Both DDUGJY and Saubhagya were closed by 31 March 2022."
+          ]
+        },
+        {
+          "heading": "What runs now (RDSS)",
+          "paragraphs": [
+            "RDSS from 2021: network modernisation, equipment strengthening, feeder separation as needed, smart metering, loss reduction, DISCOM performance, and sanctioned projects for eligible left-out homes. Approvals follow state/DISCOM plans and DPRs — citizens do not get a direct central grant portal."
+          ]
+        },
+        {
+          "heading": "2026 figures (Lok Sabha 12 February 2026)",
+          "table": [
+            {
+              "label": "DDUGJY villages / BPL households",
+              "value": "18,374 / 49,25,124"
+            },
+            {
+              "label": "Saubhagya house connections",
+              "value": "≈2.86 crore"
+            },
+            {
+              "label": "RDSS sanctioned on-grid household works",
+              "value": "≈13.65 lakh homes · ≈₹6,521 crore"
+            },
+            {
+              "label": "Electrified under those works by Feb 2026",
+              "value": "≈2.93 lakh homes"
+            }
+          ],
+          "paragraphs": [
+            "13.65 lakh is sanctioned work; 2.93 lakh is electrified by that date — not the same milestone. Sanctioned works can include PVTG/ST/SC/remote-border eligible households where grid supply is feasible."
+          ]
+        },
+        {
+          "heading": "Uttar Pradesh",
+          "paragraphs": [
+            "Parliament information in December 2023: about ₹338.46 crore sanctioned under RDSS for 2,99,546 UP homes left out before Saubhagya. That was a then-sanction — not an open December 2026 application scheme. For connections/complaints use the local DISCOM/subdivision."
+          ]
+        },
+        {
+          "heading": "How to get a new connection",
+          "items": [
+            "Ask the DISCOM/subdivision for the domestic connection process; submit ID and address papers.",
+            "If there is no line/transformer, ask about network extension; keep the receipt.",
+            "If a pre-existing home was left out of Saubhagya, ask whether it is in RDSS-sanctioned left-out works.",
+            "New homes follow the normal connection process; special support for older left-out homes may differ."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Ministry of Power: https://powermin.gov.in/",
+            "REC: https://recindia.nic.in/",
+            "UPPCL: https://www.uppcl.org/",
+            "UP Energy: https://www.upenergy.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it running in 2026?",
+          "a": "No. It closed on 31 March 2022. Calling it active in December 2026 is incorrect."
+        },
+        {
+          "q": "Which ministry ran it?",
+          "a": "Ministry of Power; nodal agency REC."
+        },
+        {
+          "q": "What was the main aim?",
+          "a": "Strengthen rural distribution, separate feeders, raise substation capacity and electrify inhabited unelectrified villages."
+        },
+        {
+          "q": "How many villages were electrified?",
+          "a": "18,374 as per government figures."
+        },
+        {
+          "q": "New connection under DDUGJY now?",
+          "a": "No new application under this name. Use the state DISCOM’s normal domestic connection process."
+        },
+        {
+          "q": "What scheme after DDUGJY?",
+          "a": "RDSS is the main distribution reform programme. Sanctioned household electrification works may apply; there is no direct personal central application."
+        },
+        {
+          "q": "Can everyone apply directly under RDSS?",
+          "a": "No. Projects follow state/DISCOM plans. New connections go through the DISCOM process."
+        }
+      ],
+      "cautions": [
+        "Closed on 31 March 2022 — do not apply or pay agents in DDUGJY’s name.",
+        "Village electrified ≠ every house connected. RDSS sanctioned homes and actually electrified homes are different figures.",
+        "Connections/complaints only via official DISCOM channels; in UP use uppcl.org / upenergy.in.",
+        "Saubhagya was also closed by 31 March 2022. Do not treat the December 2023 UP sanction as an open 2026 scheme."
+      ]
     },
+
     "namami-gange": {
       "title": "Namami Gange",
-      "ministry": "Ministry of Jal Shakti",
-      "summary": "An integrated programme to reduce pollution in the Ganga and its tributaries. Sewers, ghats and industrial monitoring are part of it. There is no personal cash benefit.",
+      "ministry": "Ministry of Jal Shakti · National Mission for Clean Ganga (NMCG)",
+      "categoryLabel": "Energy",
+      "pill": "Central mission",
+      "summary": "Namami Gange (approved June 2014; implementation from 2014-15) — Ganga pollution control, STPs/sewers, industrial monitoring, ghats and biodiversity. Not a personal cash scheme. As of August 2026: 527 projects sanctioned (₹43,266 crore), 368 completed; about 4,340 MLD capacity. Mission-II ended 31 March 2026; Mission-III approval pending — interim extension to 31 March 2027.",
       "benefits": [
-        "Urban sewage treatment and projects along the river."
+        "More urban STP, sewer and pumping capacity for sewage treatment.",
+        "Ghat/bank development, industrial effluent monitoring, afforestation, Ganga Gram sanitation.",
+        "Biodiversity (including dolphins) and public awareness — collective public benefits, not cash DBT."
       ],
       "eligibility": [
-        "A town and a stretch of river included in the programme."
+        "No personal application or bank-cash eligibility for citizens.",
+        "Projects run through states, urban local bodies and implementing agencies.",
+        "Public role: do not dump waste, join drives, report pollution — not an application form."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "Not a personal cash application — no citizen document list.",
+        "For complaints, location, drain/source details and photo/video help.",
+        "Ask NMCG/ULB/SPMG for project status."
       ],
       "steps": [
-        "Read the description at https://nmcg.nic.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Information: https://nmcg.nic.in/ — projects and meeting notes.",
+        "Pollution complaints: ULB, state pollution control board, district administration, SPMG or NMCG channels.",
+        "Confirm Mission-III/tenure from the latest Jal Shakti or NMCG notification."
       ],
-      "officialName": "Namami Gange"
+      "officialName": "Namami Gange Programme",
+      "sections": [
+        {
+          "heading": "What the programme is",
+          "paragraphs": [
+            "Namami Gange is an integrated river conservation programme. Approved in June 2014 to reduce pollution, conserve and rejuvenate the national river Ganga; implementation from 2014-15. Run by NMCG under the Ministry of Jal Shakti.",
+            "Initial budget provision ₹20,000 crore; later additional sanctions for projects. Surface cleaning alone is not enough — untreated sewage and industrial waste must be stopped."
+          ],
+          "table": [
+            {
+              "label": "Approval / start",
+              "value": "June 2014 / 2014-15"
+            },
+            {
+              "label": "Agency",
+              "value": "NMCG (Jal Shakti)"
+            },
+            {
+              "label": "Initial budget provision",
+              "value": "₹20,000 crore"
+            },
+            {
+              "label": "Benefit form",
+              "value": "Public projects — not cash DBT"
+            }
+          ]
+        },
+        {
+          "heading": "Main objectives",
+          "items": [
+            "Reduce pollution in the Ganga and its tributaries.",
+            "Release sewage only after treatment; monitor industrial effluent.",
+            "Develop ghats/banks; protect biodiversity and aquatic life.",
+            "Afforestation along banks; Ganga Gram sanitation; public participation."
+          ]
+        },
+        {
+          "heading": "Main work areas",
+          "items": [
+            "STPs, sewer networks, pumping; biological/local treatment where needed.",
+            "Ghat repair, lighting, sanitation facilities.",
+            "Industrial monitoring — CPCB and state pollution control boards.",
+            "Dolphin/turtle/fish habitats; plantation; Ganga Gram waste management.",
+            "Awareness, cleanliness drives, community participation."
+          ]
+        },
+        {
+          "heading": "Progress (August 2026)",
+          "paragraphs": [
+            "At the 20th Empowered Task Force meeting in October 2026, Jal Shakti reported status up to August 2026. Sanctioned versus completed and effective operation differ — do not treat STP counts as full water-quality proof."
+          ],
+          "table": [
+            {
+              "label": "Sanctioned projects / cost",
+              "value": "527 / ₹43,266 crore"
+            },
+            {
+              "label": "Completed projects",
+              "value": "368"
+            },
+            {
+              "label": "Sanctioned sewage projects",
+              "value": "219"
+            },
+            {
+              "label": "Proposed treatment capacity",
+              "value": "6,603 MLD"
+            },
+            {
+              "label": "Completed sewage projects",
+              "value": "147"
+            },
+            {
+              "label": "Created capacity / sewers",
+              "value": "≈4,340 MLD / ≈4,615 km"
+            }
+          ]
+        },
+        {
+          "heading": "Is the Ganga fully clean?",
+          "paragraphs": [
+            "No. Capacity has grown and some stretches improved; quality still varies by place, season and sources. Government information in August 2026 (based on CPCB’s 2025 polluted stretches report): Uttarakhand’s Haridwar–Sultanpur stretch was not listed as polluted in the 2025 report; UP saw partial improvement but Bijnor–Tarighat remained polluted; parts of Bihar also remained affected."
+          ]
+        },
+        {
+          "heading": "Mission tenure in 2026",
+          "paragraphs": [
+            "Phase-I ran to March 2021; Mission-II to March 2026. Mission-II ended on 31 March 2026. NMCG’s 74th Executive Committee on 30 September 2026: after EFC for Mission-III a Cabinet note was being prepared; final approval pending; interim extension to 31 March 2027 — within Mission-II’s approved framework/financial ceiling meanwhile.",
+            "Calling the programme active in December 2026 is fair; saying Mission-III is fully finally approved is not — check the latest notification."
+          ]
+        },
+        {
+          "heading": "Who benefits / public role",
+          "paragraphs": [
+            "Collective benefits: better sewage management, ghat facilities, environment, possible tourism/livelihoods. No monthly cash to households."
+          ],
+          "items": [
+            "Do not dump plastic/puja waste at ghats; use designated collection points.",
+            "Join local drives; report drains/industrial discharge to the ULB or pollution board."
+          ]
+        },
+        {
+          "heading": "Information and complaints",
+          "items": [
+            "NMCG: https://nmcg.nic.in/",
+            "Complaints: ULB, state pollution control board, district administration, SPMG, NMCG contacts.",
+            "Keep location, source details and photo/video."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "NMCG: https://nmcg.nic.in/",
+            "Jal Shakti (DoWR): https://jalshakti-dowr.gov.in/",
+            "CPCB: https://cpcb.nic.in/",
+            "Programme page: https://nmcg.nic.in/NamamiGanga.aspx"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it running in December 2026?",
+          "a": "Yes. Per the September 2026 NMCG meeting, interim extension runs to 31 March 2027 while Mission-III final approval is pending."
+        },
+        {
+          "q": "Which ministry?",
+          "a": "Ministry of Jal Shakti; implemented by NMCG."
+        },
+        {
+          "q": "Can citizens apply online for cash?",
+          "a": "No. It is not a personal cash or scholarship scheme. Projects run via cities, states and agencies."
+        },
+        {
+          "q": "What is the main work?",
+          "a": "STPs and sewer networks are central; also industrial monitoring, ghats, plantation and biodiversity."
+        },
+        {
+          "q": "How many projects completed?",
+          "a": "As of August 2026 government figures, 368 of 527 sanctioned projects were completed."
+        },
+        {
+          "q": "Is the Ganga fully pollution-free?",
+          "a": "No. Some stretches improved; many parts including in UP/Bihar still face pollution. Monitoring continues."
+        },
+        {
+          "q": "Is there financial assistance to people?",
+          "a": "Not a scheme that pays citizens directly — it funds public conservation and treatment projects."
+        },
+        {
+          "q": "Where is official information?",
+          "a": "https://nmcg.nic.in/ and the Jal Shakti ministry website."
+        }
+      ],
+      "cautions": [
+        "Not personal cash aid or monthly payments. Do not trust agent cash claims.",
+        "Mission-II ended March 2026; Mission-III final approval pending — interim to March 2027. Do not treat the old term as a new full approval.",
+        "Sanctioned/completed STP counts do not mean the river is fully clean. Operation and water quality are separate checks.",
+        "Report pollution to the ULB/pollution board/NMCG; keep location and evidence."
+      ]
     },
+
     "pmkvy": {
       "title": "Pradhan Mantri Kaushal Vikas Yojana",
-      "ministry": "Ministry of Skill Development and Entrepreneurship",
-      "summary": "A scheme of short skill courses and recognition of prior learning. Training is at an authorised centre. The certificate is of a skill, not a promise of a job.",
+      "ministry": "Ministry of Skill Development and Entrepreneurship (MSDE) · NSDC",
+      "categoryLabel": "Employment",
+      "pill": "Central scheme",
+      "summary": "PMKVY 4.0 — industry-linked skill training, RPL and special projects; a recognised certificate after successful assessment. Fees free in authorised batches; no job guarantee. Age: STT/special 15–45, RPL 18–59. About 1.64 crore trained/oriented by 8 March 2026; by June 2026, 600+ new-tech courses and about 5.44 lakh candidates.",
       "benefits": [
-        "Training or an assessment in a notified trade.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Short-term training (typically 300–600 hours), RPL certification and special projects.",
+        "In authorised batches, training/assessment/certification without candidate fee; uniform/induction kit and materials where prescribed.",
+        "Conveyance/boarding for eligible women/PwD as rules allow; assistive devices up to ₹5,000 for eligible PwD; one-year accident cover provision for certified candidates."
       ],
       "eligibility": [
-        "The age and education condition of the training provider and the batch."
+        "Indian citizen; Aadhaar-based e-KYC/mobile OTP where required; academic eligibility for the job role.",
+        "STT and Special Projects: generally 15–45 years. RPL: 18–59 plus relevant experience/skill.",
+        "Women, SC/ST, PwD and disadvantaged groups may get special projects/extra support. A private general course is not automatically PMKVY."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Aadhaar/valid ID; Aadhaar-linked mobile for e-KYC.",
+        "Education certificate; residence where the course asks; passport photo.",
+        "Bank details where DBT/payment applies; caste/disability certificate for category claims; experience proof for RPL."
       ],
       "steps": [
-        "Open https://www.skillindia.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Register at https://www.skillindiadigital.gov.in/; find your sector and nearby Skill Centre.",
+        "Check age/eligibility/batch seats; enrol; confirm timetable and facilities with the centre.",
+        "After certification, you may see job/apprenticeship leads on Skill India Digital — placement is not guaranteed."
       ],
-      "officialName": "PMKVY"
+      "officialName": "Pradhan Mantri Kaushal Vikas Yojana",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "PMKVY has run since 2015 under MSDE, with NSDC supporting delivery. The aim is practical skills aligned to NSQF and industry needs — for jobs, apprenticeship or self-employment. In December 2026 the active phase is PMKVY 4.0: demand-driven and technology-enabled.",
+            "A certificate alone is not the goal — real work skills matter. A private institute’s ordinary course is not automatically free PMKVY training."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "2015"
+            },
+            {
+              "label": "Current phase",
+              "value": "PMKVY 4.0"
+            },
+            {
+              "label": "Ministry",
+              "value": "MSDE · NSDC support"
+            },
+            {
+              "label": "Portal",
+              "value": "skillindiadigital.gov.in"
+            },
+            {
+              "label": "Jobs",
+              "value": "No guarantee — raise employability"
+            }
+          ]
+        },
+        {
+          "heading": "Training modes",
+          "items": [
+            "STT: new skills; typical courses 300–600 hours; longer for some roles; OJT possible.",
+            "RPL: assess existing skills/experience and certify; bridge training if needed.",
+            "Special Projects: disadvantaged/remote/future-tech; residential or non-residential possible."
+          ]
+        },
+        {
+          "heading": "Age and eligibility",
+          "table": [
+            {
+              "label": "STT",
+              "value": "15–45 years"
+            },
+            {
+              "label": "Special Projects",
+              "value": "15–45 years"
+            },
+            {
+              "label": "RPL",
+              "value": "18–59 years"
+            }
+          ],
+          "paragraphs": [
+            "Citizenship, e-KYC where needed, job-role academics and batch conditions. Specific courses may add age or experience rules."
+          ]
+        },
+        {
+          "heading": "Course areas (examples)",
+          "paragraphs": [
+            "IT/digital, AI/ML, electronics, healthcare, construction, auto/EV, drones, solar, robotics, cyber security, semiconductors/manufacturing, etc. Not every centre runs every course — check approved batches and local demand.",
+            "By June 2026 the government reported 600+ new-age/future-tech courses and about 5.44 lakh candidates trained/oriented in those areas."
+          ]
+        },
+        {
+          "heading": "Facilities and free training",
+          "paragraphs": [
+            "Eligible authorised batches: no candidate fee for training/assessment/certification. Uniform, kit and materials where set. Conveyance for women/PwD; boarding/meals for special groups/areas where allowed. Assistive devices up to ₹5,000 for eligible PwD. One-year accident cover provision for certified candidates.",
+            "Many supports are not cash to every trainee — often paid to the training provider/service agency. Ask your batch before joining."
+          ]
+        },
+        {
+          "heading": "After training — jobs?",
+          "paragraphs": [
+            "In PMKVY 4.0 training and jobs are separate. After the certificate, candidates pursue jobs, apprenticeship or self-employment. Skill India Digital and job/apprenticeship melas may help — hiring is not guaranteed. July 2026 impact figures: surveyed STT respondents’ combined employment/self-employment rose from 26.6% before training to 45.4% after — survey respondents, not a promise for every enrollee."
+          ]
+        },
+        {
+          "heading": "Apply via Skill India Digital",
+          "items": [
+            "Open https://www.skillindiadigital.gov.in/; create a profile via Register.",
+            "Pick a sector; use Skill Centre to find nearby centres/batches.",
+            "Check eligibility/documents; enrol; confirm start date and attendance rules with the centre."
+          ]
+        },
+        {
+          "heading": "2026 figures",
+          "paragraphs": [
+            "By 8 March 2026 about 1.64 crore candidates were trained/oriented across all phases (Parliament information). From FY 2022-23 to 2026-27 a total of ₹2,392.37 crore was released for implementation (August 2026). Delivery is demand-based — availability follows approved proposals."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "MSDE: https://www.msde.gov.in/",
+            "Skill India Digital Hub: https://www.skillindiadigital.gov.in/",
+            "NSDC: https://www.nsdcindia.org/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it running in 2026?",
+          "a": "Yes. In December 2026 the current version is PMKVY 4.0; August 2026 also covered FY 2026-27 implementation."
+        },
+        {
+          "q": "What is the age limit?",
+          "a": "STT/special projects: generally 15–45. RPL: 18–59. Job roles may add further conditions."
+        },
+        {
+          "q": "Is training free?",
+          "a": "Yes — for eligible candidates in approved authorised batches, training, assessment and certification are free under the set norms."
+        },
+        {
+          "q": "Which courses?",
+          "a": "IT, healthcare, construction, auto, AI, drones, robotics, cyber, solar and more — depending on centre and batch availability."
+        },
+        {
+          "q": "Is a job certain?",
+          "a": "No. The aim is skills and employability; help finding opportunities is possible, hiring is not guaranteed."
+        },
+        {
+          "q": "I already know the work?",
+          "a": "RPL can assess and certify existing skills if experience and job-role eligibility are met."
+        },
+        {
+          "q": "Where to apply?",
+          "a": "Find courses and centres at https://www.skillindiadigital.gov.in/."
+        },
+        {
+          "q": "A centre in every city?",
+          "a": "Not necessarily. Availability depends on local demand, approved targets and centre recognition."
+        }
+      ],
+      "cautions": [
+        "No job or fixed cash guarantee. A private general course is not automatically free PMKVY — confirm an authorised batch.",
+        "Conveyance/boarding/₹5,000 assistive support apply only to eligible groups under the rules — not cash to every trainee.",
+        "Impact-evaluation percentages are for surveyed respondents — not a job promise for every trainee.",
+        "Seeing a course on the portal does not mean seats are open. Do not pay agents; check SIDH/authorised centres."
+      ]
     },
+
     "pm-internship": {
       "title": "Prime Minister Internship Scheme",
       "ministry": "Ministry of Corporate Affairs",
