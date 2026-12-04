@@ -8840,51 +8840,372 @@ const en: LocalePack = {
 
     "startup-india": {
       "title": "Startup India",
-      "ministry": "Department for Promotion of Industry and Internal Trade",
-      "summary": "Recognition for a new venture, notified tax and compliance relief, and a chance in public procurement. Recognition is not itself a grant.",
+      "ministry": "Ministry of Commerce and Industry · DPIIT",
+      "categoryLabel": "Employment",
+      "pill": "Central initiative",
+      "summary": "Startup India (16 January 2016) — DPIIT recognition, regulatory facilitation, procurement/IPR support and paths to tax/funding where eligible. Recognition is not a grant. February 2026 G.S.R. 108(E): general ₹200 crore / 10 years; Deep Tech ₹300 crore / 20 years; cooperatives eligible. Fund of Funds 2.0 is a ₹10,000 crore corpus — not direct cash into a startup account.",
       "benefits": [
-        "DPIIT recognition.",
-        "The notified tax relief and the path to a fund of funds, under separate rules.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "DPIIT Startup Recognition — identity for government programmes; not cash by itself.",
+        "Where eligible, Section 80-IAC tax deduction (separate certification); possible experience/turnover relaxations in some tenders.",
+        "IPR support, self-certification under some labour/environment laws (with conditions), mentorship/networking; investment access via FFS/AIFs."
       ],
       "eligibility": [
-        "A private company, a partnership or an LLP that meets the published tests of turnover, age and innovation."
+        "Private Limited, registered partnership, LLP, multi-state cooperative or cooperative under state/UT law — not sole proprietorship.",
+        "General: within 10 years of incorporation/registration; turnover ≤ ₹200 crore in any FY. Deep Tech: 20 years / ≤ ₹300 crore.",
+        "Innovation/improvement plus potential for jobs or wealth creation; splitting an existing business is generally not recognised. A plain shop or traditional trading alone is not enough."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Incorporation/registration certificate; entity PAN.",
+        "Director/partner/authorised representative details; authorisation letter where needed.",
+        "Business/innovation description; website/pitch deck/video/PoC if asked; Deep Tech may need extra technical/R&D proof."
       ],
       "steps": [
-        "Open https://www.startupindia.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Register in an eligible legal form. Apply for DPIIT Recognition on https://www.startupindia.gov.in/ or NSWS.",
+        "Fill company details, innovation/model, upload documents; submit; track status; download the certificate on approval.",
+        "Tax and funding need separate processes. Do not trust agents who guarantee grants against a certificate."
       ],
-      "officialName": "Startup India"
+      "officialName": "Startup India",
+      "sections": [
+        {
+          "heading": "What the initiative is",
+          "paragraphs": [
+            "Startup India began on 16 January 2016, run by DPIIT under the Ministry of Commerce and Industry. The aim is an environment for innovation, jobs and growth. Starting a new business alone is not enough — the legal form and innovation/improvement/scale conditions must be met."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "16 January 2016"
+            },
+            {
+              "label": "Department",
+              "value": "DPIIT"
+            },
+            {
+              "label": "2026 amendment",
+              "value": "G.S.R. 108(E) · 4 February 2026"
+            },
+            {
+              "label": "What recognition means",
+              "value": "Identity — not an automatic grant/investment"
+            }
+          ]
+        },
+        {
+          "heading": "2026 eligibility changes",
+          "paragraphs": [
+            "Notification of 4 February 2026 raised the general turnover cap, created a Deep Tech category and included cooperatives. The ₹200/₹300 crore caps are recognition rules — not automatic tax relief or grants."
+          ],
+          "table": [
+            {
+              "label": "Basis",
+              "value": "General | Deep Tech"
+            },
+            {
+              "label": "Max age for recognition",
+              "value": "10 years | 20 years"
+            },
+            {
+              "label": "Turnover cap",
+              "value": "₹200 crore | ₹300 crore"
+            },
+            {
+              "label": "Innovation + legal form",
+              "value": "Applies to both"
+            }
+          ]
+        },
+        {
+          "heading": "Who is eligible",
+          "items": [
+            "Private Limited, registered partnership, LLP, multi-state cooperative, state/UT cooperative society.",
+            "Sole proprietorship is not listed.",
+            "Age and turnover caps (above); innovation or improvement; job/wealth-creation potential.",
+            "Splitting or rebranding an existing business is generally not accepted."
+          ]
+        },
+        {
+          "heading": "Main benefits (separate processes)",
+          "items": [
+            "DPIIT Recognition Certificate — a gateway to eligible programmes.",
+            "Section 80-IAC: up to 100% deduction on eligible profits for three consecutive years within the first 10 years — separate conditions/certification.",
+            "Possible prior-experience/turnover relaxations in some government tenders — quality and other conditions still apply.",
+            "IPR: facilitators, faster process, patent filing fee concessions where prescribed.",
+            "Self-certification under some labour/environment laws — compliance still required.",
+            "Mentorship, networking, investor connect."
+          ]
+        },
+        {
+          "heading": "Fund of Funds 2.0",
+          "paragraphs": [
+            "In 2026, Startup India Fund of Funds 2.0 was approved with a ₹10,000 crore corpus; SIDBI has an implementation role. Capital goes into selected AIFs that may invest in eligible startups. ₹10,000 crore is not a per-startup grant or direct bank credit."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "items": [
+            "Register an eligible legal entity (Pvt Ltd / LLP / partnership, etc.).",
+            "DPIIT Recognition form on startupindia.gov.in or NSWS.",
+            "Enter details, describe innovation/model, upload documents; submit; track; download certificate."
+          ]
+        },
+        {
+          "heading": "Startup vs ordinary business",
+          "paragraphs": [
+            "Not every new business is a DPIIT startup. A grocery shop or traditional trade is not recognised merely for being new — innovation, improvement and scale potential matter."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Startup India: https://www.startupindia.gov.in/",
+            "DPIIT: https://dpiit.gov.in/",
+            "NSWS: https://www.nsws.gov.in/",
+            "SIDBI: https://www.sidbi.in/",
+            "Income Tax: https://www.incometax.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is Startup India active in 2026?",
+          "a": "Yes. DPIIT also amended recognition rules in 2026."
+        },
+        {
+          "q": "Can any new business apply?",
+          "a": "No. It needs an eligible legal form plus innovation/improvement/scale and other notification conditions."
+        },
+        {
+          "q": "What is the turnover cap?",
+          "a": "Per February 2026: general ₹200 crore; Deep Tech ₹300 crore — recognition caps, not automatic benefits."
+        },
+        {
+          "q": "Deep Tech recognition period?",
+          "a": "If conditions are met, up to 20 years from incorporation/registration."
+        },
+        {
+          "q": "Three years tax-free automatically?",
+          "a": "No. Section 80-IAC needs separate conditions and certification; DPIIT recognition alone is not enough."
+        },
+        {
+          "q": "Is an agent or fee required?",
+          "a": "Use the official portal process. Paying an agent for a guaranteed certificate or grant is not required."
+        },
+        {
+          "q": "Sole proprietorship?",
+          "a": "No. It is not in the notified list of legal entities."
+        }
+      ],
+      "cautions": [
+        "DPIIT recognition is not a cash grant or guaranteed investment. Tax, funding and procurement benefits have separate rules.",
+        "₹200/₹300 crore and the ₹10,000 crore corpus are caps/corpus — not automatic payouts to every recognised firm.",
+        "Sole proprietorship is ineligible. Splitting an existing business is generally not accepted.",
+        "Do not trust agents who guarantee grants. Check the latest notification on the official portal."
+      ]
     },
+
     "eklavya-school": {
       "title": "Eklavya Model Residential School",
-      "ministry": "Ministry of Tribal Affairs",
-      "summary": "A residential school for Scheduled Tribe children in blocks where the tribal population meets the notified norm. Admission depends on the state’s merit list and on a seat.",
+      "ministry": "Ministry of Tribal Affairs · NESTS",
+      "categoryLabel": "Education",
+      "pill": "Central scheme",
+      "summary": "EMRS (1997–98; expanded 2018–19) — residential Classes 6–12 for ST children. Run by NESTS / state EMRS societies. Class 6 entry via EMRSST merit; for 2026–27 age 10–13 as on 31 March 2026. August 2026: 728 sanctioned, 508 functional; 1,56,593 enrolled in 2025–26. Not a cash scheme.",
       "benefits": [
-        "Residence, schooling and other facilities according to the school’s arrangement.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Residential schooling for Classes 6–12 (as approved); separate hostels for boys and girls, meals.",
+        "Library, science/computer labs, sports, cultural activities and skill training where available.",
+        "Local language and culture valued; academic aim aligned with Jawahar Navodaya standards."
       ],
       "eligibility": [
-        "A Scheduled Tribe child, according to the class and the school’s catchment."
+        "Primarily Scheduled Tribe; 2026–27 also seats for PVTG, DNT/NT/SNT and special-circumstance categories.",
+        "Class 6 (2026–27): age 10–13 as on 31 March 2026; Class 5 pass or alternate provision in guidelines; domicile/residence proof.",
+        "PwD candidates may get up to two years age relaxation from the state society. General category is not automatically eligible."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Birth certificate; Aadhaar (lack of Aadhaar must not deny admission — school can help enrol).",
+        "Residence/domicile; ST or relevant category certificate; previous marksheet/report card.",
+        "TC where required (take it only after confirmation); disability/parent service certificate where applicable."
       ],
       "steps": [
-        "Open https://tribal.nic.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Read the admission notice from NESTS or the state EMRS society — eligibility, dates, seats.",
+        "Apply online/offline; for 2026–27 give five school preferences; sit EMRSST; follow merit list and document verification.",
+        "As of December 2026 the main 2026–27 dates have passed — watch vacant-seat or next-session notices. https://www.nests.tribal.gov.in/"
       ],
-      "officialName": "EMRS"
+      "officialName": "Eklavya Model Residential School",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Eklavya Model Residential Schools began in 1997–98 and were expanded in 2018–19 to set up more schools in notified tribal-majority blocks. The aim is quality residential education for ST children while staying linked to their social and cultural setting.",
+            "NESTS under the Ministry of Tribal Affairs handles establishment, planning, monitoring and guidance; state/UT EMRS societies run schools locally. The academic goal is Navodaya-comparable, with importance to local language, art and tradition."
+          ],
+          "table": [
+            {
+              "label": "Launch / expansion",
+              "value": "1997–98 / 2018–19"
+            },
+            {
+              "label": "Run by",
+              "value": "NESTS · state EMRS societies"
+            },
+            {
+              "label": "Classes",
+              "value": "6 to 12 (as approved)"
+            },
+            {
+              "label": "Main entry",
+              "value": "Class 6 · EMRSST merit"
+            },
+            {
+              "label": "Sanctioned target",
+              "value": "728 schools · ≈3.5 lakh students"
+            },
+            {
+              "label": "Parliament Aug 2026",
+              "value": "508 functional; 1,56,593 enrolled in 2025–26"
+            }
+          ]
+        },
+        {
+          "heading": "Where schools are set up",
+          "paragraphs": [
+            "In notified blocks with more than 50% ST population and at least 20,000 tribal persons as per the 2011 Census. An EMRS in every village or district is not required — sanction follows block norms and government decisions."
+          ]
+        },
+        {
+          "heading": "Facilities",
+          "paragraphs": [
+            "Residential setup: schooling, hostel (separate), meals, library, science/computer labs, sports, cultural activities and skill training — as per approved structure and resources. Levels differ by school; confirm locally."
+          ]
+        },
+        {
+          "heading": "Eligibility (Class 6 · 2026–27)",
+          "items": [
+            "In the state’s notified reservation/eligibility category; residence or domicile proof.",
+            "Age at least 10 and at most 13 as on 31 March 2026.",
+            "Passed Class 5 or meets the guidelines’ alternate provision.",
+            "Appear in EMRSST and make the merit list. PwD: up to two years upper-age relaxation may apply.",
+            "Main focus ST; PVTG, DNT/NT/SNT and special circumstances as per the notice."
+          ]
+        },
+        {
+          "heading": "Reservation (60 seats · 2026–27)",
+          "paragraphs": [
+            "Per NESTS 2026–27 guidelines for 60 approved Class 6 seats. Do not use older tables as current rules."
+          ],
+          "table": [
+            {
+              "label": "ST (80%)",
+              "value": "48"
+            },
+            {
+              "label": "PVTG (5%)",
+              "value": "3"
+            },
+            {
+              "label": "DNT/NT/SNT (5%)",
+              "value": "3"
+            },
+            {
+              "label": "Special circumstances (7%)",
+              "value": "4"
+            },
+            {
+              "label": "Land-donor category (3%)",
+              "value": "2"
+            },
+            {
+              "label": "Benchmark disability",
+              "value": "5% = 3 seats (adjusted within categories)"
+            }
+          ]
+        },
+        {
+          "heading": "Selection test (EMRSST)",
+          "paragraphs": [
+            "Application alone is not enough. About two hours; Class 5 level; Hindi/English/regional/bilingual possible. Extra 30 minutes for PwD. Merit list then document verification."
+          ],
+          "table": [
+            {
+              "label": "Mental ability",
+              "value": "50 questions · 50 marks"
+            },
+            {
+              "label": "Arithmetic",
+              "value": "25 questions · 25 marks"
+            },
+            {
+              "label": "Language",
+              "value": "25 questions · 25 marks"
+            },
+            {
+              "label": "Total",
+              "value": "100 questions · 100 marks"
+            }
+          ]
+        },
+        {
+          "heading": "2026–27 timetable (now past)",
+          "paragraphs": [
+            "Scheduled: state notice by 23 December 2025; applications 26 December 2025–25 January 2026; exam 15 February 2026; first merit 28 February; admission deadline 10 March; second list 15 March; third 31 March; session start 1 April 2026.",
+            "For December 2026 readers: those main dates have passed. Societies may issue vacant-seat notices. Next session will have a new calendar."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "items": [
+            "Official admission notice (NESTS / state EMRS society).",
+            "Online or offline form; correct name, DOB, residence, category.",
+            "Five school preferences (2026–27); allotment by merit and seats.",
+            "Admit card → exam → merit list → original document verification.",
+            "Do not rush a TC from the old school before admission is confirmed."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Ministry of Tribal Affairs: https://tribal.nic.in/",
+            "NESTS: https://www.nests.tribal.gov.in/",
+            "EMRS page: https://tribal.nic.in/EMRS.aspx"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the scheme still running?",
+          "a": "Yes, under MoTA. Parliament was told in August 2026 that 508 schools were functional."
+        },
+        {
+          "q": "From which class is entry?",
+          "a": "Main entry is Class 6. Schools teach Classes 6–12. Lateral entry notices may appear for vacant seats."
+        },
+        {
+          "q": "Is residential schooling free?",
+          "a": "Approved schooling, hostel, meals and related facilities come through the school. It is not a cash scheme. Confirm extras with the school."
+        },
+        {
+          "q": "Can general-category children join?",
+          "a": "The main aim is ST education. 2026–27 has some special categories. General category is not automatically eligible — the notice’s category and rules must be met."
+        },
+        {
+          "q": "Is an entrance test required?",
+          "a": "Yes. Class 6 needs EMRSST and a place on the merit list."
+        },
+        {
+          "q": "Admission without Aadhaar?",
+          "a": "Lack of Aadhaar should not deny admission. The school can help with Aadhaar enrolment."
+        },
+        {
+          "q": "Is there an EMRS in every district?",
+          "a": "No. Sanction follows tribal-population and block-level norms."
+        }
+      ],
+      "cautions": [
+        "Not cash aid — residential education facilities. Do not pay agents for admission.",
+        "2026–27 reservation/timetable differ from older years; main dates are past by December 2026 — check vacant-seat or next-session notices.",
+        "An ST certificate alone is not enough — age, residence, category, test and seats also matter. Facilities vary by school.",
+        "Do not take a TC before admission is confirmed. Rules can change with new notices."
+      ]
     },
+
     "kgbv": {
       "title": "Kasturba Gandhi Balika Vidyalaya",
       "ministry": "Ministry of Education · Department of School Education & Literacy (Samagra Shiksha)",
