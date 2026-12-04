@@ -17,6 +17,7 @@ export type Copy = {
   installAction: string;
   installLater: string;
   homeTitle: string;
+  homeLead: string;
   selectedLabel: string;
   currentEvents: {
     heading: string;
@@ -146,9 +147,9 @@ export type Copy = {
 
 const hi: Copy = {
   tagline: "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें",
-  metaTitle: "सरकारी योजनाएँ – पात्रता, लाभ और आवेदन कैसे करें",
+  metaTitle: "सरकारी योजनाएँ, नवीनतम समाचार और महत्वपूर्ण अपडेट 2026 | केंद्र और राज्य सरकार | AlertBrief",
   metaDescription:
-    "केंद्र और राज्य सरकार की योजनाओं की जानकारी हिंदी में पढ़ें। जानें पात्रता, लाभ, जरूरी दस्तावेज, आवेदन प्रक्रिया और आधिकारिक पोर्टल।",
+    "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।",
   ogLocale: "hi_IN",
   nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ"],
   mainNav: "मुख्य",
@@ -160,10 +161,12 @@ const hi: Copy = {
   installOffer: "होम स्क्रीन पर इंस्टॉल करें",
   installAction: "इंस्टॉल",
   installLater: "बाद में",
-  homeTitle: "सरकारी योजनाएँ – पात्रता, लाभ और आवेदन कैसे करें",
+  homeTitle: "सरकारी योजनाएँ, नवीनतम समाचार और महत्वपूर्ण अपडेट",
+  homeLead:
+    "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।",
   selectedLabel: "चयनित योजना और अभी के काम",
   currentEvents: {
-    heading: "सुर्खियों में",
+    heading: "ताज़ा अपडेट",
     items: [
       {
         title: "परिसीमन एवं महिला आरक्षण विधेयक, 2026",
@@ -767,9 +770,9 @@ const hi: Copy = {
 
 const en: Copy = {
   tagline: "Central and state government schemes, eligibility and how to get the benefit",
-  metaTitle: "Government schemes 2026: eligibility, benefits and how to apply | AlertBrief",
+  metaTitle: "Government schemes, latest news and important updates 2026 | Centre & States | AlertBrief",
   metaDescription:
-    "Read central and state government schemes in English. See who is eligible, what the benefit is, which papers are needed, how to apply, and the official portal.",
+    "Get central and state government schemes, new announcements, official orders and important news in plain language. See eligibility, benefits, documents and how to apply.",
   ogLocale: "en_IN",
   nav: ["Home", "Central", "States"],
   mainNav: "Main",
@@ -781,10 +784,12 @@ const en: Copy = {
   installOffer: "Install on your home screen",
   installAction: "Install",
   installLater: "Not now",
-  homeTitle: "Government schemes – eligibility, benefits and how to apply",
+  homeTitle: "Government schemes, latest news and important updates",
+  homeLead:
+    "Get central and state government schemes, new announcements, official orders and important news in plain language. See eligibility, benefits, documents and how to apply.",
   selectedLabel: "Selected scheme and what is on now",
   currentEvents: {
-    heading: "On now",
+    heading: "Latest updates",
     items: [
       {
         title: "Delimitation and Women’s Reservation Bills, 2026",
@@ -1385,9 +1390,9 @@ const en: Copy = {
 
 const mr: Copy = {
   tagline: "केंद्र आणि राज्याच्या सरकारी योजना, पात्रता आणि त्यांचा लाभ कसा घ्यावा",
-  metaTitle: "सरकारी योजना 2026: पात्रता, लाभ आणि अर्ज प्रक्रिया | AlertBrief",
+  metaTitle: "सरकारी योजना, नवीनतम बातम्या आणि महत्त्वाचे अपडेट 2026 | केंद्र आणि राज्य | AlertBrief",
   metaDescription:
-    "केंद्र आणि राज्य सरकारच्या योजनांची माहिती मराठीत वाचा. पात्रता, लाभ, आवश्यक कागदपत्रे, अर्ज प्रक्रिया आणि अधिकृत पोर्टल जाणून घ्या.",
+    "केंद्र आणि राज्य सरकारच्या योजना, नवीन घोषणा, शासकीय आदेश आणि महत्त्वाच्या बातम्या सोपी भाषेत मिळवा. पात्रता, लाभ, कागदपत्रे आणि अर्ज प्रक्रिया जाणून घ्या.",
   ogLocale: "mr_IN",
   nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना"],
   mainNav: "मुख्य",
@@ -1399,10 +1404,12 @@ const mr: Copy = {
   installOffer: "होम स्क्रीनवर इंस्टॉल करा",
   installAction: "इंस्टॉल",
   installLater: "नंतर",
-  homeTitle: "सरकारी योजना – पात्रता, लाभ आणि अर्ज कसा करावा",
+  homeTitle: "सरकारी योजना, नवीनतम बातम्या आणि महत्त्वाचे अपडेट",
+  homeLead:
+    "केंद्र आणि राज्य सरकारच्या योजना, नवीन घोषणा, शासकीय आदेश आणि महत्त्वाच्या बातम्या सोपी भाषेत मिळवा. पात्रता, लाभ, कागदपत्रे आणि अर्ज प्रक्रिया जाणून घ्या.",
   selectedLabel: "निवडक योजना आणि सध्या सुरू असलेले काम",
   currentEvents: {
-    heading: "सध्या सुरू आहे",
+    heading: "ताजे अपडेट",
     items: [
       {
         title: "परिसीमन आणि महिला आरक्षण विधेयक, 2026",

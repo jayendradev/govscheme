@@ -65,6 +65,7 @@ export default async function HomePage() {
       <header className="yb-band">
         <p className="yb-kicker">{SITE_NAME}</p>
         <h1>{t.homeTitle}</h1>
+        <p className="yb-lead">{t.homeLead}</p>
       </header>
 
       <section className="yb-hero" aria-label={t.selectedLabel}>

@@ -3,7 +3,7 @@ export const SITE_NAME_EN = "Govt. Schemes";
 export const SITE_TAGLINE =
   "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें";
 export const SITE_DESCRIPTION =
-  "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें। हर पृष्ठ आधिकारिक पोर्टल से जुड़ा है। राशि और शर्त वहीं जाँचें।";
+  "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।";
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://alertbrief.in";
 export const CONTACT_EMAIL = "contact@alertbrief.in";
 
