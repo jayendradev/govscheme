@@ -3852,6 +3852,158 @@ const en: LocalePack = {
       ],
       officialName: "Chiranjeevi portal",
     },
+    "up-bc-sakhi": {
+      "title": "BC Sakhi Yojana",
+      "ministry": "Uttar Pradesh State Rural Livelihood Mission (UPSRLM)",
+      "categoryLabel": "Jobs & self-employment",
+      "pill": "State scheme",
+      "summary": "UP BC Sakhi (May 2020, UPSRLM) — rural women work as Banking Correspondents in the village. Selected women get ₹4,000/month for the first 6 months (up to ₹24,000); then transaction commission. Recruitment depends on district/panchayat vacancies; https://bcsakhi.upsrlm.org/",
+      "benefits": [
+        "₹4,000/month for the first 6 months under set conditions — up to ₹24,000.",
+        "Later, commission on banking transactions (UPSRLM text: about 0.20%–0.32%; bank/agreement may differ).",
+        "Banking services in the village; a GO mentions ₹75,000 for devices/overdraft support — not a cash subsidy to every woman."
+      ],
+      "eligibility": [
+        "A rural woman resident of Uttar Pradesh; SHG membership is preferred.",
+        "Interest in banking/digital tools; ready to serve in the allotted gram panchayat.",
+        "Education/age as in the district recruitment notice (many notices say Class 10). Eligibility is not a selection guarantee."
+      ],
+      "documents": [
+        "Aadhaar; residence proof; education certificate.",
+        "SHG membership details; bank passbook; mobile; passport photo.",
+        "Other papers if the recruitment notice asks — final list from the district notice."
+      ],
+      "steps": [
+        "Check vacancies and apply info at https://bcsakhi.upsrlm.org/.",
+        "Confirm the current process with district rural development/UPSRLM/SHG; submit details and documents as required.",
+        "After selection/verification: training and IIBF certification; complete bank process and start work. Applications are not always open statewide. Do not pay an agent."
+      ],
+      "officialName": "BC Sakhi / Banking Correspondent Sakhi",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "BC Sakhi means Banking Correspondent Sakhi. Under UPSRLM, SHG-linked rural women are trained to deliver banking services in the gram panchayat with micro-ATM/digital devices.",
+            "Started May 2020; aimed at about one BC Sakhi in ~58,000 gram panchayats. Goals: women’s local jobs, village banking access, digital financial awareness."
+          ],
+          "table": [
+            {
+              "label": "State",
+              "value": "Uttar Pradesh"
+            },
+            {
+              "label": "Run by",
+              "value": "UPSRLM"
+            },
+            {
+              "label": "Started",
+              "value": "May 2020"
+            },
+            {
+              "label": "Initial support",
+              "value": "₹4,000/month × 6 months"
+            },
+            {
+              "label": "Portal",
+              "value": "https://bcsakhi.upsrlm.org/"
+            }
+          ]
+        },
+        {
+          "heading": "Benefits",
+          "items": [
+            "6 months × ₹4,000 (up to ₹24,000) — if selected and conditions are met.",
+            "Then transaction commission (~0.20%–0.32% in programme text; bank-specific).",
+            "GO on ₹75,000 device/overdraft arrangement — not direct cash subsidy.",
+            "Chance to work as BC in the allotted panchayat."
+          ]
+        },
+        {
+          "heading": "Services offered",
+          "items": [
+            "Cash withdrawal, deposits (where allowed), balance enquiry, transaction info.",
+            "Aadhaar-enabled banking where authorised; help with digital payments.",
+            "Help with scheme-linked banking where available. Depends on bank authorisation."
+          ]
+        },
+        {
+          "heading": "Eligibility",
+          "paragraphs": [
+            "UP rural woman; SHG preferred; interest in digital/banking work; serve allotted area. Education/age from district notice. Vacancies and selection process decide — eligibility is not a guarantee."
+          ]
+        },
+        {
+          "heading": "Official links",
+          "table": [
+            {
+              "label": "BC Sakhi Portal",
+              "value": "https://bcsakhi.upsrlm.org/"
+            },
+            {
+              "label": "UPSRLM",
+              "value": "https://upsrlm.up.gov.in/"
+            },
+            {
+              "label": "Transaction Dashboard",
+              "value": "https://dbtransaction.upsrlm.org/"
+            },
+            {
+              "label": "Government orders",
+              "value": "https://dbtransaction.upsrlm.org/page/go"
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which state?",
+          "a": "Uttar Pradesh — under UPSRLM to expand village banking."
+        },
+        {
+          "q": "How much money?",
+          "a": "Selected women: ₹4,000/month for the first 6 months; then commission on transactions."
+        },
+        {
+          "q": "Is ₹24,000 paid?",
+          "a": "6×₹4,000 = ₹24,000 as initial support — subject to selection and conditions."
+        },
+        {
+          "q": "Is ₹75,000 cash?",
+          "a": "Do not treat it as cash subsidy. It relates to device/overdraft arrangements; confirm with the bank/department."
+        },
+        {
+          "q": "Only SHG women?",
+          "a": "The programme mainly targets SHG women; final rules are in the recruitment notice."
+        },
+        {
+          "q": "Is Class 10 required?",
+          "a": "Many notices say so — check your district’s latest notice."
+        },
+        {
+          "q": "How is income earned?",
+          "a": "Monthly support first; then commission as applicable."
+        },
+        {
+          "q": "Work in own village?",
+          "a": "Yes — duty is to serve the allotted gram panchayat area."
+        },
+        {
+          "q": "Where to apply?",
+          "a": "https://bcsakhi.upsrlm.org/ and as per the district recruitment process."
+        },
+        {
+          "q": "Are applications open now?",
+          "a": "Depends on vacancies/district notice — not always open statewide."
+        }
+      ],
+      "cautions": [
+        "Applications are not always open. Apply only after checking the district recruitment notice.",
+        "Do not treat ₹75,000 as cash subsidy; commission rates vary by bank.",
+        "Meeting eligibility does not guarantee selection. Do not pay an agent.",
+        "Support, eligibility and process can change — read the latest notice."
+      ]
+    },
+
     "up-free-scooty": {
       "title": "Rani Lakshmi Bai Scooty Yojana",
       "ministry": "Higher Education Department, Government of Uttar Pradesh",
