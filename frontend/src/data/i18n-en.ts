@@ -8887,52 +8887,345 @@ const en: LocalePack = {
     },
     "kgbv": {
       "title": "Kasturba Gandhi Balika Vidyalaya",
-      "ministry": "Ministry of Education",
-      "summary": "A residential upper-primary school for girls from disadvantaged groups. Admission depends on the education block’s list and on a seat.",
+      "ministry": "Ministry of Education · Department of School Education & Literacy (Samagra Shiksha)",
+      "categoryLabel": "Education",
+      "pill": "Central scheme",
+      "summary": "KGBV (from 2004-05), under Samagra Shiksha, offers residential schools for disadvantaged girls — schooling, hostel and meals. Not a cash scheme. Classes may run to 6–8, 10 or 12 depending on the school. In 2025-26: 5,316 schools, about 7.58 lakh girls. Admission is state/district-led; SC/ST/OBC/minority/BPL priority is not a guarantee.",
       "benefits": [
-        "Residence and upper-primary schooling.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Residential education in approved classes; hostel, meals, books/stationery and uniform where applicable.",
+        "Health check-ups/medical help and campus security under approved norms.",
+        "ICT labs/smart classes and skill training where available — not identical in every school."
       ],
       "eligibility": [
-        "A girl from a notified disadvantaged group who lives in that block."
+        "Priority for SC, ST, OBC, minority and BPL/economically weaker girls — especially in educationally backward areas.",
+        "Belonging to a category alone does not guarantee admission; seats, local policy and state rules apply.",
+        "Out-of-school or never-enrolled girls may get priority in some areas. Girls only."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Birth certificate; Aadhaar/valid ID where needed; guardian ID.",
+        "Residence proof; caste/income or BPL proof where relevant; previous class record.",
+        "Passport photo; disability certificate if applicable. A bank account is not universally mandatory — ask the school."
       ],
       "steps": [
-        "Open https://samagra.education.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Ask the nearest KGBV, BSA/district education office or BEO about admission notice, classes and seats.",
+        "Fill the form per the notice, submit papers; take confirmation after verification.",
+        "Do not pay agents. UP: https://samagrashikshaup.in/Home/KGBV — national: https://samagra.education.gov.in/"
       ],
-      "officialName": "KGBV"
+      "officialName": "Kasturba Gandhi Balika Vidyalaya",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Kasturba Gandhi Balika Vidyalaya began in 2004-05 to set up residential schools for girls where female literacy was low and social or economic barriers hurt schooling.",
+            "It started mainly for Classes 6–8, later linked with SSA, and from 2018-19 sits under Samagra Shiksha with KGBVs and girls’ hostels in one framework. The Ministry of Education’s school education department oversees the scheme; day-to-day running is with the state/UT."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "2004-05"
+            },
+            {
+              "label": "Framework",
+              "value": "Samagra Shiksha"
+            },
+            {
+              "label": "Classes",
+              "value": "6–8 / 10 / 12 — by school type"
+            },
+            {
+              "label": "Benefit form",
+              "value": "Residential education & facilities — not cash"
+            },
+            {
+              "label": "2025-26 schools",
+              "value": "5,316"
+            },
+            {
+              "label": "2025-26 enrolment",
+              "value": "≈7.58 lakh girls"
+            }
+          ]
+        },
+        {
+          "heading": "Objectives",
+          "items": [
+            "Bring socially and economically weaker girls into schooling.",
+            "Residential schools in rural/educationally backward areas.",
+            "Bring dropouts and never-enrolled girls into the mainstream.",
+            "Support continuation after Class 8 into secondary/senior secondary.",
+            "Provide a safe, supportive learning environment."
+          ]
+        },
+        {
+          "heading": "Who gets priority",
+          "paragraphs": [
+            "Usually SC, ST, OBC, minority and BPL/economically weaker girls. Local seats, category rules and state norms apply. Category membership alone does not mean admission."
+          ]
+        },
+        {
+          "heading": "Classes and facilities",
+          "paragraphs": [
+            "Some schools cover 6–8, some up to 10, some up to 12; some older girls’ hostels are linked in. Check which classes a school offers before applying."
+          ],
+          "table": [
+            {
+              "label": "Schooling / hostel / meals",
+              "value": "As per approved class and norms"
+            },
+            {
+              "label": "Books / stationery / uniform",
+              "value": "As per applicable rules"
+            },
+            {
+              "label": "Health / security",
+              "value": "Check-ups and needed care; hostel security"
+            },
+            {
+              "label": "ICT / skills",
+              "value": "Labs, smart class, skills — where available"
+            }
+          ]
+        },
+        {
+          "heading": "Free or cash?",
+          "paragraphs": [
+            "Eligible girls get schooling, hostel and meals through the school under set standards. There is no fixed monthly cash into a bank account. If someone demands unauthorised fees or agent money for admission, confirm with the education department."
+          ]
+        },
+        {
+          "heading": "How admission works",
+          "items": [
+            "Find the local KGBV — available class and seats.",
+            "Get the notice from the warden/principal, BSA or district education office.",
+            "Fill the form, attach documents; admission follows verification and seat availability.",
+            "No single national form or deadline — state/district process."
+          ]
+        },
+        {
+          "heading": "Uttar Pradesh",
+          "paragraphs": [
+            "Run via Basic Education and the state Samagra Shiksha system. Portal: https://samagrashikshaup.in/Home/KGBV — ask BSA, nearest KGBV warden/principal or BEO for local dates and document lists."
+          ]
+        },
+        {
+          "heading": "Status in 2026",
+          "paragraphs": [
+            "Per the Ministry of Education, 2025-26 had 5,316 KGBVs and about 7.58 lakh enrolled girls. The earlier Samagra Shiksha approval ran to 31 March 2026; the Centre gave an interim extension to 30 September 2026 while a restructured phase was under consideration.",
+            "For new admission or facilities in December 2026, confirm the state’s latest orders and the school’s current status — do not assume old rules mean fresh 2026-27 approval."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Samagra Shiksha: https://samagra.education.gov.in/",
+            "Ministry of Education: https://www.education.gov.in/",
+            "UP KGBV: https://samagrashikshaup.in/Home/KGBV"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the scheme still running?",
+          "a": "KGBVs are the residential arrangement under Samagra Shiksha. Figures exist through 2025-26. For 2026-27 admission, check the latest state education department notice."
+        },
+        {
+          "q": "Up to which classes?",
+          "a": "Depending on school type and approval: Classes 6–8, up to 10, or up to 12. Not every school goes to Class 12."
+        },
+        {
+          "q": "Only girls?",
+          "a": "Yes. These schools are for girls’ residential education."
+        },
+        {
+          "q": "Can general-category girls join?",
+          "a": "Priority is for disadvantaged groups. Some states have BPL provisions. General-category eligibility depends on local rules and seats."
+        },
+        {
+          "q": "Are boarding and meals provided?",
+          "a": "Yes. Under the residential model, approved norms cover stay, meals and schooling support."
+        },
+        {
+          "q": "Is a central online application required?",
+          "a": "No. State/district process. Some places may offer online applications."
+        },
+        {
+          "q": "Whom to contact?",
+          "a": "The nearest KGBV, BSA/district education officer or the state Samagra Shiksha office."
+        }
+      ],
+      "cautions": [
+        "Not a cash scheme — benefits come through the school. Do not pay agents or unauthorised admission fees.",
+        "SC/ST/OBC/minority/BPL priority is not an admission guarantee. Classes and facilities differ by KGBV.",
+        "Earlier Samagra Shiksha term ended March 2026 / interim to September 2026 — check the state’s latest 2026-27 orders.",
+        "There is no single national application form. Confirm the document list from the admission notice."
+      ]
     },
+
     "sukanya-samriddhi": {
       "title": "Sukanya Samriddhi Yojana",
-      "ministry": "Ministry of Finance",
-      "summary": "A small-savings account in the name of a girl under ten. The interest rate is notified each quarter. Maturity and withdrawal rules are in the post office or bank guide.",
+      "ministry": "Ministry of Finance · National Savings Institute / post office & authorised banks",
+      "categoryLabel": "Women and child",
+      "pill": "Central scheme",
+      "summary": "Sukanya Samriddhi (SSY), from 22 January 2015, is a small-savings account in a girl child’s name (under 10 at opening). Interest for 1 October–31 December 2026 is 8.2% a year (quarterly notified; not locked for 21 years). Deposit ₹250–₹1.50 lakh per financial year. The government does not credit free cash — guardians deposit.",
       "benefits": [
-        "A long-term saving in the girl’s name, with notified interest.",
-        "The limit on the number of accounts in one family is in the guide.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "Notified interest (Oct–Dec 2026: 8.2% a year, compounded annually) — the rate can change.",
+        "Deposits for 15 years from opening; maturity at 21 years. Partial withdrawal for higher education under the rules.",
+        "Eligible deposits may get Section 80C deduction (old tax regime); interest and maturity can be tax-free as per rules."
       ],
       "eligibility": [
-        "A girl before she completes ten years of age.",
-        "A guardian opens and operates the account."
+        "Girl under 10 on the opening date; opened by parents or legal guardian.",
+        "One SSY account per girl; normally up to two girls per family — exceptions may apply for twins/triplets under the rules.",
+        "Girl child only — not in a son’s name. No fixed free government credit into the account."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Girl’s birth certificate (age proof).",
+        "Guardian’s Aadhaar/valid ID and address proof; PAN where required.",
+        "Prescribed application form and initial deposit (at least ₹250)."
       ],
       "steps": [
-        "Open https://www.nsiindia.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Visit a nearby post office or authorised bank branch — an agent is not required.",
+        "Fill the form, submit documents, deposit at least ₹250; keep the account number and receipt.",
+        "Downloading a form alone does not open the account. Info: https://www.nsiindia.gov.in/"
       ],
-      "officialName": "Sukanya Samriddhi"
+      "officialName": "Sukanya Samriddhi Account",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Sukanya Samriddhi is a central small-savings scheme. Launched on 22 January 2015 under Beti Bachao, Beti Padhao to encourage regular saving for a girl’s future.",
+            "The account is in the girl’s name; the guardian operates it until she turns 18. Interest compounds annually. The government does not put a fixed free sum in the account — guardians deposit and earn the notified rate."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "22 January 2015"
+            },
+            {
+              "label": "Interest (Oct–Dec 2026)",
+              "value": "8.2% a year"
+            },
+            {
+              "label": "Minimum deposit",
+              "value": "₹250 per financial year"
+            },
+            {
+              "label": "Maximum deposit",
+              "value": "₹1.50 lakh per financial year"
+            },
+            {
+              "label": "Deposit period",
+              "value": "15 years from opening"
+            },
+            {
+              "label": "Maturity",
+              "value": "21 years from opening"
+            },
+            {
+              "label": "Max age at opening",
+              "value": "Under 10 years"
+            }
+          ]
+        },
+        {
+          "heading": "Interest rate (December 2026)",
+          "paragraphs": [
+            "The Ministry of Finance notifies the rate each quarter. From 1 October to 31 December 2026 it is 8.2% a year. It need not change every quarter.",
+            "Do not treat 8.2% as fixed for all 21 years. Check the current notification before long-term projections."
+          ]
+        },
+        {
+          "heading": "How much you can deposit",
+          "items": [
+            "Minimum ₹250 and maximum ₹1,50,000 per financial year.",
+            "After the minimum, deposits in multiples of ₹50.",
+            "Deposit window: 15 years from opening; interest continues under the rules afterwards.",
+            "Missing the yearly minimum can put the account in default — regularise with arrears plus ₹50 penalty per default year under the rules."
+          ]
+        },
+        {
+          "heading": "Eligibility",
+          "items": [
+            "Girl under 10 on the opening date.",
+            "Opened by parents or legal guardian.",
+            "One account per girl; normally up to two per family; exceptions for twins/triplets as per rules.",
+            "Girl child only — not for a son."
+          ]
+        },
+        {
+          "heading": "How to open an account",
+          "items": [
+            "Post office or authorised bank branch — no agent required.",
+            "Fill the application with correct girl and guardian details.",
+            "Submit birth certificate plus guardian ID/address proof.",
+            "Deposit at least ₹250; after verification keep account number and receipt."
+          ]
+        },
+        {
+          "heading": "Withdrawal and maturity",
+          "paragraphs": [
+            "You cannot withdraw the full balance anytime like a normal savings account. Higher education: after the girl turns 18 or passes Class 10 (whichever is earlier) — up to 50% of the balance at the end of the previous financial year; fee/admission papers may be needed.",
+            "After age 18, early closure for marriage is possible under the rules with marriage/age proof and the set time window.",
+            "Maturity is 21 years from opening. The 15-year deposit period and 21-year maturity are different."
+          ]
+        },
+        {
+          "heading": "Tax",
+          "paragraphs": [
+            "Eligible deposits may get Section 80C deduction within the limit under the old tax regime. Interest and maturity can be tax-free as per rules. Under the new regime, 80C is generally not available. Check your tax regime before opening mainly for tax saving."
+          ]
+        },
+        {
+          "heading": "Link to Beti Bachao, Beti Padhao",
+          "paragraphs": [
+            "Beti Bachao, Beti Padhao is a broader campaign. Sukanya Samriddhi is the small-savings scheme launched under it — not a free cash grant."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "National Savings Institute: https://www.nsiindia.gov.in/",
+            "Account: nearest post office or authorised bank branch."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the scheme running in 2026?",
+          "a": "Yes. As of December 2026 it is an active central small-savings scheme; an eligible girl’s account can be opened."
+        },
+        {
+          "q": "What is the interest in December 2026?",
+          "a": "8.2% a year from 1 October to 31 December 2026. The next quarter may be reviewed."
+        },
+        {
+          "q": "Minimum and maximum deposit?",
+          "a": "At least ₹250 and at most ₹1.50 lakh per financial year."
+        },
+        {
+          "q": "Until what age can the account be opened?",
+          "a": "The girl must be under 10 on the opening date."
+        },
+        {
+          "q": "More than two accounts in a family?",
+          "a": "Normally accounts for up to two girls. Exceptions may apply for twins/triplets under the rules."
+        },
+        {
+          "q": "Can money be withdrawn after 15 years?",
+          "a": "No — ending the 15-year deposit window alone is not maturity. Normal maturity is 21 years from opening. Earlier withdrawal/closure exists for higher education/marriage under the rules."
+        },
+        {
+          "q": "Must I deposit every month?",
+          "a": "No. The rule is a minimum ₹250 per financial year. Monthly deposits are not mandatory."
+        }
+      ],
+      "cautions": [
+        "The government does not credit free fixed cash — guardians deposit. 8.2% is only the Oct–Dec 2026 notification; not a 21-year guarantee.",
+        "Missing the yearly minimum can trigger default and a penalty. The ₹1.50 lakh yearly cap applies.",
+        "Tax benefits depend on your regime — 80C is generally unavailable under the new regime.",
+        "No agent is required. Open only at an official post office/authorised bank; avoid unknown apps/links."
+      ]
     },
+
     "pm-matru-vandana": {
       title: "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
       ministry: "Ministry of Women and Child Development",
@@ -9098,48 +9391,398 @@ const en: LocalePack = {
     },
     "antyodaya-anna": {
       "title": "Antyodaya Anna Yojana",
-      "ministry": "Department of Food and Public Distribution",
-      "summary": "The poorest families receive 35 kg of grain a month on a ration card. See the food department’s current notification for the issue price. The state issues the card.",
+      "ministry": "Ministry of Consumer Affairs, Food and Public Distribution",
+      "categoryLabel": "Social security",
+      "pill": "Central scheme",
+      "summary": "Antyodaya Anna Yojana (AAY), from December 2000 under NFSA/PDS, covers the poorest families. Eligible AAY cards get 35 kg foodgrain per family per month — currently free under PMGKAY. Not cash; states identify households and issue cards. A 2026 draft amendment is not yet law.",
       "benefits": [
-        "35 kg of grain per card each month.",
-        "Check the amount, age and final eligibility on that portal’s current notification."
+        "35 kg foodgrain a month on an eligible Antyodaya ration card (wheat/rice or as allotted by the state).",
+        "Currently free under PMGKAY — grain from the Fair Price Shop, not cash in a bank.",
+        "ONORC portability may allow ration in another state/region under the set process."
       ],
       "eligibility": [
-        "A family the state has marked in the Antyodaya category. An ordinary priority card is a different category."
+        "Only households the state/UT marks in the AAY category — low income alone is not a guarantee.",
+        "Guidance groups include landless labourers, very poor widow-headed homes, unsupported disability/serious illness, destitute elderly, marginal farmers, primitive tribal groups, weak slum/daily-wage households, etc. — final selection follows state rules and verification.",
+        "PHH is a separate category (5 kg per person); AAY and PHH are not the same."
       ],
       "documents": [
-        "Aadhaar or the identity paper the portal asks for",
-        "A bank account, where a payment is involved",
-        "Proof of address"
+        "Aadhaar/valid ID for members, residence proof, family details.",
+        "Copy of an existing ration card if any; income/economic proof where the state asks.",
+        "Widow/disability certificates where relevant; mobile. A bank account is not required for the 35 kg grain — this is not cash DBT."
       ],
       "steps": [
-        "Open https://dfpd.gov.in/ or go to a nearby Common Service Centre.",
-        "Fill the details as they appear in the record and keep the receipt.",
-        "Do not pay an agent in the name of the scheme."
+        "Ask the state Food & Civil Supplies site / District Supply Officer (DSO) / ration office for the AAY process.",
+        "Where available, apply via CSC and keep the receipt/application number. An online form alone does not issue the card.",
+        "UP: https://fcs.up.gov.in/ — for complaints use FPS, supply inspector, DSO, DGRO or the state food commission. Do not pay agents or hand over bank details in AAY’s name."
       ],
-      "officialName": "AAY"
+      "officialName": "Antyodaya Anna Yojana",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Antyodaya Anna Yojana began in December 2000 to reach economically and socially weakest families with affordable foodgrain. Eligible households get an AAY ration card and, on that basis, 35 kg a month.",
+            "It is part of the PDS under the National Food Security Act, 2013. The Centre allocates grain; identification and cards are the state/UT’s job. Being BPL or low-income does not automatically mean AAY — the household must be listed under state norms."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "December 2000"
+            },
+            {
+              "label": "Category",
+              "value": "AAY (Antyodaya Anna Yojana)"
+            },
+            {
+              "label": "Quantity",
+              "value": "35 kg per family per month"
+            },
+            {
+              "label": "Current price",
+              "value": "Free (under PMGKAY)"
+            },
+            {
+              "label": "Delivery",
+              "value": "Fair Price Shop — not cash"
+            },
+            {
+              "label": "Card / ID",
+              "value": "State government / UT"
+            }
+          ]
+        },
+        {
+          "heading": "How much ration and is it free",
+          "paragraphs": [
+            "Under the current arrangement, 35 kg is for the whole Antyodaya ration card — it does not change with household size. Type: wheat, rice or as the state allocates.",
+            "Under PMGKAY, NFSA beneficiaries were to get free foodgrain for five years from 1 January 2024: AAY 35 kg/month and PHH 5 kg per person. The benefit is grain at the FPS, not cash.",
+            "Note: 35 kg is for AAY families. PHH quantity depends on the number of eligible members."
+          ]
+        },
+        {
+          "heading": "AAY vs PHH",
+          "paragraphs": [
+            "Under NFSA the main categories are AAY and Priority Household (PHH). A four-member AAY card still gets 35 kg total; a PHH card with four eligible members gets 20 kg (5×4)."
+          ],
+          "table": [
+            {
+              "label": "Basis",
+              "value": "AAY | PHH"
+            },
+            {
+              "label": "Beneficiaries",
+              "value": "Poorest identified families | State-identified eligible families"
+            },
+            {
+              "label": "Quantity",
+              "value": "35 kg per family | 5 kg per person"
+            },
+            {
+              "label": "Quantity basis",
+              "value": "Ration card | Listed eligible members"
+            },
+            {
+              "label": "Current price",
+              "value": "Free | Free"
+            }
+          ]
+        },
+        {
+          "heading": "Who may be eligible",
+          "paragraphs": [
+            "States select the weakest households under their guidelines. Guidance categories (not automatic rights):"
+          ],
+          "items": [
+            "Households with no secure livelihood.",
+            "Very poor widow-headed households.",
+            "Households with serious illness/disability without regular financial support.",
+            "Destitute elderly 60+ without stable livelihood or social support.",
+            "Landless agricultural labourers and marginal farmers.",
+            "Very poor rural artisan/craft households.",
+            "Weak slum / informal daily-wage households.",
+            "Eligible primitive tribal households; HIV-affected households meeting related criteria."
+          ]
+        },
+        {
+          "heading": "2026 draft proposal (not yet law)",
+          "paragraphs": [
+            "Around the November 2026 review, a draft NFSA amendment for pre-legislative consultation was discussed. It suggested shifting AAY from a family-based 35 kg to 7 kg per person with a 35 kg family ceiling.",
+            "A draft is not the same as enacted law. July–August 2026 parliamentary replies described it as a draft/consultation. Do not treat current entitlements as already changed. Confirm with the state food department or an official notification."
+          ]
+        },
+        {
+          "heading": "How to apply",
+          "paragraphs": [
+            "Cards and identification are state-led — do not assume one central form for the whole country. If you may be eligible:"
+          ],
+          "items": [
+            "Check ration card/eligibility lists on the state Food & Civil Supplies website.",
+            "Ask the DSO, local food/ration office or tehsil about the AAY process.",
+            "Where online service exists, use a CSC; keep the receipt/application number.",
+            "AAY category/card follows verification and approval — filling a form alone is not enough."
+          ]
+        },
+        {
+          "heading": "Uttar Pradesh",
+          "paragraphs": [
+            "Ration card, eligibility list, FPS and distribution info: https://fcs.up.gov.in/. If you seem eligible but are not listed, contact the supply inspector or District Supply Officer."
+          ]
+        },
+        {
+          "heading": "Complaints and ONORC",
+          "items": [
+            "No/short ration or illegal charges: FPS dealer, supply inspector, DSO, state grievance channel, NFSA DGRO or state food commission.",
+            "Keep card number, shop details, date and receipt for any complaint.",
+            "One Nation One Ration Card (ONORC): portability may allow FPS issue in another state with Aadhaar/set authentication and e-PoS recording."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Department of Food and Public Distribution: https://dfpd.gov.in/",
+            "National Food Security portal: https://nfsa.gov.in/",
+            "UP Food & Civil Supplies: https://fcs.up.gov.in/",
+            "PMGKAY information: https://dfpd.gov.in/pradhan-mantri-garib-kalyan-anna-yojana/en"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much ration each month?",
+          "a": "Under the current arrangement, an eligible AAY family gets 35 kg foodgrain per ration card per month."
+        },
+        {
+          "q": "Is the grain free?",
+          "a": "Yes. Under PMGKAY, free foodgrain for eligible AAY and PHH for five years from 1 January 2024 was decided."
+        },
+        {
+          "q": "Does every poor family get an AAY card?",
+          "a": "No. The state identifies the weakest households. Low income alone does not ensure AAY."
+        },
+        {
+          "q": "Is money credited to a bank?",
+          "a": "No. The main benefit is foodgrain from the FPS. There is no cash DBT instead of the 35 kg."
+        },
+        {
+          "q": "Is ration per member?",
+          "a": "Current provision is 35 kg per family per month. A 2026 draft was discussed — do not calculate as if that rule already applies."
+        },
+        {
+          "q": "Where to apply?",
+          "a": "State Food & Civil Supplies, District Supply Office or authorised service centre. Process varies by state."
+        }
+      ],
+      "cautions": [
+        "This is not cash aid — eligible families get 35 kg grain at the FPS. Do not give agents bank details or money in AAY’s name.",
+        "Low income or BPL alone does not mean an Antyodaya card. Final eligibility needs state verification.",
+        "The 2026 NFSA draft amendment is not enacted law — check current quantity with the state/notification.",
+        "An online form alone does not issue the card. If ration is denied, complain via DSO/DGRO/state channels."
+      ]
     },
+
     "digital-india": {
       "title": "Digital India",
-      "ministry": "Ministry of Electronics and Information Technology",
-      "summary": "The umbrella programme for digital identity, documents, payments and public services. Each service has its own eligibility. The programme itself is not a cash scheme.",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
+      "categoryLabel": "Finance",
+      "pill": "Central programme",
+      "summary": "Digital India, launched on 1 July 2015 and coordinated by MeitY, is a broad programme for digital infrastructure, online government services and citizen empowerment. DigiLocker, UPI, UMANG, CSC and BharatNet sit under that umbrella. It is not a cash scheme; each service has its own process.",
       "benefits": [
-        "A platform for DigiLocker, unified payments and an online government service."
+        "Keep department-issued digital documents securely in DigiLocker.",
+        "Instant mobile payments through UPI.",
+        "Many central and state services on the UMANG platform.",
+        "CSC help for village digital services; BharatNet for rural broadband direction."
       ],
       "eligibility": [
-        "A citizen using a service. One general application does not release every benefit."
+        "There is no single eligibility list or cash application for the programme itself.",
+        "DigiLocker, UPI, UMANG and CSC each have their own rules — check the relevant department or platform.",
+        "Availability depends on internet, local networks and whether the service is active."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "This is not a personal cash application — one form does not unlock every benefit.",
+        "DigiLocker/UMANG: usually a mobile and Aadhaar-linked account; more papers as the service requires.",
+        "UPI: bank account, registered mobile and UPI PIN. CSC: ID and application papers as that service asks."
       ],
       "steps": [
-        "Read the description at https://www.digitalindia.gov.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Pick the service you need (DigiLocker, UPI, UMANG, CSC, etc.) — the programme is not one application.",
+        "Use only official sites/apps: digitalindia.gov.in, digilocker.gov.in, web.umang.gov.in, npci.org.in.",
+        "Never share OTP, UPI PIN or bank passwords. Do not install unknown APKs or screen-share apps."
       ],
-      "officialName": "Digital India"
+      "officialName": "Digital India",
+      "sections": [
+        {
+          "heading": "What the programme is",
+          "paragraphs": [
+            "A few years ago many government tasks meant office visits. Today UPI payments, DigiLocker documents and UMANG-style services are often possible on a phone. That shift grew from connectivity, digital identity, online payments and linking public services to technology.",
+            "The Centre launched Digital India on 1 July 2015. MeitY coordinates; many ministries, states and agencies build digital facilities together. It is not a single app or a cash scheme."
+          ],
+          "table": [
+            {
+              "label": "Launch",
+              "value": "1 July 2015"
+            },
+            {
+              "label": "Coordination",
+              "value": "MeitY"
+            },
+            {
+              "label": "Official portal",
+              "value": "digitalindia.gov.in"
+            },
+            {
+              "label": "Type",
+              "value": "Broad programme — not a cash assistance scheme"
+            }
+          ]
+        },
+        {
+          "heading": "Three pillars",
+          "items": [
+            "Digital infrastructure for every citizen — internet, mobile connectivity, digital identity, CSC access.",
+            "On-demand government services — applications, certificates, payments and information online where possible.",
+            "Citizen digital empowerment — using online services safely and correctly."
+          ]
+        },
+        {
+          "heading": "DigiLocker",
+          "paragraphs": [
+            "Official: https://www.digilocker.gov.in/ — store digital copies of documents such as Aadhaar, driving licence or marksheets where the issuing department has published them.",
+            "A self-uploaded scan and a department-issued authenticated digital document are not the same. Prefer official digital documents when available."
+          ]
+        },
+        {
+          "heading": "UPI",
+          "paragraphs": [
+            "Official information: https://www.npci.org.in/ — Unified Payments Interface for mobile transfers between bank accounts. Built by NPCI under RBI’s regulatory framework.",
+            "Treat it as a key part of the Digital India ecosystem. Check the payee name; keep the UPI PIN private."
+          ]
+        },
+        {
+          "heading": "UMANG app",
+          "paragraphs": [
+            "Official: https://web.umang.gov.in/ — Unified Mobile Application for New-age Governance. Many central and state services in one place. The catalogue changes — check availability and conditions before applying."
+          ]
+        },
+        {
+          "heading": "CSC and BharatNet",
+          "paragraphs": [
+            "Common Service Centres help people without a smartphone, fast internet or form-filling experience. Support may cover applications, certificates and bill payments — availability varies by centre and service.",
+            "BharatNet aims to take broadband to gram panchayats. A connection alone is not enough; network quality, power and digital training matter too. Official: https://bbnl.nic.in/"
+          ]
+        },
+        {
+          "heading": "Farmers, students, traders",
+          "items": [
+            "Farmers: scheme and weather information on agri portals; online applications and payment status where available.",
+            "Students: online learning material, admission/exam information, DigiLocker academic documents.",
+            "Small traders: easier UPI receipts and digital payment records.",
+            "Eligibility differs by service — not every facility on the same terms."
+          ]
+        },
+        {
+          "heading": "Progress (government figures)",
+          "paragraphs": [
+            "MeitY information in March 2026: broadband subscribers rose from about 25 crore in FY 2014-15 to about 103 crore in FY 2024-25. Mobile base transceiver stations rose from about 7.9 lakh to about 29.5 lakh.",
+            "Government information in August 2026: about 2,575 UMANG services as of 31 July 2026; 5,437 DigiLocker document/service types; over 11.66 crore UMANG registered users; over 72.43 crore DigiLocker registered users. Registered and active use can differ."
+          ],
+          "table": [
+            {
+              "label": "Broadband 2014-15 → 2024-25",
+              "value": "≈25 crore → ≈103 crore"
+            },
+            {
+              "label": "BTS 2014-15 → 2024-25",
+              "value": "≈7.9 lakh → ≈29.5 lakh"
+            },
+            {
+              "label": "UMANG services (31 Jul 2026)",
+              "value": "≈2,575"
+            },
+            {
+              "label": "DigiLocker document types",
+              "value": "5,437"
+            },
+            {
+              "label": "UMANG registered users",
+              "value": "11.66 crore+"
+            },
+            {
+              "label": "DigiLocker registered users",
+              "value": "72.43 crore+"
+            }
+          ]
+        },
+        {
+          "heading": "Is there a separate application?",
+          "paragraphs": [
+            "No. Digital India is not a personal cash scheme. DigiLocker accounts, UPI bank/app setup, UMANG service rules and CSC processes are separate. Choose the service you need, then use that official site or app."
+          ]
+        },
+        {
+          "heading": "Safety tips",
+          "items": [
+            "Never share OTP, UPI PIN or bank passwords.",
+            "Check the correct domain for any government service.",
+            "Do not install unknown WhatsApp APKs or screen-share apps.",
+            "Receiving money does not require entering a UPI PIN.",
+            "Do not pay strangers an advance in the name of government help.",
+            "If stuck, ask an authorised CSC or the relevant department."
+          ]
+        },
+        {
+          "heading": "Challenges",
+          "paragraphs": [
+            "Rural network quality, digital literacy, local-language information and tech support remain uneven. Older and first-time smartphone users may struggle with forms and payments. Cyber fraud and data safety are serious issues. Success is not only how many services went online, but how easily and safely citizens can use them."
+          ]
+        },
+        {
+          "heading": "Official sources",
+          "items": [
+            "Digital India: https://www.digitalindia.gov.in/",
+            "MeitY: https://www.meity.gov.in/",
+            "DigiLocker: https://www.digilocker.gov.in/",
+            "UMANG: https://web.umang.gov.in/",
+            "BharatNet: https://bbnl.nic.in/",
+            "NPCI (UPI): https://www.npci.org.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When did Digital India start?",
+          "a": "Prime Minister Narendra Modi launched the programme on 1 July 2015."
+        },
+        {
+          "q": "Which ministry runs it?",
+          "a": "MeitY coordinates. Many other departments run their own digital services under the wider effort."
+        },
+        {
+          "q": "Do all citizens get cash?",
+          "a": "No. It is not a cash assistance scheme. The aim is digital infrastructure, online services and empowerment."
+        },
+        {
+          "q": "Are DigiLocker and UMANG free?",
+          "a": "Using the official platforms is generally free. A department may charge for a specific certificate or service."
+        },
+        {
+          "q": "Is UPI part of Digital India?",
+          "a": "UPI is part of India’s digital public infrastructure, run by NPCI. Treat it as linked to the Digital India ecosystem."
+        },
+        {
+          "q": "How can village residents benefit?",
+          "a": "Through internet/BharatNet connectivity, CSCs, DigiLocker, UMANG and other digital services — availability depends on local networks and the service."
+        },
+        {
+          "q": "Where do I apply?",
+          "a": "There is no single application. Register on the official portal or app for the specific service you need."
+        }
+      ],
+      "cautions": [
+        "Digital India is not a single cash-benefit scheme. Eligibility, fees and process are set by each service’s department.",
+        "Never share OTP, UPI PIN, bank passwords or screen sharing. Use only official domains and apps.",
+        "Registered-user counts are not the same as active use. Figures follow government-released information.",
+        "Do not trust agent claims of guaranteed benefits or advance fees. Confirm latest details on official portals."
+      ]
     },
+
     "jan-aushadhi": {
       title: "Pradhan Mantri Bhartiya Janaushadhi Kendra",
       ministry: "Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals",

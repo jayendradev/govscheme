@@ -759,6 +759,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-rashtriya-gram-swaraj"]),
 .yb-art:has(img[src*="scheme-sansad-adarsh-gram"]),
 .yb-art:has(img[src*="scheme-deendayal-antyodaya"]),
+.yb-art:has(img[src*="scheme-antyodaya-anna"]),
 .yb-art:has(img[src*="scheme-ddu-gky"]),
 .yb-art:has(img[src*="scheme-pm-adarsh-gram"]),
 .yb-art:has(img[src*="scheme-jan-dhan"]),
@@ -770,6 +771,7 @@ a:hover {
 .yb-art:has(img[src*="scheme-dbt"]),
 .yb-art:has(img[src*="scheme-stand-up-india"]),
 .yb-art:has(img[src*="scheme-digital-payments"]),
+.yb-art:has(img[src*="scheme-digital-india"]),
 .yb-art:has(img[src*="scheme-urea-subsidy"]),
 .yb-art:has(img[src*="scheme-swachh-bharat"]),
 .yb-art:has(img[src*="scheme-nps"]),
@@ -777,6 +779,8 @@ a:hover {
 .yb-art:has(img[src*="scheme-up-free-scooty"]),
 .yb-art:has(img[src*="scheme-mera-ration"]),
 .yb-art:has(img[src*="scheme-pm-vidyalaxmi"]),
+.yb-art:has(img[src*="scheme-kgbv"]),
+.yb-art:has(img[src*="scheme-sukanya-samriddhi"]),
 .yb-art:has(img[src*="scheme-pm-matru-vandana"]) {
   height: auto;
   aspect-ratio: 1024 / 576;
@@ -837,6 +841,7 @@ a:hover {
 .yb-art img[src*="scheme-rashtriya-gram-swaraj"],
 .yb-art img[src*="scheme-sansad-adarsh-gram"],
 .yb-art img[src*="scheme-deendayal-antyodaya"],
+.yb-art img[src*="scheme-antyodaya-anna"],
 .yb-art img[src*="scheme-ddu-gky"],
 .yb-art img[src*="scheme-pm-adarsh-gram"],
 .yb-art img[src*="scheme-jan-dhan"],
@@ -850,6 +855,7 @@ a:hover {
 .yb-art img[src*="scheme-dbt"],
 .yb-art img[src*="scheme-stand-up-india"],
 .yb-art img[src*="scheme-digital-payments"],
+.yb-art img[src*="scheme-digital-india"],
 .yb-art img[src*="scheme-urea-subsidy"],
 .yb-art img[src*="scheme-swachh-bharat"],
 .yb-art img[src*="scheme-nps"],
@@ -857,6 +863,8 @@ a:hover {
 .yb-art img[src*="scheme-up-free-scooty"],
 .yb-art img[src*="scheme-mera-ration"],
 .yb-art img[src*="scheme-pm-vidyalaxmi"],
+.yb-art img[src*="scheme-kgbv"],
+.yb-art img[src*="scheme-sukanya-samriddhi"],
 .yb-art img[src*="scheme-pm-matru-vandana"] {
   width: 100%;
   height: 100%;
