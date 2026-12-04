@@ -7965,26 +7965,159 @@ const en: LocalePack = {
       ],
     },
     "urea-subsidy": {
-      "title": "Urea subsidy",
-      "ministry": "Ministry of Chemicals and Fertilizers",
-      "summary": "Urea is sold at a maximum retail price notified by the government. The subsidy is paid to the producing company, not as cash into a farmer’s account.",
+      "title": "Urea Subsidy Scheme",
+      "ministry": "Ministry of Chemicals and Fertilizers · Department of Fertilizers",
+      "categoryLabel": "Agriculture",
+      "pill": "Central sector scheme",
+      "summary": "Urea subsidy is a central sector scheme. As of December 2026 the notified MRP for a 45 kg neem-coated urea bag is ₹242; neem-coating charges and taxes may be extra. The subsidy is paid to the producer/importer — not as cash into a farmer’s bank account. Buy from an authorised dealer; there is no separate national online application.",
       "benefits": [
-        "Urea available at the notified price."
+        "Urea at the notified MRP — as of December 2026, ₹242 for a 45 kg neem-coated bag (coating charges/taxes may be extra).",
+        "All farmers in the country (small, medium and large) can buy at the subsidised notified price.",
+        "Aimed at keeping supply through domestic production, imports and freight support."
       ],
       "eligibility": [
-        "A farmer buys it from an authorised seller nearby. There is no separate national application."
+        "All farmers — not a cash scheme limited by income category.",
+        "Purchase depends on an authorised fertiliser dealer, stock and the sale process in force.",
+        "No separate national online application form."
       ],
       "documents": [
-        "This is generally not a personal cash application.",
-        "The unit of work is a state, district, urban body or institution."
+        "Aadhaar — for PoS biometric/authentication.",
+        "Active mobile number if OTP verification is used.",
+        "Keep the purchase bill/receipt."
       ],
       "steps": [
-        "Read the description at https://fert.nic.in/.",
-        "Ask the local office whether work is going on in your district or town.",
-        "Do not pay an agent in the name of the scheme."
+        "Contact a nearby authorised fertiliser dealer, farmer service centre or cooperative.",
+        "Check the bag for name, weight, manufacturer and MRP; notified MRP for 45 kg neem-coated urea is ₹242.",
+        "Record the sale on PoS and complete Aadhaar authentication if required; take a receipt. For overcharging or refusal, complain to the district agriculture/fertiliser office."
       ],
-      "officialName": "Urea subsidy"
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Urea subsidy is a central sector scheme of the Department of Fertilizers under the Ministry of Chemicals and Fertilizers. The government notifies a maximum retail price; producers receive the eligible gap between their allowed cost and market realisation as subsidy.",
+            "Farmers do not pay the full production cost. It is not limited to one state or only small farmers — all farmers are described as beneficiaries at the notified price."
+          ],
+          "table": [
+            {
+              "label": "Fertiliser",
+              "value": "Neem-coated urea"
+            },
+            {
+              "label": "Bag weight",
+              "value": "45 kg"
+            },
+            {
+              "label": "Notified MRP (December 2026)",
+              "value": "₹242 per bag"
+            },
+            {
+              "label": "Neem coating / taxes",
+              "value": "May apply separately"
+            },
+            {
+              "label": "Who gets subsidy",
+              "value": "Producer/importer company"
+            },
+            {
+              "label": "Cash to farmer",
+              "value": "No — benefit is the lower MRP"
+            }
+          ]
+        },
+        {
+          "heading": "How much does it cost",
+          "paragraphs": [
+            "As of December 2026 the notified MRP for 45 kg neem-coated urea is ₹242. Do not treat that as the unconditional final price for every urea product. For example, a ₹254 MRP is also stated for 40 kg sulphur-coated urea; central/state levies and GST may be extra. Check the product and weight on the bag."
+          ]
+        },
+        {
+          "heading": "Who receives the subsidy",
+          "paragraphs": [
+            "Farmers benefit through cheaper urea. The government pays subsidy to the producer or importer under the rules — a separate urea-subsidy amount is not credited to each farmer’s bank account."
+          ]
+        },
+        {
+          "heading": "How the system works",
+          "items": [
+            "Domestic production — eligible subsidy to units under pricing policy.",
+            "Imported urea — when domestic output falls short; the eligible cost–sale gap is covered under subsidy.",
+            "Freight support — moving urea from plants to districts that need it."
+          ]
+        },
+        {
+          "heading": "Why Aadhaar and PoS",
+          "paragraphs": [
+            "Under DBT in Fertilizers the subsidy is not cash into the farmer’s account. Sales are recorded on PoS at authorised shops; Aadhaar authentication creates a sale record and eligible subsidy is released to companies. Carry Aadhaar — do not treat this as a cash-transfer process."
+          ]
+        },
+        {
+          "heading": "How to buy",
+          "items": [
+            "Contact an authorised dealer, farmer service centre or cooperative.",
+            "Check name, weight, manufacturer and MRP on the bag.",
+            "Record the sale on PoS; complete Aadhaar authentication if asked.",
+            "Keep the receipt. For overcharging or unjustified refusal, complain to the district agriculture/fertiliser office."
+          ]
+        },
+        {
+          "heading": "Overcharging or black marketing",
+          "paragraphs": [
+            "If a seller asks more than the notified price, refuses without reason despite stock, or forces another product, complain to the district agriculture officer or state fertiliser department. Keep the receipt, shop name and date."
+          ]
+        },
+        {
+          "heading": "Use urea wisely",
+          "paragraphs": [
+            "Urea supplies nitrogen, but overuse can harm soil and raise cost. Follow crop need, soil condition and farm advice — ask a KVK, agriculture department or soil-testing centre."
+          ]
+        },
+        {
+          "heading": "Official pages",
+          "items": [
+            "Department of Fertilizers: https://fert.nic.in/",
+            "PIB: https://pib.gov.in/",
+            "Ministry of Agriculture & Farmers Welfare: https://agriwelfare.gov.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the price of a 45 kg bag?",
+          "a": "As of December 2026 the notified MRP for 45 kg neem-coated urea is ₹242. Neem-coating charges and taxes may be extra."
+        },
+        {
+          "q": "Does money come into the bank account?",
+          "a": "No. Subsidy is paid to the producer/importer under the rules. Farmers benefit through the lower MRP."
+        },
+        {
+          "q": "Are only small farmers eligible?",
+          "a": "No. Small, medium and large farmers can all buy urea at the notified subsidised price."
+        },
+        {
+          "q": "Is there an online application?",
+          "a": "No. There is no separate national form. Buy from an authorised dealer under the process in force."
+        },
+        {
+          "q": "Why is Aadhaar asked?",
+          "a": "For recording the sale on PoS and transparency under DBT in Fertilizers."
+        },
+        {
+          "q": "Is the price the same across India?",
+          "a": "The notified MRP applies nationwide. Coating charges and taxes can change the amount payable."
+        },
+        {
+          "q": "Which ministry runs it?",
+          "a": "It is a central sector scheme of the Department of Fertilizers under the Ministry of Chemicals and Fertilizers."
+        }
+      ],
+      "cautions": [
+        "This is not a cash scheme. Do not trust claims of ₹12,000/₹5,000 urea subsidy in the bank — confirm with official sources.",
+        "₹242 is the notified MRP for 45 kg neem-coated urea; coating charges/taxes may be extra. Check product and weight on the bag.",
+        "Do not share Aadhaar OTP or bank PIN with strangers. Buy only from authorised dealers and keep the receipt.",
+        "Prices and rules can change — check the latest notification and the MRP on the bag."
+      ]
     },
+
     "mera-ration": {
       title: "Mera Ration 2.0 App",
       ministry: "Department of Food and Public Distribution",
