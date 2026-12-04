@@ -62,6 +62,7 @@ const schemes: Record<string, string> = {
   "icds": "/covers/scheme-icds.jpg",
   "tb-elimination": "/covers/scheme-tb-elimination.jpg",
   "up-bc-sakhi": "/covers/scheme-up-bc-sakhi.jpg",
+  "up-cm-yuva": "/covers/scheme-up-cm-yuva.jpg",
   "pm-ebus": "/covers/scheme-pm-ebus.jpg",
   "ddugjy": "/covers/scheme-ddugjy.jpg",
   "namami-gange": "/covers/scheme-namami-gange.jpg",

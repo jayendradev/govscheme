@@ -4004,6 +4004,202 @@ const en: LocalePack = {
       ]
     },
 
+    "up-cm-yuva": {
+      "title": "Chief Minister Yuva Udyami Vikas Abhiyan",
+      "ministry": "Micro, Small and Medium Enterprises and Export Promotion Department, Uttar Pradesh",
+      "categoryLabel": "Jobs & self-employment",
+      "pill": "State scheme",
+      "summary": "CM-YUVA (UP MSME) — Phase 1 bank loan up to ₹5 lakh; 100% interest subsidy for 4 years; 10% margin-money grant on project cost; collateral-free. Principal is not waived. Age 21–40; minimum Class 8 + skill certificate. Apply on msme.up.gov.in — approval depends on DIC/bank.",
+      "benefits": [
+        "Phase 1: bank loan for projects up to ₹5 lakh + 100% interest subsidy for 4 years.",
+        "10% margin-money grant on project cost — not an extra ₹5 lakh in cash.",
+        "Collateral-free provision; bank appraisal and scheme rules still apply."
+      ],
+      "eligibility": [
+        "Permanent resident of Uttar Pradesh; age 21–40; minimum Class 8 or equivalent.",
+        "Recognised skill training certificate/diploma/degree; proposal for a new enterprise.",
+        "Not already taking interest or capital subsidy under another Centre/state scheme (PM SVANidhi exception where it applies)."
+      ],
+      "documents": [
+        "Aadhaar/ID; UP residence; age proof; Class 8+ education certificate.",
+        "Skill certificate/diploma/degree; PAN; bank passbook; project report; affidavit.",
+        "Caste/disability certificate if applicable; other papers as portal/DIC asks."
+      ],
+      "steps": [
+        "Register/login at https://msme.up.gov.in/ or https://www.diupmsme.upsdc.gov.in/; select CM-YUVA.",
+        "Fill personal/training/bank/business details; upload project report and documents; keep the application number.",
+        "DIC scrutiny → bank appraisal → sanction/disbursement. Instant loan is not guaranteed. Helpline 155343. Do not pay an agent."
+      ],
+      "officialName": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "CM-YUVA is a UP MSME & Export Promotion self-employment programme. It helps skilled youth set up new micro manufacturing or service units with financial support.",
+            "Aims include about one lakh youth into self-employment each year and support for 10 lakh enterprises over 10 years — targets, not guarantees."
+          ],
+          "table": [
+            {
+              "label": "State",
+              "value": "Uttar Pradesh"
+            },
+            {
+              "label": "Department",
+              "value": "MSME & Export Promotion"
+            },
+            {
+              "label": "Phase-1 loan",
+              "value": "Up to ₹5 lakh"
+            },
+            {
+              "label": "Interest subsidy",
+              "value": "4 years · 100%"
+            },
+            {
+              "label": "Margin money",
+              "value": "10% of project cost"
+            },
+            {
+              "label": "Helpline",
+              "value": "155343"
+            }
+          ]
+        },
+        {
+          "heading": "Financial benefits (Phase 1)",
+          "items": [
+            "Bank loan up to ₹5 lakh; 100% interest subsidy for 4 years — principal is not waived.",
+            "10% margin-money grant on project cost — not extra cash of ₹5 lakh.",
+            "Collateral-free provision; bank approval is required."
+          ]
+        },
+        {
+          "heading": "Own contribution",
+          "paragraphs": [
+            "The beneficiary must put in a set share of project cost."
+          ],
+          "table": [
+            {
+              "label": "General",
+              "value": "15%"
+            },
+            {
+              "label": "OBC",
+              "value": "12.5%"
+            },
+            {
+              "label": "SC/ST and PwD",
+              "value": "10%"
+            },
+            {
+              "label": "Notified aspirational districts",
+              "value": "10%"
+            }
+          ]
+        },
+        {
+          "heading": "Eligible businesses (examples)",
+          "items": [
+            "Manufacturing: garments, incense/candles, spices, furniture, food processing, leather, crafts, etc.",
+            "Services: mobile/computer repair, printing, cyber café, beauty salon, vehicle repair, digital services, etc.",
+            "Final eligibility depends on the project and department rules."
+          ]
+        },
+        {
+          "heading": "Restricted / not in cost",
+          "items": [
+            "Tobacco, gutkha/pan masala, alcohol, carbonated drinks, fireworks.",
+            "Banned plastic carry bags under 40 microns; other banned products.",
+            "Land and building purchase is not included in project cost."
+          ]
+        },
+        {
+          "heading": "Priority training",
+          "items": [
+            "Vishwakarma Shram Samman; ODOP training; UP Skill Development Mission.",
+            "SC/ST/OBC training; recognised skill degree/diploma/certificate."
+          ]
+        },
+        {
+          "heading": "Official links",
+          "table": [
+            {
+              "label": "MSME department",
+              "value": "https://msme.up.gov.in/"
+            },
+            {
+              "label": "DIUPMSME",
+              "value": "https://www.diupmsme.upsdc.gov.in/"
+            },
+            {
+              "label": "MSME 1-Connect",
+              "value": "https://msme1connect.up.gov.in/"
+            },
+            {
+              "label": "Brochure",
+              "value": "https://cmyuva.org.in/brochure.pdf"
+            },
+            {
+              "label": "Helpline",
+              "value": "155343"
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which state?",
+          "a": "Uttar Pradesh — MSME and Export Promotion Department."
+        },
+        {
+          "q": "How much loan?",
+          "a": "Phase 1 provides for a bank loan for projects up to ₹5 lakh."
+        },
+        {
+          "q": "Is interest charged?",
+          "a": "Eligible projects get 100% interest subsidy for 4 years — interest-free for the beneficiary in that period."
+        },
+        {
+          "q": "Is the loan waived?",
+          "a": "No. Interest is subsidised; principal must be repaid. Not a loan-waiver scheme."
+        },
+        {
+          "q": "Age limit?",
+          "a": "21 to 40 years."
+        },
+        {
+          "q": "Can Class 8 pass apply?",
+          "a": "Yes — minimum Class 8 or equivalent, plus skill-certificate conditions."
+        },
+        {
+          "q": "Can women apply?",
+          "a": "Yes — eligible women applicants can apply."
+        },
+        {
+          "q": "Rural youth?",
+          "a": "Yes — eligible rural and urban youth."
+        },
+        {
+          "q": "Loan without collateral?",
+          "a": "Phase 1 is collateral-free under the scheme; bank formalities still apply."
+        },
+        {
+          "q": "Where to apply?",
+          "a": "https://msme.up.gov.in/ or https://www.diupmsme.upsdc.gov.in/"
+        },
+        {
+          "q": "Existing business?",
+          "a": "Main aim is a new enterprise. Expansion/other cases need rules and department clearance."
+        }
+      ],
+      "cautions": [
+        "This is not free cash — it is a bank loan; principal must be repaid. Approval depends on DIC/bank.",
+        "Do not treat 10% margin money as an extra ₹5 lakh cash. Own contribution applies by category.",
+        "Restricted products and land/building purchase are out of cost. Do not pay an agent.",
+        "Check the latest guidelines and bank conditions before applying. Helpline 155343."
+      ]
+    },
+
     "up-free-scooty": {
       "title": "Rani Lakshmi Bai Scooty Yojana",
       "ministry": "Higher Education Department, Government of Uttar Pradesh",
