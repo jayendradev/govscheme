@@ -312,141 +312,178 @@ const en: LocalePack = {
       ]
     },
     "ayushman-bharat": {
-      title: "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
-      ministry: "Ministry of Health and Family Welfare",
-      summary:
-        "An eligible family gets health cover of up to ₹5 lakh a year for hospital admission. Treatment in the set package at an empanelled hospital is cashless. From 29 October 2024 a senior citizen aged 70 or above can be included without regard to income.",
-      benefits: [
-        "Health cover of up to ₹5 lakh a year for an eligible family. This is a ceiling on hospital cover, not cash paid to the family.",
-        "Treatment in the set package is cashless at empanelled government and private hospitals.",
-        "An illness that existed before joining is covered from day one.",
-        "From 29 October 2024 a senior citizen aged 70 or above can be included without regard to income.",
+      "title": "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+      "ministry": "Ministry of Health and Family Welfare",
+      "categoryLabel": "Health",
+      "pill": "Central scheme",
+      "summary": "Up to ₹5 lakh a year for hospital treatment for an eligible family — a yearly family cover, not cash. Cashless treatment at listed hospitals on the set package. Per government information of 6 December 2026: over 50 crore cards issued. Vay Vandana cover for people aged 70+ from 29 October 2024.",
+      "benefits": [
+        "Up to ₹5 lakh a year for an eligible family. It is a ceiling for hospital cover, not cash.",
+        "Cashless treatment at listed government and private hospitals on the set package.",
+        "Pre-existing illnesses are covered from day one.",
+        "From 29 October 2024, citizens aged 70 and above can join regardless of income."
       ],
-      eligibility: [
-        "For the regular benefit the family name has to be on the beneficiary list or in the state’s eligibility arrangement. A low income or a ration card does not by itself prove eligibility.",
-        "Some states have joined their own health scheme with PM-JAY. Extra categories can apply there.",
-        "A senior citizen aged 70 or above can be included without regard to income. The family does not already have to be a beneficiary.",
+      "eligibility": [
+        "For the general benefit, the family must be on the beneficiary list or the state’s eligibility system. A ration card or low income is not eligibility by itself.",
+        "Rural and urban families identified under SECC 2011 and official criteria; families of ASHA, Anganwadi workers and helpers may also be covered as per rules.",
+        "Citizens aged 70+ can join regardless of income. Being an existing PM-JAY family is not required."
       ],
-      documents: [
-        "Aadhaar or another valid identity",
+      "documents": [
+        "Aadhaar or other valid ID",
         "Mobile number",
-        "Family identity and eligibility particulars",
-        "A ration card or another government family record, where it is required",
-        "Aadhaar and Aadhaar-based e-KYC for a Vay Vandana card at age 70 or above",
+        "Family identity and eligibility details",
+        "Ration card or other government family record where needed",
+        "For the 70+ Vay Vandana card: Aadhaar and Aadhaar-based e-KYC"
       ],
-      steps: [
-        "Log in with a mobile number on beneficiary.nha.gov.in.",
-        "Search your name and the names of family members by state, scheme and identity particulars.",
-        "If the name is on the list, complete e-KYC as the portal asks. Download the card after approval.",
-        "If the online steps are difficult, ask a Common Service Centre or the Ayushman Mitra at an empanelled hospital. A person aged 70 or above can use the same routes, and the Ayushman app, for a Vay Vandana card.",
+      "steps": [
+        "Log in at beneficiary.nha.gov.in with your mobile number.",
+        "Search your and family members’ names by state, scheme and identity details.",
+        "If the name is on the list, complete e-KYC as the portal directs. Download the card after approval.",
+        "If online is hard, get help from the Ayushman App, a Common Service Centre or the Ayushman Mitra at a listed hospital. Do not pay an agent."
       ],
-      officialName: "AB-PMJAY",
-      sections: [
+      "officialName": "AB-PMJAY",
+      "sections": [
         {
-          heading: "What the scheme is",
-          paragraphs: [
-            "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) is the central health-cover scheme. An eligible family gets health cover of up to ₹5 lakh a year for treatment that needs hospital admission.",
-            "The cover is for the set package at empanelled government and private hospitals. After eligibility and the hospital’s verification, the treatment is cashless. For treatment inside the cover, the patient or the family does not pay the hospital directly.",
-            "An eligible person can be treated at any empanelled hospital in India. A card made in Uttar Pradesh, for example, can be used at an empanelled hospital in another state when the eligibility and package conditions are met.",
-            "The scope widened on 29 October 2024. A senior citizen aged 70 or above can be included without regard to income.",
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) is a central health-protection scheme launched in 2018. An eligible family gets up to ₹5 lakh a year for hospital admission.",
+            "The cover is on the set package of listed government and private hospitals. After eligibility and hospital verification, treatment is cashless; the patient or family does not pay the hospital directly for covered care.",
+            "Treatment can be taken at any listed hospital in India. A card from one state can be used in a listed hospital of another state, subject to eligibility and package rules."
           ],
+          "table": [
+            {
+              "label": "Started",
+              "value": "2018"
+            },
+            {
+              "label": "Yearly cover",
+              "value": "Up to ₹5 lakh · family"
+            },
+            {
+              "label": "Cards issued (government data, 6 Dec 2026)",
+              "value": "Over 50 crore"
+            },
+            {
+              "label": "Hospital admissions approved",
+              "value": "Over 14 crore"
+            },
+            {
+              "label": "Authorised treatment amount",
+              "value": "Over ₹2.18 lakh crore"
+            },
+            {
+              "label": "Helpline",
+              "value": "14555 (24 hours, per government)"
+            }
+          ]
         },
         {
-          heading: "Benefits",
-          items: [
-            "Health cover of up to ₹5 lakh a year for an eligible family.",
-            "Treatment in the set package is cashless at empanelled government and private hospitals.",
-            "Treatment at any empanelled hospital in India.",
-            "An illness that existed before joining is covered from day one.",
-            "A regular PM-JAY family has no limit on the number, age or sex of members.",
+          "heading": "Benefits",
+          "items": [
+            "Up to ₹5 lakh a year per eligible family.",
+            "Cashless treatment at listed government and private hospitals on the set package.",
+            "Treatment at any listed hospital in India.",
+            "Pre-existing illnesses covered from day one.",
+            "No limit on family size, age or gender within a general PM-JAY family."
           ],
-          paragraphs: [
-            "A set package can also include related expenses for 3 days before admission and 15 days after discharge.",
-            "Not every treatment and not every hospital bill is covered. The benefit applies when the hospital is empanelled and the treatment is in the health benefit package.",
-          ],
+          "paragraphs": [
+            "The package can include related costs for up to 3 days before admission and 15 days after discharge.",
+            "Routine OPD consultation and every kind of medical service are not covered by default. Not every treatment or hospital cost is covered."
+          ]
         },
         {
-          heading: "Eligibility for a regular family",
-          paragraphs: [
-            "Under regular PM-JAY a ration card or a low income does not by itself make a person eligible. The family name has to be on the government beneficiary list or in the state’s eligibility arrangement.",
-            "Identification follows the government database and the state’s rules. The scheme is mainly for socio-economically vulnerable families that meet the conditions.",
-            "Some states and Union territories have joined their own health scheme with PM-JAY. Extra categories can apply there. Check the name on the official beneficiary portal.",
-          ],
+          "heading": "How the ₹5 lakh cover works",
+          "paragraphs": [
+            "₹5 lakh is not a separate amount per member; it is the family’s yearly shared cover.",
+            "If a member is admitted to a listed hospital for a condition in the package, cashless treatment may be available as per the rules. For serious illness or surgery, the family’s cost can be reduced."
+          ]
         },
         {
-          heading: "Age 70 and above",
-          paragraphs: [
-            "From 29 October 2024 every senior citizen aged 70 or above can be eligible for this cover without regard to income. The family does not already have to be a PM-JAY beneficiary. They receive an Ayushman Vay Vandana card.",
-          ],
-          items: [
-            "If the family is already in the scheme, members aged 70 or above get a separate additional cover of up to ₹5 lakh a year for themselves. That extra cover is not shared with members under 70.",
-            "If the family is not in the scheme, senior citizens aged 70 or above can still get cover of up to ₹5 lakh a year on a family basis.",
-            "A senior citizen aged 70 or above who has private health insurance or ESIC cover can also be eligible for this facility.",
-            "Beneficiaries of CGHS, ECHS or Ayushman CAPF choose either their present government health scheme or AB-PMJAY.",
-          ],
+          "heading": "General family eligibility",
+          "paragraphs": [
+            "A ration card or low income alone does not make someone eligible. The family must be on the government beneficiary list or the state’s eligibility system.",
+            "Identification uses government databases and state rules. Some states have linked their own health scheme with PM-JAY and may add categories. Check the name on the official beneficiary portal."
+          ]
         },
         {
-          heading: "Papers",
-          paragraphs: [
-            "The papers depend on whether the card is for a regular beneficiary or a Vay Vandana card for a senior citizen aged 70 or above. Vay Vandana needs Aadhaar and Aadhaar-based e-KYC. For a regular beneficiary, identity and the family’s eligibility are checked.",
-            "Ask the portal or an Ayushman Mitra for the final list and the verification steps.",
+          "heading": "Age 70 and above",
+          "paragraphs": [
+            "From 29 October 2024, all citizens aged 70 or above can be covered regardless of income. Being an existing PM-JAY family is not required. They receive an Ayushman Vay Vandana card."
           ],
-          items: [
-            "Aadhaar or another valid identity",
+          "items": [
+            "If the family is already in the scheme, a 70+ member gets a separate yearly cover of up to ₹5 lakh. It is not shared with members under 70.",
+            "If the family is not in the scheme, a 70+ senior citizen may still get up to ₹5 lakh a year on family basis.",
+            "Senior citizens with private health insurance or ESIC may also be eligible. CGHS, ECHS or Ayushman CAPF beneficiaries choose one between their existing scheme and AB-PMJAY."
+          ]
+        },
+        {
+          "heading": "Status in Uttar Pradesh",
+          "paragraphs": [
+            "Per the central government’s information of 6 December 2026, Uttar Pradesh ranks first among large states in issuing Ayushman cards. Over 6.15 crore cards have been made in the state.",
+            "Eligible families can use listed hospitals for the set services. Check the hospital list and eligibility on the official portal."
+          ]
+        },
+        {
+          "heading": "Documents",
+          "paragraphs": [
+            "What is needed depends on whether it is a general card or a 70+ Vay Vandana card. Vay Vandana needs Aadhaar and Aadhaar-based e-KYC.",
+            "Ask the portal or Ayushman Mitra for the final list and verification process."
+          ],
+          "items": [
+            "Aadhaar or other valid ID",
             "Mobile number",
-            "Family identity and eligibility particulars",
-            "A ration card or another government family record, where it is required",
-          ],
+            "Family identity and eligibility details",
+            "Ration card or other government family record where needed"
+          ]
         },
         {
-          heading: "How to get the card",
-          paragraphs: [
-            "A person aged 70 or above can apply online for a Vay Vandana card. The Ayushman app, a nearby Common Service Centre or an empanelled hospital can also be used. If the online steps are difficult, ask there for help.",
+          "heading": "How to get a card online",
+          "paragraphs": [
+            "You can complete the process from home. If online is hard, use the Ayushman App, a nearby Common Service Centre or a listed hospital."
           ],
-          items: [
-            "Open beneficiary.nha.gov.in.",
-            "Log in with a mobile number.",
-            "Fill in the state, the scheme and the identity particulars, and search your name and the names of family members.",
-            "If the name is on the list, complete e-KYC and the identity check the portal asks for.",
-            "After approval, download the Ayushman card where that option is available.",
-          ],
+          "items": [
+            "Open https://beneficiary.nha.gov.in/ and log in with your mobile number under Beneficiary.",
+            "Choose state and scheme; search your name by ration card, family ID or the details asked.",
+            "If the name is listed, complete Aadhaar-based e-KYC.",
+            "Download the Ayushman card once verification is complete. Card creation and download are free for beneficiaries."
+          ]
         },
         {
-          heading: "Hospitals",
-          paragraphs: [
-            "Being a government or a private hospital is not enough. The hospital has to be empanelled under PM-JAY. See the list on Hospital Search on the official portal.",
+          "heading": "Hospitals",
+          "paragraphs": [
+            "Being government or private is not enough. The hospital must be listed under PM-JAY. Check the list in the official portal’s Hospital Search."
           ],
-          items: [
+          "items": [
             "The hospital is on the PM-JAY list.",
-            "The treatment is in the health benefit package.",
-            "The hospital has an Ayushman Mitra or a help desk.",
-            "The card and eligibility are verified before admission.",
-          ],
+            "The treatment is in the Health Benefit Package.",
+            "The hospital has an Ayushman Mitra or help desk.",
+            "Card and eligibility were verified before admission."
+          ]
         },
         {
-          heading: "A complaint",
-          items: [
+          "heading": "Complaints and help",
+          "items": [
             "National helpline: 14555",
-            "Website: https://pmjay.gov.in/",
-            "Contact the Ayushman Mitra or the help desk at an empanelled hospital.",
-          ],
+            "Ask the Ayushman Mitra or help desk at a listed hospital."
+          ]
         },
         {
-          heading: "Official pages",
-          items: [
+          "heading": "Official pages",
+          "items": [
             "PM-JAY portal: https://pmjay.gov.in/",
             "Beneficiary portal: https://beneficiary.nha.gov.in/",
-            "National Health Authority: https://nha.gov.in/",
-          ],
-        },
+            "National Health Authority: https://nha.gov.in/"
+          ]
+        }
       ],
-      cautions: [
-        "₹5 lakh is not paid in cash to every family. It is the ceiling on cover for hospital admission, and only for the set package at an empanelled hospital.",
-        "A low income or a ration card does not by itself prove regular PM-JAY eligibility. Check the name on beneficiary.nha.gov.in before applying for a card.",
-        "If a family member is aged 70 or above, also check the Ayushman Vay Vandana card.",
-        "Use only the official portal or an authorised centre for information and the application.",
-      ],
+      "cautions": [
+        "₹5 lakh is not paid as cash to every family. It is the ceiling of the hospital-admission cover, only at listed hospitals on the set package.",
+        "A ration card or low income alone is not PM-JAY eligibility. Check the name on beneficiary.nha.gov.in before going for a card.",
+        "If a 70+ member is in the family, check the Ayushman Vay Vandana card separately.",
+        "Do not pay anyone to make a card. Share Aadhaar and personal details only on the official portal or an authorised centre."
+      ]
     },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
