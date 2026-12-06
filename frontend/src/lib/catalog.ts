@@ -315,23 +315,44 @@ export function homeHeroScheme(catalog: Catalog, href: string): Scheme {
   return schemeFromYojanaHref(catalog, href) || featuredScheme(catalog);
 }
 
+// Folds common romanized spellings so "jal jivan" finds "Jal Jeevan" and "Jal Jeevan Mission" finds "JAL JEEVAN MISSION".
+// Devanagari text is left as is.
+function foldSearch(text: string): string {
+  return text
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/ee/g, "i")
+    .replace(/oo/g, "u")
+    .replace(/ph/g, "f")
+    .replace(/w/g, "v")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function schemeSearchParts(item: Scheme): Array<string | undefined> {
+  const seoParts = [item.seo?.hi, item.seo?.en, item.seo?.mr].flatMap((copy) => [
+    copy?.primaryKeyword,
+    copy?.secondaryKeywords,
+  ]);
+  return [
+    item.title,
+    item.summary,
+    item.ministry,
+    item.stateName,
+    item.categoryLabel,
+    item.officialName,
+    item.keywords,
+    ...seoParts,
+    guideBlob(item),
+  ];
+}
+
 export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[] } {
-  const q = query.trim().toLowerCase();
+  const q = foldSearch(query);
   if (!q) return { schemes: catalog.schemes };
-  const hit = (parts: Array<string | undefined>) => parts.filter(Boolean).join(" ").toLowerCase().includes(q);
+  const hit = (parts: Array<string | undefined>) => foldSearch(parts.filter(Boolean).join(" ")).includes(q);
   return {
-    schemes: catalog.schemes.filter((item) =>
-      hit([
-        item.title,
-        item.summary,
-        item.ministry,
-        item.stateName,
-        item.categoryLabel,
-        item.officialName,
-        item.keywords,
-        guideBlob(item),
-      ]),
-    ),
+    schemes: catalog.schemes.filter((item) => hit(schemeSearchParts(item))),
   };
 }
 
