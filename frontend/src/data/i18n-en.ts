@@ -484,6 +484,243 @@ const en: LocalePack = {
       ]
     },
 
+    "pm-samajik-sahayata": {
+      "title": "Pradhan Mantri Samajik Sahayata Yojana",
+      "ministry": "Ministry of Rural Development",
+      "categoryLabel": "Social Security",
+      "pill": "Central scheme",
+      "summary": "On 14 October 2026 the Union Cabinet renamed the National Social Assistance Programme (NSAP) as the Pradhan Mantri Samajik Sahayata Yojana and approved it for 2026-27 to 2030-31. The total outlay is ₹53,428 crore. Elderly people, widows and persons with disabilities get a monthly pension, and an eligible BPL family gets a one-time ₹20,000 on the death of the main earning member.",
+      "benefits": [
+        "Central pension of ₹200 a month for ages 60 to 79 and ₹500 a month for ages 80 and above.",
+        "Widow pension of ₹300 a month for ages 40 to 79 and ₹500 a month for ages 80 and above.",
+        "Disability pension, as approved in October 2026: ₹375 a month from birth to age 79 and ₹625 a month at 80 and above.",
+        "One-time ₹20,000 to an eligible BPL family on the death of the main earning member."
+      ],
+      "eligibility": [
+        "The family must be under the set BPL criteria. A BPL ration card alone does not guarantee a pension.",
+        "Old-age pension: age 60 or above.",
+        "Widow pension: the applicant is a widow; in the general central scheme, age 40 to 79.",
+        "Disability pension: a disability certificate from the competent authority and a benchmark disability of at least 40% (earlier the threshold was 80%). The minimum age limit is removed.",
+        "Family benefit: the deceased was the family’s main earning member, usually aged 18 to 59, and a death certificate is available.",
+        "The state’s verification process and other conditions apply."
+      ],
+      "documents": [
+        "Aadhaar or other valid ID",
+        "BPL ration card or other notified poverty proof",
+        "Residence certificate",
+        "Copy of bank passbook",
+        "Mobile number",
+        "Passport-size photo",
+        "Age proof",
+        "For widow pension: husband’s death certificate",
+        "For disability pension: disability certificate",
+        "For family benefit: death certificate of the main earning member",
+        "Any other document the department asks for"
+      ],
+      "steps": [
+        "Check eligibility: which sub-scheme applies (old-age, widow, disability or family benefit).",
+        "In rural areas, contact the gram panchayat, gram sachiv or block office. In urban areas, contact the municipal body or the district social welfare office.",
+        "Get the application form for the relevant sub-scheme. Where online is available, use the official state portal.",
+        "Fill in name, address, age, bank account and scheme details correctly.",
+        "Attach identity, BPL details, bank account and sub-scheme documents.",
+        "Submit at the gram panchayat, block office or the official online portal.",
+        "Officials verify the application. If eligible, approval proceeds.",
+        "After approval, the pension or assistance is paid by DBT to the bank account."
+      ],
+      "officialName": "National Social Assistance Programme (NSAP) portal",
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "The Pradhan Mantri Samajik Sahayata Yojana is a central social-security programme. It was earlier called the National Social Assistance Programme (NSAP). It began on 15 August 1995.",
+            "It aims to give economic security to families below the poverty line (BPL), in line with the spirit of Article 41 of the Constitution, which supports the elderly, the sick, persons with disabilities and other needy people.",
+            "The Ministry of Rural Development runs it. States and Union Territories implement it through their social welfare departments."
+          ],
+          "table": [
+            {
+              "label": "Started",
+              "value": "15 August 1995"
+            },
+            {
+              "label": "Cabinet approval",
+              "value": "14 October 2026"
+            },
+            {
+              "label": "Period",
+              "value": "2026-27 to 2030-31"
+            },
+            {
+              "label": "Total outlay",
+              "value": "₹53,428 crore"
+            },
+            {
+              "label": "Estimated beneficiaries",
+              "value": "About 3.20 crore"
+            },
+            {
+              "label": "Coverage",
+              "value": "36 States and Union Territories"
+            },
+            {
+              "label": "Payment",
+              "value": "Direct Benefit Transfer (DBT)"
+            }
+          ]
+        },
+        {
+          "heading": "Four sub-schemes and their new names",
+          "paragraphs": [
+            "Three monthly pension schemes and one family one-time support scheme run under this programme. All four were renamed in October 2026."
+          ],
+          "table": [
+            {
+              "label": "Indira Gandhi National Old Age Pension Scheme",
+              "value": "Pradhan Mantri Vridhavastha Pension Yojana"
+            },
+            {
+              "label": "Indira Gandhi National Widow Pension Scheme",
+              "value": "Pradhan Mantri Widow Pension Yojana"
+            },
+            {
+              "label": "Indira Gandhi National Disability Pension Scheme",
+              "value": "Pradhan Mantri Divyangjan Pension Yojana"
+            },
+            {
+              "label": "National Family Benefit Scheme",
+              "value": "Pradhan Mantri Parivar Labh Yojana"
+            }
+          ]
+        },
+        {
+          "heading": "Old-age pension",
+          "paragraphs": [
+            "Regular financial help for elderly people below the poverty line. It was earlier called IGNOAPS.",
+            "States may add their own amount on top of the central rate, so the total pension varies by state."
+          ],
+          "table": [
+            {
+              "label": "Ages 60 to 79",
+              "value": "₹200 a month (Centre)"
+            },
+            {
+              "label": "Age 80 and above",
+              "value": "₹500 a month (Centre)"
+            }
+          ]
+        },
+        {
+          "heading": "Widow pension",
+          "paragraphs": [
+            "Financial security for widows who have no adequate income after the death of their husband. It was earlier called IGNWPS."
+          ],
+          "table": [
+            {
+              "label": "Ages 40 to 79",
+              "value": "₹300 a month (Centre)"
+            },
+            {
+              "label": "Age 80 and above",
+              "value": "₹500 a month (Centre)"
+            }
+          ]
+        },
+        {
+          "heading": "Disability pension",
+          "paragraphs": [
+            "Monthly support for persons with disabilities. It was earlier called IGNDPS. On 14 October 2026 the Cabinet approved changes to eligibility, coverage and the amount."
+          ],
+          "items": [
+            "The benchmark disability threshold is reduced from 80% to 40%.",
+            "The minimum age condition is removed; eligibility now starts from birth.",
+            "Children with disabilities who meet the set conditions will also be covered.",
+            "The central assistance amount has been increased."
+          ],
+          "table": [
+            {
+              "label": "From birth to age 79",
+              "value": "₹375 a month (Centre)"
+            },
+            {
+              "label": "Age 80 and above",
+              "value": "₹625 a month (Centre)"
+            }
+          ]
+        },
+        {
+          "heading": "Family benefit",
+          "paragraphs": [
+            "A one-time payment when the main earning member of a BPL family dies. It was earlier called NFBS."
+          ],
+          "table": [
+            {
+              "label": "One-time central assistance",
+              "value": "₹20,000"
+            }
+          ],
+          "items": [
+            "The family must be under the BPL criteria.",
+            "The deceased must have been the main earning member, usually aged 18 to 59.",
+            "A death certificate and the prescribed application and verification must be completed."
+          ]
+        },
+        {
+          "heading": "Documents",
+          "items": [
+            "Aadhaar or other valid ID",
+            "BPL ration card or notified poverty proof",
+            "Bank passbook copy and mobile number",
+            "Age proof",
+            "Disability or death certificate, depending on the sub-scheme"
+          ],
+          "paragraphs": [
+            "The final list depends on the state and the sub-scheme."
+          ]
+        },
+        {
+          "heading": "How the money arrives",
+          "paragraphs": [
+            "Pensions and other support are sent by Direct Benefit Transfer (DBT) to the beneficiary’s bank account. The bank details must be correct."
+          ],
+          "items": [
+            "If payment does not arrive, contact the gram panchayat or municipal body, the block development office, the district social welfare officer or the state pension department.",
+            "National portal: https://nsap.nic.in/"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the Pradhan Mantri Samajik Sahayata Yojana?",
+          "a": "It is the central social-security programme earlier called NSAP. It pays pensions to eligible elderly people, widows and persons with disabilities, and a one-time amount on the death of a family’s main earning member."
+        },
+        {
+          "q": "What is the total outlay?",
+          "a": "₹53,428 crore for five years, 2026-27 to 2030-31."
+        },
+        {
+          "q": "How much is the old-age pension?",
+          "a": "₹200 a month for ages 60 to 79 and ₹500 a month for ages 80 and above, as central assistance."
+        },
+        {
+          "q": "How much is the widow pension?",
+          "a": "₹300 a month for ages 40 to 79 and ₹500 a month for ages 80 and above."
+        },
+        {
+          "q": "Are persons with 40% disability eligible?",
+          "a": "Yes, as per the October 2026 approval, persons with a certified benchmark disability of 40% or more are eligible if they meet the other conditions."
+        },
+        {
+          "q": "Where do I apply?",
+          "a": "Contact the gram panchayat, block office, municipal body or the state social welfare department. Uttar Pradesh residents can check the state portal listed above."
+        }
+      ],
+      "cautions": [
+        "Revised disability-pension guidelines are to be issued and applied within three months, as the article states. Check the status in your state before applying.",
+        "A BPL ration card alone is not a guarantee of pension.",
+        "State governments may add their own amount on top of the central rate.",
+        "Do not pay any agent for getting a pension."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

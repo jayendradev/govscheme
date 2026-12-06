@@ -37,6 +37,7 @@ const schemes: Record<string, string> = {
   "ddu-gky": "/covers/scheme-ddu-gky.jpg",
   "pm-adarsh-gram": "/covers/scheme-pm-adarsh-gram.jpg",
   "ayushman-bharat": "/covers/scheme-ayushman-bharat.jpg",
+  "pm-samajik-sahayata": "/covers/scheme-pm-samajik-sahayata.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",
