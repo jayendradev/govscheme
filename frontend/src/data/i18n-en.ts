@@ -316,7 +316,7 @@ const en: LocalePack = {
       "ministry": "Ministry of Health and Family Welfare",
       "categoryLabel": "Health",
       "pill": "Central scheme",
-      "summary": "Up to ₹5 lakh a year for hospital treatment for an eligible family — a yearly family cover, not cash. Cashless treatment at listed hospitals on the set package. Per government information of 6 December 2026: over 50 crore cards issued. Vay Vandana cover for people aged 70+ from 29 October 2024.",
+      "summary": "Up to ₹5 lakh a year for hospital treatment for an eligible family — a yearly family cover, not cash. Cashless treatment at listed hospitals on the set package. Per government information of 6 December 2026: a new record of 50 crore Ayushman cards. Vay Vandana cover for people aged 70+ from 29 October 2024.",
       "benefits": [
         "Up to ₹5 lakh a year for an eligible family. It is a ceiling for hospital cover, not cash.",
         "Cashless treatment at listed government and private hospitals on the set package.",
@@ -336,7 +336,7 @@ const en: LocalePack = {
         "For the 70+ Vay Vandana card: Aadhaar and Aadhaar-based e-KYC"
       ],
       "steps": [
-        "Log in at beneficiary.nha.gov.in with your mobile number.",
+        "Check your eligibility first, then log in at beneficiary.nha.gov.in with your mobile number.",
         "Search your and family members’ names by state, scheme and identity details.",
         "If the name is on the list, complete e-KYC as the portal directs. Download the card after approval.",
         "If online is hard, get help from the Ayushman App, a Common Service Centre or the Ayushman Mitra at a listed hospital. Do not pay an agent."
@@ -439,7 +439,7 @@ const en: LocalePack = {
         {
           "heading": "How to get a card online",
           "paragraphs": [
-            "You can complete the process from home. If online is hard, use the Ayushman App, a nearby Common Service Centre or a listed hospital."
+            "Check your eligibility first, then complete the process from home. If online is hard, use the Ayushman App, a nearby Common Service Centre or a listed hospital."
           ],
           "items": [
             "Open https://beneficiary.nha.gov.in/ and log in with your mobile number under Beneficiary.",
