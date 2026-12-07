@@ -1,6 +1,8 @@
 import type { Locale } from "@/lib/locale";
 
-export type HeadlineSlot = "side" | "hero1" | "hero2";
+export type HeadlineSlot = "side" | "hero1" | "hero2" | "major" | "central" | "state";
+
+const SLOTS: HeadlineSlot[] = ["side", "hero1", "hero2", "major", "central", "state"];
 
 export type HeadlineItem = {
   title: string;
@@ -30,7 +32,7 @@ export async function loadHeadlines(locale: Locale): Promise<HeadlineItem[] | nu
     if (!Array.isArray(rows) || rows.length === 0) return null;
     return rows.map((row) => ({
       href: row.href,
-      slot: row.slot === "hero1" || row.slot === "hero2" ? row.slot : "side",
+      slot: row.slot && SLOTS.includes(row.slot) ? row.slot : "side",
       title: locale === "en" ? row.titleEn || row.title : locale === "mr" ? row.titleMr || row.title : row.title,
       note: locale === "en" ? row.noteEn || row.note : locale === "mr" ? row.noteMr || row.note : row.note,
     }));

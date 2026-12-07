@@ -170,9 +170,9 @@ class HeadlineAdmin(admin.ModelAdmin):
     list_display = ("title", "slot", "href", "position", "visible")
     list_editable = ("position", "visible")
     list_display_links = ("title",)
-    radio_fields = {"slot": admin.HORIZONTAL}
-    search_fields = ("title", "note", "title_en", "title_mr")
-    ordering = ("position", "id")
+    list_filter = ("slot", "visible")
+    radio_fields = {"slot": admin.VERTICAL}
+    search_fields = ("title", "note", "title_en", "title_mr", "href")
     fieldsets = (
         (None, {"fields": ("slot", "title", "note", "href", "position", "visible")}),
         ("English", {"fields": ("title_en", "note_en"), "classes": ("collapse",)}),
@@ -183,4 +183,3 @@ class HeadlineAdmin(admin.ModelAdmin):
         super().save_model(request, obj, form, change)
         if obj.slot in (Headline.HERO1, Headline.HERO2):
             Headline.objects.filter(slot=obj.slot).exclude(pk=obj.pk).update(slot=Headline.SIDE)
-

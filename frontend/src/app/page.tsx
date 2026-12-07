@@ -3,6 +3,7 @@ import Link from "next/link";
 import SchemeCard from "@/components/SchemeCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import {
+  type Scheme,
   centralSchemes,
   findScheme,
   homeHeroScheme,
@@ -52,8 +53,19 @@ export default async function HomePage() {
   const catalog = await loadCatalog();
   const headlines = await loadHeadlines(locale);
   const events = (headlines ?? t.currentEvents.items.map((item) => ({ ...item, slot: "side" as const }))).filter(
-    (item) => item.slot !== "hero1" && item.slot !== "hero2",
+    (item) => item.slot === "side",
   );
+  const majorRows = headlines?.filter((item) => item.slot === "major") ?? [];
+  const majorItems = majorRows.length > 0 ? majorRows : t.majorSchemes.items;
+  const gridSchemes = (slot: "central" | "state", fallback: Scheme[]) => {
+    const picked = (headlines ?? [])
+      .filter((item) => item.slot === slot)
+      .map((item) => schemeFromYojanaHref(catalog, item.href))
+      .filter((item): item is Scheme => Boolean(item));
+    return picked.length > 0 ? picked : fallback.slice(0, 6);
+  };
+  const centralCards = gridSchemes("central", centralSchemes(catalog));
+  const stateCards = gridSchemes("state", stateSchemes(catalog));
   const lead = homeHeroScheme(catalog, headlines?.find((item) => item.slot === "hero1")?.href || "");
   const follow =
     schemeFromYojanaHref(catalog, headlines?.find((item) => item.slot === "hero2")?.href || "") ||
@@ -108,7 +120,7 @@ export default async function HomePage() {
           </article>
           <article className="yb-panel">
             <h2>{t.majorSchemes.heading}</h2>
-            {t.majorSchemes.items.map(sideLink)}
+            {majorItems.map(sideLink)}
           </article>
         </div>
       </section>
@@ -121,10 +133,9 @@ export default async function HomePage() {
           <Link href={href("/kendriya/")}>{t.seeAll}</Link>
         </div>
         <div className="yb-grid">
-          {centralSchemes(catalog).slice(0, 6)
-            .map((scheme) => (
-              <SchemeCard key={scheme.slug} scheme={scheme} />
-            ))}
+          {centralCards.map((scheme) => (
+            <SchemeCard key={scheme.slug} scheme={scheme} />
+          ))}
         </div>
       </section>
 
@@ -136,11 +147,9 @@ export default async function HomePage() {
           <Link href={href("/rajya/")}>{t.chooseState}</Link>
         </div>
         <div className="yb-grid">
-          {stateSchemes(catalog)
-            .slice(0, 6)
-            .map((scheme) => (
-              <SchemeCard key={scheme.slug} scheme={scheme} />
-            ))}
+          {stateCards.map((scheme) => (
+            <SchemeCard key={scheme.slug} scheme={scheme} />
+          ))}
         </div>
       </section>
 

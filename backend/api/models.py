@@ -124,18 +124,28 @@ class Headline(models.Model):
     SIDE = "side"
     HERO1 = "hero1"
     HERO2 = "hero2"
+    MAJOR = "major"
+    CENTRAL = "central"
+    STATE = "state"
     SLOT_CHOICES = [
-        (SIDE, "सुर्खियों में"),
-        (HERO1, "हीरो कार्ड 1"),
-        (HERO2, "हीरो कार्ड 2"),
+        (HERO1, "1. हीरो कार्ड 1 (सबसे ऊपर का बड़ा कार्ड)"),
+        (HERO2, "2. हीरो कार्ड 2 (हीरो के ठीक नीचे)"),
+        (SIDE, "3. सुर्खियों में (दाईं तरफ़ पहला डिब्बा)"),
+        (MAJOR, "4. हाल की बड़ी योजनाएँ (दाईं तरफ़ दूसरा डिब्बा)"),
+        (CENTRAL, "5. केंद्रीय योजनाएँ (नीचे का कार्ड ग्रिड)"),
+        (STATE, "6. राज्य योजनाएँ (नीचे का कार्ड ग्रिड)"),
     ]
 
     title = models.CharField("शीर्षक", max_length=300)
-    note = models.TextField("एक पंक्ति")
+    note = models.TextField(
+        "एक पंक्ति",
+        blank=True,
+        help_text="सुर्खियों में और बड़ी योजनाएँ में शीर्षक के नीचे की पंक्ति। हीरो, केंद्रीय और राज्य कार्ड योजना से अपने आप भरते हैं, यहाँ खाली छोड़ सकते हैं।",
+    )
     href = models.CharField(
         "लिंक",
         max_length=300,
-        help_text="साइट का पता लिखें, जैसे /yojana/pm-kisan/। बाहर की साइट के लिए पूरा https पता।",
+        help_text="साइट का पता लिखें, जैसे /yojana/pm-kisan/। बाहर की साइट के लिए पूरा https पता। हीरो, केंद्रीय और राज्य कार्ड के लिए योजना का /yojana/... पता ही चलेगा।",
     )
     title_en = models.CharField("शीर्षक (English)", max_length=300, blank=True)
     note_en = models.TextField("एक पंक्ति (English)", blank=True)
@@ -143,17 +153,17 @@ class Headline(models.Model):
     note_mr = models.TextField("एक पंक्ति (मराठी)", blank=True)
     position = models.PositiveIntegerField("क्रम", default=0, help_text="छोटा नंबर सूची में ऊपर दिखता है।")
     slot = models.CharField(
-        "कहाँ दिखाएँ",
+        "होम पेज पर कहाँ",
         max_length=12,
         choices=SLOT_CHOICES,
         default=SIDE,
-        help_text="हीरो कार्ड 1 होम का बड़ा ऊपर वाला कार्ड है। हीरो कार्ड 2 उसके ठीक नीचे वाला कार्ड है। लिंक किसी योजना का हो, जैसे /yojana/pm-kisan/।",
+        help_text="होम पेज का कौन सा हिस्सा। हीरो 1 और 2 पर एक समय एक ही कार्ड रहता है। बाकी हिस्सों में जितनी चाहें उतनी पंक्तियाँ जोड़ें; क्रम नंबर से ऊपर-नीचे तय होता है। किसी हिस्से में एक भी पंक्ति न हो तो वह हिस्सा पहले की तरह अपने आप भरता है (सुर्खियों में को छोड़कर)।",
     )
     visible = models.BooleanField("दिखाएँ", default=True)
 
     class Meta:
-        verbose_name = "सुर्खी"
-        verbose_name_plural = "सुर्खियों में"
+        verbose_name = "होम कार्ड"
+        verbose_name_plural = "होम पेज के कार्ड"
         ordering = ["position", "id"]
 
     def __str__(self):
