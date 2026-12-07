@@ -898,6 +898,188 @@ const en: LocalePack = {
       ]
     },
 
+    "reservation-percentage": {
+      "title": "Reservation in India: how much each category gets (population vs reservation)",
+      "ministry": "Department of Personnel and Training (DoPT)",
+      "categoryLabel": "Employment",
+      "pill": "Reservation policy",
+      "summary": "In central government direct recruitment through open all-India competition, SC gets 15%, ST gets 7.5%, OBC gets 27% and EWS gets 10%. That makes 59.5% of posts reserved and 40.5% unreserved. In the 2011 Census, SC was 16.6% and ST was 8.6% of the population. Official all-India population shares for OBC and EWS are not available.",
+      "benefits": [
+        "Reservation for SC, ST, OBC and EWS in central government direct recruitment.",
+        "Reservation in educational institutions, and in state government jobs under state rules.",
+        "A single place to understand the policy, eligibility and certificate rules for SC, ST, OBC and EWS."
+      ],
+      "eligibility": [
+        "SC and ST reservation needs an official caste or tribe certificate.",
+        "OBC reservation needs the prescribed OBC certificate, and the creamy layer condition applies.",
+        "EWS reservation needs a family gross annual income below ₹8 lakh and the property conditions to be met.",
+        "Eligible candidates of SC, ST, OBC or EWS can also be selected on merit in the unreserved category."
+      ],
+      "documents": [
+        "Caste certificate (SC, ST or OBC, where applicable)",
+        "EWS certificate (for EWS reservation, where applicable)",
+        "Aadhaar card or another identity document",
+        "Residence certificate"
+      ],
+      "steps": [
+        "Read the official notification of the recruitment or admission and check the reservation category listed.",
+        "Get the prescribed certificate for the category you claim.",
+        "Choose the correct category in the application form and enter the certificate details.",
+        "Keep the certificates ready for verification by the recruiting department."
+      ],
+      "officialName": "DoPT — reservation rules and official orders",
+      "sections": [
+        {
+          "heading": "Reservation in central government direct recruitment",
+          "paragraphs": [
+            "In central government direct recruitment through open all-India competition, the following reservation applies. This figure does not apply to every state, every recruitment or every admission."
+          ],
+          "table": [
+            {
+              "label": "Scheduled Castes (SC)",
+              "value": "15%"
+            },
+            {
+              "label": "Scheduled Tribes (ST)",
+              "value": "7.5%"
+            },
+            {
+              "label": "Other Backward Classes (OBC)",
+              "value": "27%"
+            },
+            {
+              "label": "Economically Weaker Sections (EWS)",
+              "value": "10%"
+            },
+            {
+              "label": "Total reserved",
+              "value": "59.5%"
+            },
+            {
+              "label": "Unreserved (remaining posts)",
+              "value": "40.5%"
+            }
+          ]
+        },
+        {
+          "heading": "Population share",
+          "paragraphs": [
+            "Official all-India population figures for SC and ST come from the 2011 Census. Comparable all-India census figures for OBC and EWS are not officially available, so any estimate for them should not be treated as a certified figure."
+          ],
+          "table": [
+            {
+              "label": "SC (Census 2011)",
+              "value": "16.6%"
+            },
+            {
+              "label": "ST (Census 2011)",
+              "value": "8.6%"
+            },
+            {
+              "label": "OBC",
+              "value": "No official all-India percentage available"
+            },
+            {
+              "label": "EWS",
+              "value": "No separate official population figure available"
+            }
+          ]
+        },
+        {
+          "heading": "How much reservation SC gets",
+          "paragraphs": [
+            "SC gets 15% in central direct recruitment. The SC share in the 2011 Census was about 16.6%, so the gap between reservation and population is about 1.6 percentage points.",
+            "SC reservation aims to give opportunities in education and employment to communities that faced historical social discrimination."
+          ]
+        },
+        {
+          "heading": "How much reservation ST gets",
+          "paragraphs": [
+            "ST gets 7.5% in central direct recruitment. The ST share in the 2011 Census was about 8.6%, a gap of about 1.1 percentage points.",
+            "ST reservation aims to give better opportunities to tribal communities that are socially, educationally and geographically disadvantaged."
+          ]
+        },
+        {
+          "heading": "How much reservation OBC gets",
+          "paragraphs": [
+            "OBC gets 27% in central direct recruitment. The basis was the recommendations of the Mandal Commission, whose report was submitted in 1980.",
+            "The Commission estimated the OBC population at about 52%, but that estimate was based on the 1931 Census. It is not a certified current figure, and different estimates are still cited today."
+          ]
+        },
+        {
+          "heading": "Unreserved posts and the general category",
+          "paragraphs": [
+            "The 40.5% unreserved posts are the remaining posts, on which candidates from all eligible categories compete on merit. It is not correct to call this the general category’s reservation.",
+            "The 10% EWS reservation comes from the 103rd Constitution Amendment (2019). Eligibility needs a family gross annual income below ₹8 lakh and the set property conditions. For the full EWS certificate process, see the EWS Certificate article."
+          ]
+        },
+        {
+          "heading": "The 50% limit and 59.5%",
+          "paragraphs": [
+            "Earlier, central reservation for SC (15%), ST (7.5%) and OBC (27%) together was 49.5%. In 2019 an extra 10% for EWS took the total to 59.5%.",
+            "On 7 November 2022, a five-judge Constitution Bench of the Supreme Court upheld the validity of the 103rd Amendment by a 3:2 majority. The court held that the extra EWS reservation does not violate the basic structure of the Constitution. So the 50% limit is not treated as absolute in every situation."
+          ]
+        },
+        {
+          "heading": "Differences across states",
+          "paragraphs": [
+            "Apart from central jobs, state governments can apply their own reservation policies based on their social and demographic situation."
+          ],
+          "items": [
+            "Some states have created separate backward class categories within OBC.",
+            "In many states, the reservation percentage at state level differs from the centre.",
+            "Some states have additional provisions for specific communities.",
+            "The EWS procedure and rules can differ by recruitment or admission system."
+          ]
+        },
+        {
+          "heading": "Where reservation applies",
+          "paragraphs": [
+            "Reservation is not limited to government jobs. Education also has reservation under various constitutional provisions and laws. The rate, eligibility and process can differ in each area."
+          ],
+          "items": [
+            "Central government jobs",
+            "State government jobs",
+            "Admission to central educational institutions",
+            "State government colleges and universities",
+            "Admission to other institutions as per eligibility and rules"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the total reservation in India?",
+          "a": "In central direct recruitment through open all-India competition, SC, ST, OBC and EWS together make 59.5%."
+        },
+        {
+          "q": "What is the SC population in India?",
+          "a": "In the 2011 Census, Scheduled Castes were 16.6% of the total population."
+        },
+        {
+          "q": "What is the ST population in India?",
+          "a": "In the 2011 Census, Scheduled Tribes were about 8.6% of the total population."
+        },
+        {
+          "q": "How much reservation does OBC get?",
+          "a": "In central all-India direct recruitment, OBC gets 27%."
+        },
+        {
+          "q": "Does the general category get any reservation?",
+          "a": "Eligible economically weaker candidates of the general category can claim up to 10% under EWS. Other unreserved posts are open to all eligible candidates on merit."
+        },
+        {
+          "q": "Can reservation go above 50%?",
+          "a": "Yes. On 7 November 2022 the Supreme Court upheld the 103rd Amendment by a 3:2 majority. Reservation in states can be different."
+        }
+      ],
+      "cautions": [
+        "The 59.5% figure is for central all-India open direct recruitment, not every state or admission.",
+        "Population share and reservation percentage are different policy measures. Reservation is not decided by population alone.",
+        "Do not treat the 52% OBC estimate as a current certified figure.",
+        "AlertBrief.in is an independent information portal, not a government website. For the latest rules, check the department’s notification."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
