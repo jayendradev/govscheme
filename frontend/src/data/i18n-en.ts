@@ -721,6 +721,183 @@ const en: LocalePack = {
       ]
     },
 
+    "ews-certificate": {
+      "title": "EWS Reservation and Certificate (Economically Weaker Section)",
+      "ministry": "Department of Personnel and Training (DoPT)",
+      "categoryLabel": "Employment",
+      "pill": "Central rules",
+      "summary": "EWS reservation gives up to 10% reservation in government jobs and educational institutions to economically weaker families in the general category. Eligibility needs a family gross annual income below ₹8 lakh, less than 5 acres of agricultural land and residential property below the set limits. Persons covered by SC, ST or OBC reservation are not eligible.",
+      "benefits": [
+        "Up to 10% reservation in government jobs and admission to educational institutions.",
+        "Reservation on an economic basis, separate from SC, ST and OBC reservation.",
+        "A valid EWS Income and Asset Certificate must be submitted to claim the benefit."
+      ],
+      "eligibility": [
+        "The applicant must be from the general category. Persons eligible under SC, ST or OBC reservation cannot claim EWS.",
+        "The family’s gross annual income must be below ₹8 lakh. Income from salary, agriculture, business, professional services and other sources is added. The income of the financial year before the application year is assessed.",
+        "The family must not hold 5 acres or more of agricultural land.",
+        "Residential property must be below these limits: flat under 1,000 sq ft; plot under 100 sq yards in a notified municipal area; plot under 200 sq yards elsewhere."
+      ],
+      "documents": [
+        "Aadhaar card or another identity document",
+        "Residence certificate",
+        "Passport-size photo",
+        "Proof of family income",
+        "Agricultural land details or khatauni",
+        "Documents on residential property",
+        "Details of family members",
+        "Self-declaration in the prescribed format"
+      ],
+      "steps": [
+        "On the state e-District or citizen services portal, choose the EWS Certificate or Income and Asset Certificate service.",
+        "Register with a mobile number, or log in if you already have an account.",
+        "Fill in name, address, family members, annual income and land or house details correctly.",
+        "Upload clear scans or photos of all the documents asked for.",
+        "Check the details and submit. Pay the fee if one applies.",
+        "Keep the application number or receipt and use it to check the status.",
+        "After verification and approval, the competent officer issues the EWS certificate."
+      ],
+      "officialName": "DoPT — official EWS reservation instructions",
+      "sections": [
+        {
+          "heading": "What EWS reservation is",
+          "paragraphs": [
+            "EWS stands for Economically Weaker Section. The 103rd Constitution Amendment Act, 2019 added Articles 15(6) and 16(6).",
+            "It aims to give opportunities to people in the general category who are economically weaker and are not covered by SC, ST or OBC reservation."
+          ],
+          "table": [
+            {
+              "label": "Amendment",
+              "value": "103rd Constitution Amendment, 2019"
+            },
+            {
+              "label": "Reservation",
+              "value": "Up to 10%"
+            },
+            {
+              "label": "Income limit",
+              "value": "Below ₹8 lakh a year (family gross income)"
+            },
+            {
+              "label": "Agricultural land limit",
+              "value": "Less than 5 acres"
+            },
+            {
+              "label": "Applies to",
+              "value": "Government jobs and educational institutions"
+            }
+          ]
+        },
+        {
+          "heading": "General category condition",
+          "paragraphs": [
+            "EWS is for people who are not covered by the existing SC, ST and OBC reservation system. Those eligible under SC, ST or OBC reservation cannot claim the general EWS category."
+          ]
+        },
+        {
+          "heading": "₹8 lakh income limit",
+          "paragraphs": [
+            "The family’s gross annual income must be below ₹8 lakh. The calculation counts all family sources, not only the salary.",
+            "As per the rules, the income of the financial year before the application year is assessed."
+          ],
+          "items": [
+            "Income from salary or wages",
+            "Income from agriculture",
+            "Income from business or trade",
+            "Income from professional services",
+            "Other related sources of income"
+          ]
+        },
+        {
+          "heading": "Agricultural land limit",
+          "paragraphs": [
+            "If the family holds 5 acres or more of agricultural land, the family is not treated as eligible for EWS. The limit applies to the family’s total agricultural land, even if it lies in different places."
+          ]
+        },
+        {
+          "heading": "Residential property limit",
+          "paragraphs": [
+            "The family’s residential property is also checked. Property at or above the set limit makes the family ineligible for EWS. This applies even when the income is low."
+          ],
+          "table": [
+            {
+              "label": "Residential flat",
+              "value": "1,000 sq ft or more makes the family ineligible"
+            },
+            {
+              "label": "Residential plot in a notified municipal area",
+              "value": "100 sq yards or more makes the family ineligible"
+            },
+            {
+              "label": "Residential plot elsewhere",
+              "value": "200 sq yards or more makes the family ineligible"
+            }
+          ]
+        },
+        {
+          "heading": "Who counts as family",
+          "paragraphs": [
+            "The EWS family definition can differ from the general income certificate. It includes:"
+          ],
+          "items": [
+            "The applicant",
+            "The applicant’s parents",
+            "Siblings below 18 years of age",
+            "The applicant’s spouse",
+            "Children below 18 years of age"
+          ]
+        },
+        {
+          "heading": "How to get a certificate in Uttar Pradesh",
+          "paragraphs": [
+            "Uttar Pradesh residents can apply through the state’s e-District and eSathi citizen services. On the portal, choose the correct EWS or income and asset certificate service. For difficulty online, get help from a nearby Common Service Centre (CSC)."
+          ],
+          "items": [
+            "UP e-District: https://edistrict.up.gov.in/",
+            "eSathi Citizen Services: https://esathi.up.gov.in/citizenservices/login/login.aspx"
+          ]
+        },
+        {
+          "heading": "Validity of the certificate",
+          "paragraphs": [
+            "Under the central EWS arrangement, the certificate is issued for the prescribed financial year. An older certificate is not automatically valid for every new recruitment or admission. Check the date and validity conditions in the notification."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What reservation does EWS give?",
+          "a": "Up to 10% in government jobs and educational institutions for eligible candidates."
+        },
+        {
+          "q": "Can a person with ₹8 lakh annual income get the certificate?",
+          "a": "No. The family’s gross annual income must be below ₹8 lakh. At exactly ₹8 lakh or more, the condition is not met."
+        },
+        {
+          "q": "Can an OBC person get an EWS certificate?",
+          "a": "No. Persons covered by SC, ST or OBC reservation are not eligible for general EWS reservation."
+        },
+        {
+          "q": "Does owning land stop an EWS certificate?",
+          "a": "Owning land is not ineligibility by itself. But 5 acres or more of agricultural land removes the benefit, and separate limits apply to residential property."
+        },
+        {
+          "q": "Can the EWS certificate be made online?",
+          "a": "Yes, several states offer online applications through the state e-District or citizen services portal."
+        },
+        {
+          "q": "Who issues the EWS certificate?",
+          "a": "As per the rules, the district magistrate, collector, sub-divisional magistrate (SDM), tehsildar-level competent revenue officers or other notified competent authorities can issue it."
+        }
+      ],
+      "cautions": [
+        "The family’s total income must be below ₹8 lakh, not only the applicant’s personal income.",
+        "A property above the limit means no certificate even if the income is low.",
+        "An older year’s certificate is not automatically valid for every recruitment. Check the date and validity in the notice.",
+        "AlertBrief.in is an independent information portal, not a government website. For the final rule, follow the official notification of the department."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
