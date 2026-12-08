@@ -1224,6 +1224,638 @@ const en: LocalePack = {
         "Cashback and the RuPay card depend on set conditions, eligibility and bank approval."
       ]
     },
+    "digital-india-2047-digital-governance": {
+      "title": "Digital India 2047: can India lead in digital governance?",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
+      "categoryLabel": "Finance",
+      "pill": "Central programme",
+      "summary": "Digital India 2047 means making government services more reachable, transparent and safe. UPI, Aadhaar, DigiLocker, CSC, UMANG and BharatNet are the backbone. July 2026 PIB figures show scale; active use and security are separate questions.",
+      "benefits": [
+        "UPI for fast digital payments from small shops to bill payments. In FY 2025–26 about 24,161.69 crore transactions worth about ₹314 lakh crore (government/NPCI figures).",
+        "Aadhaar for identity checks, e-KYC and DBT-linked processes. DigiLocker keeps licences, certificates and other documents safe on a phone.",
+        "CSC help for online applications and bill payments in villages. UMANG puts thousands of central and state services on one platform. BharatNet expands broadband to gram panchayats."
+      ],
+      "eligibility": [
+        "This is not a cash scheme. People can use UPI apps, DigiLocker, UMANG and related portals. CSC helps those with less smartphone access or experience.",
+        "Aadhaar and other services must follow the law and each service’s rules. Privacy and consent matter.",
+        "In rural areas, internet availability, speed and cost decide access. Digital literacy and local-language help are also needed."
+      ],
+      "documents": [
+        "For DigiLocker or UMANG, usually Aadhaar and a mobile number.",
+        "For UPI, a bank-linked mobile number and a bank/UPI app.",
+        "At a CSC, papers for the specific scheme or service may be asked for."
+      ],
+      "steps": [
+        "Read official Digital India information from MeitY or the related portal. This article is for general understanding.",
+        "Use a trusted UPI app for payments, DigiLocker for documents and the UMANG app for many government services.",
+        "If online forms are hard, take help at a nearby Common Service Centre.",
+        "Do not share OTP, PIN, password or banking details with strangers. Apply only after confirming the government website."
+      ],
+      "officialName": "Digital India Programme",
+      "overview": [
+        {
+          "label": "Programme",
+          "value": "Digital India Programme — since July 2015. Coordinated by MeitY."
+        },
+        {
+          "label": "Three aims",
+          "value": "Digital infrastructure for every citizen; governance and services on demand; digital empowerment of citizens."
+        },
+        {
+          "label": "July 2026 PIB (indicative)",
+          "value": "Aadhaar 144 crore+; UPI onboarded 55.49 crore; DigiLocker 71.66 crore users; CSC 5 lakh+; BharatNet 2.21 lakh+ gram panchayats ready for service; digital literacy training 6.39 crore+. Registration is not monthly active use."
+        },
+        {
+          "label": "2047 focus",
+          "value": "Access, local languages, cyber security, digital literacy, transparency and accountability."
+        },
+        {
+          "label": "What this is not",
+          "value": "Not a cash benefit. An analysis of aims and possibilities, not a fixed prediction."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What Digital India 2047 means",
+          "paragraphs": [
+            "Digital India 2047 means building, by 2047, a digital system where government services are more reachable, transparent, safe and citizen-centred. The Digital India Programme began in July 2015 to make India a digitally empowered society and a knowledge economy.",
+            "Three aims: digital infrastructure as a utility, governance and services on demand, and digital empowerment of citizens. The point is not only to put offices online, but to make service access between citizens and government easier."
+          ]
+        },
+        {
+          "heading": "Where digital public infrastructure stands",
+          "paragraphs": [
+            "India’s Digital Public Infrastructure has grown fast. Per July 2026 PIB information: Aadhaar 144 crore+ IDs, 55.49 crore UPI onboarded users, 71.66 crore DigiLocker users, 5 lakh+ CSCs, 2.21 lakh+ gram panchayats ready on BharatNet, and digital literacy training for 6.39 crore+ people. Registration does not mean monthly active use."
+          ],
+          "table": [
+            {
+              "label": "Aadhaar",
+              "value": "144 crore+ IDs (PIB, July 2026)"
+            },
+            {
+              "label": "UPI",
+              "value": "55.49 crore onboarded users"
+            },
+            {
+              "label": "DigiLocker",
+              "value": "71.66 crore users"
+            },
+            {
+              "label": "CSC",
+              "value": "5 lakh+ centres"
+            },
+            {
+              "label": "BharatNet",
+              "value": "2.21 lakh+ gram panchayats ready for service"
+            },
+            {
+              "label": "Digital literacy training",
+              "value": "6.39 crore+ people"
+            }
+          ]
+        },
+        {
+          "heading": "UPI, Aadhaar and DigiLocker",
+          "items": [
+            "UPI: payments in seconds by phone and QR — kirana shops, bills, online buys and small trade. FY 2025–26: about 24,161.69 crore transactions worth about ₹314 lakh crore. By 2047, safety, simplicity and cross-border usefulness can grow.",
+            "Aadhaar: digital identity, beneficiary checks, banking e-KYC and DBT-linked steps. Use must stay within law and service rules; privacy matters as much.",
+            "DigiLocker: licences, vehicle RC, marksheets, education certificates and other digital documents. July 2026 PIB: 72 crore+ registered users and thousands of document types. Fewer physical copies may be needed."
+          ]
+        },
+        {
+          "heading": "CSC, UMANG and BharatNet",
+          "items": [
+            "CSC: VLE help in villages for applications, pensions, bills, banking and documents. August 2026 PIB: 5.01 lakh+ centres. They can also grow as training and guidance hubs.",
+            "UMANG: many central and state services in one app — EPFO, pension, bills, certificates, scholarships and more. July 2026: about 2,575 services.",
+            "BharatNet: broadband to gram panchayats for education, telemedicine, scheme information, banking and skills. By 2047, speed, reliability and affordability matter as much as a connection."
+          ]
+        },
+        {
+          "heading": "Five 2047 priorities and the gaps",
+          "paragraphs": [
+            "Priorities: digital access for every citizen; services in Hindi and regional languages; cyber security and data privacy; digital literacy; accountability through application status, time-bound service and grievance redress."
+          ],
+          "table": [
+            {
+              "label": "Uneven internet",
+              "value": "Rural citizens may miss services"
+            },
+            {
+              "label": "Low digital literacy",
+              "value": "Trouble with forms and payments"
+            },
+            {
+              "label": "Cyber fraud",
+              "value": "Money loss and data misuse"
+            },
+            {
+              "label": "Language barrier",
+              "value": "Hard to understand services"
+            },
+            {
+              "label": "Technical faults",
+              "value": "Delay in essential services"
+            },
+            {
+              "label": "Privacy worries",
+              "value": "Trust can fall"
+            },
+            {
+              "label": "Accessibility",
+              "value": "Some apps/sites hard for persons with disabilities"
+            }
+          ]
+        },
+        {
+          "heading": "Can India lead in digital governance?",
+          "paragraphs": [
+            "India already has large experience with UPI, Aadhaar and DigiLocker. Leadership is not only more users or transactions — it also needs simple on-time services for every citizen, safe data, reliable platforms, equal chance for rural and weaker groups, effective grievance rights, and transparency.",
+            "Steady progress on those fronts could make the model an international example by 2047. That is an aim and a possibility, not a fixed forecast. Real success is when a farmer, a student, a small shopkeeper and an elderly person can use safe digital services with ease."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is Digital India 2047?",
+          "a": "The aim of making government services more reachable, transparent, safe and citizen-centred by 2047, building on the Digital India Programme that began in July 2015."
+        },
+        {
+          "q": "Why does UPI matter?",
+          "a": "Fast payments by phone and QR, from small shops to bill payments. FY 2025–26 reported about 24,161.69 crore transactions."
+        },
+        {
+          "q": "What can DigiLocker hold?",
+          "a": "Driving licences, vehicle RCs, marksheets, education certificates, PAN-linked documents and other issuer certificates."
+        },
+        {
+          "q": "Who are CSCs for?",
+          "a": "People with less smartphone access, internet or online experience — digital service help in villages and remote areas. August 2026 reported 5.01 lakh+ centres."
+        },
+        {
+          "q": "Is this a cash scheme?",
+          "a": "No. It is a digital infrastructure and governance programme. Services come through different apps and centres."
+        },
+        {
+          "q": "What is needed for 2047 leadership?",
+          "a": "Access, local languages, cyber security, digital literacy, transparency and accountability. User counts alone are not enough."
+        }
+      ],
+      "cautions": [
+        "Registered or onboarded user counts do not mean monthly active use.",
+        "Figures come from PIB and related agencies and can change over time.",
+        "Do not share OTP, PIN, password or banking details with strangers.",
+        "This article discusses aims and possibilities; it is not a fixed prediction or a cash promise."
+      ]
+    },
+    "pm-gati-shakti-infrastructure-india": {
+      "title": "PM Gati Shakti 2026: how India’s infrastructure is changing",
+      "ministry": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+      "categoryLabel": "Employment",
+      "pill": "Central programme",
+      "summary": "The PM Gati Shakti National Master Plan, since 13 October 2021, is a digital platform for integrated planning of roads, rail, ports, waterways, airports and logistics. Per October 2026 PIB notes, 58 central ministries, all 36 states/UTs and 1,800+ data layers are on it. It is not a cash-benefit scheme.",
+      "benefits": [
+        "Plans multimodal connectivity by viewing roads, rail, ports, waterways, airports, mass transport and logistics together.",
+        "By October 2026: 58 central ministries/departments and all 36 states and UTs on the platform; about 1,800+ data layers. In 2026 the Network Planning Group assessed 421 projects worth about ₹20.23 lakh crore.",
+        "Rail (March 2026 information): 300 projects cleared over three years and FY 2025–26 — about 13,808 km (new lines, gauge conversion, doubling)."
+      ],
+      "eligibility": [
+        "Not a scheme that pays cash, subsidy or a job to an individual. Effects may show through infrastructure, connectivity and economic activity.",
+        "Selected geospatial data is available to private users and the public on the Public Platform (ugi.pmgatishakti.gov.in).",
+        "Assessment of a project is not proof of clearance or completed construction. Clearance, budget and building follow ministry/state processes."
+      ],
+      "documents": [
+        "There is no citizen application form. Use the official portals for selected public data and analysis.",
+        "Project proposals follow department/state processes and their own documents.",
+        "Match the latest facts with DPIIT, PIB and the related ministries."
+      ],
+      "steps": [
+        "Read official information on dpiit.gov.in and ugi.pmgatishakti.gov.in. This article is for general understanding.",
+        "Treat the platform as integrated planning and data-based assessment — do not assume every assessed project is already built.",
+        "For citizens, later effects may appear as better road-rail links, possible jobs, market access for small industry and farm produce.",
+        "Land acquisition, environment clearances, finance and build quality remain separate challenges; a digital plan alone is not enough."
+      ],
+      "officialName": "PM Gati Shakti National Master Plan",
+      "overview": [
+        {
+          "label": "Started",
+          "value": "13 October 2021. PM Gati Shakti National Master Plan. Coordinated by DPIIT."
+        },
+        {
+          "label": "Aim",
+          "value": "Integrated, data-based planning of roads, rail, ports, waterways, airports and logistics, plus multimodal connectivity."
+        },
+        {
+          "label": "October 2026 PIB",
+          "value": "58 central ministries/departments; all 36 states and UTs; 1,800+ data layers; 421 projects assessed in 2026, estimated cost about ₹20.23 lakh crore."
+        },
+        {
+          "label": "Rail (March 2026)",
+          "value": "300 projects cleared; about 13,808 km — 51 new lines, 17 gauge conversions, 232 doublings."
+        },
+        {
+          "label": "What it is not",
+          "value": "Not a direct cash or individual-job scheme. Assessment ≠ completed construction."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the plan is",
+          "paragraphs": [
+            "PM Gati Shakti is a national master plan. It aims to plan roads, railways, ports, waterways, airports and logistics together. Earlier, departments often planned separately, which could weaken coordination in the same area.",
+            "A shared digital platform brings geographic data, existing infrastructure, economic activity and proposed projects into one view. The goals are better planning, multimodal links, connectivity to industry, last-mile links and better use of time and resources."
+          ]
+        },
+        {
+          "heading": "Seven infrastructure engines",
+          "items": [
+            "Roads and highways: linking expressways and highways to industry, farm markets, rail stations and ports.",
+            "Railways: links to ports, mines, industrial areas and freight hubs; new lines, doubling and gauge conversion.",
+            "Ports: better road-rail links can make import-export movement more orderly.",
+            "Waterways: extra freight options on rivers and inland waterways where geography allows.",
+            "Airports: regional links for passengers and high-value or time-sensitive cargo.",
+            "Mass transport: metro and public transport within wider connectivity plans.",
+            "Logistics infrastructure: parks, warehouses, multimodal hubs and freight centres."
+          ]
+        },
+        {
+          "heading": "Progress in 2026",
+          "paragraphs": [
+            "Per PIB information dated 13 October 2026, the platform’s reach has grown. From September 2025 a Public Platform also widened selected geospatial data to private users and the public. Assessment, clearance and construction remain three separate stages."
+          ],
+          "table": [
+            {
+              "label": "Central ministries/departments",
+              "value": "58 joined"
+            },
+            {
+              "label": "States and UTs",
+              "value": "All 36"
+            },
+            {
+              "label": "Data layers",
+              "value": "About 1,800+"
+            },
+            {
+              "label": "Projects assessed in 2026",
+              "value": "421 · estimated cost about ₹20.23 lakh crore"
+            },
+            {
+              "label": "Rail projects (March 2026 info)",
+              "value": "300 cleared · about 13,808 km"
+            }
+          ]
+        },
+        {
+          "heading": "Logistics and citizen impact",
+          "paragraphs": [
+            "If a chain such as factory → road → rail freight hub → port → export is planned together, delays and unnecessary hauls may fall. Logistics cost matters for the economy.",
+            "Citizens do not get direct cash. Possible effects: better road-rail links, jobs from build and operations, market access for small firms, farm-to-mandi connectivity and regional growth. Job numbers depend on the project and the area."
+          ]
+        },
+        {
+          "heading": "Digital platform, outlook and challenges",
+          "items": [
+            "A GIS platform shows department data together — existing roads/rail, distance to industry, environment limits and connectivity gaps.",
+            "Ahead: multimodal expansion, district-level planning, private data access, modern logistics networks, and route options that weigh land and environment.",
+            "Challenges: land acquisition, environment/forest clearances, Centre-state coordination, timely finance, build quality and timelines, data updates, and real benefits reaching remote areas."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When did PM Gati Shakti start?",
+          "a": "On 13 October 2021 as a National Master Plan, coordinated by DPIIT."
+        },
+        {
+          "q": "What is the main aim?",
+          "a": "Integrated planning of roads, rail, ports, airports, waterways and logistics, and better multimodal connectivity."
+        },
+        {
+          "q": "Do citizens get direct money?",
+          "a": "No. It is not a cash benefit, subsidy or individual government-job scheme."
+        },
+        {
+          "q": "How many ministries were linked in 2026?",
+          "a": "Per October 2026 PIB notes, 58 central ministries/departments and all 36 states and UTs."
+        },
+        {
+          "q": "Is every assessed project already built?",
+          "a": "No. It is mainly a planning and assessment framework. Clearance, budget and construction follow ministry/state processes."
+        },
+        {
+          "q": "How can logistics benefit?",
+          "a": "Better coordination among transport modes and logistics hubs may cut freight time and cost and make supply chains more effective."
+        }
+      ],
+      "cautions": [
+        "Assessment does not mean construction is finished. Clearance and budget are separate steps.",
+        "This is not a direct cash or individual-job scheme.",
+        "Figures come from PIB and related ministries and can change over time.",
+        "Real gains depend on speed, quality and upkeep of work on the ground."
+      ]
+    },
+    "energy-storage-scheme-india": {
+      "title": "Energy Storage Scheme India 2026: ₹14,500 crore and a 92 GWh target",
+      "ministry": "Ministry of Power",
+      "categoryLabel": "Energy",
+      "pill": "Central scheme",
+      "summary": "On 4 November 2026 the Cabinet approved a ₹14,500 crore VGF scheme for grid-scale energy storage. The target is 92 GWh from FY 2026–27 to 2030–31 — 30 GWh batteries, 60 GWh pumped storage, 2 GWh emerging tech. Estimated investment about ₹97,600 crore. Not a household cash subsidy.",
+      "benefits": [
+        "Helps store surplus solar/wind by day and return it to the grid in the evening or at night — better renewable use and grid stability.",
+        "VGF lowers early cost barriers; tariff-based competitive bidding. BESS projects carry at least 40% domestic content requirement.",
+        "Earlier schemes: ₹3,760 crore in September 2023 (later expanded to about 13,200 MWh) and ₹5,400 crore in June 2025 for 30 GWh BESS. CEA Sept 2026: 19 projects / 14.54 GWh in operation."
+      ],
+      "eligibility": [
+        "Not a scheme that pays cash or guaranteed bill cuts to households. Grid-scale developers are selected by competitive bidding and scheme rules.",
+        "Under-construction, awarded or tendered capacity is not operating capacity. It helps only after projects go live.",
+        "No guarantee of a lower consumer bill. Outcomes depend on cost, tariffs, timing of use and efficiency."
+      ],
+      "documents": [
+        "No citizen application form. Developers follow bidding and Ministry/CEA paperwork.",
+        "Match facts with powermin.gov.in, PIB and the CEA dashboard.",
+        "Domestic content and bid conditions are in the related notifications."
+      ],
+      "steps": [
+        "Remember: store surplus power by day, discharge when demand rises. GWh is storage energy; GW is power capacity — different measures.",
+        "The new VGF scheme was approved on 4 November 2026 for FY 2026–27 to 2030–31, targeting 92 GWh.",
+        "BESS, pumped storage and emerging tech are separate buckets. Selection is by tariff-based competitive bidding.",
+        "24×7 power needs strong generation, transmission, distribution and grid management as well as storage."
+      ],
+      "officialName": "Grid-Scale Energy Storage VGF Scheme",
+      "overview": [
+        {
+          "label": "Approval",
+          "value": "4 November 2026. Cabinet. VGF ₹14,500 crore. Period FY 2026–27 to FY 2030–31."
+        },
+        {
+          "label": "Capacity target",
+          "value": "92 GWh — 30 GWh BESS, 60 GWh pumped storage, 2 GWh emerging technologies. Estimated investment about ₹97,600 crore."
+        },
+        {
+          "label": "Selection",
+          "value": "Tariff-based competitive bidding. At least 40% domestic content for BESS."
+        },
+        {
+          "label": "CEA 30 Sept 2026 (BESS ≥1 MWh)",
+          "value": "Operating 19 / 14.54 GWh; under construction 63 / 78.96 GWh; awarded 28 / 28.91 GWh; tender 85 / 76.02 GWh."
+        },
+        {
+          "label": "What it is not",
+          "value": "Not a household cash subsidy or a guaranteed bill cut."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why energy storage is needed",
+          "paragraphs": [
+            "Solar and wind output depend on time and weather. Surplus daytime power can be kept in batteries or pumped storage and returned to the grid in the evening or at night. That can help balance demand and supply, use more renewables and steady the grid.",
+            "GWh measures stored energy; GW measures power delivery. They are different units."
+          ]
+        },
+        {
+          "heading": "The ₹14,500 crore VGF scheme",
+          "paragraphs": [
+            "On 4 November 2026 the Cabinet approved ₹14,500 crore of VGF for grid-scale storage. Target 92 GWh; estimated total investment about ₹97,600 crore. VGF eases early viability gaps and encourages investment. Selection is by tariff-based competitive bidding."
+          ],
+          "table": [
+            {
+              "label": "Government VGF",
+              "value": "₹14,500 crore"
+            },
+            {
+              "label": "Total target",
+              "value": "92 GWh"
+            },
+            {
+              "label": "Battery storage (BESS)",
+              "value": "30 GWh"
+            },
+            {
+              "label": "Pumped storage",
+              "value": "60 GWh"
+            },
+            {
+              "label": "Emerging technologies",
+              "value": "2 GWh"
+            },
+            {
+              "label": "Estimated investment",
+              "value": "About ₹97,600 crore"
+            },
+            {
+              "label": "Period",
+              "value": "FY 2026–27 to FY 2030–31"
+            }
+          ]
+        },
+        {
+          "heading": "BESS, pumped storage and earlier schemes",
+          "items": [
+            "BESS: large grid-linked batteries — charge by day, discharge in the evening/night. CEA Sept 2026: 14.54 GWh operating; a large pipeline under build or tender.",
+            "Pumped storage: water between two reservoirs for longer-duration storage. August 2026 PIB: about 7.43 GW operating; 15.87 GW under construction or implementation.",
+            "Earlier: ₹3,760 crore in Sept 2023 (later expanded to about 13,200 MWh) and ₹5,400 crore in June 2025 via PSDF for 30 GWh BESS."
+          ]
+        },
+        {
+          "heading": "Cheaper power and 24×7 supply",
+          "paragraphs": [
+            "Storing surplus solar for peak hours may reduce reliance on costlier peak options. Battery cost, losses and upkeep still matter — bills need not fall in every case.",
+            "Reliable round-the-clock power also needs enough renewable generation, BESS, pumped storage, strong transmission, healthier distribution companies, other generation and grid management. Storage is a key piece, not the whole answer."
+          ]
+        },
+        {
+          "heading": "Industry, challenges and 2032 estimates",
+          "items": [
+            "Opportunities: battery manufacturing, BMS/inverters, engineering and construction, maintenance, research and recycling.",
+            "Challenges: high upfront cost, import/mineral dependence, safety, recycling, project delays, and timely payments by distribution companies.",
+            "National Electricity Plan estimates (PIB July 2026): by 2031–32 about 236 GWh BESS and 175 GWh pumped storage needs — projected needs, not already-built capacity."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is India’s energy storage push?",
+          "a": "A policy and industry drive to store power with batteries, pumped storage and other tech. The new VGF scheme is a major step."
+        },
+        {
+          "q": "When was the ₹14,500 crore scheme approved?",
+          "a": "The Union Cabinet approved it on 4 November 2026 for FY 2026–27 to 2030–31."
+        },
+        {
+          "q": "What capacity is targeted?",
+          "a": "92 GWh in all — 30 GWh batteries, 60 GWh pumped storage, 2 GWh emerging tech."
+        },
+        {
+          "q": "What is BESS?",
+          "a": "A system that stores electricity in batteries and returns it to the grid when needed."
+        },
+        {
+          "q": "Will electricity bills fall?",
+          "a": "System costs may ease, but a consumer’s bill depends on many factors. There is no guaranteed cut."
+        },
+        {
+          "q": "Does this deliver 24-hour power?",
+          "a": "Storage can improve availability and stability. Round-the-clock reliability still needs strong generation, transmission, distribution and storage together."
+        }
+      ],
+      "cautions": [
+        "Not a household cash subsidy or a guaranteed bill cut.",
+        "Under-build or tendered capacity is not operating capacity. GWh and GW are different measures.",
+        "Figures come from PIB, Cabinet and CEA publications and can change.",
+        "Real results depend on how fast projects finish, how affordable the power is and how widely benefits reach."
+      ]
+    },
+    "india-semiconductor-mission-2": {
+      "title": "Semiconductor Mission 2.0: can India become self-reliant in chip making?",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
+      "categoryLabel": "Finance",
+      "pill": "Central mission",
+      "summary": "On 15 July 2026 the Cabinet approved India Semiconductor Mission 2.0 with a ₹1,27,500 crore budgetary outlay. It targets design, machinery and materials, fabs, ATMP/OSAT, R&D and skills. Under Semicon 1.0, 12 units were cleared and five had begun production. Not a household cash scheme.",
+      "benefits": [
+        "A full ecosystem push: design startups (target 200), machinery and materials, new fabs, ATMP/OSAT, R&D and training about 1 lakh technicians in five years.",
+        "Semicon 1.0 (PIB Sept 2026): 12 units approved, investment over ₹1.64 lakh crore, five units in commercial production, 24 chip-design projects, 300+ designs.",
+        "At SEMICON India 2026, about ₹1 lakh crore of Semicon 2.0 investment commitments; an estimate of about 1 lakh ecosystem jobs in 2–3 years — an estimate, not guaranteed hires."
+      ],
+      "eligibility": [
+        "Not a scheme that pays cash to citizens. Firms and startups apply through mission / MeitY / ISM processes.",
+        "Approved project ≠ operating fab. Not every cleared unit starts production at once.",
+        "Full self-reliance is a long process. Phone prices need not fall immediately."
+      ],
+      "documents": [
+        "No citizen application form. See ism.gov.in and meity.gov.in for official information.",
+        "Developers submit papers under the related scheme notifications and application process.",
+        "Match figures with the latest PIB and India Semiconductor Mission updates."
+      ],
+      "steps": [
+        "A chip is an IC built on semiconductors such as silicon — used in phones, EVs, AI, 5G, defence and health devices.",
+        "Semicon 1.0 built the early ecosystem; 2.0 strengthens the full supply chain with a ₹1,27,500 crore outlay (15 July 2026).",
+        "Six pillars: design startups, machinery and materials, fabs, ATMP/OSAT, R&D and skills.",
+        "Self-reliance means more than making chips at home — also machinery, materials, packaging and IP, plus global partnerships and quality."
+      ],
+      "officialName": "India Semiconductor Mission 2.0",
+      "overview": [
+        {
+          "label": "Started",
+          "value": "India Semiconductor Mission — December 2021. Semicon 2.0 Cabinet approval 15 July 2026."
+        },
+        {
+          "label": "Budget (2.0)",
+          "value": "₹1,27,500 crore budgetary outlay. Coordinated by MeitY / ISM."
+        },
+        {
+          "label": "Six pillars",
+          "value": "Design and startups; machinery and materials; new fabs; ATMP/OSAT; R&D; skills (~1 lakh technicians / 5 years)."
+        },
+        {
+          "label": "Semicon 1.0 (PIB 17 Sept 2026)",
+          "value": "12 units approved; investment ₹1.64 lakh crore+; 5 units in production; 24 design projects; 300+ chip designs."
+        },
+        {
+          "label": "What it is not",
+          "value": "Not a household cash subsidy. Approval ≠ every fab running. Full self-reliance takes time."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What chips and the mission are",
+          "paragraphs": [
+            "Semiconductor circuits are chips or ICs. They power phones, computers, EVs, AI, 5G, medical devices, satellites and defence. National chip capacity is about industrial growth and technology security.",
+            "Semicon 1.0 backed early manufacturing, packaging, display and design. Semicon 2.0 aims to strengthen the full supply chain — design, machinery, materials, fabs, packaging, research and skills."
+          ]
+        },
+        {
+          "heading": "Six pillars of Semicon 2.0",
+          "items": [
+            "Design and startups: fabless firms and IP; a target of 200 semiconductor design startups.",
+            "Machinery and materials: equipment, gases, chemicals, wafers — push for a domestic ecosystem.",
+            "New fabs: silicon, compound, discrete and display fabs to expand manufacturing.",
+            "ATMP/OSAT: assembly, testing, marking, packaging and advanced packaging.",
+            "R&D: industry–university–government collaboration; domestic technology and IP.",
+            "Skills: a target to train about 1 lakh technicians in five years."
+          ]
+        },
+        {
+          "heading": "2026 progress, investment and hubs",
+          "paragraphs": [
+            "PIB 17 Sept 2026: under Semicon 1.0, 12 units (one silicon fab, one SiC fab, one GaN micro-LED display fab, nine ATMP/OSAT), investment over ₹1.64 lakh crore, five units in commercial production. SEMICON India 2026 reported about ₹1 lakh crore of 2.0 commitments and an estimate of about 1 lakh jobs in 2–3 years.",
+            "Key hubs: Gujarat (Dholera, Sanand), Assam (ATMP), Uttar Pradesh, and other states including Odisha, Punjab and Andhra Pradesh."
+          ],
+          "table": [
+            {
+              "label": "Semicon 2.0 budget",
+              "value": "₹1,27,500 crore"
+            },
+            {
+              "label": "1.0 approved units",
+              "value": "12"
+            },
+            {
+              "label": "1.0 investment",
+              "value": "₹1.64 lakh crore+"
+            },
+            {
+              "label": "Production started",
+              "value": "5 units (Sept 2026 PIB)"
+            },
+            {
+              "label": "Design projects",
+              "value": "24 approved · 300+ designs"
+            },
+            {
+              "label": "2.0 investment commitments",
+              "value": "About ₹1 lakh crore (SEMICON India 2026)"
+            }
+          ]
+        },
+        {
+          "heading": "Self-reliance, challenges and the world",
+          "paragraphs": [
+            "Demand may reach about US$110 billion by FY2030 (government estimate). India’s design talent, policy support and global partnerships help. Self-reliance means machinery, materials and packaging too — not only domestic chips.",
+            "Challenges: huge capital, specialist skills, power and ultra-pure water, foreign supply dependence, and competition from Taiwan, Korea, Japan, the US and China. India’s aim is a bigger role in the supply chain, not to replace those hubs overnight."
+          ]
+        },
+        {
+          "heading": "Citizen and youth gains, and the 2030 path",
+          "items": [
+            "Possible jobs in design, verification, process, testing, quality, R&D and supply chain — depending on projects going live.",
+            "Startups, university courses, local machinery/chemical suppliers and technology security may benefit. Consumer prices need not fall at once.",
+            "Ahead: more fabs and packaging, design startups, local equipment and materials, research partnerships, and capacity linked to EVs, AI and data centres. Success depends on turning announcements into production."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is India Semiconductor Mission 2.0?",
+          "a": "A government push for chip design, manufacturing, packaging, machinery, materials, research and skills. Approved on 15 July 2026 with a ₹1,27,500 crore outlay."
+        },
+        {
+          "q": "What is the budget?",
+          "a": "The Cabinet approved Semicon 2.0 with a ₹1,27,500 crore budgetary provision."
+        },
+        {
+          "q": "Where is manufacturing happening?",
+          "a": "Approved projects and related activity span states including Gujarat, Assam, Uttar Pradesh, Odisha, Punjab and Andhra Pradesh."
+        },
+        {
+          "q": "Has chip production started in India?",
+          "a": "Yes. Per Sept 2026 PIB notes, five of the 12 Semicon 1.0 units had begun commercial production."
+        },
+        {
+          "q": "What jobs can youth expect?",
+          "a": "Roles such as chip design, electronics, process engineering, testing, quality control and research — estimated opportunities, not guaranteed posts."
+        },
+        {
+          "q": "Will India be fully self-reliant by 2030?",
+          "a": "That cannot be stated as certain. Capacity is rising, but advanced manufacturing, machinery and expertise take a long time."
+        }
+      ],
+      "cautions": [
+        "Not a household cash subsidy or a promise of instantly cheaper phones.",
+        "An approved project does not mean every fab is running. Job numbers are estimates.",
+        "Figures come from PIB and MeitY/ISM publications and can change.",
+        "Full self-reliance is a long process; partnerships and quality still matter."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

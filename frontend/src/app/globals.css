@@ -719,6 +719,10 @@ a:hover {
 
 .yb-art:has(img[src*="scheme-pm-kisan"]),
 .yb-art:has(img[src*="scheme-pm-svanidhi-yojana"]),
+.yb-art:has(img[src*="scheme-digital-india-2047-digital-governance"]),
+.yb-art:has(img[src*="scheme-pm-gati-shakti-infrastructure-india"]),
+.yb-art:has(img[src*="scheme-energy-storage-scheme-india"]),
+.yb-art:has(img[src*="scheme-india-semiconductor-mission-2"]),
 .yb-art:has(img[src*="scheme-pmay-gramin"]),
 .yb-art:has(img[src*="scheme-pmay-urban"]),
 .yb-art:has(img[src*="scheme-ayushman-bharat"]),
