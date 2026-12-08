@@ -5,6 +5,9 @@ import type { ArticleText, Faq, Fact, GuideSection, LocalePack, SubsidyBand } fr
 import type { Locale } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import type { SeoBundle } from "@/lib/seo";
+import { SEARCH_QUERY_MAX, clipSearchQuery } from "@/lib/search-query";
+
+export { SEARCH_QUERY_MAX, clipSearchQuery } from "@/lib/search-query";
 
 export type Level = "central" | "state";
 
@@ -315,7 +318,7 @@ export function homeHeroScheme(catalog: Catalog, href: string): Scheme {
   return schemeFromYojanaHref(catalog, href) || featuredScheme(catalog);
 }
 
-// Folds common romanized spellings so "jal jivan" finds "Jal Jeevan" and "Jal Jeevan Mission" finds "JAL JEEVAN MISSION".
+// Folds common romanized spellings so "jal jivan" finds "Jal Jeevan" and "pm aasha" finds "PM-AASHA".
 // Devanagari text is left as is.
 function foldSearch(text: string): string {
   return text
@@ -325,8 +328,47 @@ function foldSearch(text: string): string {
     .replace(/oo/g, "u")
     .replace(/ph/g, "f")
     .replace(/w/g, "v")
+    .replace(/[-–—_./]+/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+function searchTokens(text: string): string[] {
+  return foldSearch(text).split(" ").filter(Boolean);
+}
+
+function compactSearch(text: string): string {
+  return foldSearch(text).replace(/ /g, "");
+}
+
+function editDistance(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  if (Math.abs(a.length - b.length) > 2) return 99;
+  const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 0; i < a.length; i += 1) {
+    let diag = prev[0];
+    prev[0] = i + 1;
+    for (let j = 0; j < b.length; j += 1) {
+      const next = a[i] === b[j] ? diag : Math.min(diag, prev[j], prev[j + 1]) + 1;
+      diag = prev[j + 1];
+      prev[j + 1] = next;
+    }
+  }
+  return prev[b.length];
+}
+
+function tokensSimilar(queryToken: string, candidate: string): boolean {
+  if (!queryToken || !candidate) return false;
+  if (queryToken === candidate) return true;
+  const shorter = queryToken.length <= candidate.length ? queryToken : candidate;
+  const longer = queryToken.length <= candidate.length ? candidate : queryToken;
+  if (longer.startsWith(shorter) && shorter.length >= 3) return true;
+  if (longer.includes(shorter) && shorter.length >= 4) return true;
+  if (queryToken.length < 3 || candidate.length < 3) return false;
+  const limit = Math.min(queryToken.length, candidate.length) <= 4 ? 1 : 2;
+  return editDistance(queryToken, candidate) <= limit;
 }
 
 function schemeSearchParts(item: Scheme): Array<string | undefined> {
@@ -335,6 +377,7 @@ function schemeSearchParts(item: Scheme): Array<string | undefined> {
     copy?.secondaryKeywords,
   ]);
   return [
+    item.slug,
     item.title,
     item.summary,
     item.ministry,
@@ -347,12 +390,75 @@ function schemeSearchParts(item: Scheme): Array<string | undefined> {
   ];
 }
 
+function schemeKeyFields(item: Scheme): string {
+  return foldSearch(
+    [
+      item.slug,
+      item.title,
+      item.officialName,
+      item.keywords,
+      item.seo?.hi?.primaryKeyword,
+      item.seo?.en?.primaryKeyword,
+      item.seo?.mr?.primaryKeyword,
+    ]
+      .filter(Boolean)
+      .join(" "),
+  );
+}
+
+function scoreScheme(item: Scheme, q: string, qTokens: string[], qCompact: string, paste: string): number {
+  const key = schemeKeyFields(item);
+  const keyCompact = compactSearch(key);
+  const keyTokens = searchTokens(key);
+  const haystack = foldSearch(schemeSearchParts(item).filter(Boolean).join(" "));
+  const hayTokens = searchTokens(haystack);
+  let score = 0;
+
+  if (key === q || keyTokens[0] === q || keyCompact === qCompact) score = Math.max(score, 1000);
+  if (key.startsWith(q) || keyCompact.startsWith(qCompact)) score = Math.max(score, 920);
+  if (key.includes(q) || keyCompact.includes(qCompact)) score = Math.max(score, 850);
+  if (haystack.includes(q) || compactSearch(haystack).includes(qCompact)) score = Math.max(score, 700);
+
+  const exactKeyHits = qTokens.filter((token) => keyTokens.some((part) => part === token || part.includes(token))).length;
+  const fuzzyKeyHits = qTokens.filter((token) => keyTokens.some((part) => tokensSimilar(token, part))).length;
+  const exactHayHits = qTokens.filter((token) => hayTokens.some((part) => part === token || part.includes(token))).length;
+  const fuzzyHayHits = qTokens.filter((token) => hayTokens.some((part) => tokensSimilar(token, part))).length;
+
+  if (qTokens.length && exactKeyHits === qTokens.length) score = Math.max(score, 800 + exactKeyHits * 10);
+  else if (qTokens.length && fuzzyKeyHits === qTokens.length) score = Math.max(score, 620 + fuzzyKeyHits * 8);
+  else if (qTokens.length && exactHayHits === qTokens.length) score = Math.max(score, 520 + exactHayHits * 6);
+  else if (qTokens.length && fuzzyHayHits === qTokens.length) score = Math.max(score, 420 + fuzzyHayHits * 5);
+  else if (qTokens.length && fuzzyKeyHits > 0 && fuzzyKeyHits >= Math.ceil(qTokens.length * 0.6)) {
+    score = Math.max(score, 280 + fuzzyKeyHits * 20);
+  } else if (qTokens.length && fuzzyHayHits > 0 && fuzzyHayHits >= Math.ceil(qTokens.length * 0.7)) {
+    score = Math.max(score, 180 + fuzzyHayHits * 15);
+  }
+
+  if (paste.length > SEARCH_QUERY_MAX) {
+    const names = [item.title, item.officialName, item.seo?.hi?.primaryKeyword, item.seo?.en?.primaryKeyword]
+      .map((part) => foldSearch(part || ""))
+      .filter((part) => part.length >= 4);
+    if (names.some((name) => paste.includes(name))) score = Math.max(score, 760);
+  }
+
+  return score;
+}
+
 export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[] } {
-  const q = foldSearch(query);
+  const clipped = clipSearchQuery(query);
+  const q = foldSearch(clipped);
   if (!q) return { schemes: catalog.schemes };
-  const hit = (parts: Array<string | undefined>) => foldSearch(parts.filter(Boolean).join(" ")).includes(q);
+
+  const qTokens = searchTokens(q);
+  const qCompact = compactSearch(q);
+  const paste = foldSearch(query.normalize("NFC").replace(/\s+/g, " ").trim().slice(0, 1200));
+
   return {
-    schemes: catalog.schemes.filter((item) => hit(schemeSearchParts(item))),
+    schemes: catalog.schemes
+      .map((item) => ({ item, score: scoreScheme(item, q, qTokens, qCompact, paste) }))
+      .filter((row) => row.score > 0)
+      .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, "hi"))
+      .map((row) => row.item),
   };
 }
 

@@ -6040,132 +6040,170 @@ const en: LocalePack = {
       ]
     },
     "pm-aasha": {
-      "title": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan",
+      "title": "PM-AASHA 2026: how farmers get a fair MSP price for the crop",
       "ministry": "Ministry of Agriculture and Farmers Welfare",
       "categoryLabel": "Agriculture",
       "pill": "Central scheme",
-      "summary": "Since September 2018, a price arrangement for pulses, oilseeds and copra when the market falls. ₹7,200 crore is the 2026–27 budget, not an instalment for every farmer. A purchase happens when the state asks, the farmer is registered, and the crop meets the centre’s quality.",
+      "summary": "The Pradhan Mantri Annadata Aay Sanrakshan Abhiyan, since September 2018, is the price-support arrangement for pulses, oilseeds and copra. If the mandi price falls below MSP, a purchase, a price-gap payment or a market intervention can follow. ₹7,200 crore is the 2026–27 budget allocation, not an instalment for every farmer.",
       "benefits": [
-        "Under price support, NAFED or NCCF can buy notified pulses, oilseeds and copra at the minimum support price.",
-        "Under price-deficiency payment the crop is not bought. On a notified oilseed the gap can be paid, up to 15 per cent of the MSP value.",
-        "For tomato, onion and potato, market intervention starts when the price is at least 10 per cent below the previous normal season."
+        "If the market price of a notified pulse, oilseed or copra is below MSP, price support can buy it at MSP.",
+        "Under the price-gap payment the government does not buy the crop. On a notified oilseed the gap between MSP and the sale price can be paid, up to the set limit.",
+        "A market intervention when prices fall suddenly, and a Price Stabilisation Fund for essentials such as pulses and onion. Both depend on a request and an approval.",
+        "Farmers may get relief from forced low-price sales, and pulse and oilseed farming can be encouraged."
       ],
       "eligibility": [
-        "There is no form for the whole country. The state has to request the purchase and the Centre has to approve it.",
-        "Price support needs a registered farmer and a valid land record. Aadhaar authentication can be used.",
-        "A larger purchase of arhar, urad and masoor depends on registration and the state’s participation. Not every bag is bought on its own."
+        "A farmer who actually grows a notified crop in the state or Union Territory. There is no single form for the whole country.",
+        "The crop has to be notified for that season, and the farmer has to register by the set process.",
+        "The produce has to meet the Fair Average Quality standard. Land records are asked for where the buying agency requires them.",
+        "The farmer has to take the produce to the set buying centre or mandi within the set time."
       ],
       "documents": [
-        "The state and the agency decide the list. Aadhaar, the land record and a bank account are usually asked for.",
-        "Keep the purchase receipt and the weighment slip. Check the payment on the same portal where you registered."
+        "Aadhaar, bank account details and a passbook copy, plus a mobile number.",
+        "Land records or a farming document, crop and sowing details, and farmer-registration information.",
+        "The state or agency may ask for more papers. Match the list with the district buying notice."
       ],
       "steps": [
-        "Ask the district agriculture office, the mandi, or the NAFED and NCCF centre about the purchase notice for your district.",
-        "Register only on the portal the state names. e-Samriddhi is NAFED’s and e-Samyukti is NCCF’s.",
-        "Do not pay an agent in the name of the scheme. Registration is not a guarantee of purchase."
+        "Read the official notice from the state agriculture department, mandi department or buying agency. It shows which crop is open.",
+        "Where online registration exists, register on the state farmer portal or through the agency. Fill Aadhaar, bank account, land records and crop details correctly.",
+        "After registration, get the buying centre, mandi or slot details. Some arrangements also give a date.",
+        "Take the produce to the set centre on time. Quality and other conditions may be checked.",
+        "If the conditions are met, payment goes to the bank account by the set process. Under price support this is usually payment for an MSP purchase.",
+        "Do not pay any agent in the name of the scheme. Registration is not a guarantee of purchase."
       ],
       "officialName": "PM-AASHA",
       "overview": [
         {
-          "label": "Start",
-          "value": "September 2018. A central sector scheme. The aim is to reduce a distress sale at harvest."
+          "label": "Full name",
+          "value": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan."
+        },
+        {
+          "label": "Started",
+          "value": "September 2018. A central scheme. The aim is a remunerative price for the crop and less loss when the price falls below MSP."
+        },
+        {
+          "label": "Continued",
+          "value": "In September 2024 the Union Cabinet approved continuing the scheme in an integrated form."
         },
         {
           "label": "2026–27 budget",
-          "value": "Budget estimate ₹7,200 crore. For 2025–26 both the budget estimate and the revised estimate were ₹6,941 crore. Actual expenditure in 2024–25 was ₹5,438 crore. This is the scheme’s budget, not a farmer’s instalment."
-        },
-        {
-          "label": "Purchase ceiling",
-          "value": "From the 2024–25 procurement year, pulses, oilseeds and copra start at 25 per cent of state production. Beyond that, the Committee of Secretaries, up to 25 per cent of national production."
-        },
-        {
-          "label": "Arhar, urad, masoor",
-          "value": "For these three, purchase can go up to 100 per cent of state production. That is a ceiling, not a promise that every farmer’s whole crop will be bought."
+          "value": "₹7,200 crore as per August 2026 government information. This is the scheme budget, not an instalment for every farmer."
         },
         {
           "label": "Agencies",
-          "value": "NAFED and NCCF, at a state’s request. The portals are e-Samriddhi and e-Samyukti."
+          "value": "NAFED and NCCF, and state-nominated agencies. Official sites: agriwelfare.gov.in, nafed-india.com and nccf-india.com."
         }
       ],
       "sections": [
         {
-          "heading": "The four components are not the same",
+          "heading": "What the scheme is",
           "paragraphs": [
-            "The government note of 21 August 2026 names four components. Which one runs depends on the crop, the state’s request and the approval. All four do not open in every district at once."
-          ],
-          "items": [
-            "Price Support Scheme: purchase of pulses, oilseeds and copra when the market price is below the support price. NAFED and NCCF buy at the state’s request. A registered farmer with a valid land record. Payment to the bank account by the set process.",
-            "Price Deficiency Payment Scheme: the government does not buy the crop. The farmer sells in a notified market. The gap between the support price and that market’s price can be paid into the account, and it is capped at 15 per cent of the MSP value. A smaller gap means a smaller payment. This is mainly for oilseeds.",
-            "Market Intervention Scheme: horticulture crops that have no support price. The note names tomato, onion and potato. It starts when the price is at least 10 per cent below the previous normal season. The Centre and the state share the expense. NAFED or NCCF can buy.",
-            "Price Stabilisation Fund: a buffer of pulses, onion and potato. Buy at harvest and release when supply is short. This is for the consumer’s price. The fund is now linked to this scheme, but the Department of Consumer Affairs runs it. A farmer does not file a separate form for it."
+            "PM-AASHA stands for Pradhan Mantri Annadata Aay Sanrakshan Abhiyan. The Centre started it in September 2018 to give farmers a remunerative price and to reduce loss when the crop price falls below MSP.",
+            "It focuses on notified pulses, oilseeds and copra. Purchase and payment methods differ by situation. In September 2024 the Cabinet approved continuing it in an integrated form. August 2026 government information puts the 2026–27 budget allocation at ₹7,200 crore."
           ]
         },
         {
-          "heading": "How much of the crop can be bought",
+          "heading": "Main aims",
+          "items": [
+            "Give farmers a fair and remunerative price for their produce.",
+            "Offer relief when the market price is below MSP, and reduce forced low-price sales.",
+            "Encourage domestic production of pulses and oilseeds.",
+            "Control sharp price swings in the farm market.",
+            "Help keep essential items available to consumers at a fair price."
+          ]
+        },
+        {
+          "heading": "Four components",
           "paragraphs": [
-            "These are ceilings on purchase. Reaching the ceiling is not a promise for every season. The state must ask, the Centre must approve, and the crop must meet the purchase centre’s quality.",
-            "Arhar, urad and masoor have a separate rule. The government note of April 2025 says purchase of these three can be up to 100 per cent of state production, through 2028–29, by NAFED and NCCF. On 1 October 2025 the Cabinet approved a pulses mission from 2025–26 to 2030–31. Its outlay is ₹11,440 crore and the production target is 350 lakh tonnes by 2030–31. Purchase of arhar, urad and masoor is in the states that take part, and from farmers who register and sign an agreement with the agency. If the market price is above the support price, the farmer can sell in the open market."
+            "PM-AASHA is an integrated scheme. The four arrangements are not the same."
+          ],
+          "items": [
+            "Price Support Scheme (PSS): if the market price of a notified pulse, oilseed or copra is below MSP, the government can buy at MSP under the set rules. Buying is done through NAFED, NCCF and state agencies. Registration and Fair Average Quality are usually required.",
+            "Example only: if MSP is ₹6,000 a quintal and the mandi price is ₹5,500, a registered farmer may sell at MSP under an approved buy. Real MSP and conditions vary by crop and season.",
+            "Price Deficiency Payment Scheme (PDPS): the government does not buy the crop. On a notified oilseed the farmer sells in the set mandi and the sale is recorded. The gap between MSP and that sale price can be paid to the bank account, within eligibility and the set limit.",
+            "Market Intervention Scheme (MIS): for farm and horticulture products whose prices fall suddenly. Intervention follows a state or Union Territory request and Central approval.",
+            "Price Stabilisation Fund (PSF): buffer stocks and market availability for essentials such as pulses and onion. The aim is to curb sharp price swings. It also serves consumers. Farmers do not file a separate form for it."
+          ]
+        },
+        {
+          "heading": "Which crops can get support",
+          "paragraphs": [
+            "Notified oilseeds such as mustard and soybean, pulses such as gram, lentil and urad, and copra usually come under it. Which crop is open depends on the state, season and buying notice.",
+            "Crops, dates and registration rules are not the same in every state. Eligibility and process change with the state, the crop and the component."
+          ]
+        },
+        {
+          "heading": "How much money a farmer gets",
+          "paragraphs": [
+            "PM-AASHA does not pay one fixed amount."
+          ],
+          "items": [
+            "PSS: eligible produce is bought at the notified MSP.",
+            "PDPS: an eligible farmer can get the gap between the set MSP and the sale price.",
+            "MIS: market intervention for notified products after state and Central approval.",
+            "PSF: market intervention to steady essential prices. There is no separate farmer-payment form."
           ],
           "table": [
             {
-              "label": "Pulses, oilseeds, copra",
-              "value": "At first, 25 per cent of the state or Union Territory’s production. A further increase needs the Committee of Secretaries, up to 25 per cent of national production."
+              "label": "Form of benefit",
+              "value": "Purchase, gap payment or intervention — not a fixed instalment"
             },
             {
-              "label": "Arhar, urad, masoor",
-              "value": "Up to 100 per cent of state production. Registered and willing farmers. The state has to request it and take part."
+              "label": "2026–27 budget allocation",
+              "value": "₹7,200 crore (scheme budget, not each farmer’s amount)"
             },
             {
-              "label": "Price gap, oilseeds",
-              "value": "No purchase. The payment of the gap is up to 15 per cent of the MSP value."
+              "label": "Crop coverage",
+              "value": "Notified pulses, oilseeds, copra — by state and season"
             },
             {
-              "label": "Tomato, onion, potato",
-              "value": "No support price. Intervention when the price is at least 10 per cent below the previous normal season."
+              "label": "Agencies",
+              "value": "NAFED, NCCF and state-nominated agencies"
             },
             {
-              "label": "The mission’s money",
-              "value": "₹11,440 crore is the pulses mission’s outlay. Seed, demonstrations, storage and the purchase arrangement. Not a cash instalment for every farmer."
+              "label": "MSP versus the scheme",
+              "value": "MSP is the declared price; PM-AASHA is the framework that applies it"
             }
           ]
         },
         {
-          "heading": "Registration and payment",
+          "heading": "MSP and PM-AASHA",
           "paragraphs": [
-            "There is no application for the whole country. Read your state’s purchase notice. NAFED’s portal is e-Samriddhi and NCCF’s is e-Samyukti. The note of 4 February 2026 reported 13,90,862 farmers registered on e-Samriddhi and 42,87,484 on e-Samyukti. That is a count of registrations, not of people who were paid.",
-            "Aadhaar authentication can be used. The agency can ask for the land record and a bank account. The produce has to meet the purchase centre’s quality. Keep the receipt and the weighment slip. If the payment does not arrive, write to that agency and to the district agriculture or marketing officer.",
-            "In Uttar Pradesh, ask the district agriculture officer, the district marketing officer, the mandi committee, and the NAFED or NCCF purchase centre. The state site is https://upagriculture.com/. Find out there whether purchase has started in the district.",
-            "The agencies’ sites are https://www.nafed-india.com/ and https://www.nccf-india.com/. The department’s site is https://agriwelfare.gov.in/. Do not pay a private link."
+            "MSP is the declared minimum support price for some notified crops. PM-AASHA is the framework that puts purchase, gap payment and intervention into practice.",
+            "Declaring MSP does not mean every farmer’s full crop is bought in every case. Buying depends on the crop, state, season and set rules."
           ]
         }
       ],
       "faqs": [
         {
-          "q": "Will ₹7,200 crore be divided among farmers?",
-          "a": "No. It is the scheme’s budget allocation for 2026–27. A farmer is paid when the notified crop is purchased, or when the price-gap condition is met."
+          "q": "What is PM-AASHA?",
+          "a": "A central arrangement since September 2018 that tries to give farmers MSP-linked relief on notified pulses, oilseeds and copra through price support, gap payment or market intervention."
         },
         {
-          "q": "Is every pulse bought at MSP in every district?",
-          "a": "No. The state has to request the purchase. The usual ceiling is 25 per cent of state production. For arhar, urad and masoor the ceiling is up to 100 per cent, and registration, an agreement, quality and the state’s participation are still required."
+          "q": "Will ₹7,200 crore be shared among farmers?",
+          "a": "No. That is the 2026–27 scheme budget allocation. It is not an instalment or fixed amount for every farmer."
         },
         {
-          "q": "Is 15 per cent guaranteed under the price-gap payment?",
-          "a": "No. 15 per cent of the MSP value is the ceiling. The payment is only the real gap between the support price and the notified market’s price, and it is mainly for oilseeds. The crop is not purchased."
+          "q": "What is the difference between PSS and PDPS?",
+          "a": "PSS can buy eligible produce at MSP. PDPS does not buy the crop; on a notified oilseed the gap between MSP and the sale price can be paid, up to the limit."
         },
         {
-          "q": "Are tomato and onion also sold at MSP?",
-          "a": "They do not have a minimum support price under this scheme. Market intervention applies when the price is at least 10 per cent below the previous normal season, and the state and the Centre approve it."
+          "q": "How is MSP different from this scheme?",
+          "a": "MSP is the declared minimum support price. PM-AASHA is the framework of purchase and payment arrangements meant to deliver that price."
+        },
+        {
+          "q": "Are crops and dates the same in every state?",
+          "a": "No. Crops, buying dates and registration rules change by state, season and component. Read your state’s buying notice."
         },
         {
           "q": "Does registration guarantee a purchase?",
-          "a": "No. The crop has to be notified, and the period, the quality and the approved quantity also have to be met. Do not pay an agent in the name of the scheme."
+          "a": "No. Registration is a condition, not a guarantee. Quality, the notice, limits and the centre’s process still have to be met."
         }
       ],
       "cautions": [
-        "₹7,200 crore and ₹11,440 crore are figures for the programmes. Do not read them as a farmer’s amount.",
-        "25 per cent and 100 per cent are ceilings on purchase. They are not a promise of every farmer’s whole crop.",
-        "The price gap is up to 15 per cent of the MSP value. It is not an extra bonus.",
-        "The Price Stabilisation Fund is a stock for the consumer’s price. It has no separate farmer form."
+        "₹7,200 crore is the scheme budget allocation. Do not read it as a farmer’s amount.",
+        "The ₹6,000 and ₹5,500 example is only for understanding. Real MSP differs by crop and season.",
+        "Declaring MSP is not a promise to buy every farmer’s full crop.",
+        "Crops, dates and registration change by state and component. The Price Stabilisation Fund has no separate farmer form."
       ]
     },
     "pm-matsya": {

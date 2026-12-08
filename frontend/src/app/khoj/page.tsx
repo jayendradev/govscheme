@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
 import SchemeCard from "@/components/SchemeCard";
+import SearchForm from "@/components/SearchForm";
 import { loadCatalog, searchCatalog } from "@/lib/catalog";
+import { clipSearchQuery } from "@/lib/search-query";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
@@ -27,19 +29,21 @@ export default async function SearchPage({ searchParams }: Props) {
   const locale = await getLocale();
   const t = messages(locale);
   const catalog = await loadCatalog();
-  const query = q.trim();
+  const query = clipSearchQuery(q);
   const result = searchCatalog(catalog, query);
 
   return (
     <div className="yb-shell yb-band">
       <h1 className="yb-page-title">{t.searchTitle}</h1>
-      <form className="yb-search my-3" action={localizePath(locale, "/khoj/")} method="get" role="search">
-        <label className="visually-hidden" htmlFor="q-page">
-          {t.searchWord}
-        </label>
-        <input id="q-page" name="q" defaultValue={query} placeholder={t.searchPlaceholderPage} />
-        <button type="submit">{t.search}</button>
-      </form>
+      <SearchForm
+        className="yb-search my-3"
+        action={localizePath(locale, "/khoj/")}
+        id="q-page"
+        label={t.searchWord}
+        placeholder={t.searchPlaceholderPage}
+        defaultValue={query}
+        buttonLabel={t.search}
+      />
       {query ? (
         <p className="yb-meta">{t.searchCount(query, result.schemes.length)}</p>
       ) : (

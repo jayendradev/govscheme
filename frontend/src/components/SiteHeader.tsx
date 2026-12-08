@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, type MouseEvent } from "react";
 
 import LanguageSwitch from "@/components/LanguageSwitch";
+import SearchForm from "@/components/SearchForm";
 import { localizePath, stripLocale, type Locale } from "@/lib/locale";
 import { messages } from "@/lib/messages";
 import { NAV, SITE_NAME } from "@/lib/site";
@@ -76,13 +77,13 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
             </div>
           </div>
         </div>
-        <form className="yb-search" action={href("/khoj/")} method="get" role="search">
-          <label className="visually-hidden" htmlFor="q-header">
-            {t.search}
-          </label>
-          <input id="q-header" name="q" placeholder={t.searchPlaceholder} />
-          <button type="submit">{t.search}</button>
-        </form>
+        <SearchForm
+          action={href("/khoj/")}
+          id="q-header"
+          label={t.search}
+          placeholder={t.searchPlaceholder}
+          buttonLabel={t.search}
+        />
         <LanguageSwitch locale={locale} label={t.language} />
         <button
           type="button"
