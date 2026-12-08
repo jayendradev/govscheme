@@ -40,6 +40,7 @@ const schemes: Record<string, string> = {
   "reservation-percentage": "/covers/scheme-reservation-percentage.jpg",
   "ews-certificate": "/covers/scheme-ews-certificate.jpg",
   "pm-samajik-sahayata": "/covers/scheme-pm-samajik-sahayata.jpg",
+  "pm-svanidhi-yojana": "/covers/scheme-pm-svanidhi-yojana.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",

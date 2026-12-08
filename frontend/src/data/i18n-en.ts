@@ -1080,6 +1080,150 @@ const en: LocalePack = {
       ]
     },
 
+    "pm-svanidhi-yojana": {
+      "title": "PM SVANidhi 2026: loan up to ₹50,000 for street vendors",
+      "ministry": "Ministry of Housing and Urban Affairs",
+      "categoryLabel": "Finance",
+      "pill": "Central scheme",
+      "summary": "The Prime Minister Street Vendor's AtmaNirbhar Nidhi, since 1 June 2020, gives urban street vendors a collateral-free working-capital loan. Three stages: up to ₹15,000, ₹25,000 and ₹50,000. On-time repayment can bring a 7% interest subsidy and digital cashback. Lending runs to 31 March 2030.",
+      "benefits": [
+        "A collateral-free working-capital loan in three stages: ₹15,000 (12 months), ₹25,000 (18 months) and ₹50,000 (36 months).",
+        "A 7% yearly interest subsidy for timely, regular repayment. Digital cashback under set rules — up to ₹1,200 on retail and ₹400 on wholesale.",
+        "Vendors who repay the second loan may qualify for a UPI-linked RuPay Credit Card up to ₹30,000. SVANidhi Se Samriddhi can link the family to other welfare schemes."
+      ],
+      "eligibility": [
+        "An eligible street vendor trading in an urban area — selling goods or offering a small service. Running a small business alone does not prove eligibility.",
+        "Identification and verification may be needed under the urban local body, the Town Vending Committee and the scheme guidelines. A Certificate of Vending or a Letter of Recommendation where required.",
+        "The next loan is not automatic. Repay the first on time for the second, and the second for the third. Coverage of census towns and peri-urban areas is expanding in stages."
+      ],
+      "documents": [
+        "Aadhaar, a mobile number and bank account details.",
+        "A Certificate of Vending if available, or a Letter of Recommendation where it applies.",
+        "Business and vending details. The urban local body may ask for more papers."
+      ],
+      "steps": [
+        "Check whether you are on the street-vendor survey or hold a valid Certificate of Vending. If not, ask the ULB or Town Vending Committee about a Letter of Recommendation.",
+        "Open pmsvanidhi.mohua.gov.in and read the application and registration instructions.",
+        "Fill personal, bank and business details correctly. Match documents and identity information.",
+        "The application goes for verification by the local body and the lending bank or institution. After approval the amount is credited to the bank account. Applying does not guarantee approval."
+      ],
+      "officialName": "PM SVANidhi",
+      "overview": [
+        {
+          "label": "Full name",
+          "value": "Prime Minister Street Vendor's AtmaNirbhar Nidhi."
+        },
+        {
+          "label": "Started",
+          "value": "1 June 2020. Ministry of Housing and Urban Affairs."
+        },
+        {
+          "label": "Restructuring",
+          "value": "Restructured in August 2025. Lending till 31 March 2030. Outlay ₹7,332 crore. Target about 1.15 crore beneficiaries, including 50 lakh new ones."
+        },
+        {
+          "label": "Loan stages",
+          "value": "₹15,000 (12 months) → ₹25,000 (18 months) → ₹50,000 (36 months). The next stage follows on-time repayment of the previous one."
+        },
+        {
+          "label": "Official portal",
+          "value": "pmsvanidhi.mohua.gov.in"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What the scheme is",
+          "paragraphs": [
+            "PM SVANidhi stands for Prime Minister Street Vendor's AtmaNirbhar Nidhi. The Centre started it on 1 June 2020 to give street-side small vendors easy working capital from banks.",
+            "Eligible street vendors can get a loan without pledging property or a guarantee. The money can buy stock and meet day-to-day business needs. The August 2025 restructuring extended lending to 31 March 2030, with an outlay of ₹7,332 crore and a target of about 1.15 crore beneficiaries."
+          ]
+        },
+        {
+          "heading": "How much loan is available",
+          "paragraphs": [
+            "The new form has three stages. The next loan is not automatic. Repay stage one on time for stage two, and stage two for stage three. Final approval depends on the bank or financial institution."
+          ],
+          "table": [
+            {
+              "label": "First loan",
+              "value": "Up to ₹15,000 · 12 months"
+            },
+            {
+              "label": "Second loan",
+              "value": "Up to ₹25,000 · 18 months"
+            },
+            {
+              "label": "Third loan",
+              "value": "Up to ₹50,000 · 36 months"
+            },
+            {
+              "label": "Guarantee",
+              "value": "No collateral or property guarantee"
+            },
+            {
+              "label": "Interest subsidy",
+              "value": "7% a year on timely repayment"
+            }
+          ]
+        },
+        {
+          "heading": "Main benefits",
+          "items": [
+            "Collateral-free working-capital credit — a path into formal banking.",
+            "A 7% yearly interest subsidy on regular, timely repayment, credited under the set rules.",
+            "Digital cashback: up to ₹100 a month for 12 months on retail digital sales (₹1,200 total); up to ₹100 a quarter for four quarters on wholesale digital purchases (₹400 total). Conditions apply.",
+            "After repaying the second loan, eligible vendors may get a UPI-linked RuPay Credit Card up to ₹30,000 — subject to bank approval and card rules.",
+            "SVANidhi Se Samriddhi: help linking the family to selected central welfare schemes."
+          ]
+        },
+        {
+          "heading": "Who can apply",
+          "paragraphs": [
+            "Mainly eligible urban street vendors — fruit and vegetable sellers, tea and snack stalls, roadside food, clothes, cobblers, barbers, cart or mobile vendors and other eligible street sellers.",
+            "A small business alone does not prove eligibility. Identification and verification may be required by the ULB, the Town Vending Committee and the guidelines. Census-town and peri-urban coverage is expanding in stages."
+          ]
+        },
+        {
+          "heading": "Application and repayment",
+          "paragraphs": [
+            "Apply online, through an available app or with help from the urban local body. Keep a CoV or LoR ready, read the instructions on pmsvanidhi.mohua.gov.in and fill details correctly. After approval the amount is credited. Applying does not guarantee a loan.",
+            "On-time repayment of the first loan matters for the second; of the second for the third and for RuPay card eligibility. The 7% subsidy also depends on that repayment record."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When did PM SVANidhi start?",
+          "a": "On 1 June 2020, under the Ministry of Housing and Urban Affairs."
+        },
+        {
+          "q": "What is the maximum loan?",
+          "a": "Up to ₹15,000, ₹25,000 and ₹50,000 across three stages. The next stage follows on-time repayment of the previous loan."
+        },
+        {
+          "q": "Is a guarantee required?",
+          "a": "No. Eligible street vendors get a working-capital loan without collateral or a property guarantee."
+        },
+        {
+          "q": "How much is the interest subsidy?",
+          "a": "Eligible vendors who repay on time and regularly may get a 7% yearly interest subsidy."
+        },
+        {
+          "q": "Can a rural resident benefit?",
+          "a": "The main focus is urban street vendors. Census towns and peri-urban coverage are expanding in stages. Eligibility depends on the area and the local body's notification."
+        },
+        {
+          "q": "How long will the scheme run?",
+          "a": "After restructuring, lending is extended to 31 March 2030. Applications and approvals still depend on the rules and the bank."
+        }
+      ],
+      "cautions": [
+        "The next loan is not automatic. On-time repayment is needed before the next stage.",
+        "Applying does not guarantee approval. The lending bank or institution decides after its checks.",
+        "Running a small business alone does not prove eligibility. Verification under the local body and the guidelines may be required.",
+        "Cashback and the RuPay card depend on set conditions, eligibility and bank approval."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

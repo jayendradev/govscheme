@@ -362,10 +362,18 @@ function editDistance(a: string, b: string): number {
 function tokensSimilar(queryToken: string, candidate: string): boolean {
   if (!queryToken || !candidate) return false;
   if (queryToken === candidate) return true;
-  const shorter = queryToken.length <= candidate.length ? queryToken : candidate;
-  const longer = queryToken.length <= candidate.length ? candidate : queryToken;
-  if (longer.startsWith(shorter) && shorter.length >= 3) return true;
-  if (longer.includes(shorter) && shorter.length >= 4) return true;
+  // User typed a short form of the scheme token: "aasha" in "aashanidhi", "svani" in "svanidhi".
+  if (candidate.startsWith(queryToken) && queryToken.length >= 3) return true;
+  if (candidate.includes(queryToken) && queryToken.length >= 4) return true;
+  // Query is longer than a candidate only when the candidate covers most of the query
+  // (blocks "svanidhi" matching the separate word "nidhi").
+  if (
+    queryToken.startsWith(candidate) &&
+    candidate.length >= 4 &&
+    candidate.length * 10 >= queryToken.length * 7
+  ) {
+    return true;
+  }
   if (queryToken.length < 3 || candidate.length < 3) return false;
   const limit = Math.min(queryToken.length, candidate.length) <= 4 ? 1 : 2;
   return editDistance(queryToken, candidate) <= limit;

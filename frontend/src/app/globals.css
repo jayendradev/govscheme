@@ -718,6 +718,7 @@ a:hover {
 }
 
 .yb-art:has(img[src*="scheme-pm-kisan"]),
+.yb-art:has(img[src*="scheme-pm-svanidhi-yojana"]),
 .yb-art:has(img[src*="scheme-pmay-gramin"]),
 .yb-art:has(img[src*="scheme-pmay-urban"]),
 .yb-art:has(img[src*="scheme-ayushman-bharat"]),
@@ -814,6 +815,7 @@ a:hover {
 }
 
 .yb-art img[src*="scheme-pm-kisan"],
+.yb-art img[src*="scheme-pm-svanidhi-yojana"],
 .yb-art img[src*="scheme-pmay-gramin"],
 .yb-art img[src*="scheme-pmay-urban"],
 .yb-art img[src*="scheme-ayushman-bharat"],
