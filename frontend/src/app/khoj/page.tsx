@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 
-import SchemeCard from "@/components/SchemeCard";
+import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import SearchForm from "@/components/SearchForm";
 import { loadCatalog, searchCatalog } from "@/lib/catalog";
 import { clipSearchQuery } from "@/lib/search-query";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
+import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -49,11 +50,9 @@ export default async function SearchPage({ searchParams }: Props) {
       ) : (
         <p className="yb-lead">{t.searchPrompt}</p>
       )}
-      <div className="yb-grid mt-4">
-        {result.schemes.map((scheme) => (
-          <SchemeCard key={scheme.slug} scheme={scheme} />
-        ))}
-      </div>
+      {result.schemes.length > 0 ? (
+        <InfiniteSchemeGrid className="yb-grid mt-4" items={toSchemeCardItems(result.schemes, locale, t.center)} />
+      ) : null}
       {query && result.schemes.length === 0 && <p className="yb-note">{t.searchEmpty}</p>}
     </div>
   );

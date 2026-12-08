@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import SchemeCard from "@/components/SchemeCard";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import {
@@ -17,6 +18,7 @@ import { loadHeadlines } from "@/lib/headlines";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
+import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { siteName } from "@/lib/site";
 
 export default async function HomePage() {
@@ -71,6 +73,16 @@ export default async function HomePage() {
     schemeFromYojanaHref(catalog, headlines?.find((item) => item.slot === "hero2")?.href || "") ||
     findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
+  const shown = new Set(
+    [lead.slug, follow?.slug, ...centralCards.map((item) => item.slug), ...stateCards.map((item) => item.slug)].filter(
+      Boolean,
+    ) as string[],
+  );
+  const browseFeed = toSchemeCardItems(
+    [...centralSchemes(catalog), ...stateSchemes(catalog)].filter((item) => !shown.has(item.slug)),
+    locale,
+    t.center,
+  );
 
   return (
     <div className="yb-shell">
@@ -174,6 +186,15 @@ export default async function HomePage() {
             ))}
         </div>
       </section>
+
+      {browseFeed.length > 0 ? (
+        <section className="yb-section" aria-labelledby="more-schemes-heading">
+          <div className="yb-section-head">
+            <h2 id="more-schemes-heading">{t.moreSchemes}</h2>
+          </div>
+          <InfiniteSchemeGrid items={browseFeed} initial={12} />
+        </section>
+      ) : null}
 
       {t.homeFaq.length > 0 ? (
         <section className="yb-section yb-home-faq">

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import SchemeCard from "@/components/SchemeCard";
+import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import { loadCatalog, orderedStates, stateSchemes } from "@/lib/catalog";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
+import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -45,11 +46,7 @@ export default async function StatesPage() {
           </Link>
         ))}
       </div>
-      <div className="yb-grid">
-        {schemes.map((scheme) => (
-          <SchemeCard key={scheme.slug} scheme={scheme} />
-        ))}
-      </div>
+      <InfiniteSchemeGrid items={toSchemeCardItems(schemes, locale, t.center)} />
     </div>
   );
 }

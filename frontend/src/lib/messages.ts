@@ -94,6 +94,7 @@ export type Copy = {
   estimateNote: string;
   homeAboutTitle: string;
   homeAbout: string;
+  moreSchemes: string;
   homeFaq: { q: string; a: string }[];
   officialPortal: (name: string) => string;
   relatedSchemes: string;
@@ -440,6 +441,7 @@ const hi: Copy = {
   homeAboutTitle: "इस साइट पर क्या है",
   homeAbout:
     "मुख्य उद्देश्य यह है कि भारत सरकार और राज्य सरकारों की योजनाओं की जानकारी सब तक पहुँचे, और पात्र व्यक्ति उसका लाभ ले सके। लेख लाभ, पात्रता, दस्तावेज़ और आवेदन का रास्ता बताता है। आवेदन केवल आधिकारिक पोर्टल पर करें। राशि और तारीख विभाग बदल सकता है।",
+  moreSchemes: "और योजनाएँ",
   homeFaq: [],
   officialPortal: (name) => `आधिकारिक पोर्टल: ${name}`,
   relatedSchemes: "इसी विषय की और योजनाएँ",
@@ -1054,6 +1056,7 @@ const en: Copy = {
   homeAboutTitle: "What this site carries",
   homeAbout:
     "The aim is that information on central and state government schemes reaches everyone, and an eligible person can take the benefit. A page sets out the benefit, eligibility, documents and how to apply. Apply only on the official portal. A department can change an amount or a date.",
+  moreSchemes: "More schemes",
   homeFaq: [],
   officialPortal: (name) => `Official portal: ${name}`,
   relatedSchemes: "More schemes on this topic",
@@ -1665,6 +1668,7 @@ const mr: Copy = {
   homeAboutTitle: "या साइटवर काय आहे",
   homeAbout:
     "मुख्य उद्देश असा आहे की भारत सरकार आणि राज्य सरकारांच्या योजनांची माहिती सर्वांपर्यंत पोहोचावी, आणि पात्र व्यक्ती त्याचा लाभ घेऊ शकेल. लेख लाभ, पात्रता, कागदपत्रे आणि अर्जाचा मार्ग सांगतो. अर्ज फक्त अधिकृत पोर्टलवर करा. रक्कम आणि तारीख विभाग बदलू शकतो.",
+  moreSchemes: "आणखी योजना",
   homeFaq: [],
   officialPortal: (name) => `अधिकृत पोर्टल: ${name}`,
   relatedSchemes: "याच विषयातील आणखी योजना",

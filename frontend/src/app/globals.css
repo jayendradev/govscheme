@@ -530,6 +530,13 @@ a:hover {
   margin-bottom: 0.8rem;
 }
 
+.yb-infinite-sentinel {
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
 .yb-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

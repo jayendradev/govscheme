@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import SchemeCard from "@/components/SchemeCard";
+import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import { coverPath } from "@/components/TopicArt";
 import { findCategory, loadBaseCatalog, loadCatalog, schemesInCategory } from "@/lib/catalog";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
+import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -52,11 +53,7 @@ export default async function CategoryPage({ params }: Props) {
       {schemes.length === 0 ? (
         <p className="yb-note">{t.categoryEmpty}</p>
       ) : (
-        <div className="yb-grid mt-4">
-          {schemes.map((scheme) => (
-            <SchemeCard key={scheme.slug} scheme={scheme} />
-          ))}
-        </div>
+        <InfiniteSchemeGrid className="yb-grid mt-4" items={toSchemeCardItems(schemes, locale, t.center)} />
       )}
     </div>
   );

@@ -25,3 +25,7 @@ python manage.py sync_side_headlines && \
 cd ../frontend && npm install && npm run build && \
 sudo systemctl restart govscheme-frontend && \
 sudo systemctl restart govscheme
+
+
+cd ~/govscheme && git pull && cd frontend && npm run build && s
+udo systemctl restart govscheme-frontend
