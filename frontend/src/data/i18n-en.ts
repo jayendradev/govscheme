@@ -2050,6 +2050,424 @@ const en: LocalePack = {
         "App versions and instructions can change; follow the latest official portal guidance."
       ]
     },
+    "digilocker-kaise-use-kare": {
+      "title": "DigiLocker: keep essential government documents on your phone — an easy how-to",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY)",
+      "categoryLabel": "Finance",
+      "pill": "Digital India",
+      "summary": "DigiLocker is a Digital India facility to receive, view and share driving licences, vehicle RCs, Class 10–12 marksheets, degrees and other available government or education documents on your phone. Issued Documents can, under set rules, carry the same legal standing as original physical documents.",
+      "benefits": [
+        "Digital documents on your phone — less need to carry a paper file everywhere.",
+        "Option to pull Issued Documents directly from transport departments, education boards and other issuers.",
+        "Where accepted, share or verify documents digitally instead of photocopies."
+      ],
+      "eligibility": [
+        "Anyone who can create an account on the DigiLocker app or digilocker.gov.in.",
+        "A document appears only when the related department, board or institution publishes it to DigiLocker.",
+        "Name and date of birth must match the issuer’s records."
+      ],
+      "documents": [
+        "Mobile number and OTP verification.",
+        "Name and date of birth for signup; Aadhaar or other verification where required.",
+        "Details such as DL number or roll number when fetching a document."
+      ],
+      "steps": [
+        "Install the official DigiLocker app from Play Store/App Store, or open https://www.digilocker.gov.in/.",
+        "Sign up with name, date of birth and mobile; verify OTP; set a Security PIN.",
+        "Use Search/Browse Documents, pick the issuer, enter details and tap Get Document.",
+        "Open Issued Documents to view or share. Never share OTP or PIN."
+      ],
+      "officialName": "DigiLocker",
+      "overview": [
+        {
+          "label": "Programme",
+          "value": "DigiLocker under Digital India — MeitY."
+        },
+        {
+          "label": "Aim",
+          "value": "Give citizens digital documents and reduce dependence on paper."
+        },
+        {
+          "label": "Legal standing",
+          "value": "Issued Documents — recognised as equivalent to originals under IT Rules, 2016 Rule 9A (on stated conditions)."
+        },
+        {
+          "label": "Portal",
+          "value": "https://www.digilocker.gov.in/"
+        },
+        {
+          "label": "Note",
+          "value": "Uploaded Documents do not automatically become certified Issued Documents."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What is DigiLocker?",
+          "paragraphs": [
+            "Have you ever left home for an important errand and realised your driving licence, marksheet or certificate was still at home? Banks, job applications and college admissions often need old papers — and that means hunting files or making photocopies.",
+            "DigiLocker is a major Digital India initiative. Think of it as a digital cupboard on your phone: you can view, fetch and share available government and education documents when you need them.",
+            "Example: if your driving licence is in the transport department’s digital record, you can pull it into DigiLocker. If your board issues marksheets on DigiLocker, you can fetch those too. Documents issued directly through DigiLocker can carry legal recognition equal to originals under set rules."
+          ]
+        },
+        {
+          "heading": "Which documents can DigiLocker hold?",
+          "paragraphs": [
+            "Many government and education documents may be available. Not every document appears for every person — it depends on the department, state, board or institution’s digital records.",
+            "A document appears only when the issuer publishes it to DigiLocker and the digital record exists."
+          ],
+          "items": [
+            "Driving Licence — digital DL from the transport department.",
+            "Vehicle RC — registration certificate for car, bike and other vehicles.",
+            "Class 10 and 12 marksheets — from linked education boards.",
+            "College degree — from a university or institute’s available digital record.",
+            "PAN-related records — as the issuer enables them.",
+            "Birth certificate and other government certificates — as linked departments allow."
+          ]
+        },
+        {
+          "heading": "How to create a DigiLocker account on mobile",
+          "paragraphs": [
+            "Getting started is simple. You need a mobile number and the details asked for verification. You can also sign up at https://www.digilocker.gov.in/",
+            "Enter name and date of birth carefully — they must match the issuer’s records when you fetch documents."
+          ],
+          "items": [
+            "Open Google Play Store or Apple App Store.",
+            "Find and install the official DigiLocker app.",
+            "Open the app and tap Sign Up.",
+            "Enter name, date of birth and other required details.",
+            "Enter your mobile number and verify with OTP.",
+            "Create a Security PIN.",
+            "Where required, verify identity with Aadhaar or another available option."
+          ]
+        },
+        {
+          "heading": "How to get your Driving Licence in DigiLocker",
+          "paragraphs": [
+            "If a digital DL is available on DigiLocker, you can open it on your phone when asked. A vehicle RC can be fetched from the transport department in a similar way.",
+            "Important: the digital document must be issued by the department. Uploading a photo of the licence is not the same as a certified Issued Document."
+          ],
+          "items": [
+            "Open DigiLocker and log in.",
+            "Go to Search Documents or Browse Documents.",
+            "Find Transport Department or the relevant issuer.",
+            "Choose Driving Licence; enter DL number and asked details.",
+            "Tap Get Document.",
+            "When available, it appears under Issued Documents."
+          ]
+        },
+        {
+          "heading": "How to download Class 10 and 12 marksheets",
+          "paragraphs": [
+            "If your board issues digital marksheets on DigiLocker, you can fetch them online. Many university degrees work the same way. When you need an old education document again, an available digital record can help you re-fetch it."
+          ],
+          "items": [
+            "Log in to DigiLocker.",
+            "Open Search/Browse Documents.",
+            "Search your education board.",
+            "Select Class 10 or Class 12 Marksheet.",
+            "Enter roll number and exam details.",
+            "Tap Get Document; check Issued Documents."
+          ]
+        },
+        {
+          "heading": "Issued Documents vs Uploaded Documents",
+          "paragraphs": [
+            "Issued Documents come directly from a government department, board or authorised body into DigiLocker — for example a Class 12 marksheet fetched from the board.",
+            "Uploaded Documents are photos, scans or PDFs you add yourself. Useful for storage, but a self-upload does not become a government-certified digital original.",
+            "For official use, prefer Issued Documents wherever possible. Always check whether an item is Issued or only Uploaded."
+          ]
+        },
+        {
+          "heading": "Are DigiLocker documents as valid as paper originals?",
+          "paragraphs": [
+            "Yes — under set rules and conditions, electronic documents issued through DigiLocker are recognised as equivalent to original physical documents. Rule 9A of the Information Technology Rules, 2016 provides for this.",
+            "So digital DL, vehicle RC and education certificates fetched directly can be presented electronically in many related services. A photo you only uploaded does not get that standing by itself."
+          ]
+        },
+        {
+          "heading": "How to share DigiLocker documents with someone else",
+          "paragraphs": [
+            "Jobs, admissions and some government services let you share documents from the app. Verify the recipient before you share with an unknown person or website."
+          ],
+          "items": [
+            "Log in to DigiLocker.",
+            "Open Issued Documents and select the file.",
+            "Tap Share or the related option.",
+            "Follow on-screen steps to share."
+          ]
+        },
+        {
+          "heading": "Safety tips while using DigiLocker",
+          "items": [
+            "Never tell anyone your OTP.",
+            "Do not share your Security PIN.",
+            "Use only the official app or website.",
+            "Do not enter personal details on unknown links.",
+            "Check the recipient’s identity before sharing.",
+            "Keep your mobile number active; secure the account if the phone is lost.",
+            "Fraudsters may pose as officials and ask for OTP — you do not need to share OTP or PIN."
+          ]
+        },
+        {
+          "heading": "Can DigiLocker work without internet?",
+          "paragraphs": [
+            "DigiLocker is an online service. Login, fetching new documents and online verification usually need internet. Some documents already in the app may be viewable offline depending on the app and document.",
+            "Before travel or a government office visit, open DigiLocker and confirm the document is available. Do not assume every document works offline in every situation."
+          ]
+        },
+        {
+          "heading": "How useful is DigiLocker for everyday users?",
+          "items": [
+            "Students: Class 10–12 marksheets and university degrees may be available.",
+            "Job seekers: education certificates can be fetched and shared when needed.",
+            "Drivers: eligible digital DL and RC on the phone.",
+            "Citizens: less photocopy and file-hunting hassle.",
+            "Government services: where DigiLocker is accepted, verification and applications can be smoother."
+          ]
+        },
+        {
+          "heading": "In short",
+          "paragraphs": [
+            "Earlier, important errands meant packing a paper file and worrying about photocopies. DigiLocker makes it easier to fetch, show and share driving licences, RCs, marksheets and other available documents on a phone.",
+            "If you have not tried it yet, create an account once and fetch your key documents. Technology helps most when it makes daily life simpler — DigiLocker is one such facility.",
+            "AlertBrief.in is an independent information site, not the official DigiLocker or government website. Document availability depends on each issuer’s digital records."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is DigiLocker?",
+          "a": "A Digital India facility from the Government of India to receive, view and share available government and education documents on a phone."
+        },
+        {
+          "q": "Are DigiLocker documents as valid as paper?",
+          "a": "Issued Documents can be treated as equivalent to originals under IT Rules, 2016 Rule 9A on stated conditions. Uploaded photos or PDFs do not get that standing automatically."
+        },
+        {
+          "q": "How do I get my Driving Licence?",
+          "a": "In Search/Browse Documents, choose Transport Department, enter the DL number and tap Get Document. It appears under Issued Documents when available."
+        },
+        {
+          "q": "How do I download a marksheet?",
+          "a": "Search your education board, select Class 10 or 12 Marksheet, enter roll number and exam details, then Get Document."
+        },
+        {
+          "q": "What is the difference between Issued and Uploaded?",
+          "a": "Issued comes straight from a department or board into DigiLocker. Uploaded is what you add yourself — it is not automatically a certified Issued document."
+        },
+        {
+          "q": "How do I create an account?",
+          "a": "Sign up on the official app or digilocker.gov.in with name, date of birth, mobile OTP and a Security PIN; use Aadhaar verification where required."
+        }
+      ],
+      "cautions": [
+        "Never share OTP or Security PIN.",
+        "Use only the official DigiLocker app or website.",
+        "Uploaded Documents are not automatic Issued Documents.",
+        "Availability depends on each issuer’s digital record.",
+        "Verify the recipient before you share a document."
+      ]
+    },
+    "umang-app-kaise-use-kare": {
+      "title": "UMANG App: many government services in one app — use, benefits and step-by-step",
+      "ministry": "Ministry of Electronics and Information Technology (MeitY) · NeGD",
+      "categoryLabel": "Finance",
+      "pill": "Digital India",
+      "summary": "UMANG is the Government of India’s unified mobile app for many central and state services in one place — EPFO, pension, education, transport, bill payment and more. It is a shared access platform; rules and final decisions stay with each department. As of 31 July 2026: about 2,575 services and 11.66 crore+ registered users (government figures).",
+      "benefits": [
+        "Reach available services from many departments in one app — less hunting across websites.",
+        "Categories such as EPFO, pension, education, transport and utility bills where departments are linked.",
+        "Start many processes from home or work on a phone; CSC help where needed."
+      ],
+      "eligibility": [
+        "Anyone who can create an account on the smartphone app or web.umang.gov.in.",
+        "Eligibility, papers and approval for each service follow that department’s rules.",
+        "A service may or may not be available depending on state/department participation."
+      ],
+      "documents": [
+        "Mobile number and OTP verification.",
+        "Identity, account, bill number or other details as the service asks.",
+        "Some services need extra papers, payment or departmental verification."
+      ],
+      "steps": [
+        "Install the official UMANG app (MeitY/NeGD) from Play Store/App Store, or open https://web.umang.gov.in/.",
+        "Register/Login with mobile OTP; finish profile and security settings.",
+        "Find the service via Search or Categories; follow the department’s steps and verification.",
+        "Keep the Reference Number/Receipt. Never share OTP or PIN."
+      ],
+      "officialName": "UMANG (Unified Mobile Application for New-age Governance)",
+      "overview": [
+        { "label": "Platform", "value": "UMANG — unified mobile app under MeitY / NeGD." },
+        { "label": "Aim", "value": "Shared access to many central and state government services." },
+        { "label": "Figures (31 July 2026)", "value": "About 2,575 services (central 880 · state 1,695); 11.66 crore+ registered users; about 798 crore transactions in three years (government note of 12 Aug 2026)." },
+        { "label": "Portal", "value": "https://web.umang.gov.in/" },
+        { "label": "Note", "value": "UMANG does not run each service — rules and clearance stay with the department." }
+      ],
+      "sections": [
+        {
+          "heading": "What is the UMANG App?",
+          "paragraphs": [
+            "Government work often means hunting different websites and apps. UMANG (Unified Mobile Application for New-age Governance) is India’s unified mobile app so many central and state services can be reached in one place — from home on a phone.",
+            "Example: for PF information you may search EPFO inside UMANG instead of many sites. Pension, education, health, transport, electricity/water bills and other services may also be available.",
+            "Important: UMANG does not itself operate every government service. It is a shared platform to reach department services. Rules and final handling stay with the department."
+          ]
+        },
+        {
+          "heading": "What facilities does UMANG offer?",
+          "paragraphs": [
+            "Its strength is many categories of government services for different needs. What is available for your state or department can change with time and department participation."
+          ]
+        },
+        {
+          "heading": "(A) EPFO and services for salaried workers",
+          "paragraphs": [
+            "If you have a job and a PF account, UMANG can help. Available EPFO services may cover PF balance/passbook, eligible claims, pension and provident-fund information, and other digital EPFO options — so routine PF checks may need fewer office visits."
+          ]
+        },
+        {
+          "heading": "(B) Facilities for pensioners",
+          "paragraphs": [
+            "Many people depend on a monthly pension. Related pension services on UMANG may let eligible users view information and use some processes. Before you choose a service, check that it covers your pension department and scheme."
+          ]
+        },
+        {
+          "heading": "(C) Education and student services",
+          "paragraphs": [
+            "For results, certificates and education information, UMANG education services may open linked department or board options. Not every board or university offers the same services."
+          ]
+        },
+        {
+          "heading": "(D) Electricity, water and other bill payments",
+          "paragraphs": [
+            "Some states and providers list Utility Services on UMANG to view or pay bills. Availability varies by state and provider."
+          ]
+        },
+        {
+          "heading": "(E) Driving licence and transport services",
+          "paragraphs": [
+            "Available transport services may open some driving-licence and vehicle options. Seeing a service on UMANG does not mean every licence or vehicle task finishes in the app — some steps still need the transport portal."
+          ]
+        },
+        {
+          "heading": "(F) PAN and other government services",
+          "paragraphs": [
+            "Some PAN–Aadhaar and other services may appear, along with health, agriculture, housing, employment, skills and social welfare. Use is not limited to salaried workers or students — any citizen can search what they need."
+          ]
+        },
+        {
+          "heading": "How large has UMANG become?",
+          "paragraphs": [
+            "Per government information issued on 12 August 2026, by 31 July 2026 UMANG had about 2,575 government services — 880 central and 1,695 state. The same note cited over 11.66 crore registered users and about 798 crore transactions in three years.",
+            "These figures show rising use of digital government services. Registered users does not mean everyone is active every month."
+          ]
+        },
+        {
+          "heading": "How to download and use UMANG on mobile",
+          "paragraphs": [
+            "Search UMANG in Play Store or App Store. Before download, confirm the developer name matches the official MeitY/NeGD listing. You can also use https://web.umang.gov.in/",
+            "Not every service follows the same steps. Some need extra details, papers, identity checks or payment."
+          ],
+          "items": [
+            "Download and install the UMANG App.",
+            "Choose Register or Login.",
+            "Enter mobile number; verify with OTP.",
+            "Complete profile and security settings.",
+            "Browse home services or type the service in Search.",
+            "Pick the department service; follow on-screen steps.",
+            "Enter details and verify with OTP or other available methods where needed.",
+            "Keep the Reference Number or Receipt."
+          ]
+        },
+        {
+          "heading": "How to find the government service you need",
+          "paragraphs": [
+            "Example: for PF balance, type EPFO in Search and pick from the list. For a state service, search the state or department. Categories or Departments can reveal services you did not know about.",
+            "Seeing a service name in the app is not the same as finishing your case. Eligibility, papers and approval follow department rules."
+          ]
+        },
+        {
+          "heading": "UMANG App vs DigiLocker — what is the difference?",
+          "paragraphs": [
+            "Aims differ, though some features integrate. DigiLocker is mainly for receiving, storing, viewing and sharing digital documents — such as issued DL or marksheets. UMANG is a shared platform to reach department services — PF, pension, bills, transport and more.",
+            "Need a digital marksheet? DigiLocker. Need an EPFO service? UMANG. They complement each other; they are not substitutes."
+          ]
+        },
+        {
+          "heading": "What are the benefits of using UMANG?",
+          "items": [
+            "Time saved — start many services from home or work on a phone.",
+            "Many services in one place — departments on a shared platform.",
+            "Digital options — applications, payments, information and status may be online.",
+            "Rural usefulness — reach from places with smartphone and internet; others can use a CSC.",
+            "Awareness — new linked services give citizens another way to discover facilities."
+          ],
+          "paragraphs": [
+            "Not every government task is fully online. Some still need physical verification, departmental checks or an office visit."
+          ]
+        },
+        {
+          "heading": "What to keep in mind while using UMANG",
+          "items": [
+            "Download only from the official Play Store or App Store.",
+            "Never share OTP, password or PIN.",
+            "Do not log in through unknown links.",
+            "Check the service name and department carefully.",
+            "Before payment, verify amount and payee.",
+            "Keep the receipt and Reference Number.",
+            "Log out on shared or public phones.",
+            "If the phone is lost, secure the account and number.",
+            "Do not give OTP or PIN to anyone claiming to be a government officer."
+          ]
+        },
+        {
+          "heading": "Is UMANG required for every government task?",
+          "paragraphs": [
+            "No. UMANG is a convenience platform, not the only channel. Many departments also run their own sites and apps. Some services appear on UMANG; others need the department portal. For important work, also check official department instructions. Use Help, Support or Grievance options if something goes wrong."
+          ]
+        },
+        {
+          "heading": "Why UMANG matters for Digital India",
+          "paragraphs": [
+            "Digital India is not only about putting smartphones in people’s hands — it is about making government services easier to reach. Farmers, salaried workers, pensioners and students have different needs. UMANG tries to bring those needs onto one digital platform.",
+            "Real usefulness also needs internet access, local languages, digital literacy, cyber safety and services that keep working reliably."
+          ]
+        },
+        {
+          "heading": "In short",
+          "paragraphs": [
+            "UMANG gives citizens a chance to reach many government services from one place — saving time and making information easier. The benefit comes when people use it with understanding and care.",
+            "If you have not tried it yet, open the official site or app and look for the services you need. The facility you were hunting across websites may already sit on this one platform."
+          ]
+        },
+        {
+          "heading": "Official links",
+          "items": [
+            "UMANG website: https://web.umang.gov.in/",
+            "UMANG services: https://www.umang.gov.in/landing/services",
+            "NeGD – UMANG project: https://negd.gov.in/our_projects/umang/",
+            "App: official UMANG on Google Play Store and Apple App Store"
+          ],
+          "paragraphs": [
+            "Services, eligibility and steps can change with department rules — check official information before you apply. AlertBrief.in is an independent information site with no official link to the government."
+          ]
+        }
+      ],
+      "faqs": [
+        { "q": "What is the UMANG App?", "a": "A unified mobile app from the Government of India (MeitY/NeGD) to reach many central and state services in one place." },
+        { "q": "Does UMANG run every service itself?", "a": "No. It is a shared platform. Rules, eligibility and final handling stay with each department." },
+        { "q": "How is UMANG different from DigiLocker?", "a": "DigiLocker stores and shares documents; UMANG opens department services such as PF, pension and bills. They complement each other." },
+        { "q": "How many services are there?", "a": "About 2,575 as of 31 July 2026 (880 central, 1,695 state), per government information dated 12 August 2026." },
+        { "q": "Must every government task go through UMANG?", "a": "No. Many departments also run their own portals and apps. Choose the official channel that fits the task." },
+        { "q": "How do I download it?", "a": "Install official UMANG (MeitY/NeGD) from Play Store/App Store, or Register/Login at web.umang.gov.in." }
+      ],
+      "cautions": [
+        "Use only the official app/website; never share OTP or PIN.",
+        "Seeing a service ≠ approval in your case — department rules apply.",
+        "Check amount and payee before payment; keep the receipt.",
+        "Figures are from government publications and can change.",
+        "Not every task is fully online — physical verification may still be needed."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

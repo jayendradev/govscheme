@@ -46,6 +46,8 @@ const schemes: Record<string, string> = {
   "energy-storage-scheme-india": "/covers/scheme-energy-storage-scheme-india.jpg",
   "india-semiconductor-mission-2": "/covers/scheme-india-semiconductor-mission-2.jpg",
   "digital-life-certificate-jeevan-pramaan": "/covers/scheme-digital-life-certificate-jeevan-pramaan.jpg",
+  "digilocker-kaise-use-kare": "/covers/scheme-digilocker-kaise-use-kare.jpg",
+  "umang-app-kaise-use-kare": "/covers/scheme-umang-app-kaise-use-kare.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",

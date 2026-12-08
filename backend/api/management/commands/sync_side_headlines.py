@@ -6,6 +6,24 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/umang-app-kaise-use-kare/",
+        "title": "UMANG App गाइड",
+        "note": "एक ऐप में EPFO, पेंशन, बिल और कई सरकारी सेवाएँ — इस्तेमाल कैसे करें।",
+        "title_en": "UMANG App guide",
+        "note_en": "EPFO, pension, bills and many government services in one app — how to use it.",
+        "title_mr": "UMANG App मार्गदर्शक",
+        "note_mr": "एक अॅपमध्ये EPFO, पेन्शन, बिल आणि अनेक सरकारी सेवा — कसे वापरायचे.",
+    },
+    {
+        "href": "/yojana/digilocker-kaise-use-kare/",
+        "title": "DigiLocker गाइड",
+        "note": "ड्राइविंग लाइसेंस, RC, मार्कशीट — मोबाइल में सरकारी दस्तावेज कैसे रखें।",
+        "title_en": "DigiLocker guide",
+        "note_en": "Driving licence, RC, marksheets — keep government documents on your phone.",
+        "title_mr": "DigiLocker मार्गदर्शक",
+        "note_mr": "ड्रायव्हिंग लायसन्स, RC, मार्कशीट — मोबाइलमध्ये सरकारी कागदपत्र कसे ठेवायचे.",
+    },
+    {
         "href": "/yojana/digital-life-certificate-jeevan-pramaan/",
         "title": "Jeevan Pramaan DLC",
         "note": "घर बैठे फेस ऑथेंटिकेशन से डिजिटल जीवन प्रमाण पत्र — प्रक्रिया और स्टेटस चेक।",
