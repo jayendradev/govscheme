@@ -15,6 +15,13 @@ cd ../frontend && npm run build && sudo systemctl restart govscheme-frontend
 
 
 
-
 python manage.py add_missing_catalog
 python manage.py sync_side_headlines
+
+cd /home/secureuser/govscheme && git pull && \
+cd backend && source venv/bin/activate && \
+python manage.py add_missing_catalog && \
+python manage.py sync_side_headlines && \
+cd ../frontend && npm install && npm run build && \
+sudo systemctl restart govscheme-frontend && \
+sudo systemctl restart govscheme

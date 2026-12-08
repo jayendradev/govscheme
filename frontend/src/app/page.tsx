@@ -175,14 +175,16 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="yb-section yb-home-faq">
-        {t.homeFaq.map((item) => (
-          <article key={item.q}>
-            <h2>{item.q}</h2>
-            <p className="mb-0">{item.a}</p>
-          </article>
-        ))}
-      </section>
+      {t.homeFaq.length > 0 ? (
+        <section className="yb-section yb-home-faq">
+          {t.homeFaq.map((item) => (
+            <article key={item.q}>
+              <h2>{item.q}</h2>
+              <p className="mb-0">{item.a}</p>
+            </article>
+          ))}
+        </section>
+      ) : null}
     </div>
   );
 }

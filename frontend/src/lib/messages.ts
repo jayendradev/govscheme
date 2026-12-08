@@ -440,16 +440,7 @@ const hi: Copy = {
   homeAboutTitle: "इस साइट पर क्या है",
   homeAbout:
     "मुख्य उद्देश्य यह है कि भारत सरकार और राज्य सरकारों की योजनाओं की जानकारी सब तक पहुँचे, और पात्र व्यक्ति उसका लाभ ले सके। लेख लाभ, पात्रता, दस्तावेज़ और आवेदन का रास्ता बताता है। आवेदन केवल आधिकारिक पोर्टल पर करें। राशि और तारीख विभाग बदल सकता है।",
-  homeFaq: [
-    {
-      q: "क्या आवेदन इसी साइट पर होता है?",
-      a: "नहीं। फॉर्म, शुल्क और दस्तावेज़ विभाग के पोर्टल या बताए गए कार्यालय में जाते हैं। किसी एजेंट को अनुदान दिलाने के नाम पर पैसे न दें।",
-    },
-    {
-      q: "हिंदी लेख अंग्रेज़ी और मराठी में कैसे खुलता है?",
-      a: "हिंदी पता बिना उपसर्ग के है। अंग्रेज़ी के लिए पते के आगे /en/ और मराठी के लिए /mr/ लगता है। तीनों पते खोज इंजन के लिए अलग हैं।",
-    },
-  ],
+  homeFaq: [],
   officialPortal: (name) => `आधिकारिक पोर्टल: ${name}`,
   relatedSchemes: "इसी विषय की और योजनाएँ",
   reviewed: "समीक्षा",
@@ -1063,16 +1054,7 @@ const en: Copy = {
   homeAboutTitle: "What this site carries",
   homeAbout:
     "The aim is that information on central and state government schemes reaches everyone, and an eligible person can take the benefit. A page sets out the benefit, eligibility, documents and how to apply. Apply only on the official portal. A department can change an amount or a date.",
-  homeFaq: [
-    {
-      q: "Can I apply on this site?",
-      a: "No. The form, the fee and the documents go to the department’s portal or to the office named on the page. Do not pay an agent who offers to arrange a grant.",
-    },
-    {
-      q: "How does a Hindi article open in English or Marathi?",
-      a: "The Hindi address has no prefix. English adds /en/ and Marathi adds /mr/. The three addresses are separate for search engines.",
-    },
-  ],
+  homeFaq: [],
   officialPortal: (name) => `Official portal: ${name}`,
   relatedSchemes: "More schemes on this topic",
   reviewed: "Reviewed",
@@ -1683,16 +1665,7 @@ const mr: Copy = {
   homeAboutTitle: "या साइटवर काय आहे",
   homeAbout:
     "मुख्य उद्देश असा आहे की भारत सरकार आणि राज्य सरकारांच्या योजनांची माहिती सर्वांपर्यंत पोहोचावी, आणि पात्र व्यक्ती त्याचा लाभ घेऊ शकेल. लेख लाभ, पात्रता, कागदपत्रे आणि अर्जाचा मार्ग सांगतो. अर्ज फक्त अधिकृत पोर्टलवर करा. रक्कम आणि तारीख विभाग बदलू शकतो.",
-  homeFaq: [
-    {
-      q: "अर्ज या साइटवर होतो का?",
-      a: "नाही. फॉर्म, शुल्क आणि कागदपत्रे विभागाच्या पोर्टलवर किंवा सांगितलेल्या कार्यालयात जातात. अनुदान मिळवून देण्याच्या नावाखाली दलालाला पैसे देऊ नका.",
-    },
-    {
-      q: "हिंदी लेख इंग्रजी आणि मराठीत कसा उघडतो?",
-      a: "हिंदी पत्त्यावर उपसर्ग नसतो. इंग्रजीसाठी पत्त्यापुढे /en/ आणि मराठीसाठी /mr/ लागतो. तीनही पत्ते शोध इंजिनसाठी वेगळे आहेत.",
-    },
-  ],
+  homeFaq: [],
   officialPortal: (name) => `अधिकृत पोर्टल: ${name}`,
   relatedSchemes: "याच विषयातील आणखी योजना",
   reviewed: "तपासणी",
