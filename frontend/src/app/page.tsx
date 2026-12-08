@@ -17,7 +17,7 @@ import { loadHeadlines } from "@/lib/headlines";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
-import { SITE_NAME } from "@/lib/site";
+import { siteName } from "@/lib/site";
 
 export default async function HomePage() {
   const locale = await getLocale();
@@ -75,7 +75,7 @@ export default async function HomePage() {
   return (
     <div className="yb-shell">
       <header className="yb-band">
-        <p className="yb-kicker">{SITE_NAME}</p>
+        <p className="yb-kicker">{siteName(locale)}</p>
         <h1>{t.homeTitle}</h1>
         <p className="yb-lead">{t.homeLead}</p>
       </header>

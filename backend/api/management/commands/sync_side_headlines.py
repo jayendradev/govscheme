@@ -1,0 +1,96 @@
+from django.core.management.base import BaseCommand
+from django.db.models import F
+
+from api.models import Headline
+
+# Newest first. Re-run safe: updates existing href or inserts at top.
+ROWS = [
+    {
+        "href": "/yojana/digital-life-certificate-jeevan-pramaan/",
+        "title": "Jeevan Pramaan DLC",
+        "note": "घर बैठे फेस ऑथेंटिकेशन से डिजिटल जीवन प्रमाण पत्र — प्रक्रिया और स्टेटस चेक।",
+        "title_en": "Jeevan Pramaan DLC",
+        "note_en": "Submit a Digital Life Certificate from home with face auth — steps and status check.",
+        "title_mr": "Jeevan Pramaan DLC",
+        "note_mr": "घरून फेस ऑथेंटिकेशनने डिजिटल जीवन प्रमाणपत्र — प्रक्रिया आणि स्टेटस तपासणी.",
+    },
+    {
+        "href": "/yojana/india-semiconductor-mission-2/",
+        "title": "Semiconductor Mission 2.0",
+        "note": "₹1,27,500 करोड़ — चिप फैब्स, डिजाइन और ATMP का अगला चरण।",
+        "title_en": "Semiconductor Mission 2.0",
+        "note_en": "₹1,27,500 crore — the next phase for chip fabs, design and ATMP.",
+        "title_mr": "Semiconductor Mission 2.0",
+        "note_mr": "₹1,27,500 कोटी — चिप फॅब्स, डिझाइन आणि ATMP चा पुढचा टप्पा.",
+    },
+    {
+        "href": "/yojana/energy-storage-scheme-india/",
+        "title": "Energy Storage 2026",
+        "note": "₹14,500 करोड़ VGF — 92 GWh बैटरी और पंप स्टोरेज का लक्ष्य।",
+        "title_en": "Energy Storage 2026",
+        "note_en": "₹14,500 crore VGF — a 92 GWh battery and pumped-storage target.",
+        "title_mr": "Energy Storage 2026",
+        "note_mr": "₹14,500 कोटी VGF — 92 GWh बॅटरी आणि पंप स्टोरेज उद्दिष्ट.",
+    },
+    {
+        "href": "/yojana/pm-gati-shakti-infrastructure-india/",
+        "title": "PM Gati Shakti 2026",
+        "note": "सड़क, रेल, बंदरगाह और लॉजिस्टिक्स — एकीकृत इंफ्रास्ट्रक्चर योजना की प्रगति।",
+        "title_en": "PM Gati Shakti 2026",
+        "note_en": "Roads, rail, ports and logistics — progress on integrated infrastructure planning.",
+        "title_mr": "PM Gati Shakti 2026",
+        "note_mr": "रस्ते, रेल्वे, बंदर आणि लॉजिस्टिक्स — एकात्मिक पायाभूत सुविधा नियोजनाची प्रगती.",
+    },
+    {
+        "href": "/yojana/digital-india-2047-digital-governance/",
+        "title": "Digital India 2047",
+        "note": "UPI, Aadhaar, DigiLocker और CSC — डिजिटल गवर्नेंस की दिशा और चुनौतियाँ।",
+        "title_en": "Digital India 2047",
+        "note_en": "UPI, Aadhaar, DigiLocker and CSC — the path and the gaps in digital governance.",
+        "title_mr": "Digital India 2047",
+        "note_mr": "UPI, Aadhaar, DigiLocker आणि CSC — डिजिटल गव्हर्नन्सची दिशा आणि आव्हाने.",
+    },
+]
+
+
+class Command(BaseCommand):
+    help = "होम सुर्खियों में नई योजना पंक्तियाँ जोड़ें या अपडेट करें। मौजूदा दूसरी सुर्खियाँ मिटाता नहीं।"
+
+    def add_arguments(self, parser):
+        parser.add_argument("--dry-run", action="store_true")
+
+    def handle(self, *args, **options):
+        dry = options["dry_run"]
+        created = updated = 0
+        for index, row in enumerate(ROWS, start=1):
+            existing = Headline.objects.filter(href=row["href"], slot=Headline.SIDE).first()
+            if existing:
+                updated += 1
+                if not dry:
+                    for key, value in row.items():
+                        setattr(existing, key, value)
+                    existing.slot = Headline.SIDE
+                    existing.visible = True
+                    existing.position = index
+                    existing.save()
+                continue
+            created += 1
+            if not dry:
+                Headline.objects.filter(slot=Headline.SIDE).update(position=F("position") + 1)
+                Headline.objects.create(slot=Headline.SIDE, position=1, visible=True, **row)
+                # After inserting at top, renumber the ROWS block so order matches ROWS.
+        if not dry:
+            # Final order: listed ROWS first, then other side headlines by old position.
+            keep_hrefs = [r["href"] for r in ROWS]
+            for index, href in enumerate(keep_hrefs, start=1):
+                Headline.objects.filter(href=href, slot=Headline.SIDE).update(position=index)
+            others = list(
+                Headline.objects.filter(slot=Headline.SIDE)
+                .exclude(href__in=keep_hrefs)
+                .order_by("position", "id")
+            )
+            for offset, item in enumerate(others, start=len(keep_hrefs) + 1):
+                Headline.objects.filter(pk=item.pk).update(position=offset)
+
+        tag = "(dry-run) " if dry else ""
+        self.stdout.write(self.style.SUCCESS(f"{tag}नई: {created}, अपडेट: {updated}"))

@@ -1,5 +1,5 @@
 import type { Locale } from "@/lib/locale";
-import { SITE_NAME, SITE_NAME_EN } from "@/lib/site";
+import { SITE_NAME, SITE_NAME_EN, SITE_NAME_MR } from "@/lib/site";
 
 export type Copy = {
   tagline: string;
@@ -1086,7 +1086,7 @@ const en: Copy = {
   homeCrumb: "Home",
   back: "← Back",
   searchTitle: "Search",
-  searchDescription: `Search schemes on ${SITE_NAME}.`,
+  searchDescription: `Search schemes on ${SITE_NAME_EN}.`,
   searchWord: "Search words",
   searchPlaceholderPage: "Try farmer, Ladli Behna",
   searchPrompt: "Type a scheme name, state or ministry.",
@@ -1384,7 +1384,7 @@ const en: Copy = {
     },
   ],
   notFoundTitle: "Page not found",
-  notFoundBody: `This address is not on ${SITE_NAME}. Open search, or return to the home page.`,
+  notFoundBody: `This address is not on ${SITE_NAME_EN}. Open search, or return to the home page.`,
   homePage: "Home page",
 };
 
@@ -1400,7 +1400,7 @@ const mr: Copy = {
   searchPlaceholder: "योजनेचे नाव",
   menu: "मेनू",
   language: "भाषा",
-  installed: `${SITE_NAME} इंस्टॉल झाले`,
+  installed: `${SITE_NAME_MR} इंस्टॉल झाले`,
   installOffer: "होम स्क्रीनवर इंस्टॉल करा",
   installAction: "इंस्टॉल",
   installLater: "नंतर",
@@ -1706,7 +1706,7 @@ const mr: Copy = {
   homeCrumb: "मुख्यपृष्ठ",
   back: "← मागे",
   searchTitle: "शोध",
-  searchDescription: `${SITE_NAME} वर योजना शोधा.`,
+  searchDescription: `${SITE_NAME_MR} वर योजना शोधा.`,
   searchWord: "शोध शब्द",
   searchPlaceholderPage: "जसे शेतकरी, लाडली बहना",
   searchPrompt: "योजनेचे नाव, राज्य किंवा मंत्रालय लिहा.",
@@ -2004,7 +2004,7 @@ const mr: Copy = {
     },
   ],
   notFoundTitle: "पान सापडले नाही",
-  notFoundBody: `हा पत्ता ${SITE_NAME} वर नाही. शोध उघडा, किंवा मुख्यपृष्ठावर परत या.`,
+  notFoundBody: `हा पत्ता ${SITE_NAME_MR} वर नाही. शोध उघडा, किंवा मुख्यपृष्ठावर परत या.`,
   homePage: "मुख्यपृष्ठ",
 };
 

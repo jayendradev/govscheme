@@ -8,12 +8,13 @@ import LanguageSwitch from "@/components/LanguageSwitch";
 import SearchForm from "@/components/SearchForm";
 import { localizePath, stripLocale, type Locale } from "@/lib/locale";
 import { messages } from "@/lib/messages";
-import { NAV, SITE_NAME } from "@/lib/site";
+import { NAV, siteName } from "@/lib/site";
 
 export default function SiteHeader({ locale }: { locale: Locale }) {
   const pathname = stripLocale(usePathname() || "/");
   const [open, setOpen] = useState(false);
   const t = messages(locale);
+  const brand = siteName(locale);
   const href = (path: string) => localizePath(locale, path);
   const homeHref = href("/#hero-1");
 
@@ -48,14 +49,14 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
       </div>
       <div className="yb-shell yb-header-row">
         <div className="yb-brand">
-          <Link href={homeHref} className="yb-mark" aria-label={SITE_NAME} onClick={onHomeClick}>
+          <Link href={homeHref} className="yb-mark" aria-label={brand} onClick={onHomeClick}>
             GS
           </Link>
           <div className="yb-brand-copy">
             <div className="yb-name-line">
               <div className="yb-title-block">
                 <Link href={homeHref} className="yb-brand-name" onClick={onHomeClick}>
-                  {SITE_NAME}
+                  {brand}
                 </Link>
                 <small>{t.tagline}</small>
               </div>

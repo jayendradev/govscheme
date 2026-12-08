@@ -13,7 +13,7 @@ import { htmlLang, localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { articleMeta, pageMetadata } from "@/lib/seo";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL, siteName } from "@/lib/site";
 
 function FactList({ rows }: { rows: Fact[] }) {
   return (
@@ -75,7 +75,7 @@ export default async function SchemePage({ params }: Props) {
     url: pageUrl,
     description: seo.description,
     inLanguage: htmlLang(locale),
-    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: SITE_URL },
+    isPartOf: { "@type": "WebSite", name: siteName(locale), url: SITE_URL },
     author: {
       "@type": "Organization",
       name: t.bylineTeam,

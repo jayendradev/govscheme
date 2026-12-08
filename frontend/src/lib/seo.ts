@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { localizePath, type Locale } from "@/lib/locale";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL, siteName } from "@/lib/site";
 
 export type SeoCopy = {
   title?: string;
@@ -81,7 +81,7 @@ export function pageMetadata({
       title: ogTitle || title,
       description: ogDescription || description,
       url,
-      siteName: SITE_NAME,
+      siteName: siteName(locale),
       type: "website",
       locale: ogLocale,
       images: [image.startsWith("http://") || image.startsWith("https://") ? image : `${SITE_URL}${image}`],

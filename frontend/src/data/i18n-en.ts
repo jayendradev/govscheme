@@ -1856,6 +1856,200 @@ const en: LocalePack = {
         "Full self-reliance is a long process; partnerships and quality still matter."
       ]
     },
+    "digital-life-certificate-jeevan-pramaan": {
+      "title": "Digital Life Certificate (Jeevan Pramaan): how pensioners can submit a life certificate online from home",
+      "ministry": "Ministry of Electronics and Information Technology · Department of Pension & Pensioners’ Welfare",
+      "categoryLabel": "Social security",
+      "pill": "Citizen service",
+      "summary": "With Jeevan Pramaan, pensioners can create a Digital Life Certificate through Aadhaar-based biometric verification (face, fingerprint or iris). In many cases this can be done from home on a smartphone. A successful process issues a unique Pramaan ID; a paper copy at the bank is usually not required.",
+      "benefits": [
+        "Digital life certificate from home, or via bank, CSC or post office — helps keep the pension uninterrupted.",
+        "Aadhaar-based authentication with face, fingerprint or iris; a unique Pramaan ID on success.",
+        "The certificate can reach the pension disbursing agency digitally; India Post Payments Bank may also help at home."
+      ],
+      "eligibility": [
+        "Central, state or other government organisation pensioners whose Pension Sanctioning Authority and disbursing agency are linked to the Jeevan Pramaan system.",
+        "Before you apply, check on the official portal whether your pension authority is available.",
+        "Re-employment or remarriage may change the rules — confirm with your pension agency."
+      ],
+      "documents": [
+        "Aadhaar number and a mobile number linked to Aadhaar or otherwise available for use.",
+        "Pensioner’s name and PPO number (Pension Payment Order).",
+        "Pension bank account and bank details; PSA and PDA particulars.",
+        "Internet access and face, fingerprint or iris authentication facility."
+      ],
+      "steps": [
+        "Open https://jeevanpramaan.gov.in/ and check the Download section for the official app and instructions.",
+        "Install the required AadhaarFaceRD app for face authentication; complete operator authentication in the Jeevan Pramaan app.",
+        "Enter Aadhaar, name, mobile, PPO, bank and pension details carefully; finish face verification with the camera.",
+        "Keep the Pramaan ID safe; check status and the PDF under Pensioner Login on the website."
+      ],
+      "officialName": "Jeevan Pramaan (Digital Life Certificate)",
+      "overview": [
+        {
+          "label": "Service",
+          "value": "Jeevan Pramaan — Aadhaar-based Digital Life Certificate (DLC)."
+        },
+        {
+          "label": "Purpose",
+          "value": "Digital proof that the pensioner is alive — needed to keep the pension running."
+        },
+        {
+          "label": "Ways",
+          "value": "Mobile (face), bank/post office, CSC, or IPPB postman at home."
+        },
+        {
+          "label": "Portal",
+          "value": "https://jeevanpramaan.gov.in/"
+        },
+        {
+          "label": "Validity",
+          "value": "Not permanent — a new certificate may be needed per PSA rules and the next due date."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What is Jeevan Pramaan?",
+          "paragraphs": [
+            "Pension after retirement is a key regular income for millions. To keep it uninterrupted, pensioners must periodically prove they are alive. Earlier this meant visiting a bank or pension office with a life certificate. A Digital Life Certificate now makes that process much easier.",
+            "Jeevan Pramaan is the Government of India’s Aadhaar-based digital service through which pensioners can create a Digital Life Certificate (DLC) using biometric identity — fingerprint, iris or face authentication.",
+            "After successful authentication a unique Pramaan ID is issued. The digital certificate stays online securely and the pension-disbursing agency (such as a bank or post office) can receive it digitally. In most cases a separate paper deposit at the bank is not required."
+          ]
+        },
+        {
+          "heading": "What do you need before you start?",
+          "paragraphs": [
+            "Keep these details and facilities ready before you begin.",
+            "Note: a wrong PPO number, bank detail or other pension information can lead to rejection."
+          ],
+          "items": [
+            "Pensioner’s Aadhaar number",
+            "Mobile number linked to Aadhaar or available for use",
+            "Pensioner’s name",
+            "PPO number (Pension Payment Order)",
+            "Pension bank account and bank-related details",
+            "Particulars of the Pension Sanctioning Authority (PSA) and Pension Disbursing Agency (PDA)",
+            "Internet connection",
+            "Face, fingerprint or iris authentication facility"
+          ]
+        },
+        {
+          "heading": "How to make a Digital Life Certificate from home on mobile",
+          "paragraphs": [
+            "If you have a suitable Android smartphone and internet, face authentication lets you create a Digital Life Certificate from home. A separate fingerprint scanner is not required.",
+            "App versions and phone screens can differ slightly. Follow the latest instructions on the official website."
+          ],
+          "items": [
+            "Open the official site: https://jeevanpramaan.gov.in/",
+            "See the official mobile app and instructions under Download.",
+            "Install the required AadhaarFaceRD app for face authentication.",
+            "Open the Jeevan Pramaan app and complete operator authentication. The pensioner can also be the operator.",
+            "Enter Aadhaar, name, mobile, PPO, bank and pension details.",
+            "Complete face verification with the camera as shown on screen.",
+            "On success the Digital Life Certificate is generated and you receive a Pramaan ID."
+          ]
+        },
+        {
+          "heading": "Cannot finish on a smartphone? Other options",
+          "paragraphs": [
+            "Not every pensioner finds the mobile process easy. Other ways to create a Digital Life Certificate are also available."
+          ],
+          "items": [
+            "Bank or post office: get biometric verification done at your bank, post office or pension payment office.",
+            "Common Service Centre (CSC): an operator at a nearby CSC can help with Jeevan Pramaan. Use “Locate a Centre” on the portal.",
+            "Postman at home: India Post Payments Bank (IPPB) may offer home DLC support. Published information covers IPPB and non-IPPB customers. Confirm fees and availability at your post office."
+          ]
+        },
+        {
+          "heading": "How to check status after the certificate is generated",
+          "paragraphs": [
+            "Do not rely on the SMS alone. Check the status of the certificate as well.",
+            "Keep the SMS with your Pramaan ID safe. It helps identify and download the certificate."
+          ],
+          "items": [
+            "Open https://jeevanpramaan.gov.in/",
+            "Go to Pensioner Login.",
+            "Enter your Pramaan ID and complete the download steps.",
+            "Review the details and status in the downloaded certificate.",
+            "If it is Rejected, contact your pension disbursing agency and create a new certificate with correct details."
+          ]
+        },
+        {
+          "heading": "Is a Digital Life Certificate valid forever?",
+          "paragraphs": [
+            "No. Validity is not permanent. The period follows the rules of the relevant Pension Sanctioning Authority. When it expires you may need a new certificate.",
+            "Confirm the next life-certificate due date with your bank or pension office."
+          ]
+        },
+        {
+          "heading": "Which pensioners can use Jeevan Pramaan?",
+          "paragraphs": [
+            "The facility is available to central, state and other government organisation pensioners whose Pension Sanctioning Authority and disbursing agency are linked to this system.",
+            "Check availability of your pension authority on the official website before you apply. Special cases such as re-employment or remarriage may follow different rules — confirm with your pension agency."
+          ]
+        },
+        {
+          "heading": "Points to remember while creating a Digital Life Certificate",
+          "items": [
+            "Enter Aadhaar, PPO and bank account details carefully.",
+            "Use only the official website and apps.",
+            "Never share Aadhaar OTP, bank PIN or password with strangers.",
+            "Keep the Pramaan ID and the certificate PDF safe.",
+            "Always check status after the certificate is generated.",
+            "If the mobile process fails, take help from a bank, CSC or post office.",
+            "Traditional paper life-certificate submission remains available alongside the digital option."
+          ]
+        },
+        {
+          "heading": "Important government links",
+          "items": [
+            "Jeevan Pramaan portal: https://jeevanpramaan.gov.in/",
+            "Jeevan Pramaan FAQ: https://jeevanpramaan.gov.in/v1.0/misc/faq",
+            "India Post Payments Bank: https://ippbonline.bank.in/"
+          ]
+        },
+        {
+          "heading": "In short",
+          "paragraphs": [
+            "Jeevan Pramaan has made life-certificate submission easier for pensioners. Many can now complete face authentication from home. Those who find the mobile process hard can use a CSC, bank or post office.",
+            "The most important step after generation is to check status and follow the timeline set by your pension agency, so unnecessary pension disruption is avoided."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is Jeevan Pramaan?",
+          "a": "An Aadhaar-based Digital Life Certificate service through which pensioners create a life certificate after biometric identity verification."
+        },
+        {
+          "q": "Is a bank visit mandatory to create a Digital Life Certificate?",
+          "a": "No. With a suitable mobile and face authentication you can create it from home. CSC, bank and post office help are also available."
+        },
+        {
+          "q": "Must the Digital Life Certificate be deposited at the bank in person?",
+          "a": "Usually not. After successful generation it becomes available digitally to the pension disbursing agency. Checking status is still essential."
+        },
+        {
+          "q": "What is a Pramaan ID?",
+          "a": "A unique identification number issued after the Digital Life Certificate is created. It helps download the certificate and view its details."
+        },
+        {
+          "q": "What if the Digital Life Certificate is rejected?",
+          "a": "Contact your pension disbursing agency. If details were wrong, create a new certificate with the correct information."
+        },
+        {
+          "q": "Is a Digital Life Certificate compulsory?",
+          "a": "No. Jeevan Pramaan is an additional digital option alongside traditional life-certificate methods."
+        }
+      ],
+      "cautions": [
+        "Wrong PPO, bank or pension details can lead to rejection.",
+        "Use only the official portal and apps; do not share OTP or PIN.",
+        "Check status after generation; SMS alone is not enough.",
+        "Validity is not forever — confirm the next due date with your bank or PSA.",
+        "App versions and instructions can change; follow the latest official portal guidance."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

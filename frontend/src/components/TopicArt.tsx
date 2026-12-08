@@ -45,6 +45,7 @@ const schemes: Record<string, string> = {
   "pm-gati-shakti-infrastructure-india": "/covers/scheme-pm-gati-shakti-infrastructure-india.jpg",
   "energy-storage-scheme-india": "/covers/scheme-energy-storage-scheme-india.jpg",
   "india-semiconductor-mission-2": "/covers/scheme-india-semiconductor-mission-2.jpg",
+  "digital-life-certificate-jeevan-pramaan": "/covers/scheme-digital-life-certificate-jeevan-pramaan.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",

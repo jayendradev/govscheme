@@ -1,5 +1,16 @@
+import type { Locale } from "@/lib/locale";
+
+// One AlertBrief site, three language identities. Hindi stays the default surface.
 export const SITE_NAME = "Govt. Schemes / सरकारी योजनाएँ";
-export const SITE_NAME_EN = "Govt. Schemes";
+export const SITE_NAME_EN = "Government Schemes & India Development";
+export const SITE_NAME_MR = "सरकारी योजना आणि भारताचा विकास";
+
+export function siteName(locale: Locale): string {
+  if (locale === "en") return SITE_NAME_EN;
+  if (locale === "mr") return SITE_NAME_MR;
+  return SITE_NAME;
+}
+
 export const SITE_TAGLINE =
   "केंद्र और राज्य की सरकारी योजनाएँ, पात्रता और उनका लाभ कैसे लें";
 export const SITE_DESCRIPTION =

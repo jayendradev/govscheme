@@ -3,3 +3,12 @@ sudo systemctl restart govscheme-frontend
 sudo systemctl restart nginx
 
 
+cd /home/secureuser/govscheme && git pull
+cd backend
+cp db.sqlite3 /tmp/db.sqlite3.before_backend_sync.bak
+./venv/bin/python manage.py add_missing_catalog --dry-run
+./venv/bin/python manage.py add_missing_catalog
+./venv/bin/python manage.py sync_side_headlines --dry-run
+./venv/bin/python manage.py sync_side_headlines
+sudo systemctl restart govscheme
+cd ../frontend && npm run build && sudo systemctl restart govscheme-frontend

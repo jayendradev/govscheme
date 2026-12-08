@@ -15,7 +15,7 @@ import { htmlLang, stripLocale } from "@/lib/locale";
 import { getLocale, getRequestPath } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { pageMetadata } from "@/lib/seo";
-import { SITE_NAME, SITE_NAME_EN, SITE_URL } from "@/lib/site";
+import { SITE_URL, siteName } from "@/lib/site";
 import "./globals.css";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -41,9 +41,9 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(SITE_URL),
     title: {
       default: t.metaTitle,
-      template: `%s · ${SITE_NAME}`,
+      template: `%s · ${siteName(locale)}`,
     },
-    applicationName: SITE_NAME_EN,
+    applicationName: siteName(locale),
     openGraph: {
       ...meta.openGraph,
       alternateLocale: (["hi", "en", "mr"] as const)
