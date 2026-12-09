@@ -6,6 +6,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/supreme-court-ews-reservation-10-percent-general-category/",
+        "title": "SC: EWS 10% स्पष्टीकरण",
+        "note": "10% EWS 50% अनारक्षित से — SC/ST/OBC को अतिरिक्त EWS लाभ नहीं।",
+        "title_en": "SC clarifies EWS 10%",
+        "note_en": "10% EWS from the 50% unreserved pool — no extra EWS for SC/ST/OBC.",
+        "title_mr": "SC: EWS 10% स्पष्टीकरण",
+        "note_mr": "10% EWS 50% अनारक्षितमधून — SC/ST/OBC ला अतिरिक्त EWS लाभ नाही.",
+    },
+    {
         "href": "/yojana/umang-app-kaise-use-kare/",
         "title": "UMANG App गाइड",
         "note": "एक ऐप में EPFO, पेंशन, बिल और कई सरकारी सेवाएँ — इस्तेमाल कैसे करें।",

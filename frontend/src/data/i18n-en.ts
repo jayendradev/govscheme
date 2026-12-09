@@ -2468,6 +2468,119 @@ const en: LocalePack = {
         "Not every task is fully online — physical verification may still be needed."
       ]
     },
+    "supreme-court-ews-reservation-10-percent-general-category": {
+      "title": "Supreme Court clarifies EWS reservation: 10% quota comes from the 50% unreserved pool; no extra EWS for SC/ST/OBC",
+      "ministry": "Supreme Court of India · DoPT / state governments",
+      "categoryLabel": "Employment",
+      "pill": "Supreme Court",
+      "summary": "As reported on 9 December 2026, the Supreme Court restated that the 10% EWS quota is to be drawn from the 50% unreserved (general) share. Classes already covered by SC, ST and OBC reservation do not get an extra EWS benefit. The Patna High Court order was set aside and the matter remitted for fresh hearing — EWS reservation itself was not struck down.",
+      "benefits": [
+        "Clarity for eligible economically weaker candidates in the general/unreserved category on the 10% EWS arrangement.",
+        "Restates Janhit Abhiyan (2022): no additional EWS seat for those already covered by SC/ST/OBC reservation.",
+        "A reminder for applicants to read eligibility rules in each recruitment or admission notice."
+      ],
+      "eligibility": [
+        "EWS reservation is for eligible economically weaker persons in the general/unreserved category.",
+        "Classes covered by SC, ST and OBC reservation do not get an extra benefit under the EWS quota.",
+        "An EWS certificate requires the government’s income–asset and other stated conditions — check the relevant notification."
+      ],
+      "documents": [
+        "A valid EWS Income and Asset Certificate where the application asks for it.",
+        "Papers listed in the recruitment or admission notice.",
+        "Official government rules/notifications to confirm eligibility."
+      ],
+      "steps": [
+        "Note: 10% EWS comes from the 50% unreserved share; no extra EWS for SC/ST/OBC.",
+        "Before applying, read the eligibility rules in the recruitment or admission notice.",
+        "For the EWS certificate and conditions, see the official central/state notification.",
+        "Do not treat this SC order as abolition of EWS — the case goes back to Patna HC for a fresh hearing."
+      ],
+      "officialName": "EWS Reservation — Supreme Court clarification (Dec 2026)",
+      "overview": [
+        { "label": "Date", "value": "Order 3 December 2026 (Ajay Kumar Lal & Ors. v. State of Bihar); news reports 9 December 2026." },
+        { "label": "Bench", "value": "Justices Manmohan and Vijay Bishnoi." },
+        { "label": "Key point", "value": "10% EWS from the 50% unreserved/general pool; no extra EWS for SC/ST/OBC." },
+        { "label": "Patna HC", "value": "4 December 2024 order set aside; matter remitted for fresh hearing." },
+        { "label": "What it is not", "value": "Not abolition of 10% EWS; not a new Constitution Bench ruling on validity." }
+      ],
+      "sections": [
+        {
+          "heading": "What did the Supreme Court say on EWS?",
+          "paragraphs": [
+            "New Delhi, 9 December 2026 — The Supreme Court gave an important clarification on Economically Weaker Sections (EWS) reservation. It said the 10% EWS quota is to be provided from the 50% unreserved, i.e. general, share. Classes already covered by SC, ST and OBC reservation cannot take an extra reservation benefit under the EWS quota.",
+            "The bench of Justices Manmohan and Vijay Bishnoi referred to the 2022 Constitution Bench ruling in Janhit Abhiyan v. Union of India, which upheld the 103rd Constitutional Amendment creating 10% EWS reservation in education and public employment. Under Articles 15(4), 15(5) and 16(4), classes already receiving reservation are not given another reservation benefit under EWS."
+          ]
+        },
+        {
+          "heading": "Why was the Patna High Court order set aside?",
+          "paragraphs": [
+            "The case involves Ajay Kumar Lal and other petitioners from Bihar, who challenged the Patna High Court’s 4 December 2024 order. The High Court had dismissed the petition, saying the additional 10% EWS beyond the 50% ceiling had already been upheld in Janhit Abhiyan.",
+            "Senior counsel Sanjay Parikh for the petitioners argued that the High Court had not correctly interpreted the Constitution Bench ruling. The State of Bihar argued that the plea rested on a remark by one judge of that bench.",
+            "The Supreme Court found that the High Court order had not adequately discussed the petitioners’ main arguments. On that ground it set the order aside and remitted the matter for fresh consideration."
+          ]
+        },
+        {
+          "heading": "What was the 2022 Janhit Abhiyan ruling?",
+          "paragraphs": [
+            "In November 2022 a five-judge Constitution Bench upheld the 103rd Amendment — 10% reservation for Economically Weaker Sections in education and government jobs.",
+            "That ruling accepted keeping classes already under SC, ST and OBC reservation outside EWS. In the December 2026 order the Court restated that the 10% EWS share is to be fixed from the 50% unreserved/general category."
+          ]
+        },
+        {
+          "heading": "Who benefits from EWS reservation?",
+          "paragraphs": [
+            "EWS means Economically Weaker Sections. The aim is to help economically weaker people who are not already covered by those constitutional reservation categories. Economic and other stated conditions apply — check the official notification."
+          ],
+          "items": [
+            "The EWS reservation provision is 10%.",
+            "It is for eligible economically weaker people in the general/unreserved category.",
+            "Classes under SC, ST and OBC reservation do not get extra reservation under EWS.",
+            "An EWS certificate requires the government’s eligibility and income–asset conditions."
+          ]
+        },
+        {
+          "heading": "Has the Supreme Court abolished 10% EWS?",
+          "paragraphs": [
+            "No. The order does not mean the 10% EWS reservation has ended. The Court restated the Janhit Abhiyan 2022 arrangement. The Patna High Court order was set aside because the petitioners’ arguments were not adequately considered. The matter goes back for a fresh hearing — do not treat this as a new ruling on the constitutional validity of EWS."
+          ]
+        },
+        {
+          "heading": "What does this mean for ordinary applicants?",
+          "paragraphs": [
+            "Eligible economically weaker candidates in the general category still have the EWS route. Classes under SC, ST and OBC reservation do not get an extra benefit in this quota. Anyone using an EWS certificate for a job or admission should carefully read the eligibility rules in that notice before applying."
+          ]
+        },
+        {
+          "heading": "In short",
+          "paragraphs": [
+            "The December 2026 clarification restates: 10% EWS is fixed from the 50% unreserved/general share; SC, ST and OBC classes already receiving constitutional reservation do not get an extra EWS benefit. The Patna High Court order was set aside for a fresh hearing — do not read this as abolition of EWS or a new Constitution Bench decision on validity."
+          ]
+        },
+        {
+          "heading": "Sources and disclaimer",
+          "paragraphs": [
+            "Based on the Supreme Court order in Ajay Kumar Lal & Ors. v. State of Bihar & Ors. (3 December 2026) and published news reports. For personal eligibility, follow official rules and notifications. AlertBrief.in is an independent information site."
+          ],
+          "items": [
+            "Related guide: /yojana/ews-certificate/",
+            "Reservation shares: /yojana/reservation-percentage/"
+          ]
+        }
+      ],
+      "faqs": [
+        { "q": "How much is EWS reservation?", "a": "There is a 10% provision in education and government jobs for Economically Weaker Sections who meet the stated eligibility conditions." },
+        { "q": "Can SC/ST/OBC candidates take EWS reservation?", "a": "Under the arrangement restated by the Supreme Court, classes already receiving reservation under Articles 15(4), 15(5) and 16(4) do not get an extra EWS quota benefit." },
+        { "q": "Why did the Supreme Court set aside the Patna High Court order?", "a": "Because the High Court had not adequately discussed the petitioners’ main arguments. The matter was remitted for fresh consideration." },
+        { "q": "Has 10% EWS reservation been abolished?", "a": "No. The Supreme Court did not abolish EWS. It restated the earlier constitutional arrangement." },
+        { "q": "When was the Janhit Abhiyan judgment delivered?", "a": "In November 2022 a five-judge Constitution Bench upheld the 103rd Constitutional Amendment." }
+      ],
+      "cautions": [
+        "General information only — check official notifications for personal eligibility.",
+        "EWS reservation was not abolished; SC/ST/OBC reservation was not abolished either.",
+        "The matter may be pending fresh hearing before the Patna High Court.",
+        "Based on the order and news reports — match against the official text."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
