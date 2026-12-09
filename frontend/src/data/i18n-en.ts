@@ -2473,7 +2473,7 @@ const en: LocalePack = {
       "ministry": "Supreme Court of India · DoPT / state governments",
       "categoryLabel": "Employment",
       "pill": "Supreme Court",
-      "summary": "As reported on 9 December 2026, the Supreme Court restated that the 10% EWS quota is to be drawn from the 50% unreserved (general) share. Classes already covered by SC, ST and OBC reservation do not get an extra EWS benefit. The Patna High Court order was set aside and the matter remitted for fresh hearing — EWS reservation itself was not struck down.",
+      "summary": "On 9 December 2026 the Supreme Court restated that the 10% EWS quota is to be drawn from the 50% unreserved (general) share. Classes already covered by SC, ST and OBC reservation do not get an extra EWS benefit. The Patna High Court order was set aside and the matter remitted for fresh hearing — EWS reservation itself was not struck down.",
       "benefits": [
         "Clarity for eligible economically weaker candidates in the general/unreserved category on the 10% EWS arrangement.",
         "Restates Janhit Abhiyan (2022): no additional EWS seat for those already covered by SC/ST/OBC reservation.",
@@ -2497,7 +2497,7 @@ const en: LocalePack = {
       ],
       "officialName": "EWS Reservation — Supreme Court clarification (Dec 2026)",
       "overview": [
-        { "label": "Date", "value": "Order 3 December 2026 (Ajay Kumar Lal & Ors. v. State of Bihar); news reports 9 December 2026." },
+        { "label": "Date", "value": "9 December 2026 — Supreme Court clarification. Order: Ajay Kumar Lal & Ors. v. State of Bihar (3 December 2026)." },
         { "label": "Bench", "value": "Justices Manmohan and Vijay Bishnoi." },
         { "label": "Key point", "value": "10% EWS from the 50% unreserved/general pool; no extra EWS for SC/ST/OBC." },
         { "label": "Patna HC", "value": "4 December 2024 order set aside; matter remitted for fresh hearing." },
@@ -2559,7 +2559,7 @@ const en: LocalePack = {
         {
           "heading": "Sources and disclaimer",
           "paragraphs": [
-            "Based on the Supreme Court order in Ajay Kumar Lal & Ors. v. State of Bihar & Ors. (3 December 2026) and published news reports. For personal eligibility, follow official rules and notifications. AlertBrief.in is an independent information site."
+            "Based on the Supreme Court order in Ajay Kumar Lal & Ors. v. State of Bihar & Ors. (3 December 2026). For personal eligibility, follow official rules and notifications. AlertBrief.in is an independent information site."
           ],
           "items": [
             "Related guide: /yojana/ews-certificate/",
@@ -2578,7 +2578,7 @@ const en: LocalePack = {
         "General information only — check official notifications for personal eligibility.",
         "EWS reservation was not abolished; SC/ST/OBC reservation was not abolished either.",
         "The matter may be pending fresh hearing before the Patna High Court.",
-        "Based on the order and news reports — match against the official text."
+        "Match against the official order text; check official notifications for personal eligibility."
       ]
     },
     "pmay-gramin": {
