@@ -36,6 +36,29 @@ class SchemeSerializer(serializers.ModelSerializer):
             "seo",
         ]
 
+
+class SchemeListSerializer(SchemeSerializer):
+    """Homepage/catalog merge only needs listing fields — skip heavy JSON arrays."""
+
+    class Meta(SchemeSerializer.Meta):
+        fields = [
+            "slug",
+            "title",
+            "level",
+            "stateSlug",
+            "stateName",
+            "ministry",
+            "category",
+            "categoryLabel",
+            "summary",
+            "officialName",
+            "officialUrl",
+            "image",
+            "reviewed",
+            "featured",
+            "seo",
+        ]
+
     def get_image(self, obj: Scheme) -> str:
         return picture_url(obj)
 

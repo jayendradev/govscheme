@@ -21,6 +21,9 @@ import { messages } from "@/lib/messages";
 import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { siteName } from "@/lib/site";
 
+// Allow Next/CDN to reuse the homepage for 10 minutes instead of rebuilding every request.
+export const revalidate = 600;
+
 export default async function HomePage() {
   const locale = await getLocale();
   const t = messages(locale);

@@ -151,15 +151,28 @@ function guideBlob(item: {
 function withLocalGuide(scheme: Scheme): Scheme {
   const extra = local.schemes.find((item) => item.slug === scheme.slug);
   if (!extra) return scheme;
+  // catalog.json is the content source of truth after git pull + rebuild.
+  // API/DB still supplies listing metadata; local text wins when present.
   return {
     ...scheme,
-    overview: scheme.overview?.length ? scheme.overview : extra.overview,
-    sections: scheme.sections?.length ? scheme.sections : extra.sections,
-    faqs: scheme.faqs?.length ? scheme.faqs : extra.faqs,
-    cautions: scheme.cautions?.length ? scheme.cautions : extra.cautions,
-    estimate: scheme.estimate?.length ? scheme.estimate : extra.estimate,
-    seo: scheme.seo || extra.seo,
-    pill: scheme.pill || extra.pill,
+    title: extra.title || scheme.title,
+    summary: extra.summary || scheme.summary,
+    ministry: extra.ministry || scheme.ministry,
+    benefits: extra.benefits?.length ? extra.benefits : scheme.benefits,
+    eligibility: extra.eligibility?.length ? extra.eligibility : scheme.eligibility,
+    documents: extra.documents?.length ? extra.documents : scheme.documents,
+    steps: extra.steps?.length ? extra.steps : scheme.steps,
+    officialName: extra.officialName || scheme.officialName,
+    officialUrl: extra.officialUrl || scheme.officialUrl,
+    overview: extra.overview?.length ? extra.overview : scheme.overview,
+    sections: extra.sections?.length ? extra.sections : scheme.sections,
+    faqs: extra.faqs?.length ? extra.faqs : scheme.faqs,
+    cautions: extra.cautions?.length ? extra.cautions : scheme.cautions,
+    estimate: extra.estimate?.length ? extra.estimate : scheme.estimate,
+    seo: extra.seo || scheme.seo,
+    pill: extra.pill || scheme.pill,
+    reviewed: extra.reviewed || scheme.reviewed,
+    image: extra.image || scheme.image,
   };
 }
 
@@ -190,30 +203,18 @@ function visibleSchemes(schemes: Scheme[]): Scheme[] {
   return schemes.filter((item) => !hiddenSlugs.has(item.slug));
 }
 
-export async function loadBaseCatalog(): Promise<Catalog> {
-  const api = process.env.YOJANA_API_URL?.replace(/\/$/, "");
-  if (!api) return { ...local, schemes: visibleSchemes(local.schemes) };
+function catalogFromDisk(): Catalog {
+  return {
+    ...local,
+    schemes: visibleSchemes(local.schemes.map((item) => normalizeScheme(item as Scheme))),
+    exams: [],
+  };
+}
 
-  try {
-    const schemesRes = await fetch(`${api}/api/schemes/`, { next: { revalidate: 60 } });
-    if (!schemesRes.ok) return { ...local, schemes: visibleSchemes(local.schemes) };
-    const schemes = (await schemesRes.json()) as Scheme[];
-    if (!Array.isArray(schemes) || schemes.length === 0) {
-      return { ...local, schemes: visibleSchemes(local.schemes) };
-    }
-    const slugs = new Set(schemes.map((item) => item.slug));
-    const onlyLocal = local.schemes.filter((item) => !slugs.has(item.slug));
-    return {
-      ...local,
-      schemes: visibleSchemes([
-        ...schemes.map((item) => withLocalGuide(normalizeScheme(item))),
-        ...onlyLocal,
-      ]),
-      exams: [],
-    };
-  } catch {
-    return { ...local, schemes: visibleSchemes(local.schemes) };
-  }
+export async function loadBaseCatalog(): Promise<Catalog> {
+  // Pages must not wait on Django /api/schemes/ (often 1–10s, ~500KB).
+  // Content + covers come from catalog.json after git deploy. Headlines still use the API.
+  return catalogFromDisk();
 }
 
 export async function loadCatalog(): Promise<Catalog> {

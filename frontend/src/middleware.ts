@@ -16,12 +16,17 @@ export function middleware(request: NextRequest) {
     const stripped = withSlash(pathname.slice(match[0].length) || "/");
     headers.set("x-yb-lang", locale);
     headers.set("x-yb-path", stripped);
-    return NextResponse.next({ request: { headers } });
+    const response = NextResponse.next({ request: { headers } });
+    // Help Cloudflare edge-cache HTML after a purge (override default no-store when possible).
+    response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=600");
+    return response;
   }
 
   headers.set("x-yb-lang", "hi");
   headers.set("x-yb-path", withSlash(pathname || "/"));
-  return NextResponse.next({ request: { headers } });
+  const response = NextResponse.next({ request: { headers } });
+  response.headers.set("Cache-Control", "public, s-maxage=300, stale-while-revalidate=600");
+  return response;
 }
 
 export const config = {

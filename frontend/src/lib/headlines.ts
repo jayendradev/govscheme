@@ -26,7 +26,10 @@ export async function loadHeadlines(locale: Locale): Promise<HeadlineItem[] | nu
   const api = process.env.YOJANA_API_URL?.replace(/\/$/, "");
   if (!api) return null;
   try {
-    const response = await fetch(`${api}/api/headlines/`, { next: { revalidate: 60 } });
+    const response = await fetch(`${api}/api/headlines/`, {
+      next: { revalidate: 600 },
+      signal: AbortSignal.timeout(800),
+    });
     if (!response.ok) return null;
     const rows = (await response.json()) as HeadlineRow[];
     if (!Array.isArray(rows) || rows.length === 0) return null;

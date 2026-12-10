@@ -24,7 +24,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = messages(locale);
   const home = stripLocale(path) === "/";
   const lead = home
-    ? homeHeroScheme(await loadCatalog(), (await loadHeadlines(locale))?.find((item) => item.slot === "hero1")?.href || "")
+    ? await (async () => {
+        const [catalog, headlines] = await Promise.all([loadCatalog(), loadHeadlines(locale)]);
+        return homeHeroScheme(catalog, headlines?.find((item) => item.slot === "hero1")?.href || "");
+      })()
     : undefined;
   const meta = pageMetadata({
     locale,
