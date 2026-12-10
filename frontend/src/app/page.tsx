@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import SchemeCard from "@/components/SchemeCard";
-import TopicArt, { coverPath } from "@/components/TopicArt";
+import TopicArt, { coverPath, webpPath } from "@/components/TopicArt";
 import {
   type Scheme,
   centralSchemes,
@@ -31,7 +31,10 @@ export default async function HomePage() {
   const sideBody = (item: { title: string; note: string; href: string }) => (
     <>
       <span className="yb-side-thumb">
-        <img src={sideImage(item.href)} alt="" loading="lazy" decoding="async" width={72} height={72} />
+        <picture>
+          <source srcSet={webpPath(sideImage(item.href))} type="image/webp" />
+          <img src={sideImage(item.href)} alt="" loading="lazy" decoding="async" width={72} height={72} />
+        </picture>
       </span>
       <span className="yb-side-copy">
         <strong>{item.title}</strong>

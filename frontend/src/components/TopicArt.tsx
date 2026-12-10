@@ -120,19 +120,40 @@ export function coverPath(topic: string, slug?: string): string {
   return (slug && schemes[slug]) || topics[topic] || topics.shiksha;
 }
 
+/** Prefer WebP when the path is a local JPEG/PNG cover. */
+export function webpPath(src: string): string {
+  if (!src.startsWith("/covers/")) return src;
+  return src.replace(/\.(jpe?g|png)$/i, ".webp");
+}
+
 type Props = { topic: string; scheme?: string; image?: string; wide?: boolean };
 
 export default function TopicArt({ topic, scheme, image, wide = false }: Props) {
   const src = image || coverPath(topic, scheme);
+  const webp = webpPath(src);
+  const usePicture = webp !== src;
   return (
     <span className={`yb-art${wide ? " yb-art-wide" : ""}`}>
-      <img
-        src={src}
-        alt=""
-        loading={wide ? "eager" : "lazy"}
-        decoding="async"
-        fetchPriority={wide ? "high" : "low"}
-      />
+      {usePicture ? (
+        <picture>
+          <source srcSet={webp} type="image/webp" />
+          <img
+            src={src}
+            alt=""
+            loading={wide ? "eager" : "lazy"}
+            decoding="async"
+            fetchPriority={wide ? "high" : "low"}
+          />
+        </picture>
+      ) : (
+        <img
+          src={src}
+          alt=""
+          loading={wide ? "eager" : "lazy"}
+          decoding="async"
+          fetchPriority={wide ? "high" : "low"}
+        />
+      )}
     </span>
   );
 }
