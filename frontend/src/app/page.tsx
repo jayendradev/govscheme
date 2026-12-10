@@ -31,7 +31,7 @@ export default async function HomePage() {
   const sideBody = (item: { title: string; note: string; href: string }) => (
     <>
       <span className="yb-side-thumb">
-        <img src={sideImage(item.href)} alt="" />
+        <img src={sideImage(item.href)} alt="" loading="lazy" decoding="async" width={72} height={72} />
       </span>
       <span className="yb-side-copy">
         <strong>{item.title}</strong>
@@ -195,7 +195,7 @@ export default async function HomePage() {
           <div className="yb-section-head">
             <h2 id="more-schemes-heading">{t.moreSchemes}</h2>
           </div>
-          <InfiniteSchemeGrid items={browseFeed} initial={12} />
+          <InfiniteSchemeGrid items={browseFeed} initial={6} />
         </section>
       ) : null}
 

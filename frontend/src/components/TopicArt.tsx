@@ -126,7 +126,13 @@ export default function TopicArt({ topic, scheme, image, wide = false }: Props) 
   const src = image || coverPath(topic, scheme);
   return (
     <span className={`yb-art${wide ? " yb-art-wide" : ""}`}>
-      <img src={src} alt="" loading="lazy" decoding="async" />
+      <img
+        src={src}
+        alt=""
+        loading={wide ? "eager" : "lazy"}
+        decoding="async"
+        fetchPriority={wide ? "high" : "low"}
+      />
     </span>
   );
 }
