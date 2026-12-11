@@ -64,6 +64,9 @@ export function pageMetadata({
 }): Metadata {
   const url = `${SITE_URL}${localizePath(locale, path)}`;
   const absolute = (item: Locale) => `${SITE_URL}${localizePath(item, path)}`;
+  const imageUrl = image.startsWith("http://") || image.startsWith("https://") ? image : `${SITE_URL}${image}`;
+  const shareTitle = ogTitle || title;
+  const shareDescription = ogDescription || description;
   return {
     title,
     description,
@@ -78,13 +81,26 @@ export function pageMetadata({
       },
     },
     openGraph: {
-      title: ogTitle || title,
-      description: ogDescription || description,
+      title: shareTitle,
+      description: shareDescription,
       url,
       siteName: siteName(locale),
-      type: "website",
+      type: "article",
       locale: ogLocale,
-      images: [image.startsWith("http://") || image.startsWith("https://") ? image : `${SITE_URL}${image}`],
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: shareTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: shareTitle,
+      description: shareDescription,
+      images: [imageUrl],
     },
     robots: {
       index,
