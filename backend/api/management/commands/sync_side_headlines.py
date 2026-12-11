@@ -6,6 +6,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/cm-kamal-yojana-yogi-up-women-10000/",
+        "title": "CM कमल योजना: ₹10,000",
+        "note": "यूपी की ~3 करोड़ महिलाओं को पहली किस्त — पात्रता, आवेदन तिथियाँ और ₹10 लाख लोन।",
+        "title_en": "CM Kamal Yojana: ₹10,000",
+        "note_en": "~3 crore UP women — first instalment, eligibility, apply dates and ₹10 lakh loan.",
+        "title_mr": "CM कमल योजना: ₹10,000",
+        "note_mr": "UP च्या ~३ कोटी महिलांना पहिली हप्ता — पात्रता, अर्ज तारखा आणि ₹10 लाख कर्ज.",
+    },
+    {
         "href": "/yojana/supreme-court-ews-reservation-10-percent-general-category/",
         "title": "SC: EWS 10% स्पष्टीकरण",
         "note": "10% EWS 50% अनारक्षित से — SC/ST/OBC को अतिरिक्त EWS लाभ नहीं।",
