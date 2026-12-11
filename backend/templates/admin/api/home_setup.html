@@ -1,0 +1,91 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">गृह</a>
+  &rsaquo; <a href="{% url 'admin:app_list' app_label='api' %}">योजनाएँ</a>
+  &rsaquo; <a href="{% url 'admin:api_headline_changelist' %}">होम पेज के कार्ड</a>
+  &rsaquo; होम पेज सेटअप
+</div>
+{% endblock %}
+
+{% block content %}
+<h1>होम पेज सेटअप</h1>
+<p style="max-width:42rem;line-height:1.5">
+  <strong>हीरो 1</strong> और <strong>हीरो 2</strong> पर एक-एक योजना ही चुनें।
+  जो योजना हीरो पर है वह <strong>ताज़ा अपडेट / सुर्खियों</strong> में दोबारा नहीं दिखेगी।
+</p>
+
+<form method="post" style="max-width:52rem">
+  {% csrf_token %}
+  <fieldset class="module aligned" style="margin-bottom:1.5rem;padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:8px">
+    <h2 style="margin-top:0">हीरो कार्ड (एक-एक)</h2>
+    <div class="form-row">
+      <label for="id_hero1"><strong>हीरो 1</strong> (सबसे ऊपर बड़ा कार्ड)</label><br>
+      <select name="hero1" id="id_hero1" style="min-width:100%;max-width:40rem">
+        <option value="">— खाली (फिर साइट featured/fallback दिखाएगी) —</option>
+        {% for id, title, slug in schemes %}
+        <option value="{{ id }}" {% if hero1_id == id %}selected{% endif %}>{{ title }} ({{ slug }})</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="form-row" style="margin-top:1rem">
+      <label for="id_hero2"><strong>हीरो 2</strong> (हीरो के ठीक नीचे)</label><br>
+      <select name="hero2" id="id_hero2" style="min-width:100%;max-width:40rem">
+        <option value="">— खाली —</option>
+        {% for id, title, slug in schemes %}
+        <option value="{{ id }}" {% if hero2_id == id %}selected{% endif %}>{{ title }} ({{ slug }})</option>
+        {% endfor %}
+      </select>
+    </div>
+  </fieldset>
+
+  <fieldset class="module aligned" style="margin-bottom:1.5rem;padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:8px">
+    <h2 style="margin-top:0">सुर्खियाँ / ताज़ा अपडेट</h2>
+    <label><input type="checkbox" name="replace_side" value="1"> नीचे चुनी सूचियों से सुर्खियाँ <strong>पूरी तरह बदलें</strong></label>
+    <p class="help">Ctrl/Cmd से कई चुनें। क्रम सूची के क्रम से तय होगा। हीरो वाली योजना अपने आप हटेगी।</p>
+    <select name="side" id="id_side" multiple size="12" style="min-width:100%;max-width:40rem">
+      {% for id, title, slug in schemes %}
+      <option value="{{ id }}" {% if id in side_ids %}selected{% endif %}>{{ title }}</option>
+      {% endfor %}
+    </select>
+  </fieldset>
+
+  <fieldset class="module aligned" style="margin-bottom:1.5rem;padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:8px">
+    <h2 style="margin-top:0">हाल की बड़ी योजनाएँ</h2>
+    <label><input type="checkbox" name="replace_major" value="1"> सूची बदलें</label>
+    <select name="major" multiple size="8" style="min-width:100%;max-width:40rem;margin-top:0.5rem">
+      {% for id, title, slug in schemes %}
+      <option value="{{ id }}" {% if id in major_ids %}selected{% endif %}>{{ title }}</option>
+      {% endfor %}
+    </select>
+  </fieldset>
+
+  <fieldset class="module aligned" style="margin-bottom:1.5rem;padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:8px">
+    <h2 style="margin-top:0">केंद्रीय ग्रिड</h2>
+    <label><input type="checkbox" name="replace_central" value="1"> सूची बदलें</label>
+    <select name="central" multiple size="8" style="min-width:100%;max-width:40rem;margin-top:0.5rem">
+      {% for id, title, slug in schemes %}
+      <option value="{{ id }}" {% if id in central_ids %}selected{% endif %}>{{ title }}</option>
+      {% endfor %}
+    </select>
+  </fieldset>
+
+  <fieldset class="module aligned" style="margin-bottom:1.5rem;padding:1rem;border:1px solid var(--border-color,#ccc);border-radius:8px">
+    <h2 style="margin-top:0">राज्य ग्रिड</h2>
+    <label><input type="checkbox" name="replace_state" value="1"> सूची बदलें</label>
+    <select name="state" multiple size="8" style="min-width:100%;max-width:40rem;margin-top:0.5rem">
+      {% for id, title, slug in schemes %}
+      <option value="{{ id }}" {% if id in state_ids %}selected{% endif %}>{{ title }}</option>
+      {% endfor %}
+    </select>
+  </fieldset>
+
+  <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem">
+    <button type="submit" name="action" value="save" class="default" style="padding:0.5rem 1.25rem">सहेजें</button>
+    <button type="submit" name="action" value="cleanup" style="padding:0.5rem 1.25rem">डुप्लिकेट साफ़ करें</button>
+    <a href="{% url 'admin:api_headline_changelist' %}" style="align-self:center">← होम कार्ड सूची</a>
+  </div>
+</form>
+{% endblock %}

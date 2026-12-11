@@ -27,7 +27,7 @@ export async function loadHeadlines(locale: Locale): Promise<HeadlineItem[] | nu
   if (!api) return null;
   try {
     const response = await fetch(`${api}/api/headlines/`, {
-      next: { revalidate: 600 },
+      next: { revalidate: 60 },
       signal: AbortSignal.timeout(800),
     });
     if (!response.ok) return null;

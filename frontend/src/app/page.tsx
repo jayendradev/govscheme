@@ -21,8 +21,8 @@ import { messages } from "@/lib/messages";
 import { toSchemeCardItems } from "@/lib/scheme-cards";
 import { siteName } from "@/lib/site";
 
-// Allow Next/CDN to reuse the homepage for 10 minutes instead of rebuilding every request.
-export const revalidate = 600;
+// Short TTL so admin Hero / सुर्खी changes show without waiting on a long disk cache.
+export const revalidate = 60;
 
 export default async function HomePage() {
   const locale = await getLocale();
@@ -60,24 +60,38 @@ export default async function HomePage() {
     );
   const catalog = await loadCatalog();
   const headlines = await loadHeadlines(locale);
-  const events = (headlines ?? t.currentEvents.items.map((item) => ({ ...item, slot: "side" as const }))).filter(
-    (item) => item.slot === "side",
+  const hero1Href = headlines?.find((item) => item.slot === "hero1")?.href || "";
+  const hero2Href = headlines?.find((item) => item.slot === "hero2")?.href || "";
+  const heroHrefs = new Set(
+    [hero1Href, hero2Href].map((href) => href.replace(/\/$/, "")).filter(Boolean),
   );
-  const majorRows = headlines?.filter((item) => item.slot === "major") ?? [];
-  const majorItems = majorRows.length > 0 ? majorRows : t.majorSchemes.items;
+  const uniqueByHref = <T extends { href: string }>(rows: T[]) => {
+    const seen = new Set<string>();
+    return rows.filter((item) => {
+      const key = item.href.replace(/\/$/, "");
+      if (!key || seen.has(key) || heroHrefs.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  };
+  const events = uniqueByHref(
+    (headlines ?? t.currentEvents.items.map((item) => ({ ...item, slot: "side" as const }))).filter(
+      (item) => item.slot === "side",
+    ),
+  );
+  const majorRows = uniqueByHref(headlines?.filter((item) => item.slot === "major") ?? []);
+  const majorItems = majorRows.length > 0 ? majorRows : uniqueByHref(t.majorSchemes.items);
   const gridSchemes = (slot: "central" | "state", fallback: Scheme[]) => {
-    const picked = (headlines ?? [])
-      .filter((item) => item.slot === slot)
+    const picked = uniqueByHref((headlines ?? []).filter((item) => item.slot === slot))
       .map((item) => schemeFromYojanaHref(catalog, item.href))
       .filter((item): item is Scheme => Boolean(item));
     return picked.length > 0 ? picked : fallback.slice(0, 6);
   };
   const centralCards = gridSchemes("central", centralSchemes(catalog));
   const stateCards = gridSchemes("state", stateSchemes(catalog));
-  const lead = homeHeroScheme(catalog, headlines?.find((item) => item.slot === "hero1")?.href || "");
+  const lead = homeHeroScheme(catalog, hero1Href);
   const follow =
-    schemeFromYojanaHref(catalog, headlines?.find((item) => item.slot === "hero2")?.href || "") ||
-    findScheme(catalog, "ayushman-bharat");
+    schemeFromYojanaHref(catalog, hero2Href) || findScheme(catalog, "ayushman-bharat");
   const statesWithSchemes = new Set(stateSchemes(catalog).map((item) => item.stateSlug));
   const shown = new Set(
     [lead.slug, follow?.slug, ...centralCards.map((item) => item.slug), ...stateCards.map((item) => item.slug)].filter(

@@ -1,6 +1,7 @@
 from django.core.management.base import BaseCommand
 from django.db.models import F
 
+from api.home_slots import clear_headlines_cache, normalize_href, remove_href_from_slots
 from api.models import Headline
 
 # Newest first. Re-run safe: updates existing href or inserts at top.
@@ -97,9 +98,20 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         dry = options["dry_run"]
-        created = updated = 0
+        created = updated = skipped = 0
+        hero_hrefs = {
+            normalize_href(h)
+            for h in Headline.objects.filter(slot__in=(Headline.HERO1, Headline.HERO2)).values_list("href", flat=True)
+        }
         for index, row in enumerate(ROWS, start=1):
-            existing = Headline.objects.filter(href=row["href"], slot=Headline.SIDE).first()
+            href = normalize_href(row["href"])
+            row = {**row, "href": href}
+            if href in hero_hrefs:
+                skipped += 1
+                if not dry:
+                    remove_href_from_slots(href, Headline.SIDE)
+                continue
+            existing = Headline.objects.filter(href=href, slot=Headline.SIDE).first()
             if existing:
                 updated += 1
                 if not dry:
@@ -114,10 +126,8 @@ class Command(BaseCommand):
             if not dry:
                 Headline.objects.filter(slot=Headline.SIDE).update(position=F("position") + 1)
                 Headline.objects.create(slot=Headline.SIDE, position=1, visible=True, **row)
-                # After inserting at top, renumber the ROWS block so order matches ROWS.
         if not dry:
-            # Final order: listed ROWS first, then other side headlines by old position.
-            keep_hrefs = [r["href"] for r in ROWS]
+            keep_hrefs = [normalize_href(r["href"]) for r in ROWS if normalize_href(r["href"]) not in hero_hrefs]
             for index, href in enumerate(keep_hrefs, start=1):
                 Headline.objects.filter(href=href, slot=Headline.SIDE).update(position=index)
             others = list(
@@ -127,6 +137,9 @@ class Command(BaseCommand):
             )
             for offset, item in enumerate(others, start=len(keep_hrefs) + 1):
                 Headline.objects.filter(pk=item.pk).update(position=offset)
+            clear_headlines_cache()
 
         tag = "(dry-run) " if dry else ""
-        self.stdout.write(self.style.SUCCESS(f"{tag}नई: {created}, अपडेट: {updated}"))
+        self.stdout.write(
+            self.style.SUCCESS(f"{tag}नई: {created}, अपडेट: {updated}, हीरो पर होने से छोड़ा: {skipped}")
+        )

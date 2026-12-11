@@ -6,7 +6,7 @@ from .models import Headline, Scheme
 from .serializers import HeadlineSerializer, SchemeListSerializer, SchemeSerializer
 
 
-@method_decorator(cache_page(60 * 10), name="dispatch")
+@method_decorator(cache_page(60 * 2), name="dispatch")
 class SchemeViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Scheme.objects.all()
     serializer_class = SchemeSerializer
@@ -18,8 +18,8 @@ class SchemeViewSet(viewsets.ReadOnlyModelViewSet):
         return SchemeSerializer
 
 
-@method_decorator(cache_page(60 * 10), name="dispatch")
+@method_decorator(cache_page(60), name="dispatch")
 class HeadlineViewSet(viewsets.ReadOnlyModelViewSet):
-    queryset = Headline.objects.filter(visible=True)
+    queryset = Headline.objects.filter(visible=True).order_by("position", "id")
     serializer_class = HeadlineSerializer
 

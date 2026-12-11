@@ -5,6 +5,7 @@ from django.conf import settings
 from django.contrib import admin, messages
 from django.utils.html import format_html
 
+from .home_slots import apply_hero_card, clear_headlines_cache, normalize_href
 from .models import Headline, Scheme
 
 COVERS = Path(settings.BASE_DIR).parent / "frontend" / "public" / "covers"
@@ -173,13 +174,48 @@ class HeadlineAdmin(admin.ModelAdmin):
     list_filter = ("slot", "visible")
     radio_fields = {"slot": admin.VERTICAL}
     search_fields = ("title", "note", "title_en", "title_mr", "href")
+    change_list_template = "admin/api/headline_change_list.html"
     fieldsets = (
-        (None, {"fields": ("slot", "title", "note", "href", "position", "visible")}),
+        (
+            None,
+            {
+                "description": "हीरो 1 और हीरो 2 पर एक-एक कार्ड ही चलता है। हीरो पर रखी योजना सुर्खियों में दोबारा नहीं दिखेगी। आसान सेटअप: होम पेज सेटअप।",
+                "fields": ("slot", "title", "note", "href", "position", "visible"),
+            },
+        ),
         ("English", {"fields": ("title_en", "note_en"), "classes": ("collapse",)}),
         ("मराठी", {"fields": ("title_mr", "note_mr"), "classes": ("collapse",)}),
     )
 
     def save_model(self, request, obj, form, change):
+        obj.href = normalize_href(obj.href)
         super().save_model(request, obj, form, change)
+        apply_hero_card(obj)
         if obj.slot in (Headline.HERO1, Headline.HERO2):
-            Headline.objects.filter(slot=obj.slot).exclude(pk=obj.pk).update(slot=Headline.SIDE)
+            self.message_user(
+                request,
+                f"«{obj.title}» अब {obj.get_slot_display()} है। उसी लिंक की सुर्खी/अन्य पंक्तियाँ हटा दी गईं। होम कैश साफ़ — ~1 मिनट में दिखे।",
+            )
+
+    def delete_model(self, request, obj):
+        super().delete_model(request, obj)
+        clear_headlines_cache()
+
+    def delete_queryset(self, request, queryset):
+        super().delete_queryset(request, queryset)
+        clear_headlines_cache()
+
+    def get_urls(self):
+        from django.urls import path
+
+        from .admin_home import home_setup_view
+
+        urls = super().get_urls()
+        custom = [
+            path(
+                "home-setup/",
+                self.admin_site.admin_view(home_setup_view),
+                name="api_headline_home_setup",
+            ),
+        ]
+        return custom + urls
