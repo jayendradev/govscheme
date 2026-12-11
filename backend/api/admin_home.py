@@ -5,7 +5,6 @@ from __future__ import annotations
 from django.contrib import admin, messages
 from django.contrib.admin.views.decorators import staff_member_required
 from django.shortcuts import redirect, render
-from django.urls import reverse
 from django.views.decorators.http import require_http_methods
 
 from .home_slots import (
@@ -76,7 +75,7 @@ def home_setup_view(request):
                 f"साफ़ किया: हीरो अतिरिक्त {stats['hero_extras']}, क्रॉस {stats['cross']}, "
                 f"सुर्खी डुप्लिकेट {stats['side_dupes']}, बड़ी योजना डुप्लिकेट {stats['major_dupes']}।",
             )
-            return redirect(reverse("admin:api_headline_home_setup"))
+            return redirect("home_setup")
 
         def pick(name: str) -> Scheme | None:
             raw = (request.POST.get(name) or "").strip()
@@ -88,7 +87,7 @@ def home_setup_view(request):
         hero2 = pick("hero2")
         if hero1 and hero2 and hero1.pk == hero2.pk:
             messages.error(request, "हीरो 1 और हीरो 2 एक ही योजना नहीं हो सकती।")
-            return redirect(reverse("admin:api_headline_home_setup"))
+            return redirect("home_setup")
 
         set_hero_scheme(Headline.HERO1, hero1)
         set_hero_scheme(Headline.HERO2, hero2)
@@ -130,7 +129,7 @@ def home_setup_view(request):
             "होम सेटअप सहेजा गया। हीरो 1/2 एक-एक कार्ड; सुर्खियों में हीरो दोबारा नहीं। "
             "साइट ~1–2 मिनट में अपडेट — ज़रूरत हो तो frontend पर .next/cache हटाकर build करें।",
         )
-        return redirect(reverse("admin:api_headline_home_setup"))
+        return redirect("home_setup")
 
     def slot_scheme_ids(slot: str) -> list[int]:
         ids: list[int] = []

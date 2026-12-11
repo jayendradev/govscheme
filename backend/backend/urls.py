@@ -5,10 +5,18 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
 
+from api.admin_home import home_setup_view
+
 admin.site.site_header = "Govt. Schemes / सरकारी योजनाएँ"
 admin.site.site_title = "Govt. Schemes"
+admin.site.index_title = "होम पेज सेटअप: /admin/home-setup/"
 
 urlpatterns = [
+    path(
+        "admin/home-setup/",
+        admin.site.admin_view(home_setup_view),
+        name="home_setup",
+    ),
     path("admin/", admin.site.urls),
     path("api/", include("api.urls")),
 ]
