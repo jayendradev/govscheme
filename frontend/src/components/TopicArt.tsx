@@ -49,6 +49,7 @@ const schemes: Record<string, string> = {
   "digilocker-kaise-use-kare": "/covers/scheme-digilocker-kaise-use-kare.jpg",
   "umang-app-kaise-use-kare": "/covers/scheme-umang-app-kaise-use-kare.jpg",
   "supreme-court-ews-reservation-10-percent-general-category": "/covers/scheme-supreme-court-ews-reservation-10-percent-general-category.jpg",
+  "cm-kamal-yojana-yogi-up-women-10000": "/covers/scheme-cm-kamal-yojana-yogi-up-women-10000.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",

@@ -2581,6 +2581,143 @@ const en: LocalePack = {
         "Match against the official order text; check official notifications for personal eligibility."
       ]
     },
+    "cm-kamal-yojana-yogi-up-women-10000": {
+      title:
+        "CM Yogi’s big gift for UP women: about 3 crore eligible women to get ₹10,000 — full CM Kamal Yojana guide",
+      ministry: "Government of Uttar Pradesh · Chief Minister’s Office",
+      categoryLabel: "Women’s empowerment",
+      pill: "UP news",
+      summary:
+        "On 11 December 2026 CM Yogi Adityanath announced the Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana) in the Assembly winter session. About 3 crore eligible women are to get ₹10,000 in the first phase; total grant up to ₹20,000 in two stages, plus an interest-free, guarantee-free bank loan facility of up to ₹10 lakh for eligible women.",
+      benefits: [
+        "First instalment: ₹10,000 starting assistance for eligible women.",
+        "Second instalment: another ₹10,000 after skill training — total grant ₹20,000.",
+        "Interest-free, guarantee-free bank loan of ₹5 lakh to ₹10 lakh for eligible women (subject to bank process).",
+        "Skill training linked to self-employment and entrepreneurship."
+      ],
+      eligibility: [
+        "Permanent resident of Uttar Pradesh.",
+        "Age 18–60 years as on 1 January 2027.",
+        "Name on the UP electoral roll.",
+        "Only one woman per family.",
+        "Regular government employee women are not eligible.",
+        "Income-tax payer status of the woman or her husband may disqualify.",
+        "Disqualification rules for elected representatives and their families apply.",
+        "SHG members, destitute-women pensioners, disability pensioners, BC Sakhi, Vidyut Sakhi and contract/outsourcing staff may be included if other conditions are met — check the official guidelines."
+      ],
+      documents: [
+        "Aadhaar card",
+        "UP residence proof",
+        "Voter ID",
+        "Bank passbook or account details",
+        "Mobile number",
+        "Passport-size photo",
+        "Final list as per official guidelines"
+      ],
+      steps: [
+        "Application drives: 14–15 December and 21–22 December 2026.",
+        "Register at the nearest Gram Sachivalaya, CSC or urban local body centre.",
+        "Fill the form; centres help with digital upload.",
+        "Verification by BDO/SDM; final approval by the District Magistrate.",
+        "First instalment target: credited before 25 December 2026."
+      ],
+      officialName: "Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana)",
+      overview: [
+        { label: "Announcement", value: "11 December 2026 — Assembly winter session, CM Yogi Adityanath." },
+        { label: "Scheme", value: "CM Kamal Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana)." },
+        { label: "Phase 1", value: "About 3 crore eligible women to get ₹10,000." },
+        { label: "Total grant", value: "₹20,000 in two stages (second after training)." },
+        { label: "Loan", value: "Up to ₹5–10 lakh interest-free, guarantee-free (bank process)." },
+        { label: "Apply", value: "14–15 and 21–22 December 2026 at Gram Sachivalaya / CSC / ULB." },
+        { label: "First credit target", value: "Before 25 December 2026." }
+      ],
+      sections: [
+        {
+          heading: "What was announced in Lucknow?",
+          paragraphs: [
+            "Lucknow: CM Yogi Adityanath announced a major support package for women in Uttar Pradesh — the Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana, known as CM Kamal Yojana. In the first phase about 3 crore eligible women are to receive ₹10,000.",
+            "The announcement was made on 11 December 2026 during the Assembly winter session. The aim is to link women to self-employment and entrepreneurship so they can start a business and reduce economic dependence.",
+            "Women may get a total grant of ₹20,000 in two stages, plus an interest-free, guarantee-free bank loan facility of up to ₹10 lakh for eligible applicants."
+          ]
+        },
+        {
+          heading: "What is CM Kamal Yojana?",
+          paragraphs: [
+            "CM Kamal Yojana is Uttar Pradesh’s scheme to make women economically self-reliant and open new livelihood options.",
+            "Phase one pays ₹10,000 as starting assistance for a small business or to expand an existing one.",
+            "After choosing a trade and completing related skill training, a second instalment of ₹10,000 is provided — total grant ₹20,000."
+          ]
+        },
+        {
+          heading: "Eligibility as on 1 January 2027",
+          paragraphs: [
+            "Age for the scheme is fixed with reference to 1 January 2027."
+          ],
+          items: [
+            "Permanent resident of Uttar Pradesh.",
+            "Age between 18 and 60 years on 1 January 2027.",
+            "Name on the UP voter list.",
+            "Only one woman per family.",
+            "Regular government employee women are not eligible.",
+            "Income-tax payer status of the woman or husband may disqualify.",
+            "Rules for elected representatives and their families apply."
+          ]
+        },
+        {
+          heading: "When will ₹10,000 reach bank accounts?",
+          paragraphs: [
+            "The stated target is to credit the first instalment to eligible accounts before 25 December 2026.",
+            "The second ₹10,000 comes after skill training. 1 January 2027 is for age/eligibility — not the first payment date."
+          ]
+        },
+        {
+          heading: "When and where to apply?",
+          paragraphs: [
+            "Application camps in December 2026: 14–15 December and 21–22 December at Gram Sachivalaya, CSC or urban local body centres. BDO/SDM verify; DM gives final approval."
+          ]
+        },
+        {
+          heading: "Interest-free loan up to ₹10 lakh",
+          paragraphs: [
+            "Beyond the grant, eligible women may get an interest-free, guarantee-free bank loan — up to ₹5 lakh in the first stage and up to ₹10 lakh later — subject to bank process. This is separate from the ₹10,000 grant."
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on the 11 December 2026 announcement and media reports (CM Office UP; The Indian Express; Jagran Josh). Final rules on application, eligibility, loan and payment follow official UP government guidelines. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "What is CM Kamal Yojana?",
+          a: "Uttar Pradesh’s Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana to support women’s self-employment and economic independence."
+        },
+        {
+          q: "How much in the first phase?",
+          a: "About 3 crore eligible women are to get ₹10,000, with a target to credit before 25 December 2026."
+        },
+        {
+          q: "What is the total grant?",
+          a: "₹20,000 in two stages — ₹10,000 first, then ₹10,000 after skill training."
+        },
+        {
+          q: "When and where to apply?",
+          a: "14–15 and 21–22 December 2026 at Gram Sachivalaya, CSC or urban local body centres."
+        },
+        {
+          q: "Is the ₹10 lakh loan the same as the grant?",
+          a: "No. The ₹10,000/₹20,000 grant is separate. The loan follows bank process and eligibility."
+        }
+      ],
+      cautions: [
+        "General information from the 11 December 2026 announcement and media reports — check official guidelines for final rules.",
+        "1 January 2027 is for age/eligibility; first instalment target is before 25 December 2026.",
+        "Loan is not a grant; bank process applies.",
+        "Apply only at authorised centres. Do not pay agents."
+      ]
+    },
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
