@@ -64,7 +64,12 @@ export function pageMetadata({
 }): Metadata {
   const url = `${SITE_URL}${localizePath(locale, path)}`;
   const absolute = (item: Locale) => `${SITE_URL}${localizePath(item, path)}`;
-  const imageUrl = image.startsWith("http://") || image.startsWith("https://") ? image : `${SITE_URL}${image}`;
+  // Empty string must not wipe the default — every URL needs a share image.
+  const resolvedImage = (image || "").trim() || DEFAULT_IMAGE;
+  const imageUrl =
+    resolvedImage.startsWith("http://") || resolvedImage.startsWith("https://")
+      ? resolvedImage
+      : `${SITE_URL}${resolvedImage.startsWith("/") ? resolvedImage : `/${resolvedImage}`}`;
   const shareTitle = ogTitle || title;
   const shareDescription = ogDescription || description;
   return {
@@ -90,6 +95,7 @@ export function pageMetadata({
       images: [
         {
           url: imageUrl,
+          secureUrl: imageUrl,
           width: 1200,
           height: 630,
           alt: shareTitle,

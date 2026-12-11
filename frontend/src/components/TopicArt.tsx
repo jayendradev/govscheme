@@ -118,7 +118,14 @@ const schemes: Record<string, string> = {
 };
 
 export function coverPath(topic: string, slug?: string): string {
-  return (slug && schemes[slug]) || topics[topic] || topics.shiksha;
+  // Prefer the known map, then the standard /covers/scheme-{slug}.jpg path so
+  // every yojana page (and its og:image) gets a scheme-specific share image
+  // without editing this file for each new article.
+  if (slug) {
+    if (schemes[slug]) return schemes[slug];
+    return `/covers/scheme-${slug}.jpg`;
+  }
+  return topics[topic] || topics.shiksha;
 }
 
 /** Prefer WebP when the path is a local JPEG/PNG cover. */
