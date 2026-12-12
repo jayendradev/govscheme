@@ -7,6 +7,33 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/up-mukhyamantri-abhyudaya-yojana/",
+        "title": "अभ्युदय: मुफ्त कोचिंग",
+        "note": "UPSC से NEET तक मुफ्त कोचिंग — 157 केंद्र; पंजीकरण abhyudayup.in पर।",
+        "title_en": "Abhyudaya: free coaching",
+        "note_en": "Free coaching from UPSC to NEET — 157 centres; register at abhyudayup.in.",
+        "title_mr": "अभ्युदय: मोफत कोचिंग",
+        "note_mr": "UPSC ते NEET मोफत कोचिंग — 157 केंद्रे; abhyudayup.in वर नोंदणी.",
+    },
+    {
+        "href": "/yojana/up-mukhyamantri-yuva-swarojgar-yojana/",
+        "title": "युवा स्वरोजगार: ₹25 लाख",
+        "note": "यूपी युवाओं के लिए उद्योग ₹25 लाख / सेवा ₹10 लाख — 25% मार्जिन मनी (नकद अनुदान नहीं)।",
+        "title_en": "Yuva Swarojgar: ₹25 lakh",
+        "note_en": "UP youth — industry ₹25 lakh / services ₹10 lakh; 25% margin money (not a cash grant).",
+        "title_mr": "युवा स्वरोजगार: ₹25 लाख",
+        "note_mr": "UP युवा — उद्योग ₹25 लाख / सेवा ₹10 लाख; 25% मार्जिन मनी (रोख अनुदान नाही).",
+    },
+    {
+        "href": "/yojana/up-cm-yuva/",
+        "title": "CM-YUVA: ₹5 लाख लोन",
+        "note": "यूपी युवा उद्यमी — 4 वर्ष 100% ब्याज सब्सिडी; विस्तार चरण और 10% मार्जिन मनी।",
+        "title_en": "CM-YUVA: ₹5 lakh loan",
+        "note_en": "UP youth entrepreneurs — 4 years 100% interest subsidy; expansion stage and 10% margin money.",
+        "title_mr": "CM-YUVA: ₹5 लाख कर्ज",
+        "note_mr": "UP युवा उद्यमी — 4 वर्ष 100% ब्याज सब्सिडी; विस्तार व 10% मार्जिन मनी.",
+    },
+    {
         "href": "/yojana/cm-kamal-yojana-yogi-up-women-10000/",
         "title": "CM कमल योजना: ₹10,000",
         "note": "यूपी की ~3 करोड़ महिलाओं को पहली किस्त — पात्रता, आवेदन तिथियाँ और ₹10 लाख लोन।",

@@ -2718,6 +2718,229 @@ const en: LocalePack = {
         "Apply only at authorised centres. Do not pay agents."
       ]
     },
+    "up-mukhyamantri-yuva-swarojgar-yojana": {
+      title:
+        "Mukhyamantri Yuva Swarojgar Yojana: a chance for UP youth to start a business — loan support up to ₹25 lakh for industry",
+      ministry: "Directorate of Industries and Enterprise Promotion, Government of Uttar Pradesh",
+      categoryLabel: "Employment",
+      pill: "State scheme",
+      summary:
+        "Mukhyamantri Yuva Swarojgar Yojana helps educated unemployed youth in Uttar Pradesh start an industry or service business with bank credit. Max project cost about ₹25 lakh for manufacturing and ₹10 lakh for services. Eligible applicants may get up to 25% margin money — not a direct cash grant; it may convert to subsidy after two years of successful operation. Apply at diupmsme.upsdc.gov.in.",
+      benefits: [
+        "Manufacturing / industrial unit — project cost up to ₹25 lakh.",
+        "Service-sector business — project cost up to ₹10 lakh.",
+        "Up to 25% margin money on project cost; may convert to subsidy after two successful years (not a direct cash grant).",
+        "Own contribution 10% (general) or 5% (special categories); the rest through bank loan."
+      ],
+      eligibility: [
+        "Permanent resident of Uttar Pradesh.",
+        "Age 18–40 years.",
+        "Minimum High School or equivalent.",
+        "Not a defaulter of a nationalised bank, financial or government institution.",
+        "Must not already have taken another government self-employment loan scheme.",
+        "Not employed in government or private sector."
+      ],
+      documents: [
+        "Aadhaar",
+        "Residence certificate",
+        "High School marksheet or certificate",
+        "Age proof",
+        "Passport-size photo",
+        "Bank account details",
+        "Project report",
+        "Caste certificate if applicable",
+        "Affidavit and other papers listed on the portal"
+      ],
+      steps: [
+        "Register or log in at https://diupmsme.upsdc.gov.in/.",
+        "Select Mukhyamantri Yuva Swarojgar Yojana.",
+        "Fill personal and business details; upload documents and project report.",
+        "After scrutiny, selected cases go through the district committee to the bank.",
+        "The bank sanctions the loan on project viability — applying alone does not guarantee a loan."
+      ],
+      officialName: "Mukhyamantri Yuva Swarojgar Yojana (UP MSME)",
+      overview: [
+        { label: "Scheme", value: "Mukhyamantri Yuva Swarojgar Yojana — UP Industries / MSME." },
+        { label: "Industry", value: "Manufacturing — project cost up to ₹25 lakh; 25% margin money up to ₹6.25 lakh." },
+        { label: "Services", value: "Service sector — project cost up to ₹10 lakh; 25% margin money up to ₹2.50 lakh." },
+        { label: "Own share", value: "General 10%; special categories 5%; rest as bank loan." },
+        { label: "Note", value: "25% is margin money, not a direct cash grant." },
+        { label: "Apply", value: "https://diupmsme.upsdc.gov.in/" }
+      ],
+      sections: [
+        {
+          heading: "What is the scheme?",
+          paragraphs: [
+            "Mukhyamantri Yuva Swarojgar Yojana helps Uttar Pradesh youth who want to start their own industry or service business with bank loan support. Eligible applicants may also get margin money of up to 25% of project cost.",
+            "The aim is to turn job-seekers into job-creators through small manufacturing units, shops or service businesses."
+          ]
+        },
+        {
+          heading: "How much financial support?",
+          paragraphs: ["Two business types are covered:"],
+          table: [
+            { label: "Industrial / manufacturing unit", value: "Max project cost ₹25 lakh · 25% margin money up to ₹6.25 lakh" },
+            { label: "Service-sector business", value: "Max project cost ₹10 lakh · 25% margin money up to ₹2.50 lakh" }
+          ]
+        },
+        {
+          heading: "Margin money is not a cash grant",
+          paragraphs: [
+            "The 25% is given as margin money. After two years of successful operation it may convert into a subsidy. Do not treat it as an upfront cash grant.",
+            "Own contribution is 10% for the general category and 5% for SC/ST/OBC, minorities, women and persons with disability. The rest is bank finance."
+          ]
+        },
+        {
+          heading: "Who can apply?",
+          items: [
+            "Permanent resident of Uttar Pradesh.",
+            "Age 18–40 years.",
+            "Minimum High School or equivalent.",
+            "Not a bank / institutional defaulter.",
+            "Has not already used another government self-employment loan scheme.",
+            "Not employed in government or private sector."
+          ]
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Go to https://diupmsme.upsdc.gov.in/.",
+            "Register or log in.",
+            "Choose Mukhyamantri Yuva Swarojgar Yojana.",
+            "Fill the form; upload documents and project report.",
+            "After scrutiny and district committee clearance, cases go to the bank for viability-based sanction."
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP MSME / Directorate of Industries information for Mukhyamantri Yuva Swarojgar Yojana. Final eligibility and process: official portals. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "What is the max project cost for industry?",
+          a: "About ₹25 lakh for manufacturing; about ₹10 lakh for services."
+        },
+        {
+          q: "Is 25% a direct cash subsidy?",
+          a: "No. It is margin money and may convert to subsidy after two years of successful operation."
+        },
+        {
+          q: "Where to apply?",
+          a: "Online at https://diupmsme.upsdc.gov.in/. A loan is not guaranteed by applying alone."
+        }
+      ],
+      cautions: [
+        "25% is margin money, not a direct cash grant.",
+        "Applying does not guarantee a bank loan.",
+        "Defaulters and those who already used another self-employment loan scheme are generally ineligible.",
+        "Follow diupmsme.upsdc.gov.in for final rules. Do not pay agents."
+      ]
+    },
+    "up-mukhyamantri-abhyudaya-yojana": {
+      title:
+        "Mukhyamantri Abhyudaya Yojana: free coaching from UPSC to NEET for UP youth",
+      ministry: "Department of Social Welfare, Government of Uttar Pradesh",
+      categoryLabel: "Education",
+      pill: "State scheme",
+      summary:
+        "Mukhyamantri Abhyudaya Yojana offers free coaching and guidance for UPSC, UPPSC, NEET, JEE, NDA, CDS and other exams — expert classes, study material, online/offline sessions and mock tests. Nov 2026 government figures: 157 Abhyudaya centres; about 19,856 candidates preparing as of 10 Nov 2026. Register at abhyudayup.in.",
+      benefits: [
+        "Free coaching for selected students on the stated course.",
+        "Guidance from expert teachers; exposure to IAS/IPS/PCS experience.",
+        "Free study material / digital notes.",
+        "Online and offline classes; mock tests and interview practice.",
+        "Coverage for UPSC, UPPSC, NEET, JEE, NDA, CDS, SSC and other exams as offered."
+      ],
+      eligibility: [
+        "Resident of Uttar Pradesh.",
+        "Meets the educational requirement of the chosen competitive exam.",
+        "Priority for economically/socially weaker talented students.",
+        "Must complete registration and selection for that course — rules can differ by programme."
+      ],
+      documents: [
+        "Aadhaar",
+        "UP residence certificate",
+        "Academic certificates and marksheets",
+        "Passport-size photo",
+        "Mobile number",
+        "Email ID",
+        "Caste certificate if applicable",
+        "Income certificate if asked"
+      ],
+      steps: [
+        "Open https://abhyudayup.in/ and choose Student Registration.",
+        "Select the exam/course you want to prepare for.",
+        "Fill name, mobile, education and other details; upload documents.",
+        "Follow selection instructions on the portal.",
+        "After confirmation, join the allotted online or offline classes."
+      ],
+      officialName: "Mukhyamantri Abhyudaya Yojana",
+      overview: [
+        { label: "Scheme", value: "Mukhyamantri Abhyudaya Yojana — Social Welfare, UP." },
+        { label: "Benefit", value: "Free coaching for major competitive exams; material; online/offline classes." },
+        { label: "Centres (Nov 2026)", value: "157 centres; ~19,856 candidates as of 10 Nov 2026." },
+        { label: "Register", value: "https://abhyudayup.in/" }
+      ],
+      sections: [
+        {
+          heading: "What is the scheme?",
+          paragraphs: [
+            "Abhyudaya Yojana helps UP students who aim for civil services, medicine or engineering but cannot afford private coaching. It provides free coaching and guidance for UPSC, UPPSC, NEET, JEE, NDA and CDS.",
+            "Students also get expert classes, study material, online learning, mock tests and exam advice."
+          ]
+        },
+        {
+          heading: "Which exams?",
+          items: [
+            "UPSC civil services",
+            "UPPSC / state PCS",
+            "NEET",
+            "JEE Main",
+            "NDA and CDS",
+            "SSC and other government exams as offered"
+          ]
+        },
+        {
+          heading: "How to apply",
+          items: [
+            "Go to https://abhyudayup.in/.",
+            "Register and choose your course.",
+            "Submit documents and follow selection steps.",
+            "Join allotted classes after confirmation."
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP Social Welfare / Abhyudaya portal information and Nov 2026 government figures. Course rules and seats: abhyudayup.in. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "Is coaching free?",
+          a: "Selected students get the stated course without coaching fees, plus material and online/offline classes as offered."
+        },
+        {
+          q: "Where to register?",
+          a: "https://abhyudayup.in/. Eligibility and selection can differ by course."
+        },
+        {
+          q: "How many centres?",
+          a: "About 157 Abhyudaya coaching centres as of November 2026 government information."
+        }
+      ],
+      cautions: [
+        "Eligibility and selection vary by course — read portal instructions.",
+        "Centre and candidate counts change over time.",
+        "Registration alone does not guarantee a seat.",
+        "Apply only on abhyudayup.in. Do not pay agents."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
@@ -6276,198 +6499,132 @@ const en: LocalePack = {
     },
 
     "up-cm-yuva": {
-      "title": "Chief Minister Yuva Udyami Vikas Abhiyan",
-      "ministry": "Micro, Small and Medium Enterprises and Export Promotion Department, Uttar Pradesh",
-      "categoryLabel": "Jobs & self-employment",
-      "pill": "State scheme",
-      "summary": "CM-YUVA (UP MSME) — Phase 1 bank loan up to ₹5 lakh; 100% interest subsidy for 4 years; 10% margin-money grant on project cost; collateral-free. Principal is not waived. Age 21–40; minimum Class 8 + skill certificate. Apply on msme.up.gov.in — approval depends on DIC/bank.",
-      "benefits": [
-        "Phase 1: bank loan for projects up to ₹5 lakh + 100% interest subsidy for 4 years.",
-        "10% margin-money grant on project cost — not an extra ₹5 lakh in cash.",
-        "Collateral-free provision; bank appraisal and scheme rules still apply."
+      title:
+        "Mukhyamantri Yuva Udyami Vikas Abhiyan: a chance for UP youth to start a business — interest-subsidised loan up to ₹5 lakh",
+      ministry:
+        "Department of Micro, Small and Medium Enterprises / Directorate of Industries and Enterprise Promotion, Government of Uttar Pradesh",
+      categoryLabel: "Employment",
+      pill: "State scheme",
+      summary:
+        "CM-YUVA helps educated, trained youth in Uttar Pradesh start a micro enterprise with bank credit and interest support. Phase 1: loan up to ₹5 lakh with 100% interest subsidy for four years. Expansion phase: projects of ₹10–20 lakh with 50% interest subsidy for three years. 10% margin-money support on project cost is also described. Apply at diupmsme.upsdc.gov.in. Applying alone does not guarantee a loan.",
+      benefits: [
+        "Phase 1: bank loan up to ₹5 lakh; 100% interest subsidy for four years (subject to conditions).",
+        "Phase 2 (expansion): projects of ₹10–20 lakh; 50% interest subsidy for three years.",
+        "10% margin-money support on project cost (actual amount per guidelines).",
+        "Help to start and later expand a micro unit — a path to create jobs for others too."
       ],
-      "eligibility": [
-        "Permanent resident of Uttar Pradesh; age 21–40; minimum Class 8 or equivalent.",
-        "Recognised skill training certificate/diploma/degree; proposal for a new enterprise.",
-        "Not already taking interest or capital subsidy under another Centre/state scheme (PM SVANidhi exception where it applies)."
+      eligibility: [
+        "Permanent resident of Uttar Pradesh.",
+        "Age 21–40 years.",
+        "Minimum Class 8 pass.",
+        "Skill certificate, diploma or degree from a recognised institution.",
+        "Not currently using another Centre/state self-employment loan–subsidy scheme; PM SVANidhi exceptions apply where stated.",
+        "Trainees from Vishwakarma Shram Samman, ODOP and skill missions may get preference."
       ],
-      "documents": [
-        "Aadhaar/ID; UP residence; age proof; Class 8+ education certificate.",
-        "Skill certificate/diploma/degree; PAN; bank passbook; project report; affidavit.",
-        "Caste/disability certificate if applicable; other papers as portal/DIC asks."
+      documents: [
+        "Aadhaar",
+        "UP residence certificate",
+        "Age proof",
+        "Class 8 marksheet",
+        "Skill certificate / diploma / degree",
+        "Passport-size photo",
+        "Bank account details",
+        "Project report",
+        "Caste / disability certificate if applicable"
       ],
-      "steps": [
-        "Register/login at https://msme.up.gov.in/ or https://www.diupmsme.upsdc.gov.in/; select CM-YUVA.",
-        "Fill personal/training/bank/business details; upload project report and documents; keep the application number.",
-        "DIC scrutiny → bank appraisal → sanction/disbursement. Instant loan is not guaranteed. Helpline 155343. Do not pay an agent."
+      steps: [
+        "Register or log in at https://diupmsme.upsdc.gov.in/.",
+        "Under beneficiary options, select Mukhyamantri Yuva Udyami Vikas Abhiyan.",
+        "Fill personal and business details; upload documents and project information.",
+        "Department and bank scrutinise the case.",
+        "Loan sanction depends on eligibility and viability — applying alone does not guarantee credit."
       ],
-      "officialName": "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
-      "sections": [
+      officialName: "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+      overview: [
+        { label: "Scheme", value: "CM-YUVA — UP MSME / Industries." },
+        { label: "Phase 1", value: "Loan up to ₹5 lakh; 4 years 100% interest subsidy." },
+        { label: "Phase 2", value: "Expansion ₹10–20 lakh projects; 3 years 50% interest subsidy." },
+        { label: "Margin money", value: "10% of project cost (per guidelines)." },
+        { label: "Eligibility", value: "UP resident · age 21–40 · min Class 8 · skill/diploma/degree." },
+        { label: "Apply", value: "https://diupmsme.upsdc.gov.in/ · helpline 155343" }
+      ],
+      sections: [
         {
-          "heading": "What the scheme is",
-          "paragraphs": [
-            "CM-YUVA is a UP MSME & Export Promotion self-employment programme. It helps skilled youth set up new micro manufacturing or service units with financial support.",
-            "Aims include about one lakh youth into self-employment each year and support for 10 lakh enterprises over 10 years — targets, not guarantees."
+          heading: "What is CM-YUVA?",
+          paragraphs: [
+            "Mukhyamantri Yuva Udyami Vikas Abhiyan (CM-YUVA) is the Uttar Pradesh scheme to encourage educated, trained youth to start their own micro enterprise with interest-supported bank loans.",
+            "If you have a business idea but lack starting capital, you may use this route for a small manufacturing unit, service centre, shop or other eligible micro enterprise."
+          ]
+        },
+        {
+          heading: "How much support?",
+          paragraphs: [
+            "Phase 1 offers a loan of up to ₹5 lakh with 100% interest subsidy for four years under stated conditions.",
+            "Phase 2 (expansion) covers projects of ₹10–20 lakh with 50% interest subsidy for three years.",
+            "Guidelines also describe 10% margin-money support on project cost. Final amounts follow the official stage guidelines."
           ],
-          "table": [
-            {
-              "label": "State",
-              "value": "Uttar Pradesh"
-            },
-            {
-              "label": "Department",
-              "value": "MSME & Export Promotion"
-            },
-            {
-              "label": "Phase-1 loan",
-              "value": "Up to ₹5 lakh"
-            },
-            {
-              "label": "Interest subsidy",
-              "value": "4 years · 100%"
-            },
-            {
-              "label": "Margin money",
-              "value": "10% of project cost"
-            },
-            {
-              "label": "Helpline",
-              "value": "155343"
-            }
+          table: [
+            { label: "Phase 1", value: "Loan up to ₹5 lakh · 4 years 100% interest subsidy" },
+            { label: "Phase 2", value: "Projects ₹10–20 lakh · 3 years 50% interest subsidy" },
+            { label: "Margin money", value: "10% of project cost (per guidelines)" }
           ]
         },
         {
-          "heading": "Financial benefits (Phase 1)",
-          "items": [
-            "Bank loan up to ₹5 lakh; 100% interest subsidy for 4 years — principal is not waived.",
-            "10% margin-money grant on project cost — not extra cash of ₹5 lakh.",
-            "Collateral-free provision; bank approval is required."
+          heading: "Who can apply?",
+          items: [
+            "Permanent resident of Uttar Pradesh.",
+            "Age 21–40 years.",
+            "Minimum Class 8.",
+            "Recognised skill certificate, diploma or degree.",
+            "Not already on another self-employment loan–subsidy scheme (PM SVANidhi exception where it applies).",
+            "Preference may go to Vishwakarma / ODOP / skill-mission trainees."
           ]
         },
         {
-          "heading": "Own contribution",
-          "paragraphs": [
-            "The beneficiary must put in a set share of project cost."
-          ],
-          "table": [
-            {
-              "label": "General",
-              "value": "15%"
-            },
-            {
-              "label": "OBC",
-              "value": "12.5%"
-            },
-            {
-              "label": "SC/ST and PwD",
-              "value": "10%"
-            },
-            {
-              "label": "Notified aspirational districts",
-              "value": "10%"
-            }
+          heading: "How to apply",
+          items: [
+            "Open https://diupmsme.upsdc.gov.in/.",
+            "Register or log in; select CM-YUVA.",
+            "Fill the form; upload documents and project details.",
+            "After scrutiny, the bank decides on viability. Helpline 155343."
           ]
         },
         {
-          "heading": "Eligible businesses (examples)",
-          "items": [
-            "Manufacturing: garments, incense/candles, spices, furniture, food processing, leather, crafts, etc.",
-            "Services: mobile/computer repair, printing, cyber café, beauty salon, vehicle repair, digital services, etc.",
-            "Final eligibility depends on the project and department rules."
+          heading: "Related scheme",
+          paragraphs: [
+            "CM-YUVA is different from Mukhyamantri Yuva Swarojgar Yojana (industry/service project ceilings and margin-money rules differ). See /yojana/up-mukhyamantri-yuva-swarojgar-yojana/."
           ]
         },
         {
-          "heading": "Restricted / not in cost",
-          "items": [
-            "Tobacco, gutkha/pan masala, alcohol, carbonated drinks, fireworks.",
-            "Banned plastic carry bags under 40 microns; other banned products.",
-            "Land and building purchase is not included in project cost."
-          ]
-        },
-        {
-          "heading": "Priority training",
-          "items": [
-            "Vishwakarma Shram Samman; ODOP training; UP Skill Development Mission.",
-            "SC/ST/OBC training; recognised skill degree/diploma/certificate."
-          ]
-        },
-        {
-          "heading": "Official links",
-          "table": [
-            {
-              "label": "MSME department",
-              "value": "https://msme.up.gov.in/"
-            },
-            {
-              "label": "DIUPMSME",
-              "value": "https://www.diupmsme.upsdc.gov.in/"
-            },
-            {
-              "label": "MSME 1-Connect",
-              "value": "https://msme1connect.up.gov.in/"
-            },
-            {
-              "label": "Brochure",
-              "value": "https://cmyuva.org.in/brochure.pdf"
-            },
-            {
-              "label": "Helpline",
-              "value": "155343"
-            }
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP MSME information for CM-YUVA. Final rules on diupmsme.upsdc.gov.in. AlertBrief.in is an independent information site."
           ]
         }
       ],
-      "faqs": [
+      faqs: [
         {
-          "q": "Which state?",
-          "a": "Uttar Pradesh — MSME and Export Promotion Department."
+          q: "How much loan in phase 1?",
+          a: "Up to ₹5 lakh with 100% interest subsidy for four years under stated conditions."
         },
         {
-          "q": "How much loan?",
-          "a": "Phase 1 provides for a bank loan for projects up to ₹5 lakh."
+          q: "What is phase 2?",
+          a: "Expansion projects of ₹10–20 lakh with 50% interest subsidy for three years."
         },
         {
-          "q": "Is interest charged?",
-          "a": "Eligible projects get 100% interest subsidy for 4 years — interest-free for the beneficiary in that period."
+          q: "Is margin money 10%?",
+          a: "Guidelines describe 10% margin-money support on project cost; the actual amount follows official rules."
         },
         {
-          "q": "Is the loan waived?",
-          "a": "No. Interest is subsidised; principal must be repaid. Not a loan-waiver scheme."
-        },
-        {
-          "q": "Age limit?",
-          "a": "21 to 40 years."
-        },
-        {
-          "q": "Can Class 8 pass apply?",
-          "a": "Yes — minimum Class 8 or equivalent, plus skill-certificate conditions."
-        },
-        {
-          "q": "Can women apply?",
-          "a": "Yes — eligible women applicants can apply."
-        },
-        {
-          "q": "Rural youth?",
-          "a": "Yes — eligible rural and urban youth."
-        },
-        {
-          "q": "Loan without collateral?",
-          "a": "Phase 1 is collateral-free under the scheme; bank formalities still apply."
-        },
-        {
-          "q": "Where to apply?",
-          "a": "https://msme.up.gov.in/ or https://www.diupmsme.upsdc.gov.in/"
-        },
-        {
-          "q": "Existing business?",
-          "a": "Main aim is a new enterprise. Expansion/other cases need rules and department clearance."
+          q: "Where to apply?",
+          a: "https://diupmsme.upsdc.gov.in/. Helpline 155343. Applying alone does not guarantee a loan."
         }
       ],
-      "cautions": [
-        "This is not free cash — it is a bank loan; principal must be repaid. Approval depends on DIC/bank.",
-        "Do not treat 10% margin money as an extra ₹5 lakh cash. Own contribution applies by category.",
-        "Restricted products and land/building purchase are out of cost. Do not pay an agent.",
-        "Check the latest guidelines and bank conditions before applying. Helpline 155343."
+      cautions: [
+        "Interest subsidy and margin money depend on official conditions and bank sanction.",
+        "Applying does not guarantee a loan.",
+        "Other loan–subsidy schemes may affect eligibility; check PM SVANidhi exceptions.",
+        "Follow diupmsme.upsdc.gov.in. Do not pay agents."
       ]
     },
 
