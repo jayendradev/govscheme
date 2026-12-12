@@ -52,6 +52,7 @@ const schemes: Record<string, string> = {
   "cm-kamal-yojana-yogi-up-women-10000": "/covers/scheme-cm-kamal-yojana-yogi-up-women-10000.jpg",
   "up-mukhyamantri-yuva-swarojgar-yojana": "/covers/scheme-up-mukhyamantri-yuva-swarojgar-yojana.jpg",
   "up-mukhyamantri-abhyudaya-yojana": "/covers/scheme-up-mukhyamantri-abhyudaya-yojana.jpg",
+  "up-school-dbt-1200": "/covers/scheme-up-school-dbt-1200.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",

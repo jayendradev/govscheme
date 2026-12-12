@@ -7,6 +7,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/up-school-dbt-1200/",
+        "title": "स्कूल DBT: ₹1,200",
+        "note": "कक्षा 1–8 — यूनिफॉर्म, जूते, बैग, स्टेशनरी; अभिभावक खाते में DBT।",
+        "title_en": "School DBT: ₹1,200",
+        "note_en": "Classes 1–8 — uniform, shoes, bag, stationery; DBT to parent account.",
+        "title_mr": "शाळा DBT: ₹1,200",
+        "note_mr": "इयत्ता १–८ — युनिफॉर्म, बुटं, बॅग, स्टेशनरी; पालक खात्यात DBT.",
+    },
+    {
         "href": "/yojana/up-mukhyamantri-abhyudaya-yojana/",
         "title": "अभ्युदय: मुफ्त कोचिंग",
         "note": "UPSC से NEET तक मुफ्त कोचिंग — 157 केंद्र; पंजीकरण abhyudayup.in पर।",

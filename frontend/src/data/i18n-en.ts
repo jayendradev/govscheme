@@ -2941,6 +2941,110 @@ const en: LocalePack = {
       ]
     },
 
+    "up-school-dbt-1200": {
+      title:
+        "UP school children get ₹1,200 a year from the Yogi government — money for uniform, shoes, bag and stationery in the bank account",
+      ministry: "Department of Basic Education, Government of Uttar Pradesh",
+      categoryLabel: "Education",
+      pill: "State scheme",
+      summary:
+        "UP School DBT Scheme 2026-27: eligible government-school students in Classes 1–8 get ₹1,200 a year via DBT into the parent/guardian Aadhaar-seeded bank account — for uniform, sweater, shoes-socks, school bag and stationery. First phase of 2026-27: about 1.10 crore students covered.",
+      benefits: [
+        "₹1,200 per eligible student per year.",
+        "Paid by DBT into the parent/guardian Aadhaar-seeded bank account.",
+        "Meant for uniform, sweater, shoes-socks, school bag and stationery.",
+        "Parents can buy what the child needs from the market."
+      ],
+      eligibility: [
+        "Enrolled in an eligible UP government / parishadiya school.",
+        "Studying in Classes 1 to 8.",
+        "Parishadiya primary and upper primary; eligible rajkiya schools.",
+        "Guardian bank account must be active and Aadhaar-seeded (DBT-ready).",
+        "Student details must be entered on the department portal by the school."
+      ],
+      documents: [
+        "Child’s school enrolment / details",
+        "Guardian Aadhaar",
+        "Aadhaar-linked bank account (account number / IFSC)",
+        "Mobile number",
+        "Any other details the school asks for"
+      ],
+      steps: [
+        "Ensure the child is enrolled in an eligible government school.",
+        "Confirm the school has entered details on the department portal.",
+        "Give the school an active Aadhaar-seeded bank account.",
+        "Department verifies eligibility and bank details.",
+        "After verification, ₹1,200 is credited by DBT. If missing, contact the head teacher or BEO."
+      ],
+      officialName: "UP school uniform / learning-material DBT support (₹1,200)",
+      overview: [
+        { label: "Scheme", value: "School kit support via DBT — Basic Education / Samagra Shiksha, UP." },
+        { label: "Amount", value: "₹1,200 per eligible student per year (DBT)." },
+        { label: "Classes", value: "Classes 1–8 in eligible government / parishadiya schools." },
+        { label: "2026-27 (phase 1)", value: "~1.10 crore students’ guardian accounts credited (govt. figures)." },
+        { label: "Info", value: "https://basicshiksha.up.in/ · https://samagrashikshaup.in/" }
+      ],
+      sections: [
+        {
+          heading: "What is the scheme?",
+          paragraphs: [
+            "UP’s School DBT support sends ₹1,200 a year into parents’ bank accounts so they can buy uniform, sweater, shoes-socks, bag and stationery for children in eligible government schools.",
+            "Instead of distributing goods itself, the government uses Direct Benefit Transfer (DBT)."
+          ]
+        },
+        {
+          heading: "Who is eligible?",
+          items: [
+            "Classes 1–8 in eligible parishadiya primary / upper primary schools.",
+            "Eligible rajkiya schools for the same classes.",
+            "Enrolment and portal entry through the school and Basic Education Department."
+          ]
+        },
+        {
+          heading: "How does the money reach the account?",
+          items: [
+            "School enrols the student and enters details on the portal.",
+            "Guardian provides an Aadhaar-seeded bank account.",
+            "Department verifies; then DBT credits ₹1,200."
+          ]
+        },
+        {
+          heading: "If money does not arrive",
+          items: [
+            "Check enrolment and portal details.",
+            "Check active account and Aadhaar seeding / DBT readiness.",
+            "Contact the head teacher or Block Education Officer (BEO)."
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP government session 2026-27 details, Basic Education Department / parent-teacher meeting DBT information, and related govt. notes. Amounts and coverage can change — verify with the school and official portals. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "How much per child?",
+          a: "₹1,200 per year by DBT into the parent/guardian Aadhaar-seeded account."
+        },
+        {
+          q: "Which classes?",
+          a: "Classes 1 to 8 in eligible UP government / parishadiya schools."
+        },
+        {
+          q: "Where to check official info?",
+          a: "https://basicshiksha.up.in/ and https://samagrashikshaup.in/"
+        }
+      ],
+      cautions: [
+        "Not a typical self-apply scholarship portal flow — school/department process is central.",
+        "Amounts and beneficiary counts can change by phase/session.",
+        "Wrong bank or seeding details can block payment.",
+        "Confirm final status with the school. Do not pay agents."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",
