@@ -3045,6 +3045,107 @@ const en: LocalePack = {
       ]
     },
 
+    "up-mukhyamantri-jan-arogya-abhiyan": {
+      title:
+        "Mukhyamantri Jan Arogya Abhiyan: even without an Ayushman card you may get up to ₹5 lakh free treatment — who can benefit",
+      ministry: "Medical Health & Family Welfare Department, Government of Uttar Pradesh",
+      categoryLabel: "Health",
+      pill: "State scheme",
+      summary:
+        "Mukhyamantri Jan Arogya Abhiyan: for eligible poor/needy UP families missed from the Ayushman Bharat (PM-JAY) list — up to ₹5 lakh a year cashless care in government and empaneled private hospitals under notified categories. Benefit depends on official lists/registration; low income alone does not guarantee cover.",
+      benefits: [
+        "Up to ₹5 lakh health cover per eligible family per year.",
+        "Cashless treatment in government and empaneled private hospitals (approved packages/rules).",
+        "Hospitalisation, serious illness, surgery, diagnostics, medicines and other notified services.",
+        "State top-up path for eligible families left out of Ayushman Bharat."
+      ],
+      eligibility: [
+        "Notified eligible poor/needy families in UP; department list/registration required.",
+        "Antyodaya ration-card households not already on Ayushman Bharat.",
+        "Eligible construction-worker families registered with the UP Building & Other Construction Workers Welfare Board.",
+        "Accredited journalists (Information Dept) and notified eligible families.",
+        "Eligible ASHA, Anganwadi, Shiksha Mitra, basic-education instructors, Home Guard, PRD, village chowkidar, ANM, cooks and other notified categories — as per department rules.",
+        "Low income alone does not guarantee the benefit; the name must be on the government list."
+      ],
+      documents: [
+        "Aadhaar",
+        "Ration card or Antyodaya card",
+        "Mobile number",
+        "Residence proof",
+        "Worker registration certificate if applicable",
+        "Department ID if applicable",
+        "Family member details"
+      ],
+      steps: [
+        "Check whether the family is in an eligible Jan Arogya / Ayushman-related category or list.",
+        "Use the district website or health department beneficiary list where available.",
+        "Search by village/block; if unclear, ask Ayushman Mitra or the health office.",
+        "Complete verification and health-card / identity steps.",
+        "At empaneled hospitals, take cashless care under approved packages."
+      ],
+      officialName: "Mukhyamantri Jan Arogya Abhiyan",
+      overview: [
+        { label: "Scheme", value: "Mukhyamantri Jan Arogya Abhiyan — UP government health cover." },
+        { label: "Cover", value: "Up to ₹5 lakh per eligible family per year (approved packages)." },
+        { label: "Aim", value: "Cashless care for eligible families missed from Ayushman Bharat (PM-JAY)." },
+        { label: "Hospitals", value: "Government and empaneled private hospitals under scheme rules." },
+        { label: "Info", value: "https://ayushmanup.in/ · helpline 14555" }
+      ],
+      sections: [
+        {
+          heading: "What is the scheme?",
+          paragraphs: [
+            "UP’s Mukhyamantri Jan Arogya Abhiyan extends health security to eligible poor families who were left out of Ayushman Bharat PM-JAY — up to ₹5 lakh a year cashless treatment under notified rules.",
+            "Care is limited to approved packages at government and empaneled private hospitals."
+          ]
+        },
+        {
+          heading: "Who may benefit?",
+          items: [
+            "Antyodaya ration-card families not already on Ayushman Bharat",
+            "Registered construction-worker families (BOCW board)",
+            "Accredited journalists and other notified worker categories (ASHA, Anganwadi, Shiksha Mitra, Home Guard, etc.)",
+            "Official list/registration is mandatory"
+          ]
+        },
+        {
+          heading: "How to check the list",
+          items: [
+            "District official website / health department lists",
+            "Search by village or block",
+            "Ask Ayushman Mitra at a government hospital or call 14555",
+            "Example lists: gorakhpur.nic.in (CM-JAY / Jan Arogya pages)"
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP / district Jan Arogya information (e.g. gorakhpur.nic.in), ayushmanup.in and related government guidance. Categories and lists can change — verify with official portals, district health admin and helpline 14555. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "Can I benefit without an Ayushman card?",
+          a: "Possibly — if your family is in a notified eligible category and on the government list. Income alone is not enough."
+        },
+        {
+          q: "How much cover?",
+          a: "Up to ₹5 lakh per year for eligible families, subject to packages and rules."
+        },
+        {
+          q: "Official portal?",
+          a: "https://ayushmanup.in/ and your district administration pages; helpline 14555."
+        }
+      ],
+      cautions: [
+        "Eligibility category + official list/registration required.",
+        "Treatment only under approved packages at empaneled hospitals.",
+        "Cover and categories can change by district/time.",
+        "Do not pay agents; use official sites, hospitals or 14555."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

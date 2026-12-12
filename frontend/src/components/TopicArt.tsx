@@ -53,6 +53,7 @@ const schemes: Record<string, string> = {
   "up-mukhyamantri-yuva-swarojgar-yojana": "/covers/scheme-up-mukhyamantri-yuva-swarojgar-yojana.jpg",
   "up-mukhyamantri-abhyudaya-yojana": "/covers/scheme-up-mukhyamantri-abhyudaya-yojana.jpg",
   "up-school-dbt-1200": "/covers/scheme-up-school-dbt-1200.jpg",
+  "up-mukhyamantri-jan-arogya-abhiyan": "/covers/scheme-up-mukhyamantri-jan-arogya-abhiyan.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",
