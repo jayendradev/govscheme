@@ -3146,6 +3146,90 @@ const en: LocalePack = {
       ]
     },
 
+    "up-tablet-scooty-yojana-2026": {
+      title:
+        "Yogi government’s push: free tablets for youth and scooties for meritorious daughters — who benefits and how selection works",
+      ministry: "Higher / Technical Education and related departments, Government of Uttar Pradesh",
+      categoryLabel: "Education",
+      pill: "State scheme",
+      summary:
+        "UP 2026: Swami Vivekananda Yuva Sashaktikaran — free tablets for eligible students (25 lakh more in 2026-27; 60 lakh+ devices in five years) and Rani Laxmibai Scooty for top 5% graduate girls from 2025-26 (25,561 selected in phase 1; ₹400 crore budget). No typical personal online form — college/merit selection.",
+      benefits: [
+        "Free tablet for eligible students — digital learning, courses, skills and job prep.",
+        "About 18,000 courses via DigiShakti / Infosys Springboard and related platforms.",
+        "Hero Pleasure petrol scooty plus registration, 5-year insurance, ISI helmet, accessories, 4 litres petrol to start.",
+        "Retrofit stabilizer kit for eligible differently abled girls."
+      ],
+      eligibility: [
+        "Tablet: enrolled in an eligible college/training programme (UG/PG, diploma, skills, medical, agriculture, central universities in UP, etc.) — institute/department decides.",
+        "Scooty: UP domicile; graduated in 2025-26; top 5% of institute merit; family income ≤ ₹12 lakh/year; notified institute.",
+        "Scooty special categories (martyr family / disability / destitute) may get up to 10% lower cut-off.",
+        "Beware fake personal-application websites for either scheme."
+      ],
+      documents: [
+        "Aadhaar / student ID",
+        "Enrolment and academic details",
+        "For scooty: domicile, income proof, graduation/merit documents",
+        "Special-category certificates if applicable",
+        "Any other papers the institute or district asks for"
+      ],
+      steps: [
+        "Tablet: enrol → ask nodal officer → institute uploads to DigiShakti → verification → distribution.",
+        "Scooty: no personal form → university merit list → portal → verification → district oversight → event distribution.",
+        "2025-26 graduates: check college/university website and notice board for beneficiary lists.",
+        "Portals: digishaktiup.in · uphed.gov.in · detail page /yojana/up-free-scooty/"
+      ],
+      officialName: "Swami Vivekananda Yuva Sashaktikaran (tablet) and Rani Laxmibai Scooty Yojana",
+      overview: [
+        { label: "Tablet", value: "Free tablets via DigiShakti; 25 lakh more in 2026-27." },
+        { label: "Scooty", value: "Top 5% graduate girls 2025-26; phase-1 25,561; ₹400 crore." },
+        { label: "Apply", value: "No usual personal online form — institute/merit selection." }
+      ],
+      sections: [
+        {
+          heading: "Two schemes at a glance",
+          paragraphs: [
+            "UP is pushing free tablets for eligible students and free scooties for meritorious graduate girls under Rani Laxmibai Scooty Yojana.",
+            "Tablet drive: 25 lakh more devices targeted for 2026-27. Scooty phase 1: 25,561 selected."
+          ]
+        },
+        {
+          heading: "How selection works",
+          items: [
+            "Tablet: DigiShakti upload by the institute — ask the college nodal officer.",
+            "Scooty: merit list based — no separate personal form; check university notices.",
+            "More on scooty: /yojana/up-free-scooty/"
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on UP government tablet-distribution notices, the 19 Aug 2026 scooty order, and 13 Dec 2026 distribution figures. Rules can change. Do not pay fake sites. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "Do I apply online for a tablet?",
+          a: "Usually no. The institute enrols and uploads data to DigiShakti; ask your nodal officer."
+        },
+        {
+          q: "Who gets a scooty?",
+          a: "UP domicile girls who finished graduation in 2025-26 in the top 5% of merit, with family income up to ₹12 lakh/year — special categories may get cut-off relief."
+        },
+        {
+          q: "Is there a scooty application form?",
+          a: "No separate personal online form. Selection is from merit lists. Ignore fake paid portals."
+        }
+      ],
+      cautions: [
+        "Neither scheme uses a typical personal application portal — avoid fake fee sites.",
+        "Eligibility depends on institute, department and official lists.",
+        "Numbers and guidelines can update.",
+        "Scooties are non-transferable; confirm final rules on uphed.gov.in / college notices."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

@@ -7,6 +7,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/up-tablet-scooty-yojana-2026/",
+        "title": "टैबलेट + स्कूटी 2026",
+        "note": "25 लाख अतिरिक्त टैबलेट; मेधावी छात्राओं को स्कूटी — टॉप 5%, बिना अलग फॉर्म।",
+        "title_en": "Tablet + Scooty 2026",
+        "note_en": "25 lakh more tablets; scooty for top 5% graduate girls — no separate form.",
+        "title_mr": "टॅब्लेट + स्कूटी २०२६",
+        "note_mr": "२५ लाख अतिरिक्त टॅब्लेट; टॉप ५% स्नातक विद्यार्थिनींना स्कूटी — वेगळा फॉर्म नाही.",
+    },
+    {
         "href": "/yojana/up-mukhyamantri-jan-arogya-abhiyan/",
         "title": "जन आरोग्य: ₹5 लाख",
         "note": "आयुष्मान सूची से छूटे पात्र परिवार — सालाना ₹5 लाख तक कैशलेस इलाज।",
