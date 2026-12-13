@@ -62,12 +62,12 @@ ROWS = [
     },
     {
         "href": "/yojana/cm-kamal-yojana-yogi-up-women-10000/",
-        "title": "CM कमल योजना: ₹10,000",
-        "note": "यूपी की ~3 करोड़ महिलाओं को पहली किस्त — पात्रता, आवेदन तिथियाँ और ₹10 लाख लोन।",
-        "title_en": "CM Kamal Yojana: ₹10,000",
-        "note_en": "~3 crore UP women — first instalment, eligibility, apply dates and ₹10 lakh loan.",
-        "title_mr": "CM कमल योजना: ₹10,000",
-        "note_mr": "UP च्या ~३ कोटी महिलांना पहिली हप्ता — पात्रता, अर्ज तारखा आणि ₹10 लाख कर्ज.",
+        "title": "CM कमल: ₹20,000 + लोन",
+        "note": "दो किस्तों में ₹20,000; पहली ₹10,000 (~3 करोड़); आवेदन 14–15 व 21–22 दिसंबर।",
+        "title_en": "CM Kamal: ₹20,000 + loan",
+        "note_en": "₹20,000 in two instalments; first ₹10,000 (~3 crore); apply 14–15 & 21–22 Dec.",
+        "title_mr": "CM कमल: ₹20,000 + कर्ज",
+        "note_mr": "दोन हप्त्यांत ₹20,000; पहिली ₹10,000 (~३ कोटी); अर्ज १४–१५ व २१–२२ डिसेंबर.",
     },
     {
         "href": "/yojana/supreme-court-ews-reservation-10-percent-general-category/",
