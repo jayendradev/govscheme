@@ -82,26 +82,10 @@ a:hover {
 
 .yb-brand {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.75rem;
   flex: 1;
   min-width: 0;
-}
-
-.yb-brand-logo {
-  display: flex;
-  align-items: center;
-  flex: 0 0 auto;
-  line-height: 0;
-  text-decoration: none;
-  border-radius: 8px;
-}
-
-.yb-brand-logo img {
-  display: block;
-  height: 56px;
-  width: auto;
-  max-width: min(220px, 42vw);
 }
 
 .yb-brand-copy {
@@ -162,8 +146,7 @@ a:hover {
   color: #14210f;
 }
 
-.yb-brand small,
-.yb-brand-tagline {
+.yb-brand small {
   display: block;
   color: var(--yb-muted);
   font-size: 0.92rem;
@@ -988,11 +971,6 @@ a:hover {
     gap: 0.35rem;
   }
 
-  .yb-brand-logo img {
-    height: 42px;
-    max-width: min(168px, 48vw);
-  }
-
   .yb-mark {
     width: 34px;
     height: 34px;
@@ -1002,7 +980,7 @@ a:hover {
   }
 
   .yb-title-block {
-    display: none;
+    flex: 1 1 auto;
   }
 
   .yb-brand-name {
@@ -1011,9 +989,10 @@ a:hover {
     line-height: 1.2;
   }
 
-  .yb-brand small,
-  .yb-brand-tagline {
-    display: none;
+  .yb-brand small {
+    display: block;
+    font-size: 0.64rem;
+    line-height: 1.25;
   }
 
   .yb-lang summary {
