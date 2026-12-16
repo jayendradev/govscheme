@@ -49,16 +49,23 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
       </div>
       <div className="yb-shell yb-header-row">
         <div className="yb-brand">
-          <Link href={homeHref} className="yb-mark" aria-label={brand} onClick={onHomeClick}>
-            GS
+          <Link href={homeHref} className="yb-brand-logo" aria-label={brand} onClick={onHomeClick}>
+            <picture>
+              <source srcSet="/brand/alertbrief-logo.webp" type="image/webp" />
+              <img
+                src="/brand/alertbrief-logo.png"
+                alt={brand}
+                width={234}
+                height={112}
+                decoding="async"
+                fetchPriority="high"
+              />
+            </picture>
           </Link>
           <div className="yb-brand-copy">
             <div className="yb-name-line">
               <div className="yb-title-block">
-                <Link href={homeHref} className="yb-brand-name" onClick={onHomeClick}>
-                  {brand}
-                </Link>
-                <small>{t.tagline}</small>
+                <small className="yb-brand-tagline">{t.tagline}</small>
               </div>
               <nav className="yb-nav" aria-label={t.mainNav}>
                 {NAV.map((item, index) => {
