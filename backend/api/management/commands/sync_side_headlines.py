@@ -7,6 +7,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/up-free-tablet-yojana-2026/",
+        "title": "फ्री टैबलेट 2026",
+        "note": "स्वामी विवेकानंद योजना — DigiShakti e-KYC; अलग फॉर्म नहीं, कॉलेज से डेटा।",
+        "title_en": "Free Tablet 2026",
+        "note_en": "Swami Vivekananda scheme — DigiShakti e-KYC; no separate form, via college.",
+        "title_mr": "मोफत टॅब्लेट २०२६",
+        "note_mr": "विवेकानंद योजना — DigiShakti e-KYC; वेगळा फॉर्म नाही, महाविद्यालयाद्वारे.",
+    },
+    {
         "href": "/yojana/up-tablet-scooty-yojana-2026/",
         "title": "टैबलेट + स्कूटी 2026",
         "note": "25 लाख अतिरिक्त टैबलेट; मेधावी छात्राओं को स्कूटी — टॉप 5%, बिना अलग फॉर्म।",

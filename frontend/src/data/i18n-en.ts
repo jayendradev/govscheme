@@ -3193,6 +3193,96 @@ const en: LocalePack = {
       ]
     },
 
+    "up-free-tablet-yojana-2026": {
+      title:
+        "UP Free Tablet Yojana 2026: Yogi government giving free tablets to UP students — eligibility, documents and how to get the benefit",
+      ministry: "Government of Uttar Pradesh · DigiShakti / UPDESCO",
+      categoryLabel: "Education",
+      pill: "State scheme",
+      summary:
+        "UP Free Tablet Yojana 2026 under Swami Vivekananda Yuva Sashaktikaran Yojana — free tablets for eligible students (UG/PG, diploma, polytechnic, ITI, nursing-paramedical, skill training). Usually no separate personal form — college uploads to DigiShakti; Aadhaar e-KYC. From 2025, further distribution is mainly tablets; 2026-27 budget ~₹2,374.60 crore and a 25-lakh new-tablet phase reported.",
+      benefits: [
+        "Free tablet for eligible students.",
+        "Use for online study, digital notes, exam prep and skills.",
+        "After 2025 cabinet decision, further beneficiaries mainly get tablets (not smartphones).",
+        "Implemented via DigiShakti; nodal: UPDESCO."
+      ],
+      eligibility: [
+        "Eligible students in notified UP teaching/training programmes.",
+        "May include UG, PG, diploma/polytechnic, ITI, nursing-paramedical, skill trainees — per department/institute rules.",
+        "Name on institute beneficiary list + portal data + verification required.",
+        "Enrolment alone or viral “85% marks” claims are not a guarantee — confirm with college/guidelines."
+      ],
+      documents: [
+        "Aadhaar",
+        "College/university ID",
+        "Enrolment number",
+        "Admission/registration details",
+        "Current course information",
+        "Aadhaar-linked mobile",
+        "Residence details if asked",
+        "Photo / previous marksheet if required"
+      ],
+      steps: [
+        "Ask college if it is covered and if data is uploaded.",
+        "Correct name, DOB, enrolment and course in college records.",
+        "Check Student Details on https://digishakti.up.gov.in/ if available.",
+        "Complete Aadhaar e-KYC / Meri Pahchan when required.",
+        "Follow up with the nodal officer; collect distribution info from the institute only."
+      ],
+      officialName: "Swami Vivekananda Yuva Sashaktikaran Yojana (free tablet)",
+      overview: [
+        { label: "Scheme", value: "Free tablets under Vivekananda Yuva Sashaktikaran." },
+        { label: "Portal", value: "https://digishakti.up.gov.in/ (UPDESCO)." },
+        { label: "Apply", value: "Usually via institute upload + e-KYC — no separate personal form." },
+        { label: "Related", value: "/yojana/up-tablet-scooty-yojana-2026/" }
+      ],
+      sections: [
+        {
+          heading: "What is the scheme?",
+          paragraphs: [
+            "UP’s Swami Vivekananda Yuva Sashaktikaran Yojana provides free tablets so eligible students can access digital learning, skills and exam prep.",
+            "From 2025, further distribution is reported as tablet-only. Implementation is through DigiShakti."
+          ]
+        },
+        {
+          heading: "How to get it",
+          items: [
+            "College prepares and uploads beneficiary data",
+            "Complete Aadhaar e-KYC on DigiShakti when asked",
+            "Collect the tablet only through the institute / notified centre",
+            "Ignore fake paid application links"
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on DigiShakti / UP government information and media reports on the 2025 tablet-only decision, 2026-27 budget and 25-lakh tablet phase. Figures can change — verify with official orders. AlertBrief.in is independent."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "Do I fill a personal online form?",
+          a: "Usually no. The institute uploads data; you may check DigiShakti and complete e-KYC."
+        },
+        {
+          q: "Is 85% marks mandatory?",
+          a: "Do not treat a viral 85% cut-off as universal. Eligibility follows department/institute rules."
+        },
+        {
+          q: "Official website?",
+          a: "https://digishakti.up.gov.in/"
+        }
+      ],
+      cautions: [
+        "No OTP/fee to agents or fake portals.",
+        "Admission alone does not guarantee a tablet.",
+        "Budget and 25-lakh figures are from reports — distribution is phased.",
+        "Confirm final rules on digishakti.up.gov.in and with your institute."
+      ]
+    },
+
     "pmay-gramin": {
       title: "Pradhan Mantri Awas Yojana — Gramin (PMAY-G)",
       ministry: "Ministry of Rural Development",

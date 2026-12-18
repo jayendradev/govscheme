@@ -55,6 +55,7 @@ const schemes: Record<string, string> = {
   "up-school-dbt-1200": "/covers/scheme-up-school-dbt-1200.jpg",
   "up-mukhyamantri-jan-arogya-abhiyan": "/covers/scheme-up-mukhyamantri-jan-arogya-abhiyan.jpg",
   "up-tablet-scooty-yojana-2026": "/covers/scheme-up-tablet-scooty-yojana-2026.jpg",
+  "up-free-tablet-yojana-2026": "/covers/scheme-up-free-tablet-yojana-2026.jpg",
   "pmay-gramin": "/covers/scheme-pmay-gramin.jpg",
   "pmay-urban": "/covers/scheme-pmay-urban.jpg",
   ujjwala: "/covers/scheme-ujjwala.jpg",
