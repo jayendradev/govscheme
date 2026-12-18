@@ -57,14 +57,22 @@ export default function SchemeVideos({
     <section className="yb-videos" aria-labelledby="scheme-videos-heading">
       <h2 id="scheme-videos-heading">{heading}</h2>
       {longs.length > 0 && (
-        <div className="yb-video-grid">
+        <div className={longs.length === 1 ? "yb-video-grid yb-video-grid-one" : "yb-video-grid"}>
           {longs.map((video) => (
             <VideoCard key={`${video.id}-${video.title}`} video={video} />
           ))}
         </div>
       )}
       {shorts.length > 0 && (
-        <div className="yb-video-grid yb-video-grid-shorts">
+        <div
+          className={
+            shorts.length === 1
+              ? "yb-video-grid yb-video-grid-shorts yb-video-grid-one"
+              : shorts.length === 2
+                ? "yb-video-grid yb-video-grid-shorts yb-video-grid-two"
+                : "yb-video-grid yb-video-grid-shorts"
+          }
+        >
           {shorts.map((video) => (
             <VideoCard key={`${video.id}-${video.title}`} video={video} />
           ))}

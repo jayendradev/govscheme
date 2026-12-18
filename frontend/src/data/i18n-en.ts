@@ -3222,6 +3222,28 @@ const en: LocalePack = {
         "Eligibility depends on institute, department and official lists.",
         "Numbers and guidelines can update.",
         "Scooties are non-transferable; confirm final rules on uphed.gov.in / college notices."
+      ],
+      videos: [
+        {
+          title: "UP Free Tablet Yojana 2026 — who gets a free tablet, eligibility and documents",
+          url: "https://youtu.be/TAszDJySvow",
+          kind: "video"
+        },
+        {
+          title: "Rani Lakshmi Bai Scooty Yojana 2026 — who gets a free scooty, eligibility and merit list",
+          url: "https://youtu.be/W6-oLYwCGGE",
+          kind: "video"
+        },
+        {
+          title: "UP Free Tablet Yojana 2026 — short",
+          url: "https://youtube.com/shorts/rxBgxoPSorc",
+          kind: "short"
+        },
+        {
+          title: "Rani Lakshmi Bai Scooty Yojana 2026 — short",
+          url: "https://youtube.com/shorts/yWSu7W7RZHM",
+          kind: "short"
+        }
       ]
     },
 
@@ -3312,6 +3334,18 @@ const en: LocalePack = {
         "Admission alone does not guarantee a tablet.",
         "Budget and 25-lakh figures are from reports — distribution is phased.",
         "Confirm final rules on digishakti.up.gov.in and with your institute."
+      ],
+      videos: [
+        {
+          title: "UP Free Tablet Yojana 2026 — who gets a free tablet, eligibility and documents",
+          url: "https://youtu.be/TAszDJySvow",
+          kind: "video"
+        },
+        {
+          title: "UP Free Tablet Yojana 2026 — short",
+          url: "https://youtube.com/shorts/rxBgxoPSorc",
+          kind: "short"
+        }
       ]
     },
 

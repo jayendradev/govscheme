@@ -3239,6 +3239,28 @@ const mr: LocalePack = {
         "पात्रता संस्था, विभाग व अधिकृत यादीवर अवलंबून.",
         "आकडे व मार्गदर्शक अद्ययावत होऊ शकतात.",
         "स्कूटी अहस्तांतरणीय; अंतिम नियम uphed.gov.in / महाविद्यालय नोटीसवर पडताळा."
+      ],
+      videos: [
+        {
+          title: "UP Free Tablet Yojana 2026 | मोफत टॅब्लेट कोणाला? पात्रता, कागदपत्रे आणि पूर्ण माहिती",
+          url: "https://youtu.be/TAszDJySvow",
+          kind: "video"
+        },
+        {
+          title: "राणी लक्ष्मीबाई स्कूटी योजना 2026 | कोणाला मिळेल फ्री स्कूटी? पात्रता, मेरिट यादी आणि पूर्ण माहिती",
+          url: "https://youtu.be/W6-oLYwCGGE",
+          kind: "video"
+        },
+        {
+          title: "UP Free Tablet Yojana 2026 — शॉर्ट",
+          url: "https://youtube.com/shorts/rxBgxoPSorc",
+          kind: "short"
+        },
+        {
+          title: "राणी लक्ष्मीबाई स्कूटी योजना 2026 — शॉर्ट",
+          url: "https://youtube.com/shorts/yWSu7W7RZHM",
+          kind: "short"
+        }
       ]
     },
 
@@ -3329,6 +3351,18 @@ const mr: LocalePack = {
         "फक्त प्रवेशाने टॅब्लेट हमी नाही.",
         "अंदाजपत्रक/२५ लाख आकडे अहवालाधारित — वितरण टप्प्याटप्प्याने.",
         "अंतिम नियम digishakti.up.gov.in व महाविद्यालयाकडून पडताळा."
+      ],
+      videos: [
+        {
+          title: "UP Free Tablet Yojana 2026 | मोफत टॅब्लेट कोणाला? पात्रता, कागदपत्रे आणि पूर्ण माहिती",
+          url: "https://youtu.be/TAszDJySvow",
+          kind: "video"
+        },
+        {
+          title: "UP Free Tablet Yojana 2026 — शॉर्ट",
+          url: "https://youtube.com/shorts/rxBgxoPSorc",
+          kind: "short"
+        }
       ]
     },
 

@@ -797,6 +797,15 @@ a:hover {
   gap: 1rem;
 }
 
+.yb-video-grid-one {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.yb-video-grid-two,
+.yb-video-grid-shorts.yb-video-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .yb-video-grid-shorts {
   margin-top: 1rem;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -917,7 +926,8 @@ a:hover {
   }
 
   .yb-video-grid,
-  .yb-video-grid-shorts {
+  .yb-video-grid-shorts,
+  .yb-video-grid-shorts.yb-video-grid-two {
     grid-template-columns: minmax(0, 1fr);
   }
 
