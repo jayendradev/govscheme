@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import BackButton from "@/components/BackButton";
 import SchemeCard from "@/components/SchemeCard";
+import SchemeVideos from "@/components/SchemeVideos";
 import SubsidyEstimate from "@/components/SubsidyEstimate";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import { findScheme, loadBaseCatalog, loadCatalog, relatedSchemes } from "@/lib/catalog";
@@ -142,6 +143,9 @@ export default async function SchemePage({ params }: Props) {
             <h2>{t.overview}</h2>
             <FactList rows={scheme.overview} />
           </>
+        )}
+        {scheme.videos && scheme.videos.length > 0 && (
+          <SchemeVideos videos={scheme.videos} heading={t.videos} />
         )}
         {scheme.estimate && scheme.estimate.length > 0 && (
           <SubsidyEstimate

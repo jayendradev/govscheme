@@ -1,13 +1,14 @@
 import localCatalog from "@/data/catalog.json";
 import enPack from "@/data/i18n-en";
 import mrPack from "@/data/i18n-mr";
-import type { ArticleText, Faq, Fact, GuideSection, LocalePack, SubsidyBand } from "@/lib/i18n-pack";
+import type { ArticleText, Faq, Fact, GuideSection, LocalePack, SchemeVideoText, SubsidyBand } from "@/lib/i18n-pack";
 import type { Locale } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import type { SeoBundle } from "@/lib/seo";
 import { SEARCH_QUERY_MAX, clipSearchQuery } from "@/lib/search-query";
 
 export { SEARCH_QUERY_MAX, clipSearchQuery } from "@/lib/search-query";
+export type SchemeVideo = SchemeVideoText;
 
 export type Level = "central" | "state";
 
@@ -38,6 +39,7 @@ export type Scheme = {
   faqs?: Faq[];
   cautions?: string[];
   estimate?: SubsidyBand[];
+  videos?: SchemeVideoText[];
 };
 
 export type Exam = {
@@ -122,6 +124,7 @@ function applyLocale(catalog: Catalog, locale: Exclude<Locale, "hi">): Catalog {
         faqs: text?.faqs?.length ? text.faqs : item.faqs,
         cautions: text?.cautions?.length ? text.cautions : item.cautions,
         estimate: text?.estimate?.length ? text.estimate : item.estimate,
+        videos: text?.videos?.length ? text.videos : item.videos,
       }, keywords);
       return translated;
     }),

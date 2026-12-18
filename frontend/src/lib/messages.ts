@@ -85,6 +85,7 @@ export type Copy = {
   documents: string;
   howToApply: string;
   overview: string;
+  videos: string;
   caution: string;
   faq: string;
   readGuide: string;
@@ -430,6 +431,7 @@ const hi: Copy = {
   documents: "दस्तावेज़",
   howToApply: "आवेदन कैसे करें",
   overview: "एक नज़र में",
+  videos: "वीडियो",
   caution: "आवेदन से पहले",
   faq: "अक्सर पूछे जाने वाले सवाल",
   readGuide: "पूरी जानकारी पढ़ें",
@@ -1045,6 +1047,7 @@ const en: Copy = {
   documents: "Documents",
   howToApply: "How to apply",
   overview: "At a glance",
+  videos: "Videos",
   caution: "Before you apply",
   faq: "Questions readers ask",
   readGuide: "Read the full guide",
@@ -1657,6 +1660,7 @@ const mr: Copy = {
   documents: "कागदपत्रे",
   howToApply: "अर्ज कसा करावा",
   overview: "एका नजरेत",
+  videos: "व्हिडिओ",
   caution: "अर्ज करण्यापूर्वी",
   faq: "वारंवार विचारले जाणारे प्रश्न",
   readGuide: "संपूर्ण माहिती वाचा",

@@ -2714,6 +2714,38 @@ const mr: LocalePack = {
         "१ जानेवारी २०२७ वय/पात्रतेसाठी; पहिल्या हप्त्याचे लक्ष्य २५ डिसेंबर २०२६ पूर्वी.",
         "कर्ज अनुदान नाही; बँक प्रक्रिया लागू.",
         "फक्त अधिकृत केंद्रातून अर्ज करा. एजंटला पैसे देऊ नका."
+      ],
+      videos: [
+        {
+          title: "CM कमल योजना पूर्ण माहिती — ₹20,000 अनुदान आणि कर्ज",
+          url: "https://youtu.be/T_FZm_ZUCBg",
+          kind: "video"
+        },
+        {
+          title: "CM कमल योजना शॉर्ट — महिलांना ₹10,000",
+          url: "https://youtube.com/shorts/DDD7DGfrbAM",
+          kind: "short"
+        },
+        {
+          title: "CM कमल फॉर्म ऑनलाइन कसा भरायचा — स्टेप बाय स्टेप",
+          url: "https://youtu.be/Dpfz0Bb-o90",
+          kind: "video"
+        },
+        {
+          title: "कमल फॉर्म कसा भरायचा — शॉर्ट गाइड",
+          url: "https://youtube.com/shorts/moPzMdmdvgc",
+          kind: "short"
+        },
+        {
+          title: "CM-KAMAL योजनेचा फॉर्म भरत नाही? आधार OTP, Voter ID आणि 504/503 Error चे निराकरण",
+          url: "https://youtu.be/XcfvX-H4E6A",
+          kind: "video"
+        },
+        {
+          title: "फॉर्म भरत नाही? आधार OTP, Voter ID आणि 504/503 Error — शॉर्ट",
+          url: "https://youtube.com/shorts/H07x-kCHQto",
+          kind: "short"
+        }
       ]
     },
     "up-mukhyamantri-yuva-swarojgar-yojana": {
@@ -7134,6 +7166,18 @@ const mr: LocalePack = {
         "50,000 स्कूटी ही अंतिम लाभार्थी संख्या मानू नका.",
         "अनोळखी लिंकवर फॉर्म/शुल्क/OTP/आधार देऊ नका. नोडल अधिकारी आणि अधिकृत विभागावर विश्वास ठेवा.",
         "संभाव्य वितरण तारीख आणि खरे मिळणे वेगळे असू शकते — संस्था/जिल्ह्यात पुष्टी करा."
+      ],
+      videos: [
+        {
+          title: "राणी लक्ष्मीबाई स्कूटी योजना 2026 | कोणाला मिळेल फ्री स्कूटी? पात्रता, मेरिट यादी आणि पूर्ण माहिती",
+          url: "https://youtu.be/W6-oLYwCGGE",
+          kind: "video"
+        },
+        {
+          title: "राणी लक्ष्मीबाई स्कूटी योजना 2026 — शॉर्ट",
+          url: "https://youtube.com/shorts/yWSu7W7RZHM",
+          kind: "short"
+        }
       ]
     },
 

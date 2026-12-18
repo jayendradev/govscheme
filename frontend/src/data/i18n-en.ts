@@ -2679,6 +2679,38 @@ const en: LocalePack = {
         "Total grant is ₹20,000; ₹10,000 is only the first instalment — don’t rely only on viral posts.",
         "1 January 2027 is for age/eligibility; first credit target is before 25 December 2026.",
         "Apply free only at authorised centres; never share OTP or pay agents/fake sites."
+      ],
+      videos: [
+        {
+          title: "CM Kamal Yojana explained — ₹20,000 grant and loan",
+          url: "https://youtu.be/T_FZm_ZUCBg",
+          kind: "video"
+        },
+        {
+          title: "CM Kamal Yojana short — ₹10,000 for women",
+          url: "https://youtube.com/shorts/DDD7DGfrbAM",
+          kind: "short"
+        },
+        {
+          title: "How to fill the CM Kamal form online — step by step",
+          url: "https://youtu.be/Dpfz0Bb-o90",
+          kind: "video"
+        },
+        {
+          title: "How to fill the Kamal form — short guide",
+          url: "https://youtube.com/shorts/moPzMdmdvgc",
+          kind: "short"
+        },
+        {
+          title: "CM-KAMAL form not submitting? Aadhaar OTP, Voter ID and 504/503 error fixes",
+          url: "https://youtu.be/XcfvX-H4E6A",
+          kind: "video"
+        },
+        {
+          title: "Form not submitting? Aadhaar OTP, Voter ID and 504/503 — short",
+          url: "https://youtube.com/shorts/H07x-kCHQto",
+          kind: "short"
+        }
       ]
     },
     "up-mukhyamantri-yuva-swarojgar-yojana": {
@@ -7134,6 +7166,18 @@ const en: LocalePack = {
         "Do not treat 50,000 scooties as the final beneficiary count.",
         "Do not submit forms, fees, OTP or Aadhaar on unknown links. Trust nodal officers and official departments.",
         "A possible distribution date is not the same as receiving a scooty — confirm with your institution or district."
+      ],
+      videos: [
+        {
+          title: "Rani Lakshmi Bai Scooty Yojana 2026 — who gets a free scooty, eligibility and merit list",
+          url: "https://youtu.be/W6-oLYwCGGE",
+          kind: "video"
+        },
+        {
+          title: "Rani Lakshmi Bai Scooty Yojana 2026 — short",
+          url: "https://youtube.com/shorts/yWSu7W7RZHM",
+          kind: "short"
+        }
       ]
     },
 

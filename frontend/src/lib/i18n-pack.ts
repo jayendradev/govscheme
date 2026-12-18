@@ -11,6 +11,8 @@ export type Faq = { q: string; a: string };
 
 export type SubsidyBand = { id: string; label: string; rate: number; cap: number };
 
+export type SchemeVideoText = { title: string; url: string; kind?: "video" | "short" };
+
 export type ArticleText = {
   title: string;
   summary: string;
@@ -30,6 +32,7 @@ export type ArticleText = {
   faqs?: Faq[];
   cautions?: string[];
   estimate?: SubsidyBand[];
+  videos?: SchemeVideoText[];
 };
 
 export type LocalePack = {
