@@ -59,6 +59,11 @@ export type Exam = {
   featured: boolean;
   seo?: SeoBundle;
   keywords?: string;
+  overview?: Fact[];
+  sections?: GuideSection[];
+  faqs?: Faq[];
+  cautions?: string[];
+  videos?: SchemeVideoText[];
 };
 
 export type NamedSlug = { slug: string; label: string };
@@ -128,7 +133,33 @@ function applyLocale(catalog: Catalog, locale: Exclude<Locale, "hi">): Catalog {
       }, keywords);
       return translated;
     }),
-    exams: [],
+    exams: catalog.exams.map((item) => {
+      const text = pack.exams[item.slug];
+      const keywords = [
+        item.title,
+        item.summary,
+        item.body,
+        item.categoryLabel,
+        item.officialName,
+        item.education,
+        ...item.eligibility,
+        ...item.pattern,
+        guideBlob(item),
+      ].join(" ");
+      return withText(item, text, {
+        body: text?.body || item.body,
+        education: text?.education || item.education,
+        eligibility: text?.eligibility?.length ? text.eligibility : item.eligibility,
+        pattern: text?.pattern?.length ? text.pattern : item.pattern,
+        officialName: text?.officialName || item.officialName,
+        categoryLabel: text?.categoryLabel || pack.examCategories[item.category] || item.categoryLabel,
+        overview: text?.overview?.length ? text.overview : item.overview,
+        sections: text?.sections?.length ? text.sections : item.sections,
+        faqs: text?.faqs?.length ? text.faqs : item.faqs,
+        cautions: text?.cautions?.length ? text.cautions : item.cautions,
+        videos: text?.videos?.length ? text.videos : item.videos,
+      }, keywords);
+    }),
   };
 }
 
@@ -206,11 +237,23 @@ function visibleSchemes(schemes: Scheme[]): Scheme[] {
   return schemes.filter((item) => !hiddenSlugs.has(item.slug));
 }
 
+function normalizeExam(raw: Exam): Exam {
+  return {
+    ...raw,
+    body: raw.body || "",
+    education: raw.education || "",
+    eligibility: raw.eligibility || [],
+    pattern: raw.pattern || [],
+    featured: Boolean(raw.featured),
+    image: raw.image || undefined,
+  };
+}
+
 function catalogFromDisk(): Catalog {
   return {
     ...local,
     schemes: visibleSchemes(local.schemes.map((item) => normalizeScheme(item as Scheme))),
-    exams: [],
+    exams: (local.exams || []).map((item) => normalizeExam(item as Exam)),
   };
 }
 
@@ -299,6 +342,10 @@ export function schemesInCategory(catalog: Catalog, category: string): Scheme[] 
 
 export function findScheme(catalog: Catalog, slug: string): Scheme | undefined {
   return catalog.schemes.find((item) => item.slug === slug);
+}
+
+export function findExam(catalog: Catalog, slug: string): Exam | undefined {
+  return catalog.exams.find((item) => item.slug === slug);
 }
 
 export function findState(catalog: Catalog, slug: string): NamedSlug | undefined {
@@ -456,10 +503,39 @@ function scoreScheme(item: Scheme, q: string, qTokens: string[], qCompact: strin
   return score;
 }
 
-export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[] } {
+function examAsScheme(item: Exam): Scheme {
+  return {
+    slug: item.slug,
+    title: item.title,
+    level: "central",
+    stateSlug: "",
+    stateName: "",
+    ministry: item.officialName,
+    category: item.category,
+    categoryLabel: item.categoryLabel,
+    summary: item.summary,
+    benefits: item.pattern,
+    eligibility: item.eligibility,
+    documents: [],
+    steps: [],
+    officialName: item.officialName,
+    officialUrl: item.officialUrl,
+    image: item.image,
+    reviewed: item.reviewed,
+    featured: item.featured,
+    seo: item.seo,
+    keywords: item.keywords,
+    overview: item.overview,
+    sections: item.sections,
+    faqs: item.faqs,
+    cautions: item.cautions,
+  };
+}
+
+export function searchCatalog(catalog: Catalog, query: string): { schemes: Scheme[]; exams: Exam[] } {
   const clipped = clipSearchQuery(query);
   const q = foldSearch(clipped);
-  if (!q) return { schemes: catalog.schemes };
+  if (!q) return { schemes: catalog.schemes, exams: catalog.exams };
 
   const qTokens = searchTokens(q);
   const qCompact = compactSearch(q);
@@ -468,6 +544,11 @@ export function searchCatalog(catalog: Catalog, query: string): { schemes: Schem
   return {
     schemes: catalog.schemes
       .map((item) => ({ item, score: scoreScheme(item, q, qTokens, qCompact, paste) }))
+      .filter((row) => row.score > 0)
+      .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, "hi"))
+      .map((row) => row.item),
+    exams: catalog.exams
+      .map((item) => ({ item, score: scoreScheme(examAsScheme(item), q, qTokens, qCompact, paste) }))
       .filter((row) => row.score > 0)
       .sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, "hi"))
       .map((row) => row.item),

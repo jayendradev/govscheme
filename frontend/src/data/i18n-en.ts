@@ -13,7 +13,9 @@ const en: LocalePack = {
     urja: "Energy",
     vitt: "Finance",
   },
-  examCategories: {},
+  examCategories: {
+    pravesh: "Competitive exams",
+  },
   states: {
     "andhra-pradesh": "Andhra Pradesh",
     "arunachal-pradesh": "Arunachal Pradesh",
@@ -16230,7 +16232,274 @@ const en: LocalePack = {
       ]
     },
   },
-  exams: {},
+  exams: {
+    "entrance-exam-calendar-2027": {
+      "title": "Entrance Exam Calendar 2027: January to April dates for JEE, NEET, CUET and other entrance exams",
+      "summary": "Major entrance exam dates from January to April 2027. Official or proposed dates for JEE Main, NIFT, UCEED, CEED, CMAT, CUET PG and VITEEE are listed separately. As of 19 December 2026, NEET UG, CUET UG and BITSAT exam dates are not announced.",
+      "body": "An entrance exam calendar from January to April 2027 for students seeking admission after Class 12 in Engineering, Medical, university, Design, Management and other courses.",
+      "education": "Admission after Class 12 to Engineering, Medical, university, Design and Management courses",
+      "eligibility": [
+        "This calendar is for students preparing for B.Tech, MBBS, BA/BSc/BCom, B.Des, MBA and related courses after Class 12.",
+        "Some exams are also for Class 6, 9 and 11 admission, such as AISSEE and SHRESHTA NETS."
+      ],
+      "pattern": [
+        "Prefer the date given in the official notice or information bulletin.",
+        "Many dates on the NTA calendar are proposed and can change."
+      ],
+      "officialName": "National Testing Agency",
+      "categoryLabel": "Competitive exams",
+      "overview": [
+        {
+          "label": "Information as of",
+          "value": "19 December 2026"
+        },
+        {
+          "label": "For whom",
+          "value": "Engineering, Medical, university, Design, Management and other admission after Class 12"
+        },
+        {
+          "label": "Officially notified",
+          "value": "JEE Main, NIFT, SHRESHTA NETS, AISSEE, CMAT, UCEED, CEED"
+        },
+        {
+          "label": "Proposed / tentative",
+          "value": "CUET PG March dates; VITEEE 27 April–2 May"
+        },
+        {
+          "label": "Not announced yet",
+          "value": "NEET UG 2027, CUET UG 2027, BITSAT 2027 exam dates"
+        },
+        {
+          "label": "Coming up soon",
+          "value": "CMAT application till 20 December 2026; JEE Main Session 2 application 5 January–3 February 2027"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "How to read this calendar",
+          "paragraphs": [
+            "This page is a calendar that will be updated, not a one-time news item. NEET UG and CUET UG dates will be added here when they are announced.",
+            "Where the conducting body has issued an information bulletin, that date is used. Where only a calendar or institute page shows a proposed date, it is marked tentative."
+          ]
+        },
+        {
+          "heading": "January 2027",
+          "paragraphs": [
+            "JEE Main Session 1 dates follow the NTA Information Bulletin. NIFT, SHRESHTA NETS and AISSEE dates are also in the related bulletins. UCEED and CEED are conducted by IIT Bombay."
+          ],
+          "table": [
+            {
+              "label": "10 January",
+              "value": "NIFT Entrance Exam — B.Des, B.F.Tech, M.Des, MFM, MFT and related NIFT programmes"
+            },
+            {
+              "label": "10 January",
+              "value": "SHRESHTA NETS — admission to Class 9 and 11; Sunday, 2 PM to 5 PM"
+            },
+            {
+              "label": "17 January",
+              "value": "UCEED — B.Des at IITs and other participating institutes; 9 AM to 12 noon"
+            },
+            {
+              "label": "17 January",
+              "value": "CEED — M.Des and Design; 9 AM to 12 noon"
+            },
+            {
+              "label": "20–24 and 28 January",
+              "value": "JEE Main Session 1 — B.E./B.Tech, B.Arch, B.Planning; NITs, IIITs and other institutes"
+            },
+            {
+              "label": "31 January",
+              "value": "AISSEE — Sainik School Class 6 and 9; Sunday, from 2 PM"
+            }
+          ]
+        },
+        {
+          "heading": "February 2027",
+          "paragraphs": [
+            "CMAT 2027 is on 11 February 2027. The older NTA calendar listed 7 February; the Information Bulletin moved the exam to 11 February. Admit cards from 4 February 2027; result on 25 February 2027.",
+            "JEE Main Session 2 applications run from 5 January to 3 February 2027."
+          ],
+          "table": [
+            {
+              "label": "11 February",
+              "value": "CMAT 2027 — MBA / Management; computer-based test, 180 minutes"
+            },
+            {
+              "label": "5 January–3 February",
+              "value": "JEE Main Session 2 application — separate application or fee after Session 1"
+            }
+          ]
+        },
+        {
+          "heading": "March 2027",
+          "paragraphs": [
+            "CUET PG dates are on NTA’s revised calendar and remain proposed. The earlier list was 1–5, 8, 12–20 and 24–25 March. The revised list drops buffer days and adds exam days.",
+            "UCEED result and later admission steps follow IIT Bombay’s official schedule. CEED result is on 3 March 2027."
+          ],
+          "table": [
+            {
+              "label": "2–5, 8–9, 12, 15–19, 24–25, 29–31 March",
+              "value": "CUET PG — MA, MSc, MCom and other PG courses; proposed 17 days"
+            },
+            {
+              "label": "3 March",
+              "value": "CEED result — M.Des / Design"
+            },
+            {
+              "label": "6 March",
+              "value": "UCEED result — B.Des admission"
+            },
+            {
+              "label": "10 March",
+              "value": "UCEED and CEED score cards available"
+            },
+            {
+              "label": "15 March",
+              "value": "UCEED B.Des application opens — closes 12 April 2027"
+            },
+            {
+              "label": "31 March",
+              "value": "Last date for VITEEE 2027 application"
+            }
+          ]
+        },
+        {
+          "heading": "April 2027",
+          "paragraphs": [
+            "JEE Main Session 2 dates are in the Information Bulletin. VITEEE exam dates are still marked tentative on the VIT website."
+          ],
+          "table": [
+            {
+              "label": "2–7 April",
+              "value": "JEE Main Session 2 — B.Tech, NIT, IIIT and others"
+            },
+            {
+              "label": "12 April",
+              "value": "Last date for UCEED B.Des application"
+            },
+            {
+              "label": "21 April",
+              "value": "UCEED seat allocation Round 1 — later rounds in May–July"
+            },
+            {
+              "label": "27 April–2 May",
+              "value": "VITEEE 2027 — B.Tech Engineering; dates still tentative"
+            }
+          ]
+        },
+        {
+          "heading": "Medical and other major exams: is the date out?",
+          "paragraphs": [
+            "As of 19 December 2026, the information bulletin and final exam date for these exams have not been issued. Do not treat an estimated date on another website as official."
+          ],
+          "table": [
+            {
+              "label": "NEET UG 2027",
+              "value": "Exam date not announced. MBBS, BDS, BAMS, BHMS and other medical courses. Check neet.nta.nic.in."
+            },
+            {
+              "label": "CUET UG 2027",
+              "value": "Exam date not announced. BA, BSc, BCom and undergraduate courses at central universities. Check cuet.nta.nic.in."
+            },
+            {
+              "label": "BITSAT 2027",
+              "value": "Exam date not confirmed. Engineering and other first-degree admission at BITS Pilani, Goa and Hyderabad. Check admissions.bits-pilani.ac.in."
+            },
+            {
+              "label": "VITEEE 2027",
+              "value": "Applications are open. Exam tentatively 27 April to 2 May. Last date to apply: 31 March 2027."
+            }
+          ]
+        },
+        {
+          "heading": "Official websites to check",
+          "table": [
+            {
+              "label": "JEE Main",
+              "value": "https://jeemain.nta.nic.in/"
+            },
+            {
+              "label": "NEET UG",
+              "value": "https://neet.nta.nic.in/"
+            },
+            {
+              "label": "CUET UG / PG",
+              "value": "https://cuet.nta.nic.in/"
+            },
+            {
+              "label": "NIFT",
+              "value": "https://exams.nta.nic.in/niftee/"
+            },
+            {
+              "label": "UCEED",
+              "value": "https://www.uceed.iitb.ac.in/"
+            },
+            {
+              "label": "CEED",
+              "value": "https://www.ceed.iitb.ac.in/"
+            },
+            {
+              "label": "VITEEE",
+              "value": "https://viteee.vit.ac.in/"
+            },
+            {
+              "label": "BITSAT",
+              "value": "https://www.bitsadmission.com/"
+            },
+            {
+              "label": "CMAT",
+              "value": "https://cmat.nta.nic.in/"
+            },
+            {
+              "label": "AISSEE",
+              "value": "https://exams.nta.nic.in/sainik-school-society/"
+            },
+            {
+              "label": "SHRESHTA NETS",
+              "value": "https://exams.nta.nic.in/shreshta/"
+            },
+            {
+              "label": "NTA",
+              "value": "https://www.nta.ac.in/"
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the NEET UG 2027 exam date?",
+          "a": "As of 19 December 2026, the NEET UG 2027 information bulletin and exam date have not been announced. Check neet.nta.nic.in."
+        },
+        {
+          "q": "Has the CUET UG 2027 date been announced?",
+          "a": "No. The CUET UG 2027 exam date is not announced yet. The notice will appear on cuet.nta.nic.in."
+        },
+        {
+          "q": "Is CMAT 2027 on 7 February or 11 February?",
+          "a": "On 11 February 2027. The NTA Information Bulletin lists 11 February. Older calendars may still show 7 February."
+        },
+        {
+          "q": "What are the JEE Main 2027 dates for both sessions?",
+          "a": "Session 1: 20, 21, 22, 23, 24 and 28 January 2027. Session 2: 2 to 7 April 2027. Session 2 applications run from 5 January to 3 February 2027."
+        },
+        {
+          "q": "Are the VITEEE 2027 dates final?",
+          "a": "The VIT website lists the exam tentatively from 27 April to 2 May 2027. The last date to apply is 31 March 2027."
+        },
+        {
+          "q": "Are the dates on this page final?",
+          "a": "No. A conducting body can change a date. Recheck the official website before applying, downloading an admit card, or sitting the exam."
+        }
+      ],
+      "cautions": [
+        "This article is not an official notification. Apply only on the conducting body’s website.",
+        "Dates on the NTA calendar can be proposed. Prefer the information bulletin and public notices.",
+        "NEET UG, CUET UG and BITSAT exam dates were not announced as of 19 December 2026. Do not rely on estimated dates.",
+        "Regular CMAT 2027 applications close on 20 December 2026; late fee applications close on 25 December 2026. Check the official portal for the final time."
+      ]
+    },
+  },
 };
 
 export default en;

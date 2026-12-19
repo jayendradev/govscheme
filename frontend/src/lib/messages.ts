@@ -6,7 +6,14 @@ export type Copy = {
   metaTitle: string;
   metaDescription: string;
   ogLocale: string;
-  nav: [string, string, string];
+  nav: [string, string, string, string];
+  examsKicker: string;
+  examsTitle: string;
+  examsLead: (count: number) => string;
+  examsDescription: string;
+  examFallback: string;
+  examNote: string;
+  examCardPlace: string;
   mainNav: string;
   search: string;
   searchPlaceholder: string;
@@ -153,10 +160,18 @@ const hi: Copy = {
   metaDescription:
     "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।",
   ogLocale: "hi_IN",
-  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ"],
+  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "परीक्षाएँ"],
+  examsKicker: "प्रतियोगी परीक्षाएँ",
+  examsTitle: "प्रतियोगी परीक्षाएँ",
+  examsLead: (count) =>
+    `${count} लेख। प्रवेश परीक्षाओं की तारीख, कोर्स और आधिकारिक वेबसाइट संक्षेप में है। अंतिम सूचना परीक्षा संस्था की वेबसाइट पर पढ़ें।`,
+  examsDescription: "JEE, NEET, CUET और अन्य प्रवेश परीक्षाओं का कैलेंडर, तारीखें और आधिकारिक लिंक।",
+  examFallback: "परीक्षा",
+  examNote: "ध्यान दें",
+  examCardPlace: "कैलेंडर",
   mainNav: "मुख्य",
   search: "खोज",
-  searchPlaceholder: "योजना का नाम",
+  searchPlaceholder: "योजना या परीक्षा",
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME} इंस्टॉल हो गया`,
@@ -460,9 +475,9 @@ const hi: Copy = {
   searchTitle: "खोज",
   searchDescription: `${SITE_NAME} पर योजना खोजें।`,
   searchWord: "खोज शब्द",
-  searchPlaceholderPage: "जैसे किसान, लाड़ली बहना",
-  searchPrompt: "योजना का नाम, राज्य या मंत्रालय लिखें।",
-  searchCount: (query, schemes) => `“${query}” के लिए ${schemes} योजनाएँ।`,
+  searchPlaceholderPage: "जैसे किसान, JEE, लाड़ली बहना",
+  searchPrompt: "योजना, परीक्षा, राज्य या मंत्रालय लिखें।",
+  searchCount: (query, schemes) => `“${query}” के लिए ${schemes} परिणाम।`,
   searchEmpty: "कोई परिणाम नहीं मिला। दूसरे शब्द आज़माएँ, या आधिकारिक पोर्टल देखें।",
   aboutTitle: "हमारे बारे में",
   aboutSeoTitle: "हमारे बारे में (About Us) | AlertBrief",
@@ -769,10 +784,18 @@ const en: Copy = {
   metaDescription:
     "Get central and state government schemes, new announcements, official orders and important news in plain language. See eligibility, benefits, documents and how to apply.",
   ogLocale: "en_IN",
-  nav: ["Home", "Central", "States"],
+  nav: ["Home", "Central", "States", "Exams"],
+  examsKicker: "Competitive exams",
+  examsTitle: "Competitive exams",
+  examsLead: (count) =>
+    `${count} articles. Exam dates, courses and official websites are summarised. Read the final notice on the conducting body’s site.`,
+  examsDescription: "Calendar, dates and official links for JEE, NEET, CUET and other entrance exams.",
+  examFallback: "Exam",
+  examNote: "Please note",
+  examCardPlace: "Calendar",
   mainNav: "Main",
   search: "Search",
-  searchPlaceholder: "Scheme name",
+  searchPlaceholder: "Scheme or exam",
   menu: "Menu",
   language: "Language",
   installed: `${SITE_NAME_EN} installed`,
@@ -1076,9 +1099,9 @@ const en: Copy = {
   searchTitle: "Search",
   searchDescription: `Search schemes on ${SITE_NAME_EN}.`,
   searchWord: "Search words",
-  searchPlaceholderPage: "Try farmer, Ladli Behna",
-  searchPrompt: "Type a scheme name, state or ministry.",
-  searchCount: (query, schemes) => `${schemes} schemes for “${query}”.`,
+  searchPlaceholderPage: "Try farmer, JEE, Ladli Behna",
+  searchPrompt: "Type a scheme, exam, state or ministry.",
+  searchCount: (query, schemes) => `${schemes} results for “${query}”.`,
   searchEmpty: "Nothing matched. Try other words, or check the official portal.",
   aboutTitle: "About",
   aboutSeoTitle: "About Us | AlertBrief",
@@ -1382,10 +1405,18 @@ const mr: Copy = {
   metaDescription:
     "केंद्र आणि राज्य सरकारच्या योजना, नवीन घोषणा, शासकीय आदेश आणि महत्त्वाच्या बातम्या सोपी भाषेत मिळवा. पात्रता, लाभ, कागदपत्रे आणि अर्ज प्रक्रिया जाणून घ्या.",
   ogLocale: "mr_IN",
-  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना"],
+  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "परीक्षा"],
+  examsKicker: "स्पर्धा परीक्षा",
+  examsTitle: "स्पर्धा परीक्षा",
+  examsLead: (count) =>
+    `${count} लेख. प्रवेश परीक्षांच्या तारखा, अभ्यासक्रम आणि अधिकृत वेबसाइट संक्षेपात आहे. अंतिम सूचना परीक्षा संस्थेच्या वेबसाइटवर वाचा.`,
+  examsDescription: "JEE, NEET, CUET आणि इतर प्रवेश परीक्षांचे कॅलेंडर, तारखा आणि अधिकृत दुवे.",
+  examFallback: "परीक्षा",
+  examNote: "लक्ष द्या",
+  examCardPlace: "कॅलेंडर",
   mainNav: "मुख्य",
   search: "शोधा",
-  searchPlaceholder: "योजनेचे नाव",
+  searchPlaceholder: "योजना किंवा परीक्षा",
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME_MR} इंस्टॉल झाले`,
@@ -1689,9 +1720,9 @@ const mr: Copy = {
   searchTitle: "शोध",
   searchDescription: `${SITE_NAME_MR} वर योजना शोधा.`,
   searchWord: "शोध शब्द",
-  searchPlaceholderPage: "जसे शेतकरी, लाडली बहना",
-  searchPrompt: "योजनेचे नाव, राज्य किंवा मंत्रालय लिहा.",
-  searchCount: (query, schemes) => `“${query}” साठी ${schemes} योजना.`,
+  searchPlaceholderPage: "जसे शेतकरी, JEE, लाडली बहना",
+  searchPrompt: "योजना, परीक्षा, राज्य किंवा मंत्रालय लिहा.",
+  searchCount: (query, schemes) => `“${query}” साठी ${schemes} निकाल.`,
   searchEmpty: "काही सापडले नाही. दुसरे शब्द वापरा, किंवा अधिकृत पोर्टल पाहा.",
   aboutTitle: "आमच्याबद्दल",
   aboutSeoTitle: "आमच्याबद्दल | AlertBrief",

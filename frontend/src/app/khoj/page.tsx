@@ -7,7 +7,7 @@ import { clipSearchQuery } from "@/lib/search-query";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
-import { toSchemeCardItems } from "@/lib/scheme-cards";
+import { toExamCardItems, toSchemeCardItems } from "@/lib/scheme-cards";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -32,6 +32,9 @@ export default async function SearchPage({ searchParams }: Props) {
   const catalog = await loadCatalog();
   const query = clipSearchQuery(q);
   const result = searchCatalog(catalog, query);
+  const schemes = query ? result.schemes : [];
+  const exams = query ? result.exams : [];
+  const total = schemes.length + exams.length;
 
   return (
     <div className="yb-shell yb-band">
@@ -46,14 +49,17 @@ export default async function SearchPage({ searchParams }: Props) {
         buttonLabel={t.search}
       />
       {query ? (
-        <p className="yb-meta">{t.searchCount(query, result.schemes.length)}</p>
+        <p className="yb-meta">{t.searchCount(query, total)}</p>
       ) : (
         <p className="yb-lead">{t.searchPrompt}</p>
       )}
-      {result.schemes.length > 0 ? (
-        <InfiniteSchemeGrid className="yb-grid mt-4" items={toSchemeCardItems(result.schemes, locale, t.center)} />
+      {exams.length > 0 ? (
+        <InfiniteSchemeGrid className="yb-grid mt-4" items={toExamCardItems(exams, locale, t.examCardPlace)} />
       ) : null}
-      {query && result.schemes.length === 0 && <p className="yb-note">{t.searchEmpty}</p>}
+      {schemes.length > 0 ? (
+        <InfiniteSchemeGrid className="yb-grid mt-4" items={toSchemeCardItems(schemes, locale, t.center)} />
+      ) : null}
+      {query && total === 0 && <p className="yb-note">{t.searchEmpty}</p>}
     </div>
   );
 }

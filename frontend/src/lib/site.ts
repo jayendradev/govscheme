@@ -22,4 +22,5 @@ export const NAV = [
   { href: "/", label: "होम" },
   { href: "/kendriya/", label: "केंद्रीय योजनाएँ" },
   { href: "/rajya/", label: "राज्य योजनाएँ" },
+  { href: "/pariksha/", label: "परीक्षाएँ" },
 ] as const;
