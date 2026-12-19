@@ -64,6 +64,11 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
       <head>
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9LD6M8Z" />
         <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4114818536347885"
+          crossOrigin="anonymous"
+        />
+        <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}

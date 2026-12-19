@@ -338,10 +338,10 @@ const hi: Copy = {
     {
       heading: "7. विज्ञापन और तृतीय-पक्ष सेवाएँ",
       paragraphs: [
-        "भविष्य में AlertBrief पर Google AdSense या अन्य विज्ञापन सेवाओं के माध्यम से विज्ञापन प्रदर्शित किए जा सकते हैं।",
+        "AlertBrief पर Google AdSense के माध्यम से विज्ञापन प्रदर्शित किए जा सकते हैं।",
         "ऐसी सेवाएँ विज्ञापन प्रदर्शित करने, उनकी प्रभावशीलता मापने और विज्ञापन से संबंधित प्राथमिकताओं के लिए कुकीज़ या समान तकनीकों का उपयोग कर सकती हैं।",
         "विज्ञापन सेवाओं द्वारा जानकारी के उपयोग पर उनकी अपनी गोपनीयता नीतियाँ भी लागू होती हैं।",
-        "विज्ञापन सेवाएँ सक्रिय करने पर इस नीति को वास्तविक तकनीकी व्यवस्था और लागू सहमति आवश्यकताओं के अनुसार अपडेट किया जाएगा।",
+        "Google की विज्ञापन नीति: https://policies.google.com/technologies/ads",
       ],
     },
     {
@@ -581,7 +581,7 @@ const hi: Copy = {
     {
       heading: "6. विज्ञापन और प्रायोजित सामग्री",
       paragraphs: [
-        "AlertBrief पर भविष्य में Google AdSense या अन्य विज्ञापन प्रदर्शित किए जा सकते हैं।",
+        "AlertBrief पर Google AdSense या अन्य विज्ञापन प्रदर्शित किए जा सकते हैं।",
         "किसी भी प्रायोजित या भुगतान आधारित सामग्री को स्पष्ट रूप से चिह्नित किया जाएगा। विज्ञापन या प्रायोजन का किसी सरकारी योजना की पात्रता, लाभ, आधिकारिक नियमों या संपादकीय निष्कर्षों पर प्रभाव नहीं होगा।",
       ],
     },
@@ -954,10 +954,10 @@ const en: Copy = {
     {
       heading: "7. Advertising and third-party services",
       paragraphs: [
-        "In the future, AlertBrief may show advertisements through Google AdSense or another advertising service.",
+        "AlertBrief may show advertisements through Google AdSense.",
         "Such a service can use cookies or similar techniques to show an advertisement, to measure how well it works and for preferences related to advertising.",
         "The advertising service’s own privacy policy also applies to how it uses information.",
-        "If an advertising service is switched on, this policy will be updated to match the actual technical arrangement and the consent requirements that apply.",
+        "Google’s advertising policy: https://policies.google.com/technologies/ads",
       ],
     },
     {
@@ -1197,7 +1197,7 @@ const en: Copy = {
     {
       heading: "6. Advertising and sponsored content",
       paragraphs: [
-        "Google AdSense or other advertisements may be shown on AlertBrief in the future.",
+        "Google AdSense or other advertisements may be shown on AlertBrief.",
         "Any sponsored or paid material will be clearly marked. An advertisement or a sponsorship will not affect a scheme’s eligibility, its benefit, the official rules, or the editorial conclusions.",
       ],
     },
@@ -1567,10 +1567,10 @@ const mr: Copy = {
     {
       heading: "7. जाहिरात आणि तृतीय-पक्ष सेवा",
       paragraphs: [
-        "भविष्यात AlertBrief वर Google AdSense किंवा अन्य जाहिरात सेवांद्वारे जाहिराती दाखवल्या जाऊ शकतात.",
+        "AlertBrief वर Google AdSense द्वारे जाहिराती दाखवल्या जाऊ शकतात.",
         "अशा सेवा जाहिरात दाखवण्यासाठी, त्यांची परिणामकारकता मोजण्यासाठी आणि जाहिरातीशी संबंधित पसंतींसाठी कुकी किंवा समान तंत्रे वापरू शकतात.",
         "जाहिरात सेवा माहितीचा वापर कसा करतात, यावर त्यांची स्वतःची गोपनीयता धोरणेही लागू होतात.",
-        "जाहिरात सेवा सुरू केल्यास हे धोरण प्रत्यक्ष तांत्रिक रचना आणि लागू संमतीच्या आवश्यकतांनुसार अद्ययावत केले जाईल.",
+        "Google चे जाहिरात धोरण: https://policies.google.com/technologies/ads",
       ],
     },
     {
@@ -1810,7 +1810,7 @@ const mr: Copy = {
     {
       heading: "6. जाहिरात आणि प्रायोजित सामग्री",
       paragraphs: [
-        "AlertBrief वर भविष्यात Google AdSense किंवा अन्य जाहिराती दाखवल्या जाऊ शकतात.",
+        "AlertBrief वर Google AdSense किंवा अन्य जाहिराती दाखवल्या जाऊ शकतात.",
         "कोणतीही प्रायोजित किंवा पैसे भरून दिलेली सामग्री स्पष्टपणे चिन्हांकित केली जाईल. जाहिरात किंवा प्रायोजकत्वाचा सरकारी योजनेची पात्रता, लाभ, अधिकृत नियम किंवा संपादकीय निष्कर्षांवर परिणाम होणार नाही.",
       ],
     },
