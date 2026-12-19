@@ -2065,6 +2065,18 @@ const mr: LocalePack = {
         "DLC तयार झाल्यानंतर स्टेटस तपासा; फक्त SMS पुरेसा नाही.",
         "वैधता कायमची नाही — पुढची जमा तारीख बँक/PSA कडून खात्री करा.",
         "अॅप आवृत्ती आणि सूचना बदलू शकतात; अधिकृत पोर्टलवरील नवीनतम मार्गदर्शन पाहा."
+      ],
+      videos: [
+        {
+          title: "डिसेंबर आला! मोबाइलने घरून जीवन प्रमाणपत्र बनवा | Jeevan Pramaan 2026 | पेन्शन थांबणार नाही?",
+          url: "https://youtu.be/sfsVFA1IkTw",
+          kind: "video"
+        },
+        {
+          title: "जीवन प्रमाणपत्र घरून बनवा — शॉर्ट",
+          url: "https://youtube.com/shorts/69BDNG3twSw",
+          kind: "short"
+        }
       ]
     },
     "digilocker-kaise-use-kare": {

@@ -2048,6 +2048,18 @@ const en: LocalePack = {
         "Check status after generation; SMS alone is not enough.",
         "Validity is not forever — confirm the next due date with your bank or PSA.",
         "App versions and instructions can change; follow the latest official portal guidance."
+      ],
+      videos: [
+        {
+          title: "December is here — make a life certificate from home on mobile | Jeevan Pramaan 2026",
+          url: "https://youtu.be/sfsVFA1IkTw",
+          kind: "video"
+        },
+        {
+          title: "Make a life certificate from home — short",
+          url: "https://youtube.com/shorts/69BDNG3twSw",
+          kind: "short"
+        }
       ]
     },
     "digilocker-kaise-use-kare": {
