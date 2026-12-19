@@ -16500,6 +16500,278 @@ const en: LocalePack = {
           "a": "No. A conducting body can change a date. Recheck the official website before applying, downloading an admit card, or sitting the exam."
         }
       ],
+      "calendarEvents": [
+        {
+          "date": "2026-12-20",
+          "title": "CMAT apply closes",
+          "kind": "deadline"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "CMAT late fee closes",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-01-05",
+          "title": "JEE S2 apply opens",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-01-10",
+          "title": "NIFT",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-10",
+          "title": "SHRESHTA",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "UCEED",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "CEED",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-20",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-21",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-22",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-23",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-24",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-28",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-31",
+          "title": "AISSEE",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-02-03",
+          "title": "JEE S2 apply closes",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-02-04",
+          "title": "CMAT admit card",
+          "kind": "result"
+        },
+        {
+          "date": "2027-02-11",
+          "title": "CMAT",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-02-25",
+          "title": "CMAT result",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-02",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-04",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-05",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-08",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-09",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-12",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-15",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-16",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-17",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-18",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-19",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-24",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-25",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-30",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-31",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "CEED result",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-06",
+          "title": "UCEED result",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "Score card",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-15",
+          "title": "UCEED apply opens",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-03-31",
+          "title": "VITEEE application closes",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-04-02",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-03",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-04",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-05",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-06",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-07",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-12",
+          "title": "UCEED apply closes",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-04-21",
+          "title": "UCEED seat round 1",
+          "kind": "result"
+        },
+        {
+          "date": "2027-04-27",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-28",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-29",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-30",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-05-02",
+          "title": "VITEEE",
+          "kind": "tentative"
+        }
+      ],
       "cautions": [
         "This article is not an official notification. Apply only on the conducting body’s website.",
         "Dates on the NTA calendar can be proposed. Prefer the information bulletin and public notices.",

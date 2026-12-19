@@ -20971,6 +20971,278 @@
         "NTA कैलेंडर की तारीखें प्रस्तावित हो सकती हैं। Information Bulletin और सार्वजनिक सूचना को प्राथमिकता दें।",
         "NEET UG, CUET UG और BITSAT की परीक्षा तारीख 19 दिसंबर 2026 तक घोषित नहीं है। अनुमानित तारीख पर भरोसा न करें।",
         "CMAT 2027 का सामान्य आवेदन 20 दिसंबर 2026 तक है; विलंब शुल्क के साथ 25 दिसंबर 2026 तक। अंतिम समय आधिकारिक पोर्टल पर जाँचें।"
+      ],
+      "calendarEvents": [
+        {
+          "date": "2026-12-20",
+          "title": "CMAT आवेदन अंतिम",
+          "kind": "deadline"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "CMAT विलंब अंतिम",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-01-05",
+          "title": "JEE S2 आवेदन शुरू",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-01-10",
+          "title": "NIFT",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-10",
+          "title": "SHRESHTA",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "UCEED",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "CEED",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-20",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-21",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-22",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-23",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-24",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-28",
+          "title": "JEE Main S1",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-01-31",
+          "title": "AISSEE",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-02-03",
+          "title": "JEE S2 आवेदन अंतिम",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-02-04",
+          "title": "CMAT एडमिट कार्ड",
+          "kind": "result"
+        },
+        {
+          "date": "2027-02-11",
+          "title": "CMAT",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-02-25",
+          "title": "CMAT परिणाम",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-02",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-04",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-05",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-08",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-09",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-12",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-15",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-16",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-17",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-18",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-19",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-24",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-25",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-29",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-30",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-31",
+          "title": "CUET PG",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "CEED परिणाम",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-06",
+          "title": "UCEED परिणाम",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-10",
+          "title": "स्कोर कार्ड",
+          "kind": "result"
+        },
+        {
+          "date": "2027-03-15",
+          "title": "UCEED आवेदन शुरू",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-03-31",
+          "title": "VITEEE आवेदन अंतिम",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-04-02",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-03",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-04",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-05",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-06",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-07",
+          "title": "JEE Main S2",
+          "kind": "exam"
+        },
+        {
+          "date": "2027-04-12",
+          "title": "UCEED आवेदन अंतिम",
+          "kind": "deadline"
+        },
+        {
+          "date": "2027-04-21",
+          "title": "UCEED सीट राउंड 1",
+          "kind": "result"
+        },
+        {
+          "date": "2027-04-27",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-28",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-29",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-04-30",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "VITEEE",
+          "kind": "tentative"
+        },
+        {
+          "date": "2027-05-02",
+          "title": "VITEEE",
+          "kind": "tentative"
+        }
       ]
     }
   ]

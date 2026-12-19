@@ -1,7 +1,7 @@
 import localCatalog from "@/data/catalog.json";
 import enPack from "@/data/i18n-en";
 import mrPack from "@/data/i18n-mr";
-import type { ArticleText, Faq, Fact, GuideSection, LocalePack, SchemeVideoText, SubsidyBand } from "@/lib/i18n-pack";
+import type { ArticleText, CalendarEvent, Faq, Fact, GuideSection, LocalePack, SchemeVideoText, SubsidyBand } from "@/lib/i18n-pack";
 import type { Locale } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import type { SeoBundle } from "@/lib/seo";
@@ -65,6 +65,7 @@ export type Exam = {
   faqs?: Faq[];
   cautions?: string[];
   videos?: SchemeVideoText[];
+  calendarEvents?: CalendarEvent[];
 };
 
 export type NamedSlug = { slug: string; label: string };
@@ -159,6 +160,7 @@ function applyLocale(catalog: Catalog, locale: Exclude<Locale, "hi">): Catalog {
         faqs: text?.faqs?.length ? text.faqs : item.faqs,
         cautions: text?.cautions?.length ? text.cautions : item.cautions,
         videos: text?.videos?.length ? text.videos : item.videos,
+        calendarEvents: text?.calendarEvents?.length ? text.calendarEvents : item.calendarEvents,
       }, keywords);
     }),
   };

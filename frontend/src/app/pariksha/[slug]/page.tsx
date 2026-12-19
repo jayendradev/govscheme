@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import BackButton from "@/components/BackButton";
+import ExamMonthCalendar from "@/components/ExamMonthCalendar";
 import SchemeVideos from "@/components/SchemeVideos";
 import TopicArt, { coverPath } from "@/components/TopicArt";
 import { findExam, loadBaseCatalog, loadCatalog } from "@/lib/catalog";
@@ -139,6 +140,20 @@ export default async function ExamPage({ params }: Props) {
             <h2>{t.overview}</h2>
             <FactList rows={exam.overview} />
           </>
+        )}
+        {exam.calendarEvents && exam.calendarEvents.length > 0 && (
+          <ExamMonthCalendar
+            events={exam.calendarEvents}
+            locale={locale}
+            labels={{
+              heading: t.examMonthCalendar,
+              pending: t.examMonthPending,
+              exam: t.examKindExam,
+              result: t.examKindResult,
+              deadline: t.examKindDeadline,
+              tentative: t.examKindTentative,
+            }}
+          />
         )}
         {exam.videos && exam.videos.length > 0 && <SchemeVideos videos={exam.videos} heading={t.videos} />}
         {exam.sections?.map((section) => (

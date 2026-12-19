@@ -1,5 +1,13 @@
 export type Fact = { label: string; value: string };
 
+export type CalendarEventKind = "exam" | "result" | "deadline" | "tentative";
+
+export type CalendarEvent = {
+  date: string;
+  title: string;
+  kind: CalendarEventKind;
+};
+
 export type GuideSection = {
   heading: string;
   paragraphs?: string[];
@@ -33,6 +41,7 @@ export type ArticleText = {
   cautions?: string[];
   estimate?: SubsidyBand[];
   videos?: SchemeVideoText[];
+  calendarEvents?: CalendarEvent[];
 };
 
 export type LocalePack = {

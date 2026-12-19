@@ -106,6 +106,16 @@ export type Copy = {
   homeFaq: { q: string; a: string }[];
   officialPortal: (name: string) => string;
   examCalendar: string;
+  examMonthCalendar: string;
+  examMonthPrev: string;
+  examMonthNext: string;
+  examMonthEmpty: string;
+  examMonthPick: string;
+  examMonthPending: string;
+  examKindExam: string;
+  examKindResult: string;
+  examKindDeadline: string;
+  examKindTentative: string;
   relatedSchemes: string;
   reviewed: string;
   centralScheme: string;
@@ -463,6 +473,16 @@ const hi: Copy = {
   homeFaq: [],
   officialPortal: (name) => `आधिकारिक पोर्टल: ${name}`,
   examCalendar: "NTA परीक्षा कैलेंडर खोलें",
+  examMonthCalendar: "परीक्षा कैलेंडर",
+  examMonthPrev: "पिछला महीना",
+  examMonthNext: "अगला महीना",
+  examMonthEmpty: "इस दिन कोई तारीख नहीं है।",
+  examMonthPick: "तारीख चुनें, उस दिन की परीक्षा यहाँ दिखेगी।",
+  examMonthPending: "NEET UG, CUET UG और BITSAT की परीक्षा तारीख अभी घोषित नहीं है, इसलिए वे कैलेंडर पर नहीं हैं।",
+  examKindExam: "परीक्षा",
+  examKindResult: "परिणाम / दस्तावेज",
+  examKindDeadline: "आवेदन / अंतिम तारीख",
+  examKindTentative: "प्रस्तावित",
   relatedSchemes: "इसी विषय की और योजनाएँ",
   reviewed: "समीक्षा",
   centralScheme: "केंद्रीय योजना",
@@ -1088,6 +1108,16 @@ const en: Copy = {
   homeFaq: [],
   officialPortal: (name) => `Official portal: ${name}`,
   examCalendar: "Open NTA exam calendar",
+  examMonthCalendar: "Exam calendar",
+  examMonthPrev: "Previous month",
+  examMonthNext: "Next month",
+  examMonthEmpty: "No date on this day.",
+  examMonthPick: "Choose a date to see that day’s exams.",
+  examMonthPending: "NEET UG, CUET UG and BITSAT exam dates are not announced yet, so they are not on this calendar.",
+  examKindExam: "Exam",
+  examKindResult: "Result / document",
+  examKindDeadline: "Application / last date",
+  examKindTentative: "Tentative",
   relatedSchemes: "More schemes on this topic",
   reviewed: "Reviewed",
   centralScheme: "Central scheme",
@@ -1710,6 +1740,16 @@ const mr: Copy = {
   homeFaq: [],
   officialPortal: (name) => `अधिकृत पोर्टल: ${name}`,
   examCalendar: "NTA परीक्षा कॅलेंडर उघडा",
+  examMonthCalendar: "परीक्षा कॅलेंडर",
+  examMonthPrev: "मागील महिना",
+  examMonthNext: "पुढील महिना",
+  examMonthEmpty: "या दिवशी कोणतीही तारीख नाही.",
+  examMonthPick: "तारीख निवडा, त्या दिवसाची परीक्षा येथे दिसेल.",
+  examMonthPending: "NEET UG, CUET UG आणि BITSAT परीक्षा तारीख अद्याप घोषित नाही, म्हणून त्या कॅलेंडरवर नाहीत.",
+  examKindExam: "परीक्षा",
+  examKindResult: "निकाल / कागदपत्र",
+  examKindDeadline: "अर्ज / अंतिम तारीख",
+  examKindTentative: "प्रस्तावित",
   relatedSchemes: "याच विषयातील आणखी योजना",
   reviewed: "तपासणी",
   centralScheme: "केंद्रीय योजना",

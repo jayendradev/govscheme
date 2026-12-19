@@ -794,6 +794,164 @@ a:hover {
   word-break: break-all;
 }
 
+.yb-monthcal {
+  margin: 1.1rem 0 0.4rem;
+}
+
+.yb-monthcal-month {
+  margin: 0.9rem 0 1.1rem;
+}
+
+.yb-monthcal-month h3 {
+  margin: 0 0 0.45rem;
+}
+
+.yb-monthcal-week,
+.yb-monthcal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.28rem;
+}
+
+.yb-monthcal-week {
+  margin-bottom: 0.28rem;
+  color: var(--yb-muted);
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.yb-monthcal-pad,
+.yb-monthcal-day {
+  min-height: 5.4rem;
+  border-radius: 10px;
+}
+
+.yb-monthcal-day {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.18rem;
+  padding: 0.28rem;
+  border: 1px solid var(--yb-line);
+  background: rgba(255, 255, 255, 0.02);
+  color: inherit;
+  text-align: left;
+}
+
+.yb-monthcal-day.has-event {
+  background: rgba(232, 135, 45, 0.08);
+}
+
+.yb-monthcal-num {
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+
+.yb-monthcal-chips {
+  display: grid;
+  gap: 0.14rem;
+}
+
+.yb-monthcal-chip {
+  display: block;
+  overflow: hidden;
+  border-radius: 4px;
+  padding: 0.04rem 0.22rem;
+  font-size: 0.66rem;
+  line-height: 1.3;
+}
+
+.yb-monthcal-chip.is-exam,
+.yb-monthcal-dots .is-exam,
+.yb-monthcal-legend .is-exam {
+  background: #2f9e55;
+  color: #f7f4ee;
+}
+
+.yb-monthcal-chip.is-tentative,
+.yb-monthcal-dots .is-tentative,
+.yb-monthcal-legend .is-tentative {
+  background: #c9842a;
+  color: #1c1208;
+}
+
+.yb-monthcal-chip.is-result,
+.yb-monthcal-dots .is-result,
+.yb-monthcal-legend .is-result {
+  background: #3d6f9e;
+  color: #f7f4ee;
+}
+
+.yb-monthcal-chip.is-deadline,
+.yb-monthcal-dots .is-deadline,
+.yb-monthcal-legend .is-deadline {
+  background: #8a4b62;
+  color: #f7f4ee;
+}
+
+.yb-monthcal-dots {
+  display: none;
+  gap: 0.18rem;
+  margin-top: auto;
+}
+
+.yb-monthcal-dots i,
+.yb-monthcal-legend i {
+  display: inline-block;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 999px;
+}
+
+.yb-monthcal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.35rem 0 0.2rem;
+  color: var(--yb-muted);
+  font-size: 0.84rem;
+}
+
+.yb-monthcal-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.yb-monthcal-list {
+  display: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.yb-monthcal-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0;
+  border-bottom: 1px solid var(--yb-line);
+}
+
+.yb-monthcal-list time {
+  min-width: 4.6rem;
+  color: var(--yb-muted);
+  font-weight: 700;
+}
+
+.yb-monthcal-list .yb-monthcal-chip {
+  flex: 0 0 auto;
+}
+
+.yb-monthcal-note {
+  color: var(--yb-muted);
+  font-size: 0.9rem;
+  margin: 0.55rem 0 0;
+}
+
 .yb-videos {
   margin: 1.15rem 0 0.4rem;
 }
@@ -940,6 +1098,23 @@ a:hover {
 
   .yb-video-short .yb-video-frame {
     max-width: 320px;
+  }
+
+  .yb-monthcal-pad,
+  .yb-monthcal-day {
+    min-height: 3.1rem;
+  }
+
+  .yb-monthcal-chips {
+    display: none;
+  }
+
+  .yb-monthcal-dots {
+    display: flex;
+  }
+
+  .yb-monthcal-list {
+    display: grid;
   }
 }
 
