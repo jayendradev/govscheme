@@ -16699,6 +16699,18 @@ const mr: LocalePack = {
         "NTA कॅलेंडरमधील तारखा प्रस्तावित असू शकतात. Information Bulletin आणि सार्वजनिक सूचनेला प्राधान्य द्या.",
         "NEET UG, CUET UG आणि BITSAT ची परीक्षा तारीख 19 डिसेंबर 2026 पर्यंत घोषित नाही. अंदाजित तारखेवर विश्वास ठेवू नका.",
         "CMAT 2027 चा सामान्य अर्ज 20 डिसेंबर 2026 पर्यंत आहे; विलंब शुल्कासह 25 डिसेंबर 2026 पर्यंत. अंतिम वेळ अधिकृत पोर्टलवर तपासा."
+      ],
+      "videos": [
+        {
+          "title": "Entrance Exam Calendar 2027: JEE, NEET, CUET, NIFT, CMAT च्या तारखा जानेवारी ते एप्रिल पूर्ण माहिती",
+          "url": "https://youtu.be/FSBxs7fHTlA",
+          "kind": "video"
+        },
+        {
+          "title": "Entrance Exam Calendar 2027: JEE, NEET, CUET, NIFT च्या तारखा जाणून घ्या — शॉर्ट",
+          "url": "https://youtube.com/shorts/ERSInQwCLdA",
+          "kind": "short"
+        }
       ]
     },
   },

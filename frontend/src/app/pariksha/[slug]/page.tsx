@@ -141,6 +141,7 @@ export default async function ExamPage({ params }: Props) {
             <FactList rows={exam.overview} />
           </>
         )}
+        {exam.videos && exam.videos.length > 0 && <SchemeVideos videos={exam.videos} heading={t.videos} />}
         {exam.calendarEvents && exam.calendarEvents.length > 0 && (
           <ExamMonthCalendar
             events={exam.calendarEvents}
@@ -155,7 +156,6 @@ export default async function ExamPage({ params }: Props) {
             }}
           />
         )}
-        {exam.videos && exam.videos.length > 0 && <SchemeVideos videos={exam.videos} heading={t.videos} />}
         {exam.sections?.map((section) => (
           <section key={section.heading}>
             <h2>{section.heading}</h2>

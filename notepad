@@ -39,6 +39,9 @@ sudo systemctl restart govscheme
 cd ../frontend && npm run build && sudo systemctl restart govscheme-frontend
 
 
-
+git status
+git add .
+git commit -m "entrance ticket automation"
+git push
 
 magick cover.jpg -resize '800x450>' -strip -define webp:method=6 -quality 42 cover.webp

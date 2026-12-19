@@ -16777,6 +16777,18 @@ const en: LocalePack = {
         "Dates on the NTA calendar can be proposed. Prefer the information bulletin and public notices.",
         "NEET UG, CUET UG and BITSAT exam dates were not announced as of 19 December 2026. Do not rely on estimated dates.",
         "Regular CMAT 2027 applications close on 20 December 2026; late fee applications close on 25 December 2026. Check the official portal for the final time."
+      ],
+      "videos": [
+        {
+          "title": "Entrance Exam Calendar 2027: JEE, NEET, CUET, NIFT and CMAT dates from January to April",
+          "url": "https://youtu.be/FSBxs7fHTlA",
+          "kind": "video"
+        },
+        {
+          "title": "Entrance Exam Calendar 2027: JEE, NEET, CUET and NIFT dates — short",
+          "url": "https://youtube.com/shorts/ERSInQwCLdA",
+          "kind": "short"
+        }
       ]
     },
   },
