@@ -787,6 +787,13 @@ a:hover {
   margin: 0;
 }
 
+.yb-facts a {
+  color: var(--yb-saffron);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+  word-break: break-all;
+}
+
 .yb-videos {
   margin: 1.15rem 0 0.4rem;
 }

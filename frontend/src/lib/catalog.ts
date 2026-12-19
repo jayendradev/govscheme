@@ -54,6 +54,7 @@ export type Exam = {
   pattern: string[];
   officialName: string;
   officialUrl: string;
+  calendarUrl?: string;
   image?: string;
   reviewed: string;
   featured: boolean;

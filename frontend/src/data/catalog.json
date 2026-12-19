@@ -20683,6 +20683,7 @@
       ],
       "officialName": "National Testing Agency",
       "officialUrl": "https://www.nta.ac.in/",
+      "calendarUrl": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
       "image": "/covers/scheme-entrance-exam-calendar-2027.jpg",
       "reviewed": "2026-12-19",
       "featured": true,
@@ -20717,6 +20718,10 @@
         {
           "label": "जानकारी की स्थिति",
           "value": "19 दिसंबर 2026"
+        },
+        {
+          "label": "NTA परीक्षा कैलेंडर",
+          "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
         },
         {
           "label": "किसके लिए",
@@ -20880,6 +20885,10 @@
         {
           "heading": "जरूरी आधिकारिक वेबसाइटें",
           "table": [
+            {
+              "label": "NTA परीक्षा कैलेंडर",
+              "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+            },
             {
               "label": "JEE Main",
               "value": "https://jeemain.nta.nic.in/"

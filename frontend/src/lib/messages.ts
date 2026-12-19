@@ -105,6 +105,7 @@ export type Copy = {
   moreSchemes: string;
   homeFaq: { q: string; a: string }[];
   officialPortal: (name: string) => string;
+  examCalendar: string;
   relatedSchemes: string;
   reviewed: string;
   centralScheme: string;
@@ -461,6 +462,7 @@ const hi: Copy = {
   moreSchemes: "और योजनाएँ",
   homeFaq: [],
   officialPortal: (name) => `आधिकारिक पोर्टल: ${name}`,
+  examCalendar: "NTA परीक्षा कैलेंडर खोलें",
   relatedSchemes: "इसी विषय की और योजनाएँ",
   reviewed: "समीक्षा",
   centralScheme: "केंद्रीय योजना",
@@ -1085,6 +1087,7 @@ const en: Copy = {
   moreSchemes: "More schemes",
   homeFaq: [],
   officialPortal: (name) => `Official portal: ${name}`,
+  examCalendar: "Open NTA exam calendar",
   relatedSchemes: "More schemes on this topic",
   reviewed: "Reviewed",
   centralScheme: "Central scheme",
@@ -1706,6 +1709,7 @@ const mr: Copy = {
   moreSchemes: "आणखी योजना",
   homeFaq: [],
   officialPortal: (name) => `अधिकृत पोर्टल: ${name}`,
+  examCalendar: "NTA परीक्षा कॅलेंडर उघडा",
   relatedSchemes: "याच विषयातील आणखी योजना",
   reviewed: "तपासणी",
   centralScheme: "केंद्रीय योजना",

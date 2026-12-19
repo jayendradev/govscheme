@@ -16176,6 +16176,10 @@ const mr: LocalePack = {
           "value": "19 डिसेंबर 2026"
         },
         {
+          "label": "NTA परीक्षा कॅलेंडर",
+          "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+        },
+        {
           "label": "कोणासाठी",
           "value": "12वीनंतर Engineering, Medical, विद्यापीठ, Design, Management आणि इतर प्रवेश"
         },
@@ -16337,6 +16341,10 @@ const mr: LocalePack = {
         {
           "heading": "आवश्यक अधिकृत वेबसाइट",
           "table": [
+            {
+              "label": "NTA परीक्षा कॅलेंडर",
+              "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+            },
             {
               "label": "JEE Main",
               "value": "https://jeemain.nta.nic.in/"

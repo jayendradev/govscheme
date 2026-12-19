@@ -30,7 +30,6 @@ export default async function ExamsPage() {
     <div className="yb-shell yb-band">
       <p className="yb-kicker">{t.examsKicker}</p>
       <h1 className="yb-page-title">{t.examsTitle}</h1>
-      <p className="yb-lead">{t.examsLead(exams.length)}</p>
       <InfiniteSchemeGrid className="yb-grid mt-4" items={toExamCardItems(exams, locale, t.examCardPlace)} />
     </div>
   );

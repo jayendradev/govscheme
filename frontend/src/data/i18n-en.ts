@@ -16254,6 +16254,10 @@ const en: LocalePack = {
           "value": "19 December 2026"
         },
         {
+          "label": "NTA exam calendar",
+          "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+        },
+        {
           "label": "For whom",
           "value": "Engineering, Medical, university, Design, Management and other admission after Class 12"
         },
@@ -16415,6 +16419,10 @@ const en: LocalePack = {
         {
           "heading": "Official websites to check",
           "table": [
+            {
+              "label": "NTA exam calendar",
+              "value": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf"
+            },
             {
               "label": "JEE Main",
               "value": "https://jeemain.nta.nic.in/"

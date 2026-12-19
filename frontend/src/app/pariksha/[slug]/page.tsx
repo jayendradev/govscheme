@@ -14,15 +14,31 @@ import { messages } from "@/lib/messages";
 import { articleMeta, pageMetadata } from "@/lib/seo";
 import { SITE_URL, siteName } from "@/lib/site";
 
+function factHref(value: string): string | null {
+  const href = value.trim();
+  return /^https?:\/\//i.test(href) ? href : null;
+}
+
 function FactList({ rows }: { rows: Fact[] }) {
   return (
     <dl className="yb-facts">
-      {rows.map((row) => (
-        <div key={row.label}>
-          <dt>{row.label}</dt>
-          <dd>{row.value}</dd>
-        </div>
-      ))}
+      {rows.map((row) => {
+        const href = factHref(row.value);
+        return (
+          <div key={row.label}>
+            <dt>{row.label}</dt>
+            <dd>
+              {href ? (
+                <a href={href} rel="noopener noreferrer">
+                  {href.replace(/^https?:\/\//i, "")}
+                </a>
+              ) : (
+                row.value
+              )}
+            </dd>
+          </div>
+        );
+      })}
     </dl>
   );
 }
@@ -193,6 +209,11 @@ export default async function ExamPage({ params }: Props) {
           </section>
         )}
         <div className="yb-actions">
+          {exam.calendarUrl && (
+            <a className="yb-btn" href={exam.calendarUrl} rel="noopener noreferrer">
+              {t.examCalendar}
+            </a>
+          )}
           <a className="yb-btn" href={exam.officialUrl} rel="noopener noreferrer">
             {t.officialPortal(exam.officialName)}
           </a>
