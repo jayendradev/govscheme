@@ -1143,16 +1143,50 @@ a:hover {
 
 .yb-footer-note {
   max-width: 68rem;
-  margin-bottom: 0.85rem;
-  font-size: 0.78rem;
+  margin: 0 auto 0.95rem;
+  font-size: 0.82rem;
   line-height: 1.55;
+  text-align: center;
+}
+
+.yb-footer-note p {
+  margin: 0.2rem 0 0;
+}
+
+.yb-footer-note-title {
+  margin: 0;
+  color: var(--yb-text);
+  font-weight: 700;
+}
+
+.yb-footer-note a {
+  color: var(--yb-saffron);
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.yb-business {
+  margin: 0 0 1.25rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--yb-line);
+  border-radius: 0.8rem;
+  background: var(--yb-surface);
+}
+
+.yb-business h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.yb-business p {
+  margin: 0.3rem 0 0;
 }
 
 .yb-footer .yb-shell {
   container-type: inline-size;
 }
 
-.yb-footer p {
+.yb-footer-links {
   display: flex;
   flex-wrap: nowrap;
   justify-content: safe center;
@@ -1163,11 +1197,11 @@ a:hover {
   scrollbar-width: none;
 }
 
-.yb-footer p::-webkit-scrollbar {
+.yb-footer-links::-webkit-scrollbar {
   display: none;
 }
 
-.yb-footer a {
+.yb-footer-links a {
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
@@ -1186,8 +1220,8 @@ a:hover {
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
-.yb-footer a:hover,
-.yb-footer a:focus-visible {
+.yb-footer-links a:hover,
+.yb-footer-links a:focus-visible {
   background: var(--yb-saffron);
   border-color: var(--yb-saffron);
   color: #1c1208;

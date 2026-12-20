@@ -17,6 +17,7 @@ export const SITE_DESCRIPTION =
   "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।";
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://alertbrief.in";
 export const CONTACT_EMAIL = "contact@alertbrief.in";
+export const LEGAL_BUSINESS_NAME = "Jayendra.online Digital Solutions";
 
 export const NAV = [
   { href: "/", label: "होम" },

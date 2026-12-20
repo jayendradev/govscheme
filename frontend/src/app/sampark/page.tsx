@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fragment } from "react";
 
 import BackButton from "@/components/BackButton";
+import BusinessInfo from "@/components/BusinessInfo";
 import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
@@ -59,6 +60,7 @@ export default async function ContactPage() {
       <article className="yb-detail">
         <BackButton fallback={localizePath(locale, "/")} label={t.back} />
         <h1>{t.contactTitle}</h1>
+        <BusinessInfo locale={locale} />
         {t.contactLead.map((paragraph) => (
           <p key={paragraph}>
             <RichText text={paragraph} />

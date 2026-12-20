@@ -74,6 +74,11 @@ export type Copy = {
   about: string;
   policy: string;
   contact: string;
+  businessInfoHeading: string;
+  businessInfoLocal: string;
+  businessInfoWebsite: string;
+  businessInfoContactBefore: string;
+  businessInfoContactAfter: string;
   center: string;
   centralGov: string;
   centralKicker: string;
@@ -436,6 +441,12 @@ const hi: Copy = {
   about: "हमारे बारे में",
   policy: "संपादकीय नीति",
   contact: "संपर्क",
+  businessInfoHeading: "व्यावसायिक जानकारी",
+  businessInfoLocal:
+    "AlertBrief का संचालन Jayendra.online Digital Solutions, एक Sole Proprietorship व्यवसाय, करता है।",
+  businessInfoWebsite: "वेबसाइट:",
+  businessInfoContactBefore: "व्यावसायिक पूछताछ के लिए हमारे",
+  businessInfoContactAfter: "पेज से संपर्क करें।",
   center: "केंद्र",
   centralGov: "केंद्र सरकार",
   centralKicker: "केंद्र सरकार",
@@ -1071,6 +1082,11 @@ const en: Copy = {
   about: "About",
   policy: "Editorial policy",
   contact: "Contact",
+  businessInfoHeading: "Business Information",
+  businessInfoLocal: "",
+  businessInfoWebsite: "Website:",
+  businessInfoContactBefore: "For business enquiries, contact us through our",
+  businessInfoContactAfter: "page.",
   center: "Centre",
   centralGov: "Central government",
   centralKicker: "Central government",
@@ -1703,6 +1719,12 @@ const mr: Copy = {
   about: "आमच्याबद्दल",
   policy: "संपादकीय धोरण",
   contact: "संपर्क",
+  businessInfoHeading: "व्यावसायिक माहिती",
+  businessInfoLocal:
+    "AlertBrief चे संचालन Jayendra.online Digital Solutions, एक Sole Proprietorship व्यवसाय, करते.",
+  businessInfoWebsite: "वेबसाइट:",
+  businessInfoContactBefore: "व्यावसायिक चौकशीसाठी आमच्या",
+  businessInfoContactAfter: "पृष्ठावरून संपर्क करा.",
   center: "केंद्र",
   centralGov: "केंद्र सरकार",
   centralKicker: "केंद्र सरकार",
