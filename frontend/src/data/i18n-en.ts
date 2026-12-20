@@ -16801,6 +16801,553 @@ const en: LocalePack = {
         }
       ]
     },
+    "engineering-entrance-exams-after-12th-preparation": {
+      "title": "How to become an engineer after Class 12? JEE, BITSAT, VITEEE and every major entrance exam, plus a study method that builds confidence",
+      "summary": "Which entrance exams to take after Class 12 to become an engineer: JEE Main, JEE Advanced, BITSAT, VITEEE, MET, COMEDK and state CETs, plus a study, revision and confidence method.",
+      "body": "Engineering entrance exams after Class 12, a sound study method, and preparation that builds confidence.",
+      "education": "Students who study Physics, Chemistry and Mathematics in Class 12",
+      "eligibility": [
+        "Students with PCM in Class 12 can take different engineering entrance exams according to their aim, college preference and eligibility.",
+        "You do not need to take every exam. Choose by aim, budget, preferred college and eligibility."
+      ],
+      "pattern": [
+        "A sound plan is one main exam plus a few suitable backup exams.",
+        "Before filling a form, check subjects, minimum marks, age limit, attempts, application dates and admission rules on the official website."
+      ],
+      "officialName": "JEE Main, National Testing Agency",
+      "categoryLabel": "Competitive exams",
+      "overview": [
+        {
+          "label": "For whom",
+          "value": "Students preparing for engineering admission after Class 12 PCM"
+        },
+        {
+          "label": "Main national exams",
+          "value": "JEE Main, JEE Advanced, BITSAT"
+        },
+        {
+          "label": "Private universities",
+          "value": "VITEEE, SRMJEEE, MET, COMEDK UGET and others"
+        },
+        {
+          "label": "State exams",
+          "value": "MHT CET, WBJEE, KCET, GUJCET, KEAM and others"
+        },
+        {
+          "label": "Study rule",
+          "value": "Read, understand, practise, and teach yourself"
+        },
+        {
+          "label": "Information as of",
+          "value": "20 December 2026"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The engineering path after Class 12",
+          "paragraphs": [
+            "Are you preparing for Class 12 and hoping to become an engineer? Is your aim IIT, NIT, IIIT or another well-known engineering college? If yes, it is important to understand a sound way of studying from now.",
+            "India holds many national, state and university entrance exams for engineering. Most students know JEE Main and JEE Advanced, but several other good options also exist.",
+            "Many students study for hours, attend coaching and watch online lectures, yet freeze in the exam or cannot recall what they read. The cause is not always lack of effort. The study method and exam-time confidence also matter.",
+            "Reading alone is not enough. You need to understand the subject, solve questions yourself, practise regularly, revise, and learn to explain what you have studied.",
+            "This article explains which entrance exams you can take for engineering, how to study, and how to build confidence with your preparation."
+          ]
+        },
+        {
+          "heading": "1. Which exams should you take for engineering admission?",
+          "paragraphs": [
+            "Students who study Physics, Chemistry and Mathematics (PCM) in Class 12 can sit different engineering entrance exams according to their choice.",
+            "You do not need to take every exam. Choose by aim, budget, preferred college and eligibility."
+          ]
+        },
+        {
+          "heading": "Major national engineering entrance exams",
+          "table": [
+            {
+              "label": "JEE Main",
+              "value": "NIT, IIIT, GFTI and other participating institutes"
+            },
+            {
+              "label": "JEE Advanced",
+              "value": "IIT"
+            },
+            {
+              "label": "BITSAT",
+              "value": "BITS Pilani, Goa and Hyderabad"
+            },
+            {
+              "label": "IISER IAT",
+              "value": "Science and research programmes at IISER"
+            },
+            {
+              "label": "NEST",
+              "value": "Integrated science programmes at NISER and UM-DAE CEBS"
+            }
+          ],
+          "paragraphs": [
+            "JEE Main is one of India’s main engineering entrance exams. It is used for admission to NIT, IIIT and other participating technical institutes. It is also the basis for eligibility to sit JEE Advanced.",
+            "JEE Advanced is required for admission to the IITs. Only students who meet the set eligibility and the required JEE Main conditions can take it.",
+            "BITSAT is held for admission to BITS Pilani, Goa and Hyderabad. It is an important option for students who want a strong institute besides IIT and NIT.",
+            "IISER IAT and NEST are not general B.Tech engineering exams. They lead to special science and research institutes. Students interested in scientific research can also look at these options."
+          ]
+        },
+        {
+          "heading": "Engineering entrance exams of private universities",
+          "paragraphs": [
+            "Many well-known private universities hold their own entrance exams."
+          ],
+          "table": [
+            {
+              "label": "VITEEE",
+              "value": "Vellore Institute of Technology"
+            },
+            {
+              "label": "SRMJEEE",
+              "value": "SRM Institute of Science and Technology"
+            },
+            {
+              "label": "MET",
+              "value": "Manipal Academy of Higher Education"
+            },
+            {
+              "label": "COMEDK UGET",
+              "value": "Participating private engineering colleges in Karnataka"
+            },
+            {
+              "label": "AEEE",
+              "value": "Amrita Vishwa Vidyapeetham"
+            },
+            {
+              "label": "KIITEE",
+              "value": "KIIT, Bhubaneswar"
+            },
+            {
+              "label": "SITEEE",
+              "value": "Symbiosis Institute of Technology"
+            },
+            {
+              "label": "LPUNEST",
+              "value": "Lovely Professional University"
+            },
+            {
+              "label": "CUCET",
+              "value": "Chandigarh University"
+            },
+            {
+              "label": "UPESEAT",
+              "value": "UPES, Dehradun"
+            },
+            {
+              "label": "NMIMS CET",
+              "value": "Related technical programmes at NMIMS"
+            },
+            {
+              "label": "PESSAT",
+              "value": "PES University"
+            },
+            {
+              "label": "SAAT",
+              "value": "Siksha 'O' Anusandhan"
+            },
+            {
+              "label": "Amity JEE",
+              "value": "Amity University"
+            },
+            {
+              "label": "BVP CET",
+              "value": "Bharati Vidyapeeth"
+            },
+            {
+              "label": "PERA CET",
+              "value": "Participating private universities"
+            }
+          ],
+          "items": [
+            "These exams can lead to B.Tech or other available technical programmes at the related universities and institutes. Some universities also accept a JEE Main score."
+          ]
+        },
+        {
+          "heading": "State-level engineering entrance exams",
+          "paragraphs": [
+            "Many states also hold exams for admission to engineering colleges."
+          ],
+          "table": [
+            {
+              "label": "MHT CET",
+              "value": "Maharashtra"
+            },
+            {
+              "label": "WBJEE",
+              "value": "West Bengal"
+            },
+            {
+              "label": "KCET",
+              "value": "Karnataka"
+            },
+            {
+              "label": "GUJCET",
+              "value": "Gujarat"
+            },
+            {
+              "label": "KEAM",
+              "value": "Kerala"
+            },
+            {
+              "label": "AP EAPCET",
+              "value": "Andhra Pradesh"
+            },
+            {
+              "label": "TG EAPCET",
+              "value": "Telangana"
+            },
+            {
+              "label": "OJEE",
+              "value": "Odisha"
+            },
+            {
+              "label": "Assam CEE",
+              "value": "Assam"
+            },
+            {
+              "label": "CG PET",
+              "value": "Chhattisgarh"
+            },
+            {
+              "label": "HPCET",
+              "value": "Himachal Pradesh"
+            }
+          ],
+          "items": [
+            "These exams open admission to participating engineering institutes in those states. Eligibility, domicile proof and other conditions can differ.",
+            "For students in Uttar Pradesh: besides JEE Main, also check UPTAC counselling for admission to AKTU and other participating institutes. Check the accepted exam score and eligibility for the course and college concerned."
+          ]
+        },
+        {
+          "heading": "Some special technical and other admission options",
+          "items": [
+            "IIIT Hyderabad UGEE: for special dual-degree programmes.",
+            "ISI Admission Test: for programmes in mathematics and statistics.",
+            "CMI Entrance: for special programmes in mathematics and computer science.",
+            "IMU CET: for marine and maritime technical education.",
+            "NATA: for admission to Architecture.",
+            "JEE Main Paper 2A: for admission to B.Arch.",
+            "JEE Main Paper 2B: for admission to B.Planning."
+          ],
+          "paragraphs": [
+            "Architecture and Planning are different courses from a general B.Tech engineering programme.",
+            "Important advice: before filling any exam form, check Class 12 subjects, minimum marks, age limit if it applies, number of attempts, application dates and admission conditions on the official website."
+          ]
+        },
+        {
+          "heading": "2. Should you take every engineering entrance exam?",
+          "paragraphs": [
+            "No. You do not need to fill a form for every exam.",
+            "If your aim is IIT, give priority to JEE Main and JEE Advanced.",
+            "If you want admission to BITS, prepare for BITSAT.",
+            "If you also want private universities as options, consider VITEEE, SRMJEEE, MET and other related exams.",
+            "If you want to study engineering in a particular state, learn about that state’s entrance exam.",
+            "A sound strategy is to choose one main exam and a few suitable backup exams. That gives you more college options."
+          ]
+        },
+        {
+          "heading": "3. First strengthen the three subjects for JEE",
+          "paragraphs": [
+            "Students preparing for JEE Main and JEE Advanced should give special attention to three subjects."
+          ]
+        },
+        {
+          "heading": "Physics",
+          "paragraphs": [
+            "In Physics, memorising a formula is not enough. You need to understand in which situation a rule is used.",
+            "After you understand each concept, solve the numerical questions linked to it."
+          ],
+          "items": [
+            "Mechanics",
+            "Laws of Motion",
+            "Work, Energy and Power",
+            "Rotational Motion",
+            "Thermodynamics",
+            "Waves and Oscillations",
+            "Electrostatics",
+            "Current Electricity",
+            "Magnetism",
+            "Optics",
+            "Modern Physics"
+          ]
+        },
+        {
+          "heading": "Chemistry",
+          "paragraphs": [
+            "Study Chemistry in three parts: Physical Chemistry, Organic Chemistry and Inorganic Chemistry.",
+            "Read NCERT carefully. Practise chemical reactions, important principles, chemical structures and numerical questions regularly."
+          ]
+        },
+        {
+          "heading": "Mathematics",
+          "paragraphs": [
+            "In Mathematics, memorising a formula will not be enough. You need to understand different ways of solving a question.",
+            "Make a habit of solving mathematics questions every day."
+          ],
+          "items": [
+            "Algebra",
+            "Trigonometry",
+            "Coordinate Geometry",
+            "Calculus",
+            "Differential Equations",
+            "Probability",
+            "Statistics",
+            "Vectors",
+            "Three Dimensional Geometry"
+          ]
+        },
+        {
+          "heading": "4. The right way to study: do not only read, understand",
+          "paragraphs": [
+            "Many students sit with a book for hours, but their attention stays on finishing the chapter.",
+            "Change the way you study. Use five steps for any topic:"
+          ],
+          "items": [
+            "First read the topic carefully.",
+            "Understand the concept behind it.",
+            "Close the book and repeat it in your own words.",
+            "Solve the related questions yourself.",
+            "Explain that topic to another person."
+          ]
+        },
+        {
+          "heading": "5. Make teaching others part of your preparation",
+          "paragraphs": [
+            "This can be one of the most useful parts of your preparation.",
+            "Students often think that teaching others wastes their own time. Seen properly, teaching others is part of your own study.",
+            "When you explain a subject to another student, you have to recall it again. You also have to make sure that what you say is correct and clear.",
+            "Suppose you have studied Newton’s Laws of Motion in Physics. Explain to a friend: what are Newton’s three laws? What is the relation between force and acceleration? Why does an object’s motion change? Where are these laws used in real life? How are related numerical questions solved?",
+            "If you get stuck while explaining, that is a chance to see your weak point. Read that concept again and try to explain it once more.",
+            "If no other student is available, teach yourself in front of a mirror. Stand in front of the mirror in your room. Treat yourself as the teacher and the person in the mirror as the student. Start explaining, without looking at the book, what you studied today.",
+            "Ask yourself: which Physics topic did I study today? What is its basic principle? How does this formula work? Where is this concept used? What kinds of questions can come from it? Explain as if you were teaching a class.",
+            "If you forget a point, open the book again, read that part, and explain it again. You may also record yourself on a phone and later check what you explained well and where you need to improve."
+          ],
+          "items": [
+            "You practise recalling information without looking at the book.",
+            "You get better at understanding difficult concepts in plain language.",
+            "You discover your weak points.",
+            "You revise what you have studied.",
+            "Confidence and communication skills improve.",
+            "You learn to understand and present answers."
+          ]
+        },
+        {
+          "heading": "6. Build confidence along with preparation",
+          "paragraphs": [
+            "For a competitive exam such as JEE, knowledge of the subjects is not enough. Confidence during the exam also plays a large role.",
+            "Students often solve questions easily at home or in coaching, then panic when they see the real paper. A hard question can lower confidence, and shortage of time can cause hurried mistakes.",
+            "Make a habit of teaching yourself in front of a mirror for 10 to 15 minutes every day. Imagine you are a teacher in a class with several students in front of you. Explain a topic without looking at the book. Put difficult concepts in plain language. Explain formulas and their use. Ask yourself questions and answer them.",
+            "Suppose two students are prepared to a similar level and both get a hard question. The first panics. The second reads the question calmly, recalls the related concept and tries to solve it. The difference is not only knowledge. It is also how each student handles exam pressure."
+          ],
+          "items": [
+            "Notice your small successes.",
+            "Answer without looking at the book.",
+            "Take mock tests.",
+            "Do not fear your mistakes.",
+            "Speak to yourself in a positive way.",
+            "Sleep enough before the exam and reach the centre on time.",
+            "First solve the questions you know well.",
+            "Do not spend too much time on one hard question."
+          ]
+        },
+        {
+          "heading": "7. Solve the question yourself instead of only reading the solution",
+          "paragraphs": [
+            "Practice has a large role in JEE preparation. Many students read a solution and think they have understood the question. When a similar question comes in the exam, they cannot solve it. So try to solve every question yourself first."
+          ],
+          "items": [
+            "Read the question carefully.",
+            "Understand the given facts and what is asked.",
+            "Identify the related concept.",
+            "Use the needed formula.",
+            "Solve the full question yourself.",
+            "If it does not work, look at a hint or the solution.",
+            "After you understand the solution, solve the question again without looking."
+          ]
+        },
+        {
+          "heading": "8. Keep a separate notebook for mistakes",
+          "paragraphs": [
+            "Every student makes mistakes. What matters is whether you learn from them. Keep a mistake notebook. Read it again every week and solve the old wrong questions once more."
+          ],
+          "items": [
+            "Which formula did you forget?",
+            "Which concept did you misunderstand?",
+            "Where did the calculation go wrong?",
+            "Which questions keep going wrong?",
+            "Which topic needs more practice?"
+          ]
+        },
+        {
+          "heading": "9. The right way to revise",
+          "paragraphs": [
+            "Reading a subject once does not keep it in memory forever. So revise regularly. While revising, do not only read the book. Ask yourself questions, write formulas, explain concepts and try to answer without looking."
+          ],
+          "items": [
+            "Revise on the same day after study.",
+            "The next day, recall the topic with the book closed.",
+            "After a few days, solve related questions.",
+            "At the end of the week, repeat the week’s study.",
+            "At the end of the month, take a test on older chapters."
+          ]
+        },
+        {
+          "heading": "10. Solve mock tests and previous year questions",
+          "paragraphs": [
+            "Mock tests are very useful in JEE preparation. Solve questions with a time limit, as in the exam. After the test, do not look only at the marks. Also see which questions were right, which were wrong, where extra time went, which chapters are weak, and which kinds of questions need more practice.",
+            "Also solve previous years’ papers of JEE Main and JEE Advanced."
+          ]
+        },
+        {
+          "heading": "11. Balance Class 12 and JEE study",
+          "paragraphs": [
+            "Class 12 students have both the board exam and the competitive exam. Make a plan that includes both.",
+            "Give priority to the board syllabus and NCERT. Also practise extra numerical, conceptual and advanced-level questions for JEE. When the board exam comes near, increase board study time accordingly."
+          ]
+        },
+        {
+          "heading": "12. A sample daily study plan",
+          "table": [
+            {
+              "label": "6–7 am",
+              "value": "Revision of an older topic"
+            },
+            {
+              "label": "7–8 am",
+              "value": "Physics concept"
+            },
+            {
+              "label": "School hours",
+              "value": "Board study"
+            },
+            {
+              "label": "3–4 pm",
+              "value": "Mathematics practice"
+            },
+            {
+              "label": "4–5 pm",
+              "value": "Chemistry"
+            },
+            {
+              "label": "5–6 pm",
+              "value": "Rest and sport"
+            },
+            {
+              "label": "6–7 pm",
+              "value": "Practice of hard questions"
+            },
+            {
+              "label": "7–7:30 pm",
+              "value": "Teach yourself in front of a mirror"
+            },
+            {
+              "label": "7:30–8:30 pm",
+              "value": "Mock questions and revision"
+            },
+            {
+              "label": "Night",
+              "value": "Plan for the next day and enough sleep"
+            }
+          ],
+          "paragraphs": [
+            "This is only an example. Change the times to fit your school, coaching and personal capacity."
+          ]
+        },
+        {
+          "heading": "13. Mistakes to avoid while preparing for JEE",
+          "items": [
+            "Memorising a formula without understanding it.",
+            "Only watching video lectures.",
+            "Not solving questions yourself.",
+            "Changing books and study material again and again.",
+            "Not revising older chapters.",
+            "Not analysing mistakes after a mock test.",
+            "Comparing your marks with others.",
+            "Ignoring sleep and health.",
+            "Filling forms for many entrance exams without a plan.",
+            "Losing confidence and becoming discouraged by small failures."
+          ]
+        },
+        {
+          "heading": "Official websites for students",
+          "table": [
+            {
+              "label": "JEE Main",
+              "value": "https://jeemain.nta.nic.in/"
+            },
+            {
+              "label": "JEE Advanced",
+              "value": "https://jeeadv.ac.in/"
+            },
+            {
+              "label": "BITSAT",
+              "value": "https://www.bitsadmission.com/"
+            },
+            {
+              "label": "VITEEE",
+              "value": "https://viteee.vit.ac.in/"
+            },
+            {
+              "label": "COMEDK",
+              "value": "https://www.comedk.org/"
+            },
+            {
+              "label": "WBJEE",
+              "value": "https://wbjeeb.nic.in/"
+            },
+            {
+              "label": "MHT CET",
+              "value": "https://cetcell.mahacet.org/"
+            },
+            {
+              "label": "KCET",
+              "value": "https://cetonline.karnataka.gov.in/kea/"
+            }
+          ],
+          "paragraphs": [
+            "The list of entrance exams and eligibility can change from year to year. Before you apply, read the official notice of the institute concerned."
+          ]
+        },
+        {
+          "heading": "Conclusion: read, understand, and become your own teacher",
+          "paragraphs": [
+            "Success in an engineering entrance exam needs a sound way of studying. Your aim should not be only to finish books, but to understand each concept and use it.",
+            "Understand what you read today. Then try to recall it without looking at the book. Solve related questions and explain them to another student. If no companion is available, stand in front of a mirror and teach yourself.",
+            "Reading gives information. Understanding builds knowledge. Practice builds ability. Teaching others strengthens your own understanding, and regular practice builds confidence.",
+            "Read, understand, practise, and teach yourself. If no companion is available, the mirror is your classroom. Strengthen your preparation, improve memory, and sit the exam with confidence.",
+            "Whether the dream is IIT or another good engineering college, success starts with today’s sound study and regular effort."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which exam should I take to become an engineer after Class 12?",
+          "a": "Students with PCM can take JEE Main, JEE Advanced, BITSAT, VITEEE, SRMJEEE, MET, COMEDK and their state CET. You do not need to take every exam."
+        },
+        {
+          "q": "Should I fill forms for every engineering entrance exam?",
+          "a": "No. Choose one main exam and keep a few backup exams according to aim, budget and preferred college."
+        },
+        {
+          "q": "Who can take JEE Advanced?",
+          "a": "JEE Advanced is required for IIT admission. Only students who meet the set eligibility and the required JEE Main conditions can take it. Check the final rules on the official website."
+        },
+        {
+          "q": "How can I build confidence along with study?",
+          "a": "Understand the concept, solve questions yourself, revise, take mock tests, and spend 10–15 minutes a day explaining a topic without the book. If no companion is available, teach yourself in front of a mirror."
+        }
+      ],
+      "cautions": [
+        "This article is not an official notification. Apply only on the website of the exam body concerned.",
+        "The list of exams, eligibility, application dates and fees can change from year to year.",
+        "IISER IAT and NEST are not general B.Tech engineering exams.",
+        "Architecture and Planning are different courses from a general B.Tech programme."
+      ]
+    },
   },
 };
 

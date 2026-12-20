@@ -122,6 +122,8 @@ const schemes: Record<string, string> = {
   "it-hardware-pli": "/covers/scheme-it-hardware-pli.jpg",
   "delimitation-women-reservation-amendment-bill-2026": "/covers/scheme-delimitation-women-reservation-amendment-bill-2026.jpg",
   "entrance-exam-calendar-2027": "/covers/scheme-entrance-exam-calendar-2027.jpg",
+  "engineering-entrance-exams-after-12th-preparation":
+    "/covers/scheme-engineering-entrance-exams-after-12th-preparation.jpg",
 };
 
 export function coverPath(topic: string, slug?: string): string {
