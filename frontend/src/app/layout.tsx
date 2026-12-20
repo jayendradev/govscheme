@@ -62,6 +62,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   return (
     <html lang={htmlLang(locale)} data-bs-theme="dark" data-scroll-behavior="smooth">
       <head>
+        <meta name="facebook-domain-verification" content="x2t93623yqscnkn0iq4hx6wuibfobc" />
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9LD6M8Z" />
         <script
           async
