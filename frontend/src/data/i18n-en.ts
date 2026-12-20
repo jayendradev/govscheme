@@ -2724,6 +2724,16 @@ const en: LocalePack = {
           title: "Form not submitting? Aadhaar OTP, Voter ID and 504/503 — short",
           url: "https://youtube.com/shorts/H07x-kCHQto",
           kind: "short"
+        },
+        {
+          title: "How to download Voter ID Card? Forgot EPIC number? Search by name and mobile",
+          url: "https://youtu.be/on-MuyaLOC8",
+          kind: "video"
+        },
+        {
+          title: "Forgot Voter ID number? Search EPIC by name — short",
+          url: "https://youtube.com/shorts/Mmarhox2Cxs",
+          kind: "short"
         }
       ]
     },

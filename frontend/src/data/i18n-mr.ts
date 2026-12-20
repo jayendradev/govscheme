@@ -2759,6 +2759,16 @@ const mr: LocalePack = {
           title: "फॉर्म भरत नाही? आधार OTP, Voter ID आणि 504/503 Error — शॉर्ट",
           url: "https://youtube.com/shorts/H07x-kCHQto",
           kind: "short"
+        },
+        {
+          title: "Voter ID Card Download कसे करावे? EPIC नंबर विसरलात तर असे शोधा",
+          url: "https://youtu.be/on-MuyaLOC8",
+          kind: "video"
+        },
+        {
+          title: "Voter ID नंबर विसरलात? नावाने EPIC नंबर शोधा — शॉर्ट",
+          url: "https://youtube.com/shorts/Mmarhox2Cxs",
+          kind: "short"
         }
       ]
     },
