@@ -14,7 +14,7 @@ const en: LocalePack = {
     vitt: "Finance",
   },
   examCategories: {
-    pravesh: "Competitive exams",
+    pravesh: "Entrance exams",
   },
   states: {
     "andhra-pradesh": "Andhra Pradesh",
@@ -16257,7 +16257,7 @@ const en: LocalePack = {
         "Many dates on the NTA calendar are proposed and can change."
       ],
       "officialName": "National Testing Agency",
-      "categoryLabel": "Competitive exams",
+      "categoryLabel": "Entrance exams",
       "overview": [
         {
           "label": "Information as of",
@@ -16815,7 +16815,7 @@ const en: LocalePack = {
         "Before filling a form, check subjects, minimum marks, age limit, attempts, application dates and admission rules on the official website."
       ],
       "officialName": "JEE Main, National Testing Agency",
-      "categoryLabel": "Competitive exams",
+      "categoryLabel": "Entrance exams",
       "overview": [
         {
           "label": "For whom",

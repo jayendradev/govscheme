@@ -14,7 +14,7 @@ const mr: LocalePack = {
     vitt: "वित्त",
   },
   examCategories: {
-    pravesh: "स्पर्धा परीक्षा",
+    pravesh: "प्रवेश परीक्षा",
   },
   states: {
     "andhra-pradesh": "आंध्र प्रदेश",
@@ -16179,7 +16179,7 @@ const mr: LocalePack = {
         "NTA कॅलेंडरमधील अनेक तारखा प्रस्तावित असतात आणि बदलू शकतात."
       ],
       "officialName": "National Testing Agency",
-      "categoryLabel": "स्पर्धा परीक्षा",
+      "categoryLabel": "प्रवेश परीक्षा",
       "overview": [
         {
           "label": "माहितीची स्थिती",
@@ -16737,7 +16737,7 @@ const mr: LocalePack = {
         "फॉर्म भरण्यापूर्वी अधिकृत वेबसाइटवर विषय, किमान गुण, वयोमर्यादा, प्रयत्न, अर्ज तारीख आणि प्रवेश अटी तपासा."
       ],
       "officialName": "JEE Main, National Testing Agency",
-      "categoryLabel": "स्पर्धा परीक्षा",
+      "categoryLabel": "प्रवेश परीक्षा",
       "overview": [
         {
           "label": "कोणासाठी",

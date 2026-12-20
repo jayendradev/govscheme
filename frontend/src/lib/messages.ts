@@ -176,9 +176,9 @@ const hi: Copy = {
   metaDescription:
     "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।",
   ogLocale: "hi_IN",
-  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "परीक्षाएँ"],
-  examsKicker: "प्रतियोगी परीक्षाएँ",
-  examsTitle: "प्रतियोगी परीक्षाएँ",
+  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "प्रवेश परीक्षाएँ"],
+  examsKicker: "प्रवेश परीक्षाएँ",
+  examsTitle: "प्रवेश परीक्षाएँ",
   examsLead: (count) =>
     `${count} लेख। प्रवेश परीक्षाओं की तारीख, कोर्स और आधिकारिक वेबसाइट संक्षेप में है। अंतिम सूचना परीक्षा संस्था की वेबसाइट पर पढ़ें।`,
   examsDescription: "JEE, NEET, CUET और अन्य प्रवेश परीक्षाओं का कैलेंडर, तारीखें और आधिकारिक लिंक।",
@@ -817,9 +817,9 @@ const en: Copy = {
   metaDescription:
     "Get central and state government schemes, new announcements, official orders and important news in plain language. See eligibility, benefits, documents and how to apply.",
   ogLocale: "en_IN",
-  nav: ["Home", "Central", "States", "Exams"],
-  examsKicker: "Competitive exams",
-  examsTitle: "Competitive exams",
+  nav: ["Home", "Central", "States", "Entrance exams"],
+  examsKicker: "Entrance exams",
+  examsTitle: "Entrance exams",
   examsLead: (count) =>
     `${count} articles. Exam dates, courses and official websites are summarised. Read the final notice on the conducting body’s site.`,
   examsDescription: "Calendar, dates and official links for JEE, NEET, CUET and other entrance exams.",
@@ -1454,9 +1454,9 @@ const mr: Copy = {
   metaDescription:
     "केंद्र आणि राज्य सरकारच्या योजना, नवीन घोषणा, शासकीय आदेश आणि महत्त्वाच्या बातम्या सोपी भाषेत मिळवा. पात्रता, लाभ, कागदपत्रे आणि अर्ज प्रक्रिया जाणून घ्या.",
   ogLocale: "mr_IN",
-  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "परीक्षा"],
-  examsKicker: "स्पर्धा परीक्षा",
-  examsTitle: "स्पर्धा परीक्षा",
+  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "प्रवेश परीक्षा"],
+  examsKicker: "प्रवेश परीक्षा",
+  examsTitle: "प्रवेश परीक्षा",
   examsLead: (count) =>
     `${count} लेख. प्रवेश परीक्षांच्या तारखा, अभ्यासक्रम आणि अधिकृत वेबसाइट संक्षेपात आहे. अंतिम सूचना परीक्षा संस्थेच्या वेबसाइटवर वाचा.`,
   examsDescription: "JEE, NEET, CUET आणि इतर प्रवेश परीक्षांचे कॅलेंडर, तारखा आणि अधिकृत दुवे.",
