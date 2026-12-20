@@ -15,7 +15,7 @@
 Description=Next.js frontend for Govt. Schemes
 After=network-online.target govscheme.service
 Wants=network-online.target
-Requires=govscheme.service
+Wants=govscheme.service
 
 [Service]
 Type=simple
