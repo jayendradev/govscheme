@@ -7,6 +7,15 @@ from api.models import Headline
 # Newest first. Re-run safe: updates existing href or inserts at top.
 ROWS = [
     {
+        "href": "/yojana/cm-kamal-yojana-pehli-kist-status/",
+        "title": "CM कमल: पहली किस्त ₹10,000",
+        "note": "22 दिसंबर 2026 को जारी हो सकती है — स्टेटस cmkamal.up.gov.in और SMS से चेक करें।",
+        "title_en": "CM Kamal: first ₹10,000",
+        "note_en": "May be released on 22 December 2026 — check status on cmkamal.up.gov.in and SMS.",
+        "title_mr": "CM कमल: पहिली हप्ता ₹10,000",
+        "note_mr": "२२ डिसेंबर २०२६ रोजी येऊ शकतो — स्टेटस cmkamal.up.gov.in आणि SMS वर तपासा.",
+    },
+    {
         "href": "/yojana/up-free-tablet-yojana-2026/",
         "title": "फ्री टैबलेट 2026",
         "note": "स्वामी विवेकानंद योजना — DigiShakti e-KYC; अलग फॉर्म नहीं, कॉलेज से डेटा।",

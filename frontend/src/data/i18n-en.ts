@@ -2737,6 +2737,181 @@ const en: LocalePack = {
         }
       ]
     },
+    "cm-kamal-yojana-pehli-kist-status": {
+      title:
+        "CM Kamal Yojana: women may get the first ₹10,000 instalment on 22 December 2026 — how to check application status",
+      ministry: "Government of Uttar Pradesh · Chief Minister’s Office",
+      categoryLabel: "Women’s empowerment",
+      pill: "UP news",
+      summary:
+        "Media reports say the first ₹10,000 instalment of CM Kamal Yojana may reach eligible women’s accounts on 22 December 2026. The date is not officially confirmed. Total support is ₹20,000 in two instalments. Check status on cmkamal.up.gov.in and registered-mobile SMS.",
+      benefits: [
+        "First instalment ₹10,000 — media reports point to 22 December 2026; official confirmation is pending.",
+        "Second instalment ₹10,000 — total grant ₹20,000, sent by DBT to the bank account.",
+        "Interest-free loan support for self-employment has also been described for eligible women.",
+        "Application status can be checked on the official portal and registered-mobile SMS."
+      ],
+      eligibility: [
+        "Only women who meet the scheme conditions and whose application is approved will get the benefit.",
+        "Submitting an application alone does not guarantee ₹10,000.",
+        "Check the official guidelines for final eligibility, family unit and income rules."
+      ],
+      documents: [
+        "Application number / registration receipt",
+        "Aadhaar and registered mobile number",
+        "Bank account / passbook linked for DBT",
+        "Identity and application papers when raising a complaint"
+      ],
+      steps: [
+        "Open the official website cmkamal.up.gov.in.",
+        "Choose Application Status.",
+        "Enter the application number or other details as the portal asks.",
+        "Keep checking SMS on the registered mobile.",
+        "If status or payment is stuck, contact a CSC, Gram Sachivalaya, or helpline 1076 / 14599."
+      ],
+      officialName: "CM-KAMAL portal, Government of Uttar Pradesh",
+      overview: [
+        { label: "Scheme", value: "Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana)" },
+        { label: "First instalment", value: "₹10,000 — media possibility on 22 December 2026; official confirmation pending" },
+        { label: "Total support", value: "₹20,000 in two instalments, by DBT to the bank account" },
+        { label: "Status", value: "Application Status on cmkamal.up.gov.in and registered-mobile SMS" },
+        { label: "Apply", value: "Portal, CSC, Gram Sachivalaya or urban body — no last date announced for now" },
+        { label: "Registrations", value: "Government statement: 2,25,76,432 women by Sunday evening" },
+        { label: "Helpline", value: "CM helpline 1076 · CSC helpline 14599" }
+      ],
+      sections: [
+        {
+          heading: "A major update for women applicants",
+          paragraphs: [
+            "This is an important update for women who applied for CM Kamal Yojana. Media reports say Prime Minister Narendra Modi may attend a Nari Shakti Sammelan in Varanasi on 22 December 2026. During that programme, the first ₹10,000 instalment may be released to eligible women’s accounts.",
+            "Reports also say scooters may be given to meritorious women graduates under the Rani Lakshmibai Scooty Yojana. The Uttar Pradesh government has not yet officially confirmed the date of the first CM Kamal instalment.",
+            "Applicants are now watching 22 December. This article explains the amount and how to check status. For full eligibility and documents, also read /yojana/cm-kamal-yojana-yogi-up-women-10000/."
+          ]
+        },
+        {
+          heading: "CM Kamal Yojana: women are to get ₹20,000 in total",
+          paragraphs: [
+            "The full name of the scheme is Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana.",
+            "The aim is to make women economically self-reliant and encourage self-employment. Eligible women are to get ₹20,000 in two instalments of ₹10,000 each.",
+            "The money is to be sent by Direct Benefit Transfer to the beneficiary’s bank account. An interest-free loan has also been described for women who want to start or expand a business. The grant is not repayable; the loan is a separate bank process."
+          ]
+        },
+        {
+          heading: "The first instalment may be released on 22 December",
+          paragraphs: [
+            "Media reports say the Prime Minister may release the first instalment during the Nari Shakti Sammelan in Varanasi on 22 December, with ₹10,000 transferred to eligible accounts.",
+            "The release date is not yet officially confirmed. For firm information, wait for the government’s announcement and check cmkamal.up.gov.in. Do not treat social-media claims as final."
+          ]
+        },
+        {
+          heading: "CM Kamal Yojana Application Status: how to check",
+          paragraphs: [
+            "Women who applied can check application status on the official portal."
+          ],
+          items: [
+            "Open cmkamal.up.gov.in.",
+            "Find Application Status.",
+            "Click that option.",
+            "Follow the portal instructions and enter the details it asks for."
+          ]
+        },
+        {
+          heading: "Status may also come by SMS",
+          paragraphs: [
+            "The official portal indicates that application status may also be sent by SMS. Applicants should keep checking messages on the registered mobile. Approval or rejection may be communicated this way.",
+            "Do not trust unknown links, OTP requests or calls asking for money. Check status only on the official portal and through official SMS."
+          ]
+        },
+        {
+          heading: "What if ₹10,000 does not reach the account?",
+          paragraphs: [
+            "If an official release is announced and ₹10,000 still does not reach an eligible woman’s account, check these points first."
+          ],
+          items: [
+            "Check application status: approved, or still under process.",
+            "Check bank details: the account entered in the application, and whether it is active.",
+            "Contact the bank about any DBT payment issue.",
+            "Visit a nearby CSC, Gram Sachivalaya or the office concerned.",
+            "Keep the application number, registration receipt and bank papers ready."
+          ]
+        },
+        {
+          heading: "An application alone does not guarantee payment",
+          paragraphs: [
+            "Only applying does not guarantee the grant. The benefit goes to women who meet the eligibility conditions and whose application is approved."
+          ]
+        },
+        {
+          heading: "Applications may continue; no last date announced",
+          paragraphs: [
+            "Reports say applications will continue, and women may still register after the first instalment. No last date has been announced for now.",
+            "Women can apply from home on the official portal or at a nearby CSC. Gram Sachivalaya and urban local bodies can also help.",
+            "If a CSC asks for more than the prescribed charge, complain on CM helpline 1076 or CSC helpline 14599."
+          ]
+        },
+        {
+          heading: "Registrations cross 2.25 crore",
+          paragraphs: [
+            "According to a Uttar Pradesh government statement, registrations under CM Kamal Yojana have crossed 2.25 crore.",
+            "The statement said that by Sunday evening, 2,25,76,432 women had registered. That was described as 75.25 percent of the first-phase target of three crore registrations.",
+            "The government says eligible women will get a total grant of ₹20,000 in two instalments, to support economic self-reliance."
+          ]
+        },
+        {
+          heading: "Prayagraj leads in registrations",
+          paragraphs: [
+            "Government figures place Prayagraj first, with 6,13,869 applications.",
+            "Sitapur is second with 5,80,812 registrations, and Jaunpur third with 5,36,698.",
+            "Applications can also be made through Gram Sachivalaya, CSC and urban bodies, besides the official portal."
+          ]
+        },
+        {
+          heading: "Conclusion",
+          paragraphs: [
+            "Eligible women are to get ₹20,000 in two instalments. Media reports say the first ₹10,000 may come on 22 December 2026, but that date is not yet officially confirmed.",
+            "Applicants should keep checking SMS and watch cmkamal.up.gov.in for scheme updates."
+          ]
+        },
+        {
+          heading: "Sources and disclaimer",
+          paragraphs: [
+            "Based on media reports up to 21 December 2026, the Uttar Pradesh government registration statement, and cmkamal.up.gov.in. The first-instalment date is not officially confirmed. Check final rules on amount, eligibility, status and payment with the Uttar Pradesh government. AlertBrief.in is an independent information site."
+          ]
+        }
+      ],
+      faqs: [
+        {
+          q: "When will the first CM Kamal Yojana instalment come?",
+          a: "Media reports mention a possible release of ₹10,000 on 22 December 2026. The state government has not officially confirmed that date."
+        },
+        {
+          q: "How can I check CM Kamal Yojana application status?",
+          a: "Open cmkamal.up.gov.in, choose Application Status and follow the portal instructions. Also watch SMS on the registered mobile."
+        },
+        {
+          q: "How much money is given in total?",
+          a: "Eligible women are to get a ₹20,000 grant in two instalments of ₹10,000 each."
+        },
+        {
+          q: "Has the last date for applications ended?",
+          a: "Recent reports say applications may continue and no last date has been announced for now. Check the official portal for the latest position."
+        },
+        {
+          q: "What if ₹10,000 does not reach the account?",
+          a: "First check application status and the bank account. Then contact the bank, CSC or Gram Sachivalaya. If needed, complain on 1076 or 14599."
+        },
+        {
+          q: "Does applying alone guarantee the money?",
+          a: "No. Only women who meet eligibility and whose application is approved will get the benefit."
+        }
+      ],
+      cautions: [
+        "The 22 December 2026 first-instalment date is based on media reports; wait for official confirmation.",
+        "Submitting an application does not guarantee ₹10,000.",
+        "Check status only on cmkamal.up.gov.in and official SMS on the registered mobile.",
+        "Do not share OTP, password or form fees with unknown people or links. If extra money is demanded, complain on 1076 or 14599."
+      ]
+    },
     "up-mukhyamantri-yuva-swarojgar-yojana": {
       title:
         "Mukhyamantri Yuva Swarojgar Yojana: a chance for UP youth to start a business — loan support up to ₹25 lakh for industry",

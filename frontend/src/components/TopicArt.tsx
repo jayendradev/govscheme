@@ -50,6 +50,7 @@ const schemes: Record<string, string> = {
   "umang-app-kaise-use-kare": "/covers/scheme-umang-app-kaise-use-kare.jpg",
   "supreme-court-ews-reservation-10-percent-general-category": "/covers/scheme-supreme-court-ews-reservation-10-percent-general-category.jpg",
   "cm-kamal-yojana-yogi-up-women-10000": "/covers/scheme-cm-kamal-yojana-yogi-up-women-10000.jpg",
+  "cm-kamal-yojana-pehli-kist-status": "/covers/scheme-cm-kamal-yojana-pehli-kist-status.jpg",
   "up-mukhyamantri-yuva-swarojgar-yojana": "/covers/scheme-up-mukhyamantri-yuva-swarojgar-yojana.jpg",
   "up-mukhyamantri-abhyudaya-yojana": "/covers/scheme-up-mukhyamantri-abhyudaya-yojana.jpg",
   "up-school-dbt-1200": "/covers/scheme-up-school-dbt-1200.jpg",
