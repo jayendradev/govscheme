@@ -2910,6 +2910,18 @@ const en: LocalePack = {
         "Submitting an application does not guarantee ₹10,000.",
         "Check status only on cmkamal.up.gov.in and official SMS on the registered mobile.",
         "Do not share OTP, password or form fees with unknown people or links. If extra money is demanded, complain on 1076 or 14599."
+      ],
+      videos: [
+        {
+          title: "CM Kamal Yojana: first ₹10,000 instalment on 22 December? 2.25 crore women registered",
+          url: "https://youtu.be/Pejn0dRj98s",
+          kind: "video"
+        },
+        {
+          title: "CM Kamal Yojana first instalment on 22 December — women to get ₹10,000 — short",
+          url: "https://youtube.com/shorts/YFKSvzyjQQ0",
+          kind: "short"
+        }
       ]
     },
     "up-mukhyamantri-yuva-swarojgar-yojana": {
