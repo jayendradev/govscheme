@@ -17268,6 +17268,18 @@ const mr: LocalePack = {
         "परीक्षांची यादी, पात्रता, अर्ज तारीख आणि शुल्क वर्षानुसार बदलू शकतात.",
         "IISER IAT आणि NEST या सामान्य B.Tech इंजिनिअरिंग परीक्षा नाहीत.",
         "Architecture आणि Planning हे सामान्य B.Tech पेक्षा वेगळे अभ्यासक्रम आहेत."
+      ],
+      videos: [
+        {
+          title: "काय तुमचे IIT मधून इंजिनिअरिंग करण्याचे स्वप्न पूर्ण होईल? | JEE Main, Advanced आणि तयारीची योग्य रणनीती",
+          url: "https://youtu.be/a0CKfHgDhII",
+          kind: "video"
+        },
+        {
+          title: "IIT चे स्वप्न पूर्ण करायचे आहे? अभ्यासाची ही 10 मिनिटांची तकनीक वापरा — शॉर्ट",
+          url: "https://youtube.com/shorts/0kgWATSapes",
+          kind: "short"
+        }
       ]
     },
   },

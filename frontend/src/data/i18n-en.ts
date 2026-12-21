@@ -17346,6 +17346,18 @@ const en: LocalePack = {
         "The list of exams, eligibility, application dates and fees can change from year to year.",
         "IISER IAT and NEST are not general B.Tech engineering exams.",
         "Architecture and Planning are different courses from a general B.Tech programme."
+      ],
+      videos: [
+        {
+          title: "Will your dream of engineering from IIT come true? JEE Main, Advanced and the right preparation strategy",
+          url: "https://youtu.be/a0CKfHgDhII",
+          kind: "video"
+        },
+        {
+          title: "Want to fulfil the IIT dream? Try this 10-minute study technique — short",
+          url: "https://youtube.com/shorts/0kgWATSapes",
+          kind: "short"
+        }
       ]
     },
   },
