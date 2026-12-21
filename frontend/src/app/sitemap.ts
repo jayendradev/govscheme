@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 
-import { loadBaseCatalog } from "@/lib/catalog";
+import { catalogForLocale, loadBaseCatalog } from "@/lib/catalog";
 import { localizePath, type Locale } from "@/lib/locale";
 import { SITE_URL } from "@/lib/site";
+import { sitemapVideos } from "@/lib/video-seo";
 
 const LOCALES: Locale[] = ["hi", "en", "mr"];
 
@@ -11,7 +12,11 @@ function absolute(locale: Locale, path: string): string {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const catalog = await loadBaseCatalog();
+  const base = await loadBaseCatalog();
+  const catalogs = Object.fromEntries(LOCALES.map((locale) => [locale, catalogForLocale(base, locale)])) as Record<
+    Locale,
+    typeof base
+  >;
   const paths = [
     "/",
     "/kendriya/",
@@ -24,10 +29,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/shartein/",
     "/sampark/",
     "/pariksha/",
-    ...catalog.schemes.map((scheme) => `/yojana/${scheme.slug}/`),
-    ...catalog.exams.map((exam) => `/pariksha/${exam.slug}/`),
-    ...catalog.states.map((state) => `/rajya/${state.slug}/`),
-    ...catalog.categories.map((category) => `/vishay/${category.slug}/`),
+    ...base.schemes.map((scheme) => `/yojana/${scheme.slug}/`),
+    ...base.exams.map((exam) => `/pariksha/${exam.slug}/`),
+    ...base.states.map((state) => `/rajya/${state.slug}/`),
+    ...base.categories.map((category) => `/vishay/${category.slug}/`),
   ];
 
   return paths.flatMap((path) => {
@@ -37,11 +42,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       "mr-IN": absolute("mr", path),
       "x-default": absolute("hi", path),
     };
-    return LOCALES.map((locale) => ({
-      url: absolute(locale, path),
-      changeFrequency: "weekly" as const,
-      priority: path === "/" ? 1 : 0.7,
-      alternates: { languages },
-    }));
+    return LOCALES.map((locale) => {
+      const catalog = catalogs[locale];
+      const schemeSlug = path.match(/^\/yojana\/([^/]+)\/$/)?.[1];
+      const examSlug = path.match(/^\/pariksha\/([^/]+)\/$/)?.[1];
+      const scheme = schemeSlug ? catalog.schemes.find((item) => item.slug === schemeSlug) : undefined;
+      const exam = examSlug ? catalog.exams.find((item) => item.slug === examSlug) : undefined;
+      const item = scheme || exam;
+      const videos = item ? sitemapVideos(item.videos, item.summary, item.reviewed) : [];
+      return {
+        url: absolute(locale, path),
+        changeFrequency: "weekly" as const,
+        priority: path === "/" ? 1 : 0.7,
+        alternates: { languages },
+        ...(videos.length > 0 ? { videos } : {}),
+      };
+    });
   });
 }

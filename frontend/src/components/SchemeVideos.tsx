@@ -1,31 +1,7 @@
 import type { SchemeVideoText } from "@/lib/i18n-pack";
+import { youtubeEmbedUrl, youtubeId } from "@/lib/youtube";
 
 export type SchemeVideo = SchemeVideoText;
-
-function youtubeId(url: string): string | null {
-  const trimmed = url.trim();
-  if (!trimmed) return null;
-  try {
-    const parsed = new URL(trimmed);
-    const host = parsed.hostname.replace(/^www\./, "");
-    if (host === "youtu.be") {
-      const id = parsed.pathname.split("/").filter(Boolean)[0];
-      return id || null;
-    }
-    if (host === "youtube.com" || host === "m.youtube.com" || host === "youtube-nocookie.com") {
-      if (parsed.pathname.startsWith("/shorts/")) {
-        return parsed.pathname.split("/")[2] || null;
-      }
-      if (parsed.pathname.startsWith("/embed/")) {
-        return parsed.pathname.split("/")[2] || null;
-      }
-      return parsed.searchParams.get("v");
-    }
-  } catch {
-    return null;
-  }
-  return null;
-}
 
 function isShort(video: SchemeVideo): boolean {
   if (video.kind === "short") return true;
@@ -87,7 +63,7 @@ function VideoCard({ video }: { video: SchemeVideo & { id: string; short: boolea
     <figure className={video.short ? "yb-video yb-video-short" : "yb-video"}>
       <div className="yb-video-frame">
         <iframe
-          src={`https://www.youtube.com/embed/${video.id}`}
+          src={youtubeEmbedUrl(video.id)}
           title={video.title}
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

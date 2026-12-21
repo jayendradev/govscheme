@@ -266,11 +266,14 @@ export async function loadBaseCatalog(): Promise<Catalog> {
   return catalogFromDisk();
 }
 
-export async function loadCatalog(): Promise<Catalog> {
-  const base = await loadBaseCatalog();
-  const locale = await getLocale();
+export function catalogForLocale(base: Catalog, locale: Locale): Catalog {
   if (locale === "hi") return base;
   return applyLocale(base, locale);
+}
+
+export async function loadCatalog(): Promise<Catalog> {
+  const base = await loadBaseCatalog();
+  return catalogForLocale(base, await getLocale());
 }
 
 const centralLeadSlugs = [

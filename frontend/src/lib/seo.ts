@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 
+import type { SchemeVideoText } from "@/lib/i18n-pack";
 import { localizePath, type Locale } from "@/lib/locale";
 import { SITE_URL, siteName } from "@/lib/site";
+import { resolvedVideos } from "@/lib/video-seo";
+import { youtubeEmbedUrl } from "@/lib/youtube";
 
 export type SeoCopy = {
   title?: string;
@@ -50,6 +53,7 @@ export function pageMetadata({
   keywords,
   ogLocale,
   index = true,
+  videos,
 }: {
   locale: Locale;
   path: string;
@@ -61,6 +65,7 @@ export function pageMetadata({
   keywords?: string;
   ogLocale?: string;
   index?: boolean;
+  videos?: SchemeVideoText[];
 }): Metadata {
   const url = `${SITE_URL}${localizePath(locale, path)}`;
   const absolute = (item: Locale) => `${SITE_URL}${localizePath(item, path)}`;
@@ -72,6 +77,16 @@ export function pageMetadata({
       : `${SITE_URL}${resolvedImage.startsWith("/") ? resolvedImage : `/${resolvedImage}`}`;
   const shareTitle = ogTitle || title;
   const shareDescription = ogDescription || description;
+  const ogVideos = resolvedVideos(videos).map((video) => {
+    const embed = youtubeEmbedUrl(video.id);
+    return {
+      url: embed,
+      secureUrl: embed,
+      type: "text/html",
+      width: 1280,
+      height: 720,
+    };
+  });
   return {
     title,
     description,
@@ -101,6 +116,7 @@ export function pageMetadata({
           alt: shareTitle,
         },
       ],
+      ...(ogVideos.length > 0 ? { videos: ogVideos } : {}),
     },
     twitter: {
       card: "summary_large_image",

@@ -15,6 +15,7 @@ import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { articleMeta, pageMetadata } from "@/lib/seo";
 import { SITE_URL, siteName } from "@/lib/site";
+import { videoJsonLd } from "@/lib/video-seo";
 
 function FactList({ rows }: { rows: Fact[] }) {
   return (
@@ -55,6 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     index: seo.index,
     image: scheme.image || coverPath(scheme.category, scheme.slug),
     ogLocale: t.ogLocale,
+    videos: scheme.videos,
   });
 }
 
@@ -101,12 +103,20 @@ export default async function SchemePage({ params }: Props) {
         })),
       }
     : null;
+  const videoLd = videoJsonLd({
+    videos: scheme.videos,
+    pageUrl,
+    description: seo.description,
+    reviewed: scheme.reviewed,
+    inLanguage: htmlLang(locale),
+  });
   const deep = Boolean(scheme.sections?.length);
 
   return (
     <div className="yb-shell yb-band">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
+      {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoLd) }} />}
       <article className="yb-detail">
         <BackButton
           fallback={localizePath(locale, scheme.level === "state" ? `/rajya/${scheme.stateSlug}/` : "/kendriya/")}

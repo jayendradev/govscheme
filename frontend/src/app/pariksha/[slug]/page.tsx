@@ -14,6 +14,7 @@ import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { articleMeta, pageMetadata } from "@/lib/seo";
 import { SITE_URL, siteName } from "@/lib/site";
+import { videoJsonLd } from "@/lib/video-seo";
 
 function factHref(value: string): string | null {
   const href = value.trim();
@@ -70,6 +71,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     index: seo.index,
     image: exam.image || coverPath(exam.category, exam.slug),
     ogLocale: t.ogLocale,
+    videos: exam.videos,
   });
 }
 
@@ -107,12 +109,20 @@ export default async function ExamPage({ params }: Props) {
         })),
       }
     : null;
+  const videoLd = videoJsonLd({
+    videos: exam.videos,
+    pageUrl,
+    description: seo.description,
+    reviewed: exam.reviewed,
+    inLanguage: htmlLang(locale),
+  });
   const deep = Boolean(exam.sections?.length);
 
   return (
     <div className="yb-shell yb-band">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
+      {videoLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoLd) }} />}
       <article className="yb-detail">
         <BackButton fallback={localizePath(locale, "/pariksha/")} label={t.back} />
         <TopicArt topic={exam.category} scheme={exam.slug} image={exam.image} wide />
