@@ -16626,6 +16626,18 @@ const mr: LocalePack = {
         "AI च्या उत्तरात गणना, तथ्य किंवा स्पष्टीकरणाची चूक असू शकते. NCERT आणि शिक्षकांकडून खात्री करा.",
         "फक्त अंतिम उत्तर कॉपी करणे म्हणजे अभ्यास नाही. आधी स्वतः सोडवा, मग संकेत आणि उत्तर मागा.",
         "वैयक्तिक माहिती, प्रवेशपत्र किंवा खाजगी फोटो अपलोड करताना काळजी घ्या."
+      ],
+      "videos": [
+        {
+          "title": "12वीनंतर ChatGPT ने JEE, NEET ची तयारी करा! AI बनेल तुमचा Personal Teacher | 2026",
+          "url": "https://youtu.be/0ID_IDyCXRs",
+          "kind": "video"
+        },
+        {
+          "title": "ChatGPT ने करा स्वप्नांची तयारी! IIT आणि AIIMS मध्ये प्रवेशाचे स्वप्न होईल सोपे — शॉर्ट",
+          "url": "https://youtube.com/shorts/5RsUPRyONCY",
+          "kind": "short"
+        }
       ]
     },
     "entrance-exam-calendar-2027": {

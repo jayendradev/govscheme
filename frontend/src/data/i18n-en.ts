@@ -16704,6 +16704,18 @@ const en: LocalePack = {
         "AI answers can have a mistake in calculation, fact or explanation. Verify with NCERT and a teacher.",
         "Copying only the final answer is not study. Solve the question yourself first, then ask for a hint and a solution.",
         "Be careful while uploading personal information, an admit card or a private photo."
+      ],
+      "videos": [
+        {
+          "title": "Prepare for JEE and NEET with ChatGPT after Class 12! AI can be your Personal Teacher | 2026",
+          "url": "https://youtu.be/0ID_IDyCXRs",
+          "kind": "video"
+        },
+        {
+          "title": "Prepare for your dream with ChatGPT! The IIT and AIIMS admission dream will be easier — short",
+          "url": "https://youtube.com/shorts/5RsUPRyONCY",
+          "kind": "short"
+        }
       ]
     },
     "entrance-exam-calendar-2027": {
