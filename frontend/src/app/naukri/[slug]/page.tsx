@@ -13,7 +13,9 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
   const catalog = await loadBaseCatalog();
-  return catalog.exams.filter((exam) => isJobExam(exam.category)).map((exam) => ({ slug: exam.slug }));
+  const params = catalog.exams.filter((exam) => isJobExam(exam.category)).map((exam) => ({ slug: exam.slug }));
+  // Production Next.js returns 500 for this route when no job slugs exist yet.
+  return params.length > 0 ? params : [{ slug: "__placeholder__" }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
