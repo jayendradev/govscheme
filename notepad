@@ -1,3 +1,10 @@
+https://alertbrief.in/
+https://alertbrief.in/admin/
+https://alertbrief.in/admin/home-setup/
+
+
+
+
 sudo systemctl restart govscheme
 sudo systemctl restart govscheme-frontend
 sudo systemctl restart nginx

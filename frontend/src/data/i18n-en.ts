@@ -16430,6 +16430,282 @@ const en: LocalePack = {
     },
   },
   exams: {
+    "chatgpt-for-jee-neet-preparation-after-12th": {
+      "title": "After Class 12, AI can be your personal teacher for Engineering and Medical preparation! Read, understand and solve tough questions with ChatGPT",
+      "summary": "Use ChatGPT to understand tough Mathematics, Physics, Chemistry and Biology questions step by step. How to use AI after Class 12 for Engineering and Medical preparation, how to ask from a photo, and the cautions that matter.",
+      "body": "How to use ChatGPT as a study assistant and personal tutor while preparing for JEE and NEET after Class 12.",
+      "education": "Students preparing for JEE, NEET and related Engineering and Medical admission after Class 12",
+      "eligibility": [
+        "This article is for students preparing for Engineering or Medical entrance exams after Class 12.",
+        "ChatGPT is not a substitute for a teacher, NCERT or the official syllabus. Use it to understand, practise and correct mistakes."
+      ],
+      "pattern": [
+        "Try the question yourself first. Then ask ChatGPT for a hint, the formula, a step-by-step solution and extra practice.",
+        "AI answers can have mistakes in calculation, fact or explanation. Check them with NCERT, standard books and a teacher."
+      ],
+      "officialName": "ChatGPT",
+      "categoryLabel": "Entrance exams",
+      "overview": [
+        {
+          "label": "For whom",
+          "value": "JEE, NEET and related Engineering and Medical preparation after Class 12"
+        },
+        {
+          "label": "Main subjects",
+          "value": "Mathematics, Physics, Chemistry and Biology"
+        },
+        {
+          "label": "Right use of AI",
+          "value": "Understanding, step-by-step solutions, practice and correcting mistakes"
+        },
+        {
+          "label": "Language",
+          "value": "Solutions can be asked in Hindi or English"
+        },
+        {
+          "label": "Where to verify",
+          "value": "NCERT, standard books, the official syllabus and a teacher"
+        },
+        {
+          "label": "Information as of",
+          "value": "22 December 2026"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The way students study is changing",
+          "paragraphs": [
+            "The way students study is changing quickly. Earlier, a student who could not understand a tough question in Mathematics, Physics or Chemistry often had to go from teacher to coaching to books. Many times the solution still did not come, and the student kept moving from one place to another with the same doubt.",
+            "Artificial intelligence (AI) has given study a new direction. With a tool such as ChatGPT, students can ask questions at home, understand difficult topics and get step-by-step solutions for numericals.",
+            "For students preparing for Engineering and Medical after Class 12, this technology can work as a useful study assistant and personal tutor."
+          ]
+        },
+        {
+          "heading": "How can AI help in Engineering and Medical preparation?",
+          "paragraphs": [
+            "After Class 12, students face several important exams. Engineering needs preparation for JEE Main, JEE Advanced and other entrance exams. Medical needs preparation for exams such as NEET.",
+            "In these exams, memorising answers is not enough. Deep understanding, the right formula, calculation skill and regular practice are all required.",
+            "Students can take ChatGPT’s help in Mathematics, Physics, Chemistry and Biology. The full list of engineering entrance exams and a study method are in a separate article: /pariksha/engineering-entrance-exams-after-12th-preparation/. For exam dates, see the Entrance Exam Calendar 2027: /pariksha/entrance-exam-calendar-2027/."
+          ]
+        },
+        {
+          "heading": "Mathematics",
+          "items": [
+            "Algebra and Quadratic Equations",
+            "Trigonometry",
+            "Calculus and Differentiation",
+            "Integration",
+            "Probability and Statistics",
+            "Step-by-step solutions of tough mathematical questions"
+          ]
+        },
+        {
+          "heading": "Physics",
+          "items": [
+            "Mechanics and Motion",
+            "Laws of Motion",
+            "Work, Power and Energy",
+            "Electricity and Magnetism",
+            "Optics and Modern Physics",
+            "Complete solutions of tough numericals"
+          ]
+        },
+        {
+          "heading": "Chemistry",
+          "items": [
+            "Physical Chemistry numericals",
+            "Organic Chemistry reactions",
+            "Inorganic Chemistry concepts",
+            "Chemical Bonding",
+            "Mole Concept and Molarity",
+            "Chemical equations and their explanation"
+          ]
+        },
+        {
+          "heading": "Biology",
+          "paragraphs": [
+            "Students preparing for Medical can also take AI help in Biology."
+          ],
+          "items": [
+            "Human Physiology",
+            "Cell Biology",
+            "Genetics",
+            "Plant Physiology",
+            "Reproduction",
+            "Diagrams and their labels",
+            "Understanding tough biological concepts in simple language"
+          ]
+        },
+        {
+          "heading": "A step-by-step solution, the way a teacher writes in a notebook",
+          "paragraphs": [
+            "A useful feature of ChatGPT is that a student can ask not only for the final answer, but for the full solution in the way a teacher solves a question in a school or coaching notebook.",
+            "For example, if a Physics numerical is not clear, the student can upload its photo and say:"
+          ],
+          "items": [
+            "First write the full question.",
+            "Write the given data separately.",
+            "State what has to be found.",
+            "Write the correct formula.",
+            "Put the values in the formula and calculate.",
+            "Explain each step separately.",
+            "Draw the required diagram.",
+            "Give the final answer with the correct unit."
+          ]
+        },
+        {
+          "heading": "Example: a Physics numerical",
+          "paragraphs": [
+            "An object has a mass of 10 kg and an acceleration of 5 m/s² acts on it. Find the force acting on it."
+          ],
+          "table": [
+            {
+              "label": "Given",
+              "value": "Mass (m) = 10 kg; acceleration (a) = 5 m/s²"
+            },
+            {
+              "label": "To Find",
+              "value": "Force (F) = ?"
+            },
+            {
+              "label": "Formula",
+              "value": "F = m × a"
+            },
+            {
+              "label": "Solution",
+              "value": "F = 10 × 5 = 50"
+            },
+            {
+              "label": "Answer",
+              "value": "Force F = 50 newton (N)"
+            }
+          ]
+        },
+        {
+          "heading": "The same method in Maths, Chemistry and Biology",
+          "paragraphs": [
+            "In the same way, each calculation in a Mathematics question and the full method of a chemical reaction in Chemistry can be understood.",
+            "In Biology, a process can be explained with a picture, a diagram and the names of its parts.",
+            "Students can ask for the solution in Hindi or English."
+          ]
+        },
+        {
+          "heading": "Upload a photo of the question and ask",
+          "paragraphs": [
+            "Often a student looks at a question in the book and does not know where to start. In that case, a photo of the question can be uploaded to ChatGPT and questions can be asked about it.",
+            "For example:"
+          ],
+          "items": [
+            "Explain this question from the very beginning.",
+            "Which formula will be used here, and why?",
+            "Solve it in the way it should be written in the exam.",
+            "Give five new questions of the same type for practice.",
+            "Tell me where my solution went wrong."
+          ]
+        },
+        {
+          "heading": "Not only the answer, but practice in understanding the topic",
+          "paragraphs": [
+            "In this way students do not only get the answer to one question. They can also understand the topic and practise solving further questions themselves."
+          ]
+        },
+        {
+          "heading": "Using AI in JEE and NEET preparation",
+          "paragraphs": [
+            "In exams such as JEE and NEET, students have to practise a large number of questions. With ChatGPT they can ask for practice questions, MCQs, mock tests and explanations of tough questions at their own level.",
+            "For example, a student can say:"
+          ],
+          "items": [
+            "Give me 10 Physics numericals at JEE Advanced level.",
+            "Prepare 20 MCQs from a NEET Biology chapter.",
+            "Ask questions one by one and check my answers.",
+            "Explain why my answer was wrong.",
+            "Make a practice plan for the chapter where I am weak."
+          ]
+        },
+        {
+          "heading": "Regular practice and correcting mistakes",
+          "paragraphs": [
+            "In this way AI can help a student practise regularly and correct mistakes."
+          ]
+        },
+        {
+          "heading": "Make AI your teacher, not only a tool for answers",
+          "paragraphs": [
+            "Students need to understand one important point. Getting every answer from ChatGPT is not the same as studying. The right use begins when the student understands the reason behind the answer, solves the question independently and corrects mistakes.",
+            "Questions can be asked of AI again and again. If something is not clear, it can be explained in even simpler language. Students can study at their own pace and understand the same question in more than one way.",
+            "AI answers can sometimes have a mistake in calculation, fact or explanation. Especially in JEE and NEET preparation, keep checking answers with NCERT, standard books, the official syllabus and a teacher’s guidance."
+          ]
+        },
+        {
+          "heading": "There is less need to wander from place to place for a solution",
+          "paragraphs": [
+            "Students now have more learning tools than before. What is needed is to understand the right technology and use it responsibly.",
+            "If a solution is not clear, first try to solve the question yourself. Then ask ChatGPT for a hint, the formula, a step-by-step solution and extra practice.",
+            "Recognise the strength of AI. Make it your assistant teacher, not a substitute for your own effort and thinking.",
+            "Remember, success in the exam will still come from understanding, practice, discipline and hard work. ChatGPT can guide this journey and make tough questions easier to understand.",
+            "Learning is no longer only about getting one answer. You can ask, understand and keep improving.",
+            "For more useful information on education, technology and careers, keep watching AlertBrief.in."
+          ]
+        },
+        {
+          "heading": "Useful official sources",
+          "table": [
+            {
+              "label": "ChatGPT",
+              "value": "https://chatgpt.com/"
+            },
+            {
+              "label": "NCERT",
+              "value": "https://ncert.nic.in/"
+            },
+            {
+              "label": "JEE Main",
+              "value": "https://jeemain.nta.nic.in/"
+            },
+            {
+              "label": "NEET UG",
+              "value": "https://neet.nta.nic.in/"
+            },
+            {
+              "label": "National Testing Agency",
+              "value": "https://www.nta.ac.in/"
+            }
+          ],
+          "paragraphs": [
+            "Eligibility, syllabus and application rules are valid only on the official website of the exam body concerned."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can ChatGPT be used to prepare for JEE and NEET?",
+          "a": "ChatGPT can help with understanding, step-by-step solutions, MCQ practice and correcting mistakes. Exam preparation should still rest on NCERT, the syllabus, practice and a teacher’s guidance."
+        },
+        {
+          "q": "Can ChatGPT solve a question from a photo?",
+          "a": "Yes. Often a photo of the question can be uploaded, and the student can ask for the starting point, the formula, an exam-style solution and extra practice. The photo should be clear, and the answer should be checked with NCERT or a book."
+        },
+        {
+          "q": "Are AI answers always correct?",
+          "a": "No. There can be a mistake in calculation, fact or explanation. In JEE and NEET preparation, check answers with NCERT, standard books and a teacher."
+        },
+        {
+          "q": "Can ChatGPT explain in Hindi?",
+          "a": "Yes. Students can ask for a solution in Hindi or English. If needed, they can ask for the same point to be explained again in simpler language."
+        },
+        {
+          "q": "Can AI replace a teacher?",
+          "a": "No. AI can work as an assistant teacher. Success in the exam still comes from understanding, practice, discipline and hard work."
+        }
+      ],
+      "cautions": [
+        "ChatGPT is not an official exam body. Check JEE and NEET rules on the NTA website.",
+        "AI answers can have a mistake in calculation, fact or explanation. Verify with NCERT and a teacher.",
+        "Copying only the final answer is not study. Solve the question yourself first, then ask for a hint and a solution.",
+        "Be careful while uploading personal information, an admit card or a private photo."
+      ]
+    },
     "entrance-exam-calendar-2027": {
       "title": "Entrance Exam Calendar 2027: January to April dates for JEE, NEET, CUET and other entrance exams",
       "summary": "Major entrance exam dates from January to April 2027. Official or proposed dates for JEE Main, NIFT, UCEED, CEED, CMAT, CUET PG and VITEEE are listed separately. As of 19 December 2026, NEET UG, CUET UG and BITSAT exam dates are not announced.",

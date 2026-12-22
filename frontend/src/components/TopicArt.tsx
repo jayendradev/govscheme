@@ -125,6 +125,7 @@ const schemes: Record<string, string> = {
   "entrance-exam-calendar-2027": "/covers/scheme-entrance-exam-calendar-2027.jpg",
   "engineering-entrance-exams-after-12th-preparation":
     "/covers/scheme-engineering-entrance-exams-after-12th-preparation.jpg",
+  "chatgpt-for-jee-neet-preparation-after-12th": "/covers/scheme-chatgpt-for-jee-neet-preparation-after-12th.jpg",
 };
 
 export function coverPath(topic: string, slug?: string): string {
