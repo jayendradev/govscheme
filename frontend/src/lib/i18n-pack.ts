@@ -8,11 +8,16 @@ export type CalendarEvent = {
   kind: CalendarEventKind;
 };
 
+export type GuideImage = { src: string; alt: string };
+
 export type GuideSection = {
   heading: string;
   paragraphs?: string[];
   items?: string[];
   table?: Fact[];
+  image?: string;
+  imageAlt?: string;
+  images?: GuideImage[];
 };
 
 export type Faq = { q: string; a: string };

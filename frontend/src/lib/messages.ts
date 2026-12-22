@@ -6,7 +6,7 @@ export type Copy = {
   metaTitle: string;
   metaDescription: string;
   ogLocale: string;
-  nav: [string, string, string, string];
+  nav: [string, string, string, string, string];
   examsKicker: string;
   examsTitle: string;
   examsLead: (count: number) => string;
@@ -14,6 +14,12 @@ export type Copy = {
   examFallback: string;
   examNote: string;
   examCardPlace: string;
+  jobsKicker: string;
+  jobsTitle: string;
+  jobsDescription: string;
+  jobsEmpty: string;
+  jobsFallback: string;
+  jobsCardPlace: string;
   mainNav: string;
   search: string;
   searchPlaceholder: string;
@@ -176,7 +182,7 @@ const hi: Copy = {
   metaDescription:
     "केंद्र और राज्य सरकार की योजनाओं, नई घोषणाओं, सरकारी आदेशों और महत्वपूर्ण समाचारों की जानकारी आसान भाषा में प्राप्त करें। जानें पात्रता, लाभ, जरूरी दस्तावेज और आवेदन प्रक्रिया।",
   ogLocale: "hi_IN",
-  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "प्रवेश परीक्षाएँ"],
+  nav: ["होम", "केंद्रीय योजनाएँ", "राज्य योजनाएँ", "प्रवेश परीक्षाएँ", "सरकारी नौकरी"],
   examsKicker: "प्रवेश परीक्षाएँ",
   examsTitle: "प्रवेश परीक्षाएँ",
   examsLead: (count) =>
@@ -185,9 +191,15 @@ const hi: Copy = {
   examFallback: "परीक्षा",
   examNote: "ध्यान दें",
   examCardPlace: "परीक्षा",
+  jobsKicker: "सरकारी नौकरी",
+  jobsTitle: "सरकारी नौकरी",
+  jobsDescription: "सरकारी नौकरी की परीक्षा, भर्ती और आवेदन से जुड़ी जानकारी आसान भाषा में।",
+  jobsEmpty: "सरकारी नौकरी और भर्ती से जुड़े लेख यहाँ जोड़े जाएंगे। अंतिम सूचना संबंधित आयोग या विभाग की आधिकारिक वेबसाइट पर पढ़ें।",
+  jobsFallback: "सरकारी नौकरी",
+  jobsCardPlace: "नौकरी",
   mainNav: "मुख्य",
   search: "खोज",
-  searchPlaceholder: "योजना या परीक्षा",
+  searchPlaceholder: "योजना, परीक्षा या नौकरी",
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME} इंस्टॉल हो गया`,
@@ -817,7 +829,7 @@ const en: Copy = {
   metaDescription:
     "Get central and state government schemes, new announcements, official orders and important news in plain language. See eligibility, benefits, documents and how to apply.",
   ogLocale: "en_IN",
-  nav: ["Home", "Central", "States", "Entrance exams"],
+  nav: ["Home", "Central", "States", "Entrance exams", "Govt jobs"],
   examsKicker: "Entrance exams",
   examsTitle: "Entrance exams",
   examsLead: (count) =>
@@ -826,9 +838,15 @@ const en: Copy = {
   examFallback: "Exam",
   examNote: "Please note",
   examCardPlace: "Exam",
+  jobsKicker: "Government jobs",
+  jobsTitle: "Government jobs",
+  jobsDescription: "Plain-language notes on government job exams, recruitment and how to apply.",
+  jobsEmpty: "Articles on government job exams and recruitment will appear here. Read the final notice on the commission or department website.",
+  jobsFallback: "Government job",
+  jobsCardPlace: "Job",
   mainNav: "Main",
   search: "Search",
-  searchPlaceholder: "Scheme or exam",
+  searchPlaceholder: "Scheme, exam or job",
   menu: "Menu",
   language: "Language",
   installed: `${SITE_NAME_EN} installed`,
@@ -1454,7 +1472,7 @@ const mr: Copy = {
   metaDescription:
     "केंद्र आणि राज्य सरकारच्या योजना, नवीन घोषणा, शासकीय आदेश आणि महत्त्वाच्या बातम्या सोपी भाषेत मिळवा. पात्रता, लाभ, कागदपत्रे आणि अर्ज प्रक्रिया जाणून घ्या.",
   ogLocale: "mr_IN",
-  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "प्रवेश परीक्षा"],
+  nav: ["मुख्यपृष्ठ", "केंद्रीय योजना", "राज्य योजना", "प्रवेश परीक्षा", "सरकारी नोकरी"],
   examsKicker: "प्रवेश परीक्षा",
   examsTitle: "प्रवेश परीक्षा",
   examsLead: (count) =>
@@ -1463,9 +1481,15 @@ const mr: Copy = {
   examFallback: "परीक्षा",
   examNote: "लक्ष द्या",
   examCardPlace: "परीक्षा",
+  jobsKicker: "सरकारी नोकरी",
+  jobsTitle: "सरकारी नोकरी",
+  jobsDescription: "सरकारी नोकरीच्या परीक्षा, भरती आणि अर्जाची माहिती सोप्या भाषेत.",
+  jobsEmpty: "सरकारी नोकरी आणि भरतीशी संबंधित लेख येथे जोडले जातील. अंतिम सूचना संबंधित आयोग किंवा विभागाच्या अधिकृत वेबसाइटवर वाचा.",
+  jobsFallback: "सरकारी नोकरी",
+  jobsCardPlace: "नोकरी",
   mainNav: "मुख्य",
   search: "शोधा",
-  searchPlaceholder: "योजना किंवा परीक्षा",
+  searchPlaceholder: "योजना, परीक्षा किंवा नोकरी",
   menu: "मेनू",
   language: "भाषा",
   installed: `${SITE_NAME_MR} इंस्टॉल झाले`,

@@ -765,6 +765,35 @@ a:hover {
   margin: 1rem 0 0.3rem;
 }
 
+.yb-article-figure {
+  margin: 0.9rem 0 1rem;
+}
+
+.yb-article-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: var(--yb-surface-2);
+}
+
+.yb-article-figure figcaption {
+  margin-top: 0.4rem;
+  color: var(--yb-muted);
+  font-size: 0.9rem;
+}
+
+.yb-article-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.8rem;
+  margin: 0.9rem 0 1rem;
+}
+
+.yb-article-gallery .yb-article-figure {
+  margin: 0;
+}
+
 .yb-facts {
   display: grid;
   margin: 0.4rem 0 0.2rem;

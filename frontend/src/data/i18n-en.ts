@@ -15,6 +15,7 @@ const en: LocalePack = {
   },
   examCategories: {
     pravesh: "Entrance exams",
+    naukri: "Government jobs",
   },
   states: {
     "andhra-pradesh": "Andhra Pradesh",
@@ -16430,6 +16431,541 @@ const en: LocalePack = {
     },
   },
   exams: {
+    "openai-chatgpt-history-2015-2026": {
+      "title": "The full OpenAI and ChatGPT story: the journey from zero to the world’s most talked-about AI (2015–2026)",
+      "summary": "ChatGPT did not appear overnight on 30 November 2022. This is the story of OpenAI’s 2015 start, the GPT models, ChatGPT Work, and the work of thousands of people, in plain language.",
+      "body": "The full story from OpenAI’s founding to ChatGPT’s growth — GPT models, key dates, the people involved, and the journey through 2026.",
+      "education": "Students, teachers, working people and readers who want to understand how OpenAI and ChatGPT were built",
+      "eligibility": [
+        "This article is for readers who want a clear history of ChatGPT, OpenAI and modern AI.",
+        "It is not an official OpenAI document. Products, models and features can change over time."
+      ],
+      "pattern": [
+        "First separate the three names: OpenAI is the organisation, GPT is the model technology, and ChatGPT is the product ordinary people use.",
+        "For historical dates, prefer OpenAI’s official publications."
+      ],
+      "officialName": "OpenAI",
+      "categoryLabel": "Entrance exams",
+      "overview": [
+        {
+          "label": "Organisation",
+          "value": "OpenAI — founded in December 2015"
+        },
+        {
+          "label": "Main product",
+          "value": "ChatGPT — public launch on 30 November 2022"
+        },
+        {
+          "label": "Model technology",
+          "value": "GPT, or Generative Pre-trained Transformer"
+        },
+        {
+          "label": "Status in 2026",
+          "value": "ChatGPT Work and agent tools inside the main chat"
+        },
+        {
+          "label": "Information as of",
+          "value": "22 December 2026"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A small start, a long journey",
+          "paragraphs": [
+            "A small beginning, years of scientific research, the work of thousands of people, and a dream that changed how the world uses technology.",
+            "Today someone uses ChatGPT to write a story, someone runs a business, someone writes code, someone studies, and someone uses it in scientific research. But what is ChatGPT? Who built it? Why did OpenAI start? Was ChatGPT this capable from the beginning? And how many years did it take?",
+            "The story does not begin on 30 November 2022. It begins about seven years earlier. It is the story of an idea that started almost from zero and slowly wrote a new chapter in artificial intelligence."
+          ]
+        },
+        {
+          "heading": "1. First understand: what are OpenAI and ChatGPT?",
+          "paragraphs": [
+            "OpenAI is an artificial intelligence research and technology company. It was founded in December 2015. Its broad aim was to build AI that benefits humanity.",
+            "OpenAI’s work was not only to make a chatbot. The goal was AI that could understand human language, analyse information, help solve problems and do many kinds of work.",
+            "ChatGPT is an AI assistant built by OpenAI. A person can talk with it in ordinary language: ask questions, draft writing, understand a topic, write programs, analyse data and get help with many other tasks."
+          ],
+          "items": [
+            "OpenAI is the organisation that developed ChatGPT.",
+            "GPT is the AI model technology behind ChatGPT’s different versions.",
+            "ChatGPT is the platform through which ordinary people use this AI."
+          ]
+        },
+        {
+          "heading": "2. The start of the story: OpenAI is born in 2015",
+          "image": "/covers/article-openai-chatgpt-history-2015-2026-team.jpg",
+          "imageAlt": "Researchers and team members from OpenAI’s early years",
+          "paragraphs": [
+            "Date: 11 December 2015. The ChatGPT the world knows today did not yet exist as a public product. There was no ChatGPT website and no AI chat interface for ordinary people.",
+            "In 2015 some scientists, technologists and entrepreneurs asked a serious question: could artificial intelligence be built that understands complex problems the way people do, and that is useful for all of humanity?",
+            "OpenAI was founded from that idea. At the start it was a non-profit AI research organisation."
+          ],
+          "items": [
+            "Sam Altman — a central role in leadership and strategy.",
+            "Greg Brockman — technical leadership and building the organisation.",
+            "Ilya Sutskever — AI scientist and research leadership.",
+            "Elon Musk — early co-founder and financial support.",
+            "John Schulman — reinforcement learning research.",
+            "Wojciech Zaremba — machine learning and AI research.",
+            "Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma and other early contributors also played important roles."
+          ]
+        },
+        {
+          "heading": "ChatGPT is not the invention of one person",
+          "paragraphs": [
+            "One point matters: ChatGPT is not the invention of a single person. Many scientists, engineers, researchers and other specialists contributed to it."
+          ]
+        },
+        {
+          "heading": "3. 2015 to 2018: learning how to teach machines",
+          "paragraphs": [
+            "After OpenAI was founded, the biggest task was to understand how to teach machines language and other work linked to intelligence. Building AI then was not as easy as it can look today.",
+            "Giving a computer instructions was not enough. Scientists needed models that could learn from very large amounts of data. Early research focused on machine learning, neural networks, reinforcement learning and techniques for understanding language."
+          ]
+        },
+        {
+          "heading": "2017: the Transformer, a major scientific step",
+          "paragraphs": [
+            "Google researchers published the well-known paper Attention Is All You Need on a new architecture called the Transformer. It became a turning point in AI history.",
+            "With a Transformer, AI models can better understand how words in a sentence relate to each other. Later large language models such as GPT were built on this base.",
+            "Note that OpenAI did not invent the Transformer. It came from other scientists’ research."
+          ]
+        },
+        {
+          "heading": "4. 2018: GPT-1, the first big step in learning language",
+          "paragraphs": [
+            "In 2018 OpenAI published research related to GPT-1. GPT stands for Generative Pre-trained Transformer. It is a model that first learns language patterns from large text data and then uses that knowledge for different tasks.",
+            "GPT-1 showed that a model could be trained on general language first and later adapted to other tasks. It was not ChatGPT. It had no public chat interface like today’s product. Still, it was an important step toward ChatGPT."
+          ]
+        },
+        {
+          "heading": "5. 2019: GPT-2, stronger language and writing",
+          "paragraphs": [
+            "In 2019 OpenAI introduced GPT-2. It was a stronger language model than GPT-1. It could write longer pieces, continue given text, answer questions, follow context better and produce more natural writing.",
+            "GPT-2 also raised a serious concern. Scientists saw that a powerful model could be misused to create misleading or large-scale fake content. The full version was therefore released in stages. That was also a step toward treating safety as part of AI capability."
+          ]
+        },
+        {
+          "heading": "6. 2020: GPT-3 shows new abilities",
+          "paragraphs": [
+            "In 2020 OpenAI introduced GPT-3. The model had about 175 billion parameters. In simple language, parameters are learned numerical values inside the AI that help it recognise language patterns and relationships.",
+            "GPT-3 was much more capable than earlier models. It could write articles and stories, answer questions, do a new task from examples, translate text, write programming code and give information on many subjects.",
+            "One problem remained. The AI often gave answers that sounded right but were wrong. Following the user’s instructions was also not always easy. Preparation for the next big change began here."
+          ]
+        },
+        {
+          "heading": "7. 2022: InstructGPT and the road to ChatGPT",
+          "paragraphs": [
+            "In 2022 OpenAI focused on teaching AI to follow human instructions better. InstructGPT was an important experiment. Scientists saw that more data and more parameters alone do not make AI useful. It also needs to understand what a person wants.",
+            "For this they used Reinforcement Learning from Human Feedback (RLHF)."
+          ],
+          "items": [
+            "People give the AI different questions and instructions.",
+            "The AI produces several possible answers.",
+            "Human reviewers judge the quality of those answers.",
+            "The model is trained to give better answers."
+          ]
+        },
+        {
+          "heading": "8. 30 November 2022: ChatGPT’s historic launch",
+          "paragraphs": [
+            "30 November 2022 is the date that changed the AI world. OpenAI launched ChatGPT as a public research preview. At the start it was based on the GPT-3.5 series. People could talk with it in ordinary language.",
+            "Someone could ask how a computer works. Someone could get help with a maths question. Someone could draft an email or article. Someone could understand programming code. Someone could start learning a new language.",
+            "A key point was that it did not end the conversation after one answer. It could keep the context of earlier questions. OpenAI first offered it as a free research preview so people would use it and the company could see its strengths and limits.",
+            "A major change happened here: AI reached ordinary people as simple conversation, so a person could use it without programming knowledge."
+          ]
+        },
+        {
+          "heading": "9. 2023: ChatGPT begins to find its place in the world",
+          "paragraphs": [
+            "2023 was a year of expansion for ChatGPT. OpenAI’s aim was no longer only a chatting AI. New tools and abilities were added."
+          ],
+          "table": [
+            {
+              "label": "February 2023",
+              "value": "ChatGPT Plus subscription"
+            },
+            {
+              "label": "14 March 2023",
+              "value": "GPT-4 launch"
+            },
+            {
+              "label": "23 March 2023",
+              "value": "Browsing and Plugins announced"
+            },
+            {
+              "label": "May 2023",
+              "value": "iOS app"
+            },
+            {
+              "label": "July 2023",
+              "value": "Android app"
+            },
+            {
+              "label": "September 2023",
+              "value": "Voice and DALL·E 3 expansion"
+            },
+            {
+              "label": "November 2023",
+              "value": "GPT-4 Turbo and Assistants API"
+            }
+          ]
+        },
+        {
+          "heading": "What did GPT-4 change?",
+          "paragraphs": [
+            "GPT-4 was more capable than earlier models at hard instructions, complex problems and analysis. Several important ChatGPT features arrived with it."
+          ],
+          "items": [
+            "Browsing: searching for information on the internet.",
+            "Code Interpreter: analysing files, calculations and data.",
+            "Plugins: connecting to outside services.",
+            "DALL·E 3: making pictures from text instructions.",
+            "Voice: talking with the assistant by speech."
+          ]
+        },
+        {
+          "heading": "10. 2024: ChatGPT becomes multimodal AI",
+          "paragraphs": [
+            "In 2024 ChatGPT entered a new stage. AI was no longer limited to reading and writing text.",
+            "GPT-4o was announced on 13 May 2024. The ‘o’ in GPT-4o stands for Omni. The model was meant to handle text, audio and visual input more naturally in one system."
+          ],
+          "items": [
+            "GPT Store: using Custom GPTs made by other people.",
+            "Memory: remembering useful context.",
+            "Advanced Voice: more natural spoken conversation.",
+            "ChatGPT Search: finding fresh information on the internet.",
+            "Canvas: a separate workspace for writing and coding.",
+            "o1: models that take more time to reason through hard problems."
+          ]
+        },
+        {
+          "heading": "September 2024: a step toward reasoning AI",
+          "paragraphs": [
+            "The September 2024 start of o1-preview and o1-mini marked an important step toward reasoning AI. People began using AI not only to get answers, but also to understand and work through hard problems."
+          ]
+        },
+        {
+          "heading": "11. 2025: AI begins to do work beyond answering",
+          "paragraphs": [
+            "In 2025 a major ChatGPT goal was to make AI more capable at complex tasks. Several important developments came that year."
+          ],
+          "table": [
+            {
+              "label": "2 February 2025",
+              "value": "Deep Research — detailed reports from many sources"
+            },
+            {
+              "label": "25 March 2025",
+              "value": "GPT-4o Image Generation — create and edit pictures"
+            },
+            {
+              "label": "16 April 2025",
+              "value": "o3 and o4-mini — more advanced reasoning models"
+            },
+            {
+              "label": "17 July 2025",
+              "value": "ChatGPT Agent — real tasks through a browser and tools"
+            },
+            {
+              "label": "7 August 2025",
+              "value": "GPT-5 — a new major stage in model development"
+            }
+          ]
+        },
+        {
+          "heading": "Deep Research, Agent and GPT-5",
+          "paragraphs": [
+            "Deep Research can search many sources, analyse them and prepare a detailed report. If you want deeper study of a country’s economy, a company’s market or a technology, it can gather information from many sources and write a report.",
+            "On 25 March 2025 image generation in ChatGPT expanded sharply. Users could create pictures from text instructions and also ask for changes to existing pictures.",
+            "On 16 April 2025 OpenAI introduced o3 and o4-mini. These models were not only for hard questions. They could also use available tools to complete multi-step work.",
+            "On 17 July 2025 ChatGPT Agent moved AI further toward doing real tasks through a browser and other tools. On 7 August 2025 GPT-5 opened a new major stage in OpenAI’s model development.",
+            "That year ChatGPT’s role began to shift from a question-and-answer system toward an AI assistant that can help with research, analysis and multi-step work."
+          ]
+        },
+        {
+          "heading": "12. 2026: ChatGPT as an AI collaborator",
+          "paragraphs": [
+            "By 2026 ChatGPT’s direction was no longer only better answers. The aim was for AI to work with the user on real projects.",
+            "On 9 July 2026 OpenAI introduced ChatGPT Work. Its purpose was to help finish long and complex tasks."
+          ],
+          "items": [
+            "Work with different apps and files.",
+            "Research on the internet.",
+            "Analyse data.",
+            "Prepare reports and documents.",
+            "Make spreadsheets and presentations.",
+            "Continue work on a long project."
+          ]
+        },
+        {
+          "heading": "14 December 2026: Chat and Work come together",
+          "paragraphs": [
+            "On 14 December 2026 OpenAI announced that Work’s agent abilities would move into the main ChatGPT experience. The aim is to let a user do several kinds of work in one conversation without switching modes.",
+            "In the same conversation a user can research a topic, turn that research into a report, make a presentation, prepare a website or other files, and ask the web browser to carry out some tasks.",
+            "This is an important change in ChatGPT’s development: AI is becoming a digital agent that helps finish work, beyond a tool that only gives information."
+          ]
+        },
+        {
+          "heading": "13. Who contributed to building ChatGPT?",
+          "images": [
+            {
+              "src": "/covers/article-openai-chatgpt-history-2015-2026-altman.jpg",
+              "alt": "Sam Altman"
+            },
+            {
+              "src": "/covers/article-openai-chatgpt-history-2015-2026-brockman.jpg",
+              "alt": "Greg Brockman"
+            },
+            {
+              "src": "/covers/article-openai-chatgpt-history-2015-2026-sutskever.jpg",
+              "alt": "Ilya Sutskever"
+            }
+          ],
+          "paragraphs": [
+            "Thousands of people contributed to ChatGPT. A few roles were especially important."
+          ],
+          "table": [
+            {
+              "label": "Sam Altman",
+              "value": "OpenAI leadership, strategy and organisational growth"
+            },
+            {
+              "label": "Greg Brockman",
+              "value": "Technical leadership and engineering"
+            },
+            {
+              "label": "Ilya Sutskever",
+              "value": "AI research and early model development"
+            },
+            {
+              "label": "John Schulman",
+              "value": "Reinforcement learning and RLHF"
+            },
+            {
+              "label": "Mira Murati",
+              "value": "Leadership in ChatGPT and GPT-4 product and technical development"
+            },
+            {
+              "label": "Alec Radford",
+              "value": "Early language-model research for GPT-1 and GPT-2"
+            }
+          ]
+        },
+        {
+          "heading": "A shared scientific effort",
+          "paragraphs": [
+            "Thousands of AI scientists, engineers, data specialists, safety researchers, product designers and human reviewers also contributed. Calling ChatGPT the discovery of one person is not accurate. It is the result of a shared scientific and technical effort."
+          ]
+        },
+        {
+          "heading": "14. How many years did ChatGPT take to build?",
+          "paragraphs": [
+            "The answer depends on where you count the start."
+          ],
+          "table": [
+            {
+              "label": "11 years",
+              "value": "From OpenAI’s founding to 2026 — 2015–2026"
+            },
+            {
+              "label": "8 years",
+              "value": "From GPT-1 to 2026 — 2018–2026"
+            },
+            {
+              "label": "4 years",
+              "value": "From the ChatGPT launch to 2026 — 2022–2026"
+            },
+            {
+              "label": "70+ years",
+              "value": "The wider scientific history of modern AI — from the 1950s onward"
+            }
+          ]
+        },
+        {
+          "heading": "The scientific base is older than OpenAI",
+          "paragraphs": [
+            "ChatGPT’s scientific base is older than OpenAI itself. Decades of work in mathematics, computer science, neural networks, machine learning and linguistics sit behind it."
+          ]
+        },
+        {
+          "heading": "15. Why did ChatGPT need money, data and supercomputers?",
+          "image": "/covers/article-openai-chatgpt-history-2015-2026-datacenter.jpg",
+          "imageAlt": "Computing infrastructure used to train and run large AI models",
+          "paragraphs": [
+            "Someone may think ChatGPT is only a software program that a few programmers built together. The reality is more complex. A model of this size needs several important things."
+          ],
+          "items": [
+            "Data: the AI needs large amounts of text, code and other training data to learn language patterns.",
+            "GPUs and computing power: GPUs can run huge numbers of calculations at once. Training takes billions of calculations.",
+            "Scientists and engineers: architecture, training methods, finding problems and steady improvement are specialist work.",
+            "Human feedback: reviewers check answer quality and help improve the model.",
+            "Safety and testing: constant testing is needed to reduce wrong, misleading and harmful answers.",
+            "Investment and infrastructure: training and running large models needs heavy computing resources."
+          ]
+        },
+        {
+          "heading": "GPUs, research labs and partnership",
+          "images": [
+            {
+              "src": "/covers/article-openai-chatgpt-history-2015-2026-gpu.jpg",
+              "alt": "NVIDIA GPUs used in AI training"
+            },
+            {
+              "src": "/covers/article-openai-chatgpt-history-2015-2026-lab.jpg",
+              "alt": "AI researchers working with models and data"
+            }
+          ],
+          "paragraphs": [
+            "From 2019 Microsoft made a major partnership and investment with OpenAI. Microsoft Azure’s cloud infrastructure played an important role in developing and running large AI models.",
+            "ChatGPT is therefore not only a programming result. Science, engineering, computing and large financial resources all sit behind it."
+          ]
+        },
+        {
+          "heading": "16. The OpenAI and ChatGPT journey at a glance",
+          "image": "/covers/article-openai-chatgpt-history-2015-2026-timeline.jpg",
+          "imageAlt": "A timeline of OpenAI’s GPT models, from the early years through ChatGPT and beyond",
+          "table": [
+            {
+              "label": "2015",
+              "value": "OpenAI founded — AI research begins"
+            },
+            {
+              "label": "2017",
+              "value": "Transformer research — base for modern language models"
+            },
+            {
+              "label": "2018",
+              "value": "GPT-1 — learning language"
+            },
+            {
+              "label": "2019",
+              "value": "GPT-2 — better text generation"
+            },
+            {
+              "label": "2020",
+              "value": "GPT-3 — more advanced language ability"
+            },
+            {
+              "label": "2022",
+              "value": "InstructGPT and ChatGPT — conversation with people"
+            },
+            {
+              "label": "2023",
+              "value": "GPT-4 and Plugins — using tools"
+            },
+            {
+              "label": "2024",
+              "value": "GPT-4o and o1 — multimodal and reasoning"
+            },
+            {
+              "label": "2025",
+              "value": "Deep Research, Agent and GPT-5 — research and action"
+            },
+            {
+              "label": "2026",
+              "value": "ChatGPT Work — work with apps, files and projects"
+            }
+          ]
+        },
+        {
+          "heading": "17. What is the biggest lesson from this story?",
+          "paragraphs": [
+            "It is not enough to read the OpenAI and ChatGPT story as only technical progress. It is the story of an idea that slowly became real.",
+            "In 2015 some people saw a dream. Scientists ran new experiments for years. Early models were built and their limits were understood. Engineers developed new techniques. Models were trained on large computers. Human feedback improved the AI. New models and features kept arriving. In the end a technology reached ordinary people and changed how they work and find information.",
+            "The journey that began in 2015 has grown by 2026 into an AI platform that can write, read, make pictures, talk by voice, write code, do research and help with complex projects.",
+            "The most important point is that ChatGPT was not built in a day. Behind it sit decades of scientific knowledge, about 11 years of OpenAI’s organisational and technical growth, and the work of thousands of people.",
+            "A large invention does not happen in one day. Behind it are years of a dream, countless experiments, the courage to learn from failure, hard work, patience and steady commitment to a goal. That is the most encouraging lesson of the OpenAI and ChatGPT journey."
+          ]
+        },
+        {
+          "heading": "Next: what actually happens inside ChatGPT?",
+          "paragraphs": [
+            "After the ChatGPT story, the next question is even more interesting. How does a machine talk the way people do? Several important techniques sit behind that."
+          ],
+          "items": [
+            "Data training — how is information taught to the AI?",
+            "Neural network — how does a machine learn patterns of human language?",
+            "Transformer architecture — how are relationships between words understood?",
+            "GPU — what do supercomputers do when AI is trained?",
+            "Tokenization — how does the AI split words into smaller pieces?",
+            "Next token prediction — how does ChatGPT choose the next word?",
+            "Fine-tuning and RLHF — how are the AI’s answers improved?",
+            "Reasoning — how does the AI try to solve hard questions?"
+          ]
+        },
+        {
+          "heading": "ChatGPT is not only a search engine",
+          "paragraphs": [
+            "These techniques show that ChatGPT is not software that only looks up information on the internet and replies. It is a language model trained at large scale, which prepares an answer from learned patterns and the available context."
+          ]
+        },
+        {
+          "heading": "Official sources for research",
+          "table": [
+            {
+              "label": "ChatGPT launch",
+              "value": "https://openai.com/index/chatgpt/"
+            },
+            {
+              "label": "OpenAI",
+              "value": "https://openai.com/"
+            },
+            {
+              "label": "Deep Research",
+              "value": "https://openai.com/index/introducing-deep-research/"
+            },
+            {
+              "label": "ChatGPT Agent",
+              "value": "https://openai.com/index/introducing-chatgpt-agent/"
+            },
+            {
+              "label": "GPT-5",
+              "value": "https://openai.com/index/introducing-gpt-5/"
+            },
+            {
+              "label": "ChatGPT Work",
+              "value": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
+            },
+            {
+              "label": "Chat and Work together",
+              "value": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+            }
+          ],
+          "paragraphs": [
+            "Article date: 22 December 2026. For historical events and dates, OpenAI’s official publications are preferred.",
+            "Closing thought: starting from zero does not mean there was no knowledge before. OpenAI built on decades of scientific knowledge, kept experimenting, and made a product that an ordinary person can use. That is the real strength of a large invention."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Who built ChatGPT?",
+          "a": "OpenAI developed ChatGPT. It is not the invention of one person. Scientists, engineers, researchers and human reviewers all contributed."
+        },
+        {
+          "q": "When was OpenAI founded?",
+          "a": "OpenAI was founded in December 2015. The public announcement is dated 11 December 2015. At the start it was a non-profit AI research organisation."
+        },
+        {
+          "q": "When was ChatGPT launched?",
+          "a": "OpenAI launched ChatGPT as a public research preview on 30 November 2022. At the start it was based on the GPT-3.5 series."
+        },
+        {
+          "q": "What is the difference between GPT and ChatGPT?",
+          "a": "GPT is the model technology. ChatGPT is the platform ordinary people use to talk with this AI. OpenAI is the organisation that develops both."
+        },
+        {
+          "q": "How many years did ChatGPT take to build?",
+          "a": "From OpenAI’s founding to 2026 is about 11 years. From GPT-1 it is about 8 years, and from the ChatGPT launch about 4 years. The scientific base goes back to the 1950s."
+        }
+      ],
+      "cautions": [
+        "This article is not an official OpenAI document. Models, plans and features can change.",
+        "ChatGPT can give wrong or incomplete information. Check important decisions with official sources and expert advice.",
+        "For historical dates, prefer OpenAI’s official publications.",
+        "Be careful before putting personal data, passwords or confidential documents into a chat."
+      ]
+    },
     "chatgpt-for-jee-neet-preparation-after-12th": {
       "title": "After Class 12, AI can be your personal teacher for Engineering and Medical preparation! Read, understand and solve tough questions with ChatGPT",
       "summary": "Use ChatGPT to understand tough Mathematics, Physics, Chemistry and Biology questions step by step. How to use AI after Class 12 for Engineering and Medical preparation, how to ask from a photo, and the cautions that matter.",

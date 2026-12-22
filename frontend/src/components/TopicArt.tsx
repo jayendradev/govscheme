@@ -16,6 +16,7 @@ const topics: Record<string, string> = {
   shikshak: "/covers/cover-shikshak.jpg",
   rajya: "/covers/cover-rajya.jpg",
   pravesh: "/covers/cover-pravesh.jpg",
+  naukri: "/covers/cover-upsc.jpg",
 };
 
 const schemes: Record<string, string> = {
@@ -126,6 +127,7 @@ const schemes: Record<string, string> = {
   "engineering-entrance-exams-after-12th-preparation":
     "/covers/scheme-engineering-entrance-exams-after-12th-preparation.jpg",
   "chatgpt-for-jee-neet-preparation-after-12th": "/covers/scheme-chatgpt-for-jee-neet-preparation-after-12th.jpg",
+  "openai-chatgpt-history-2015-2026": "/covers/scheme-openai-chatgpt-history-2015-2026.jpg",
 };
 
 export function coverPath(topic: string, slug?: string): string {

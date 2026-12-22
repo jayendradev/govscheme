@@ -1,4 +1,5 @@
 import type { Exam, Scheme } from "@/lib/catalog";
+import { examArticlePath } from "@/lib/exam-path";
 import { localizePath, type Locale } from "@/lib/locale";
 import type { SchemeCardItem } from "@/components/SchemeCardLink";
 
@@ -29,7 +30,7 @@ export function toExamCardItem(exam: Exam, locale: Locale, examLabel: string): S
     categoryLabel: exam.categoryLabel,
     level: "central",
     image: exam.image,
-    href: localizePath(locale, `/pariksha/${exam.slug}/`),
+    href: localizePath(locale, examArticlePath(exam)),
     place: examLabel,
   };
 }

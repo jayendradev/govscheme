@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { catalogForLocale, loadBaseCatalog } from "@/lib/catalog";
+import { examArticlePath } from "@/lib/exam-path";
 import { localizePath, type Locale } from "@/lib/locale";
 import { SITE_URL } from "@/lib/site";
 import { sitemapVideos } from "@/lib/video-seo";
@@ -29,8 +30,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/shartein/",
     "/sampark/",
     "/pariksha/",
+    "/naukri/",
     ...base.schemes.map((scheme) => `/yojana/${scheme.slug}/`),
-    ...base.exams.map((exam) => `/pariksha/${exam.slug}/`),
+    ...base.exams.map((exam) => examArticlePath(exam)),
     ...base.states.map((state) => `/rajya/${state.slug}/`),
     ...base.categories.map((category) => `/vishay/${category.slug}/`),
   ];
@@ -45,7 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return LOCALES.map((locale) => {
       const catalog = catalogs[locale];
       const schemeSlug = path.match(/^\/yojana\/([^/]+)\/$/)?.[1];
-      const examSlug = path.match(/^\/pariksha\/([^/]+)\/$/)?.[1];
+      const examSlug = path.match(/^\/(?:pariksha|naukri)\/([^/]+)\/$/)?.[1];
       const scheme = schemeSlug ? catalog.schemes.find((item) => item.slug === schemeSlug) : undefined;
       const exam = examSlug ? catalog.exams.find((item) => item.slug === examSlug) : undefined;
       const item = scheme || exam;

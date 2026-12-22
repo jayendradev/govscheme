@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import InfiniteSchemeGrid from "@/components/InfiniteSchemeGrid";
 import { loadCatalog } from "@/lib/catalog";
+import { isJobExam } from "@/lib/exam-path";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { toExamCardItems } from "@/lib/scheme-cards";
@@ -24,7 +25,7 @@ export default async function ExamsPage() {
   const locale = await getLocale();
   const t = messages(locale);
   const catalog = await loadCatalog();
-  const exams = catalog.exams;
+  const exams = catalog.exams.filter((exam) => !isJobExam(exam.category));
 
   return (
     <div className="yb-shell yb-band">
