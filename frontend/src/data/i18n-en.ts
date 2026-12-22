@@ -16445,7 +16445,7 @@ const en: LocalePack = {
         "For historical dates, prefer OpenAI’s official publications."
       ],
       "officialName": "OpenAI",
-      "categoryLabel": "Entrance exams",
+      "categoryLabel": "Government jobs",
       "overview": [
         {
           "label": "Organisation",

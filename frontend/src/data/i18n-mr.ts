@@ -16367,7 +16367,7 @@ const mr: LocalePack = {
         "ऐतिहासिक तारखांसाठी OpenAI च्या अधिकृत प्रकाशनांना प्राधान्य द्या."
       ],
       "officialName": "OpenAI",
-      "categoryLabel": "प्रवेश परीक्षा",
+      "categoryLabel": "सरकारी नोकरी",
       "overview": [
         {
           "label": "संस्था",

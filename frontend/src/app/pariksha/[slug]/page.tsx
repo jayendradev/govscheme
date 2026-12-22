@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 
 import ExamArticle from "@/components/ExamArticle";
 import { coverPath } from "@/components/TopicArt";
 import { findExam, loadBaseCatalog, loadCatalog } from "@/lib/catalog";
 import { examArticlePath, isJobExam } from "@/lib/exam-path";
+import { localizePath } from "@/lib/locale";
 import { getLocale } from "@/lib/locale-server";
 import { messages } from "@/lib/messages";
 import { articleMeta, pageMetadata } from "@/lib/seo";
@@ -22,7 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = messages(locale);
   const catalog = await loadCatalog();
   const exam = findExam(catalog, slug);
-  if (!exam || isJobExam(exam.category)) return { title: t.examFallback };
+  if (exam && isJobExam(exam.category)) redirect(localizePath(locale, examArticlePath(exam)));
+  if (!exam) return { title: t.examFallback };
   const seo = articleMeta(exam, locale);
   return pageMetadata({
     locale,
@@ -45,6 +47,7 @@ export default async function ExamPage({ params }: Props) {
   const t = messages(locale);
   const catalog = await loadCatalog();
   const exam = findExam(catalog, slug);
-  if (!exam || isJobExam(exam.category)) notFound();
+  if (!exam) notFound();
+  if (isJobExam(exam.category)) redirect(localizePath(locale, examArticlePath(exam)));
   return <ExamArticle exam={exam} locale={locale} t={t} />;
 }
